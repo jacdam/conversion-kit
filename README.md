@@ -43,6 +43,16 @@ npm run dev          # http://localhost:4173
 
 ## Come usarlo in un altro progetto
 
+Da GitHub, senza la storia git:
+
+```bash
+cd /percorso/del/progetto
+npx degit jacdam/conversion-kit . --force      # oppure:
+git clone --depth 1 https://github.com/jacdam/conversion-kit /tmp/ck && rm -rf /tmp/ck/.git && cp -R /tmp/ck/. . && rm -rf /tmp/ck
+```
+
+Dalla copia locale:
+
 ```bash
 cp -R ~/Documents/codice/conversion-kit/. /percorso/del/progetto/
 ```
@@ -51,7 +61,20 @@ Se il progetto ha già `.github/skills/`, le sei cartelle si aggiungono alle alt
 `sites/<slug>/strategy/`: in un progetto con un solo sito, sostituisci quel percorso con la cartella che usi
 (per esempio `strategy/`) o diglielo nel prompt.
 
+## Aggiornare il kit
+
+La versione di lavoro è in `~/Documents/codice/sitiweb`. Dopo aver modificato lo studio o le skill lì:
+
+```bash
+cd ~/Documents/codice/sitiweb
+K=~/Documents/codice/conversion-kit
+for s in cs-conversion-strategy cs-copy cs-offer cs-funnel cs-audit conversion-elements; do rsync -a --delete .github/skills/$s/ $K/.github/skills/$s/; done
+cp .github/prompts/conversion-site.prompt.md $K/.github/prompts/
+rsync -a --delete --exclude node_modules --exclude .DS_Store research/conversion-study/ $K/research/conversion-study/
+rsync -a --delete --exclude node_modules --exclude .DS_Store sites/conversion-library/ $K/sites/conversion-library/
+cd $K && git add -A && git commit -m "Update study" && git push
+```
+
 ## Origine
 
-Copiato dal workspace `~/Documents/codice/sitiweb` il 6/12/2026. La versione di lavoro resta lì: se aggiorni lo studio
-in `sitiweb`, ricopia questa cartella.
+Copiato dal workspace `~/Documents/codice/sitiweb` il 6/12/2026. Repo: https://github.com/jacdam/conversion-kit
