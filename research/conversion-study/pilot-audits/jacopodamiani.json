@@ -1,0 +1,717 @@
+{
+ "url": "https://jacopodamiani.it",
+ "slug": "jacopodamiani",
+ "collectedAt": "2026-11-20T23:31:07.267Z",
+ "viewports": {
+  "mobile": {
+   "title": "Jacopo Damiani · Sviluppatore full stack senior e CTO",
+   "desc": "Progetto e sviluppo prodotti digitali per imprenditori e aziende: MVP, SaaS, gestionali, portali. Un solo referente dall'analisi al rilascio.",
+   "lang": "it",
+   "vh": 664,
+   "pageH": 8071,
+   "sw": 390,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Sviluppo prodotti digitali per imprenditori e aziende.",
+     "y": 160,
+     "h": 160,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "01 SaaS completi",
+     "y": 1067,
+     "h": 51,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "02 MVP",
+     "y": 1569,
+     "h": 51,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "03 Gestionali e CRM",
+     "y": 2041,
+     "h": 51,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "04 Siti web",
+     "y": 2513,
+     "h": 51,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "05 E-commerce",
+     "y": 2992,
+     "h": 51,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "06 Integrazioni avanzate",
+     "y": 3494,
+     "h": 51,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "Per le web agency",
+     "y": 3951,
+     "h": 25,
+     "w": 244
+    },
+    {
+     "tag": "H3",
+     "text": "Di cosa ti occupi?",
+     "y": 5019,
+     "h": 28,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "Su che tipo di progetti hai lavorato?",
+     "y": 5201,
+     "h": 55,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "Chi segue il mio progetto?",
+     "y": 5489,
+     "h": 28,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "Come scegli le tecnologie?",
+     "y": 5697,
+     "h": 55,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "Cosa succede dopo il rilascio?",
+     "y": 5959,
+     "h": 55,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "Prenoti la call",
+     "y": 6614,
+     "h": 27,
+     "w": 306
+    },
+    {
+     "tag": "H3",
+     "text": "Mi racconti il progetto",
+     "y": 6735,
+     "h": 27,
+     "w": 306
+    },
+    {
+     "tag": "H3",
+     "text": "Ti dico se posso aiutarti",
+     "y": 6881,
+     "h": 27,
+     "w": 306
+    },
+    {
+     "tag": "H3",
+     "text": "Ricevi una proposta",
+     "y": 7002,
+     "h": 31,
+     "w": 306
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Vai al contenuto",
+     "y": -100,
+     "h": 43,
+     "w": 138,
+     "fixed": false
+    },
+    {
+     "text": "Prenota una call",
+     "y": 8,
+     "h": 44,
+     "w": 140,
+     "fixed": true
+    },
+    {
+     "text": "Parliamone",
+     "y": 4120,
+     "h": 52,
+     "w": 132,
+     "fixed": false
+    },
+    {
+     "text": "Servizi",
+     "y": 7530,
+     "h": 44,
+     "w": 51,
+     "fixed": false
+    },
+    {
+     "text": "Per le web agency",
+     "y": 7584,
+     "h": 44,
+     "w": 136,
+     "fixed": false
+    },
+    {
+     "text": "Chi sono",
+     "y": 7638,
+     "h": 44,
+     "w": 67,
+     "fixed": false
+    },
+    {
+     "text": "Contattami",
+     "y": 7692,
+     "h": 44,
+     "w": 84,
+     "fixed": false
+    },
+    {
+     "text": "Prenota una call",
+     "y": 7530,
+     "h": 44,
+     "w": 121,
+     "fixed": false
+    },
+    {
+     "text": "Scrivimi",
+     "y": 7584,
+     "h": 44,
+     "w": 61,
+     "fixed": false
+    },
+    {
+     "text": "LinkedIn ↗",
+     "y": 7802,
+     "h": 44,
+     "w": 76,
+     "fixed": false
+    },
+    {
+     "text": "Geosnap ↗",
+     "y": 7856,
+     "h": 44,
+     "w": 82,
+     "fixed": false
+    },
+    {
+     "text": "PRIVACY",
+     "y": 7999,
+     "h": 44,
+     "w": 350,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "JACOPO DAMIANI | Prenota una call | Sviluppo | prodotti digitali | per imprenditori | e aziende. | La stessa persona | progetta | codice | produzione | HO COLLABORATO CON",
+   "screen2": "$ | 01 | Panoramica | Clienti | Abbonamenti | Fatture | Panoramica | Piano Pro",
+   "screen3": "software in abbonamento | architettura | rilascio | Geosnap | GEOSNAP · 2025 | 02 | bozza | La tua idea | Una frase chiara su cosa fa e per chi. | Inizia | solo l'essenziale | prima versione | primi utenti | verificare l'idea | perimetro giusto",
+   "imgsAbove": [
+    {
+     "alt": "Geosnap",
+     "w": 106,
+     "h": 22
+    },
+    {
+     "alt": "Oakley",
+     "w": 78,
+     "h": 30
+    },
+    {
+     "alt": "Boolean",
+     "w": 101,
+     "h": 23
+    },
+    {
+     "alt": "ImpactOn",
+     "w": 113,
+     "h": 20
+    },
+    {
+     "alt": "WPCare",
+     "w": 113,
+     "h": 20
+    },
+    {
+     "alt": "Abstract",
+     "w": 100,
+     "h": 23
+    },
+    {
+     "alt": "TS-WAY",
+     "w": 32,
+     "h": 45
+    },
+    {
+     "alt": "HUD",
+     "w": 79,
+     "h": 29
+    },
+    {
+     "alt": "Romi",
+     "w": 75,
+     "h": 30
+    },
+    {
+     "alt": "Soluzione Tasse",
+     "w": 108,
+     "h": 21
+    },
+    {
+     "alt": "Liquid Business Formula",
+     "w": 102,
+     "h": 22
+    },
+    {
+     "alt": "Life Learning",
+     "w": 115,
+     "h": 20
+    },
+    {
+     "alt": "Project Invictus",
+     "w": 101,
+     "h": 23
+    },
+    {
+     "alt": "BL Digital",
+     "w": 99,
+     "h": 23
+    },
+    {
+     "alt": "Tiger Security",
+     "w": 102,
+     "h": 23
+    },
+    {
+     "alt": "Riscaldati & Associati",
+     "w": 63,
+     "h": 36
+    },
+    {
+     "alt": "Relia",
+     "w": 59,
+     "h": 39
+    },
+    {
+     "alt": "",
+     "w": 106,
+     "h": 22
+    },
+    {
+     "alt": "",
+     "w": 78,
+     "h": 30
+    },
+    {
+     "alt": "",
+     "w": 101,
+     "h": 23
+    },
+    {
+     "alt": "",
+     "w": 113,
+     "h": 20
+    },
+    {
+     "alt": "",
+     "w": 113,
+     "h": 20
+    },
+    {
+     "alt": "",
+     "w": 100,
+     "h": 23
+    },
+    {
+     "alt": "",
+     "w": 32,
+     "h": 45
+    },
+    {
+     "alt": "",
+     "w": 79,
+     "h": 29
+    }
+   ],
+   "loadMs": 1207,
+   "lcp": 1136
+  },
+  "desktop": {
+   "title": "Jacopo Damiani · Sviluppatore full stack senior e CTO",
+   "desc": "Progetto e sviluppo prodotti digitali per imprenditori e aziende: MVP, SaaS, gestionali, portali. Un solo referente dall'analisi al rilascio.",
+   "lang": "it",
+   "vh": 768,
+   "pageH": 6342,
+   "sw": 1366,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Sviluppo prodotti digitali per imprenditori e aziende.",
+     "y": 132,
+     "h": 333,
+     "w": 1270
+    },
+    {
+     "tag": "H3",
+     "text": "01 SaaS completi",
+     "y": 1219,
+     "h": 86,
+     "w": 402
+    },
+    {
+     "tag": "H3",
+     "text": "02 MVP",
+     "y": 1219,
+     "h": 86,
+     "w": 402
+    },
+    {
+     "tag": "H3",
+     "text": "03 Gestionali e CRM",
+     "y": 1219,
+     "h": 86,
+     "w": 402
+    },
+    {
+     "tag": "H3",
+     "text": "04 Siti web",
+     "y": 1807,
+     "h": 86,
+     "w": 402
+    },
+    {
+     "tag": "H3",
+     "text": "05 E-commerce",
+     "y": 1807,
+     "h": 86,
+     "w": 402
+    },
+    {
+     "tag": "H3",
+     "text": "06 Integrazioni avanzate",
+     "y": 1807,
+     "h": 86,
+     "w": 402
+    },
+    {
+     "tag": "H3",
+     "text": "Per le web agency",
+     "y": 2386,
+     "h": 34,
+     "w": 333
+    },
+    {
+     "tag": "H3",
+     "text": "Di cosa ti occupi?",
+     "y": 3103,
+     "h": 38,
+     "w": 507
+    },
+    {
+     "tag": "H3",
+     "text": "Su che tipo di progetti hai lavorato?",
+     "y": 3470,
+     "h": 75,
+     "w": 507
+    },
+    {
+     "tag": "H3",
+     "text": "Chi segue il mio progetto?",
+     "y": 3902,
+     "h": 38,
+     "w": 507
+    },
+    {
+     "tag": "H3",
+     "text": "Come scegli le tecnologie?",
+     "y": 4287,
+     "h": 38,
+     "w": 507
+    },
+    {
+     "tag": "H3",
+     "text": "Cosa succede dopo il rilascio?",
+     "y": 4682,
+     "h": 75,
+     "w": 507
+    },
+    {
+     "tag": "H3",
+     "text": "Prenoti la call",
+     "y": 5643,
+     "h": 30,
+     "w": 300
+    },
+    {
+     "tag": "H3",
+     "text": "Mi racconti il progetto",
+     "y": 5643,
+     "h": 30,
+     "w": 300
+    },
+    {
+     "tag": "H3",
+     "text": "Ti dico se posso aiutarti",
+     "y": 5643,
+     "h": 30,
+     "w": 300
+    },
+    {
+     "tag": "H3",
+     "text": "Ricevi una proposta",
+     "y": 5643,
+     "h": 30,
+     "w": 300
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Vai al contenuto",
+     "y": -100,
+     "h": 43,
+     "w": 138,
+     "fixed": false
+    },
+    {
+     "text": "./servizi",
+     "y": 11,
+     "h": 32,
+     "w": 106,
+     "fixed": true
+    },
+    {
+     "text": "./chi-sono",
+     "y": 11,
+     "h": 32,
+     "w": 114,
+     "fixed": true
+    },
+    {
+     "text": "./contatto",
+     "y": 11,
+     "h": 32,
+     "w": 114,
+     "fixed": true
+    },
+    {
+     "text": "Raccontami il tuo progetto →",
+     "y": 10,
+     "h": 36,
+     "w": 235,
+     "fixed": true
+    },
+    {
+     "text": "Parliamone",
+     "y": 2377,
+     "h": 52,
+     "w": 132,
+     "fixed": false
+    },
+    {
+     "text": "Servizi",
+     "y": 6102,
+     "h": 28,
+     "w": 51,
+     "fixed": false
+    },
+    {
+     "text": "Per le web agency",
+     "y": 6140,
+     "h": 28,
+     "w": 136,
+     "fixed": false
+    },
+    {
+     "text": "Chi sono",
+     "y": 6178,
+     "h": 28,
+     "w": 67,
+     "fixed": false
+    },
+    {
+     "text": "Contattami",
+     "y": 6216,
+     "h": 28,
+     "w": 84,
+     "fixed": false
+    },
+    {
+     "text": "Prenota una call",
+     "y": 6102,
+     "h": 28,
+     "w": 121,
+     "fixed": false
+    },
+    {
+     "text": "Scrivimi",
+     "y": 6140,
+     "h": 28,
+     "w": 61,
+     "fixed": false
+    },
+    {
+     "text": "LinkedIn ↗",
+     "y": 6102,
+     "h": 28,
+     "w": 80,
+     "fixed": false
+    },
+    {
+     "text": "Geosnap ↗",
+     "y": 6140,
+     "h": 28,
+     "w": 86,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "JACOPO DAMIANI | ./servizi | ./chi-sono | ./contatto | Raccontami il tuo progetto | → | Sviluppo | prodotti digitali | per imprenditori | e aziende. | La stessa persona | progetta | codice | produzione | HO COLLABORATO CON",
+   "screen2": "$ | 01 | Panoramica | Clienti | Abbonamenti | Fatture | Panoramica | Piano Pro | 02 | bozza | La tua idea | Una frase chiara su cosa fa e per chi. | 03 | Ordini | + Nuovo | Cliente | Data | Stato | Nuovo ordine | adesso | aperto | Rossi Srl | oggi | aperto | Studio Bianchi | ieri | in consegna | Verdi & C. | lun | chiuso | Neri SpA | ven | chiuso | Gallo Studio | gio | chiuso",
+   "screen3": "software in abbonamento | architettura | rilascio | Geosnap | GEOSNAP · 2025 | Inizia | solo l'essenziale | prima versione | primi utenti | verificare l'idea | perimetro giusto | Strumenti interni | processi dell'azienda | fogli di calcolo | non bastano più | 04 | tuosito.it | Contattaci | Contattaci | veloci | accessibili | facili da aggiornare | WordPress | WPCARE · 2023–2025 | 05 | Negozio | 0 | 1 | Prodotto | € 49 | Aggiungi | Prodotto | € 79 | Aggiungi | Prodotto | € 35 | Aggiungi | Vendita online | integrazioni | gestionale | Oakley | OAKLEY · 2017–2021 | 06 | CRM | 3 | Gestionale | API | in attesa | Collegare sistemi che esistono già | capisco | senza fermarlo | IMPACTON · WPCARE",
+   "imgsAbove": [
+    {
+     "alt": "Geosnap",
+     "w": 129,
+     "h": 26
+    },
+    {
+     "alt": "Oakley",
+     "w": 95,
+     "h": 36
+    },
+    {
+     "alt": "Boolean",
+     "w": 123,
+     "h": 28
+    },
+    {
+     "alt": "ImpactOn",
+     "w": 138,
+     "h": 25
+    },
+    {
+     "alt": "WPCare",
+     "w": 138,
+     "h": 25
+    },
+    {
+     "alt": "Abstract",
+     "w": 122,
+     "h": 28
+    },
+    {
+     "alt": "TS-WAY",
+     "w": 39,
+     "h": 55
+    },
+    {
+     "alt": "HUD",
+     "w": 96,
+     "h": 35
+    },
+    {
+     "alt": "Romi",
+     "w": 91,
+     "h": 37
+    },
+    {
+     "alt": "Soluzione Tasse",
+     "w": 132,
+     "h": 26
+    },
+    {
+     "alt": "Liquid Business Formula",
+     "w": 124,
+     "h": 27
+    },
+    {
+     "alt": "Life Learning",
+     "w": 140,
+     "h": 24
+    },
+    {
+     "alt": "Project Invictus",
+     "w": 123,
+     "h": 27
+    },
+    {
+     "alt": "BL Digital",
+     "w": 121,
+     "h": 28
+    },
+    {
+     "alt": "Tiger Security",
+     "w": 124,
+     "h": 28
+    },
+    {
+     "alt": "Riscaldati & Associati",
+     "w": 77,
+     "h": 44
+    },
+    {
+     "alt": "Relia",
+     "w": 72,
+     "h": 47
+    },
+    {
+     "alt": "",
+     "w": 129,
+     "h": 26
+    },
+    {
+     "alt": "",
+     "w": 95,
+     "h": 36
+    },
+    {
+     "alt": "",
+     "w": 123,
+     "h": 28
+    },
+    {
+     "alt": "",
+     "w": 138,
+     "h": 25
+    },
+    {
+     "alt": "",
+     "w": 138,
+     "h": 25
+    },
+    {
+     "alt": "",
+     "w": 122,
+     "h": 28
+    },
+    {
+     "alt": "",
+     "w": 39,
+     "h": 55
+    },
+    {
+     "alt": "",
+     "w": 96,
+     "h": 35
+    }
+   ],
+   "loadMs": 783,
+   "lcp": 764
+  }
+ }
+}

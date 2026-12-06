@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit · agricolaangelucci.it</title>
+<style>
+:root{
+  --ink:#1f2328;
+  --muted:#59606a;
+  --accent:#5c4332;
+  --line:#e3e0db;
+  --bg:#faf9f7;
+  --card:#ffffff;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.65;
+  font-size:16px;
+}
+main{max-width:720px;margin:0 auto;padding:48px 20px 80px;}
+h1{font-size:28px;line-height:1.3;margin:0 0 4px;}
+h2{font-size:21px;margin:48px 0 12px;border-bottom:2px solid var(--line);padding-bottom:8px;}
+h3{font-size:17px;margin:28px 0 8px;}
+p{margin:0 0 16px;}
+.lede{color:var(--muted);font-size:15px;margin-bottom:28px;}
+.meta{font-size:14px;color:var(--muted);margin-bottom:8px;}
+.meta strong{color:var(--ink);}
+.grade-box{
+  display:flex;align-items:center;gap:20px;
+  background:var(--card);border:1px solid var(--line);
+  border-left:6px solid var(--accent);
+  padding:20px 24px;margin:28px 0;
+}
+.grade-letter{
+  font-size:56px;font-weight:800;color:var(--accent);line-height:1;
+}
+.grade-expl{font-size:15px;color:var(--muted);margin:0;}
+code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:13px;
+  background:#efece7;
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:1px 6px;
+  white-space:nowrap;
+}
+.badge{
+  display:inline-block;
+  font-size:11px;font-weight:700;
+  border-radius:3px;
+  padding:1px 6px;
+  vertical-align:middle;
+  margin-left:2px;
+  color:#fff;
+}
+.badge-A{background:#2d6a4f;}
+.badge-B{background:#52796f;}
+.badge-C{background:#9c6644;}
+.badge-D{background:#8d5b4c;}
+.lever{
+  background:var(--card);
+  border:1px solid var(--line);
+  padding:18px 22px;
+  margin:0 0 16px;
+}
+.lever h3{margin:0 0 8px;}
+.lever p:last-child{margin-bottom:0;}
+table{
+  border-collapse:collapse;
+  width:100%;
+  font-size:14px;
+}
+th,td{
+  text-align:left;
+  padding:8px 12px;
+  border-bottom:1px solid var(--line);
+  vertical-align:top;
+}
+th{background:#f0ede8;font-weight:700;}
+.table-wrap{overflow-x:auto;margin:16px 0;}
+.table-wrap table{min-width:560px;}
+ul{padding-left:22px;margin:0 0 16px;}
+li{margin-bottom:8px;}
+.changes li{margin-bottom:12px;}
+.changes code{white-space:nowrap;}
+.limits{font-size:14px;color:var(--muted);}
+footer{max-width:720px;margin:0 auto;padding:0 20px 48px;font-size:13px;color:var(--muted);}
+</style>
+</head>
+<body>
+<main>
+  <h1>Audit · agricolaangelucci.it</h1>
+  <p class="lede">Homepage — Società Agricola F.lli Angelucci / Agriturismo Terrantica, Cannara (PG)</p>
+
+  <p class="meta"><strong>Cliente:</strong> Società Agricola F.lli Angelucci / Agriturismo Terrantica — Cannara (PG), vista su Assisi.</p>
+  <p class="meta"><strong>Obiettivo dichiarato:</strong> richieste di prenotazione via telefono o email. Niente booking online.</p>
+  <p class="meta"><strong>Base dati:</strong> rilevazione del 20/11/2026, mobile 390×664 e desktop 1366×768 (vedi Appendice). Dove il dato non basta, è segnalato “da verificare a occhio”.</p>
+  <p class="meta"><strong>Metodo:</strong> conversion study interno (822 schede con grado di evidenza A–D), playbook “Lead generation locale”, regole di design ATF/MO.</p>
+
+  <h2>Verdetto</h2>
+  <div class="grade-box">
+    <div class="grade-letter">D</div>
+    <p class="grade-expl">Scala A–E: A = pronto a convertire, E = attivamente dannoso. Le fondamenta (contatti visibili, certificazioni reali, copy onesto) ci sono; manca del tutto il meccanismo di conversione.</p>
+  </div>
+
+  <p>Il problema n.1: <strong>la home non chiede mai la prenotazione.</strong> Sulla pagina non esiste alcun form (<code>inputs: []</code> su entrambi i dispositivi), nessuna CTA “prenota” o “richiedi disponibilità”, nessun elemento fisso con il telefono. La prima CTA in assoluto su mobile è un generico “SCOPRI DI PIÙ” a 2.475&nbsp;px, quasi 4 schermate sotto la fold — contro la regola che vuole una CTA primaria sempre nel primo viewport (<code>ATF-007</code>) e un blocco value proposition completo above the fold (<code>ATF-002</code>).</p>
+
+  <p>Il secondo strato del problema è l'uso del posizionamento. “Siamo una fattoria vera, non un albergo di campagna” è un <strong>asset</strong>: qualifica il cliente giusto e scoraggia quello sbagliato, esattamente il meccanismo di <code>CP-079</code>/<code>RR-031</code> (“per chi è / per chi non è”, che aumenta credibilità e appartenenza). Ma oggi è formulato come <strong>avvertimento legale</strong>: due H3 in maiuscolo (504&nbsp;px + 216&nbsp;px su mobile, con il refuso “REGOLARMENENTE”), piazzati prima di qualsiasi promessa. Chi arriva vede il disclaimer prima del motivo per restare. <code>CP-079</code> prescrive l'ordine opposto: prima la promessa, poi l'auto-selezione, con frasi concrete nelle parole del cliente — non il maiuscolo da cartello di cantiere. Non è un difetto di posizionamento: è un difetto di esecuzione.</p>
+
+  <p>Perché D e non E: i contatti sono nel primo schermo (<code>AU-010</code>), le certificazioni bio/DOP sono reali e verificabili (segnali costosi, <code>FD-064</code>), il copy delle sezioni è concreto e onesto, LCP ≈ 2,3&nbsp;s entro soglia. Le fondamenta ci sono; manca il meccanismo di conversione.</p>
+
+  <h2>Le 3 leve</h2>
+
+  <div class="lever">
+    <h3>1 · Hero che vende e chiede l'azione</h3>
+    <p>Oggi l'H1 è la ragione sociale e il sottotitolo una citazione di La Rochefoucauld: zero value proposition (<code>CP-015</code>: il visitatore decide in pochi secondi se la pagina è per lui; <code>CP-016</code>: la headline decide chi legge il resto). Riscrivere il primo schermo: headline con il risultato (“Vacanza in una fattoria vera, con vista su Assisi”), sub di qualificazione, CTA “Richiedi disponibilità” + telefono cliccabile, un segnale di prova — tutto entro 600&nbsp;px su mobile (<code>ATF-001</code>, <code>ATF-002</code>). Su mobile aggiungere la barra sticky “Chiama” con <code>tel:</code> (<code>MO-014</code>: quando la conversione è una telefonata, il bottone sticky con orari di risposta è la specifica standard).</p>
+  </div>
+
+  <div class="lever">
+    <h3>2 · Il disclaimer diventa “È per voi / Non è per voi”</h3>
+    <p>Stesso contenuto, forma da scheda <code>CP-079</code>/<code>RR-031</code>: dopo la promessa, due liste brevi — “È per voi se cercate animali veri, orto, silenzio…” / “Non è per voi se cercate piscina, room service, un albergo di campagna”. Tono da invito, non da liberatoria; correggere il refuso (un errore ortografico nel punto più visibile abbassa il giudizio su tutto, <code>FD-019</code>). L'esclusione esplicita e sincera è una delle poche cose che questo sito può fare meglio dei competitor.</p>
+  </div>
+
+  <div class="lever">
+    <h3>3 · Prova sociale e offerta visibile</h3>
+    <p>Sul sito non compare una sola recensione, né rating, né prezzo. Per un'attività locale il rating con numero di recensioni è il filtro d'ingresso (<code>SP-014</code>: per le attività locali il rating sposta il fatturato; <code>SP-049</code>: soglie operative ≥20 recensioni, ≥4,5, recenti, tutte con risposta; <code>SP-062</code>: widget Google vicino alla CTA). E la camera senza prezzo né fascia crea ambiguità che fa perdere contro qualsiasi concorrente chiaro (<code>FD-030</code>): servono pagina camere con fasce indicative e un form di richiesta a 2 campi.</p>
+  </div>
+
+  <h2>Lettura sezione per sezione</h2>
+
+  <h3>Hero</h3>
+  <p>Mobile: il primo schermo (664&nbsp;px) contiene barra contatti, logo e l'H1 “Società Agricola f.lli Angelucci” che inizia a 549&nbsp;px — il nome entra, la promessa no. Desktop: l'H1 è a 801&nbsp;px, sotto la fold di 768&nbsp;px; il primo schermo è nav (11 voci) + immagine, contenuto “da verificare a occhio”. In entrambi i casi manca tutto il blocco <code>ATF-002</code>: niente sub, niente CTA, niente prova. La citazione letteraria occupa lo spazio della value proposition.</p>
+
+  <h3>Prova</h3>
+  <p>Le uniche prove sono le certificazioni (CCPB bio, DOP Umbria Colli Martani) a 6.327–7.033&nbsp;px su mobile: reali, ma in fondo e senza gerarchia. Zero recensioni, zero foto di ospiti o della famiglia segnalate nei dati (<code>AU-030</code>: le foto vere di persone e lavoro sono prova, non decorazione — presenza “da verificare a occhio”). Nessun segnale quantitativo above the fold (<code>ATF-008</code>).</p>
+
+  <h3>Offerta / camere</h3>
+  <p>La home descrive 6 attività (agriturismo, fattoria didattica, terra, fattoria, truffle hunt, osteria) con 12 card “SCOPRI DI PIÙ” tutte identiche: nessuna gerarchia tra “vieni a dormire” (l'obiettivo) e il resto. Nessun prezzo, nessuna fascia, nessuna indicazione di disponibilità (<code>FD-030</code>). L'unico prezzo in pagina è il minimo d'ordine dello shop (50&nbsp;€), nel footer: confonde il percorso ospite col percorso e-commerce.</p>
+
+  <h3>Obiezioni</h3>
+  <p>Il disclaimer fa da gestione-obiezioni al contrario: risponde a “sarà rumoroso/rustico?” spaventando anche il cliente giusto. Nessuna FAQ, nessuna rassicurazione operativa (orari, check-in, cosa aspettarsi) — il playbook locale le mette al punto 4 dell'ordine di pagina.</p>
+
+  <h3>CTA / contatto</h3>
+  <p>Telefoni ed email in header (bene, <code>AU-010</code>), ma nessun form, nessuna CTA di contatto nel corpo pagina, nessun elemento fisso (<code>fixed: false</code> su tutti i 16 CTA mobile). “SCOPRI DI PIÙ” ripetuto 12 volte non è una call to action, è navigazione.</p>
+
+  <h3>Mobile</h3>
+  <p>Pagina di 8.547&nbsp;px: le schermate 2 e 3 sono interamente occupate dal disclaimer; prima CTA a schermata 4. Clickability dei numeri in header “da verificare a occhio” (link <code>tel:</code>?). LCP 2.272&nbsp;ms: entro soglia (≤2,5&nbsp;s), non un'emergenza. Heading duplicati (carosello) e tre H1 distinti in pagina: da sistemare per pulizia semantica.</p>
+
+  <h2>Appendice: fatti misurati</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Fatto</th><th>Mobile (390×664)</th><th>Desktop (1366×768)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Altezza pagina</td><td>8.547 px</td><td>4.329 px</td></tr>
+        <tr><td>H1 hero (ragione sociale)</td><td>y 549</td><td>y 801 (sotto fold)</td></tr>
+        <tr><td>Disclaimer 1 (H3 maiuscolo)</td><td>y 1.017, h 504</td><td>y 1.181, h 144</td></tr>
+        <tr><td>Disclaimer 2 (H3 maiuscolo)</td><td>y 1.546, h 216</td><td>y 1.350, h 72</td></tr>
+        <tr><td>Prima CTA (“SCOPRI DI PIÙ”)</td><td>y 2.475</td><td>y 2.044</td></tr>
+        <tr><td>CTA totali rilevate</td><td>16 (12 “scopri di più”)</td><td>29 (incl. 11 voci nav)</td></tr>
+        <tr><td>CTA fisse/sticky</td><td>0</td><td>0</td></tr>
+        <tr><td>Form / input</td><td>0</td><td>0</td></tr>
+        <tr><td>Prezzi visibili</td><td>solo “min. ordine 50 €” (footer, y 8.455)</td><td>idem (y 4.265)</td></tr>
+        <tr><td>Recensioni / rating</td><td>assenti</td><td>assenti</td></tr>
+        <tr><td>Contatti in header</td><td>2 telefoni + email (y≈0)</td><td>idem</td></tr>
+        <tr><td>H1 in pagina</td><td>3</td><td>3</td></tr>
+        <tr><td>Refuso</td><td>“REGOLARMENENTE” nel disclaimer</td><td>idem</td></tr>
+        <tr><td>LCP / load</td><td>2.272 ms / 2.497 ms</td><td>2.248 ms / 2.513 ms</td></tr>
+        <tr><td>Title</td><td>“Società Agricola F.lli Angelucci Srl | Società Agricola a Cannara | Agriturismo”</td><td>idem</td></tr>
+        <tr><td>Meta description</td><td>agriturismo + olio extravergine; nessuna menzione di Terrantica o prenotazione</td><td>idem</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Schede citate</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Scheda</th><th>Grado</th><th>Tema</th></tr></thead>
+      <tbody>
+        <tr><td><code>ATF-001</code></td><td><span class="badge badge-A">A</span></td><td>Blocco value proposition entro i primi 600 px su mobile</td></tr>
+        <tr><td><code>ATF-002</code></td><td><span class="badge badge-A">A</span></td><td>Headline + sub + CTA + prova above the fold</td></tr>
+        <tr><td><code>ATF-007</code></td><td><span class="badge badge-A">A</span></td><td>CTA primaria sempre nel primo viewport</td></tr>
+        <tr><td><code>ATF-008</code></td><td><span class="badge badge-B">B</span></td><td>Segnale quantitativo di prova above the fold</td></tr>
+        <tr><td><code>CP-015</code></td><td><span class="badge badge-A">A</span></td><td>Il visitatore decide in pochi secondi se la pagina è per lui</td></tr>
+        <tr><td><code>CP-016</code></td><td><span class="badge badge-A">A</span></td><td>La headline decide chi legge il resto</td></tr>
+        <tr><td><code>CP-079</code></td><td><span class="badge badge-B">B</span></td><td>Blocco “per chi è / per chi non è” come qualificazione</td></tr>
+        <tr><td><code>RR-031</code></td><td><span class="badge badge-B">B</span></td><td>Esclusione esplicita che aumenta credibilità e appartenenza</td></tr>
+        <tr><td><code>MO-014</code></td><td><span class="badge badge-B">B</span></td><td>Bottone sticky “chiama” quando la conversione è telefonica</td></tr>
+        <tr><td><code>SP-014</code></td><td><span class="badge badge-A">A</span></td><td>Per le attività locali il rating sposta il fatturato</td></tr>
+        <tr><td><code>SP-049</code></td><td><span class="badge badge-B">B</span></td><td>Soglie operative: ≥20 recensioni, ≥4,5, recenti, con risposta</td></tr>
+        <tr><td><code>SP-062</code></td><td><span class="badge badge-B">B</span></td><td>Widget rating Google vicino alla CTA</td></tr>
+        <tr><td><code>FD-019</code></td><td><span class="badge badge-C">C</span></td><td>Un refuso nel punto più visibile abbassa il giudizio su tutto</td></tr>
+        <tr><td><code>FD-030</code></td><td><span class="badge badge-B">B</span></td><td>L'assenza di prezzo/fascia crea ambiguità che fa perdere</td></tr>
+        <tr><td><code>FD-064</code></td><td><span class="badge badge-B">B</span></td><td>Certificazioni verificabili come segnali costosi</td></tr>
+        <tr><td><code>AU-010</code></td><td><span class="badge badge-B">B</span></td><td>Contatti visibili nel primo schermo</td></tr>
+        <tr><td><code>AU-030</code></td><td><span class="badge badge-B">B</span></td><td>Foto vere di persone e lavoro come prova</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Limiti di questo audit</h2>
+  <ul class="limits">
+    <li>Analisi basata solo sui dati strutturati (heading, CTA, posizioni, testi, timing): <strong>nessuna valutazione visiva</strong> di foto, colori, contrasto, qualità delle immagini — segnalata come “da verificare a occhio”.</li>
+    <li>Solo homepage: le pagine interne (L'Agriturismo, Contatti, Shop) non sono state rilevate; eventuali form o prezzi lì presenti non risultano.</li>
+    <li>Nessun dato di traffico, sorgenti o conversioni reali: le priorità seguono il peso dei fattori nel metodo e il grado di evidenza delle schede, non misure sul campo di questo sito.</li>
+    <li>Le schede citate con grado C/D sono raccomandazioni da verificare (idealmente con test), non garanzie; nessuna stima numerica di impatto è possibile né fornita.</li>
+  </ul>
+
+  <h2>Cosa è stato cambiato nella versione migliorata</h2>
+  <ul class="changes">
+    <li><code>data-jd="leva-1"</code> — <strong>Hero riscritto:</strong> H1 “Agriturismo in una fattoria vera, con vista su Assisi” (solo fatti già in pagina: Cannara, vista su Assisi e Valle Umbra, ulivi secolari, famiglia Angelucci), sub di qualificazione, CTA “Richiedi disponibilità” ancorata alla nuova sezione contatti e bottone telefono cliccabile <code>tel:</code>. La citazione di La Rochefoucauld resta, ridimensionata sotto le CTA.</li>
+    <li><code>data-jd="leva-1"</code> — <strong>Sezione contatti “Richiedi disponibilità”</strong> prima del footer (ancora <code>#jd-contatti</code>): telefono, WhatsApp ed email già presenti in pagina, con la spiegazione onesta “non abbiamo un booking online: rispondiamo noi, di persona”.</li>
+    <li><code>data-jd="leva-1"</code> — <strong>Barra sticky mobile</strong> (≤768 px, appare dopo 400 px di scroll con poche righe di JS inline): “Chiama: 0742 72426” (<code>tel:</code>) + “Richiedi disponibilità” (ancora ai contatti).</li>
+    <li><code>data-jd="leva-2"</code> — <strong>Il disclaimer in maiuscolo è diventato il blocco “È per voi se… / Non è per voi se…”</strong> a due colonne: stesso contenuto e stessa onestà (azienda agricola funzionante, mezzi in movimento, suini, capre, pecore, bufali, vitelli, galline, asini, “con tutto quello che ne deriva”, niente albergo di campagna), forma da qualificazione invece che da liberatoria. Refuso “REGOLARMENENTE” corretto. Titolo del blocco: “Siamo una fattoria vera, non un albergo di campagna” — il posizionamento resta, cambia solo la forma.</li>
+    <li><code>data-jd="leva-3"</code> — <strong>Segnaposto prova sociale</strong> “[rating Google con numero recensioni: da collegare]” nell'hero vicino alle CTA e nella sezione contatti (nessuna recensione esiste in pagina: niente numeri inventati).</li>
+    <li><code>data-jd="leva-3"</code> — <strong>Segnaposto fascia di prezzo</strong> “[fascia di prezzo delle camere]” nella card “Il Nostro Agriturismo” (l'offerta camere), entrambe le istanze del carosello.</li>
+    <li><code>data-jd="sezioni-semantica"</code> — <strong>Pulizia semantica:</strong> “La Nostra Storia” e “Le Nostre Qualifiche e Certificazioni” da H1 a H2 (un solo H1 in pagina), con aspetto invariato; gerarchia corretta anche nel nuovo blocco di qualificazione (H2 + H3).</li>
+    <li>Title e meta description aggiornati: menzionano Terrantica, la fattoria vera, Assisi e la richiesta di disponibilità.</li>
+  </ul>
+</main>
+<footer>Audit interno · conversion study (822 schede, evidenza A–D) · rilevazione 20/11/2026.</footer>
+</body>
+</html>

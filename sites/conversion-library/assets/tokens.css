@@ -1,0 +1,347 @@
+/*
+  Skin kit shared by every variant. Three skins, picked per preview with data-theme on <html>:
+    light   (default) Swiss institutional: Switzer, cobalt, hairlines, square corners
+    dark    Midnight advisory: Satoshi, night navy, champagne light, soft radii
+    elegant Private bank: Boska serif + General Sans, ivory, forest, bronze, engraved lines
+  Variants use only these custom properties and the cl-* helpers below. See AUTHORING.md.
+*/
+:root,
+.cl-root {
+  --font-display: "Switzer", "Helvetica Neue", sans-serif;
+  --font-text: "Switzer", "Helvetica Neue", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --display-weight: 600;
+  --display-tracking: -0.035em;
+  --display-leading: 1.02;
+
+  --paper: oklch(99.2% 0.002 250);
+  --surface: oklch(100% 0 0);
+  --surface-2: oklch(96.6% 0.004 250);
+  --raise: oklch(100% 0 0);
+  --ink: oklch(17% 0.012 255);
+  --ink-2: oklch(45% 0.012 255);
+  --ink-3: oklch(52% 0.012 255);
+  --line: oklch(88.5% 0.006 255);
+  --hairline: oklch(17% 0.012 255);
+
+  --accent: oklch(44% 0.165 259);
+  --accent-hover: oklch(38% 0.165 259);
+  --accent-ink: oklch(100% 0 0);
+  --accent-soft: oklch(95% 0.03 259);
+  --em: oklch(44% 0.165 259);
+  --icon: oklch(44% 0.165 259);
+  --icon-soft: oklch(95% 0.03 259);
+
+  --star: oklch(17% 0.012 255);
+  --star-off: oklch(88.5% 0.006 255);
+  --positive: oklch(50% 0.12 155);
+  --positive-soft: oklch(95% 0.035 155);
+  --positive-ink: oklch(42% 0.11 155);
+  --warn: oklch(72% 0.15 70);
+  --warn-soft: oklch(96% 0.05 85);
+  --warn-ink: oklch(45% 0.1 65);
+  --danger: oklch(52% 0.19 27);
+  --danger-soft: oklch(96% 0.03 27);
+  --danger-ink: oklch(48% 0.18 27);
+  --trustpilot: oklch(64% 0.17 158);
+
+  --radius-s: 0px;
+  --radius-m: 2px;
+  --radius-l: 4px;
+  --radius-btn: 0px;
+  --radius-pill: 999px;
+  --shadow-1: 0 1px 2px oklch(17% 0.012 255 / 0.06), 0 4px 14px -6px oklch(17% 0.012 255 / 0.12);
+  --shadow-2: 0 1px 2px oklch(17% 0.012 255 / 0.06), 0 24px 60px -32px oklch(17% 0.012 255 / 0.32);
+  --shadow-accent: 0 30px 70px -34px oklch(44% 0.165 259 / 0.45);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme="dark"],
+.cl-root[data-theme="dark"] {
+  --font-display: "Satoshi", "Helvetica Neue", sans-serif;
+  --font-text: "Satoshi", "Helvetica Neue", sans-serif;
+  --display-weight: 700;
+  --display-tracking: -0.035em;
+  --display-leading: 1.02;
+  --paper: oklch(16.5% 0.018 258);
+  --surface: oklch(20.5% 0.02 258);
+  --surface-2: oklch(24.5% 0.022 258);
+  --raise: oklch(24.5% 0.022 258);
+  --ink: oklch(95.5% 0.006 258);
+  --ink-2: oklch(79% 0.018 258);
+  --ink-3: oklch(68% 0.018 258);
+  --line: oklch(32% 0.02 258);
+  --hairline: oklch(40% 0.02 258);
+  --accent: oklch(85% 0.085 85);
+  --accent-hover: oklch(90% 0.07 85);
+  --accent-ink: oklch(16.5% 0.018 258);
+  --accent-soft: oklch(85% 0.085 85 / 0.12);
+  --em: oklch(85% 0.085 85);
+  --icon: oklch(85% 0.085 85);
+  --icon-soft: oklch(85% 0.085 85 / 0.12);
+  --star: oklch(85% 0.085 85);
+  --star-off: oklch(34% 0.02 258);
+  --positive: oklch(72% 0.14 155);
+  --positive-soft: oklch(72% 0.14 155 / 0.14);
+  --positive-ink: oklch(80% 0.13 155);
+  --warn: oklch(80% 0.13 75);
+  --warn-soft: oklch(80% 0.13 75 / 0.14);
+  --warn-ink: oklch(85% 0.11 80);
+  --danger: oklch(57% 0.19 27);
+  --danger-soft: oklch(70% 0.16 27 / 0.14);
+  --danger-ink: oklch(78% 0.14 27);
+  --radius-s: 10px;
+  --radius-m: 16px;
+  --radius-l: 24px;
+  --radius-btn: 999px;
+  --shadow-1: 0 1px 0 oklch(100% 0 0 / 0.04) inset, 0 8px 24px -12px oklch(5% 0.02 258 / 0.7);
+  --shadow-2: 0 1px 0 oklch(100% 0 0 / 0.05) inset, 0 40px 80px -30px oklch(5% 0.02 258 / 0.9);
+  --shadow-accent: 0 10px 34px -10px oklch(85% 0.085 85 / 0.5);
+}
+
+[data-theme="elegant"],
+.cl-root[data-theme="elegant"] {
+  --font-display: "Boska", "Iowan Old Style", Georgia, serif;
+  --font-text: "General Sans", "Helvetica Neue", sans-serif;
+  --display-weight: 500;
+  --display-tracking: -0.015em;
+  --display-leading: 1.06;
+  --paper: oklch(96.4% 0.013 85);
+  --surface: oklch(97.8% 0.01 85);
+  --surface-2: oklch(93.6% 0.016 85);
+  --raise: oklch(98.6% 0.008 85);
+  --ink: oklch(23% 0.03 165);
+  --ink-2: oklch(42% 0.022 160);
+  --ink-3: oklch(48% 0.02 160);
+  --line: oklch(84% 0.025 80);
+  --hairline: oklch(52% 0.075 65);
+  --accent: oklch(27% 0.045 165);
+  --accent-hover: oklch(22% 0.045 165);
+  --accent-ink: oklch(96.4% 0.013 85);
+  --accent-soft: oklch(92% 0.025 150);
+  --em: oklch(50% 0.08 62);
+  --icon: oklch(50% 0.075 65);
+  --icon-soft: oklch(92% 0.03 75);
+  --star: oklch(55% 0.085 65);
+  --star-off: oklch(84% 0.025 80);
+  --positive: oklch(45% 0.09 160);
+  --positive-soft: oklch(93% 0.03 150);
+  --positive-ink: oklch(38% 0.08 160);
+  --warn: oklch(62% 0.11 65);
+  --warn-soft: oklch(94% 0.04 80);
+  --warn-ink: oklch(42% 0.08 60);
+  --danger: oklch(48% 0.15 28);
+  --danger-soft: oklch(94% 0.03 30);
+  --danger-ink: oklch(44% 0.14 28);
+  --radius-s: 0px;
+  --radius-m: 0px;
+  --radius-l: 0px;
+  --radius-btn: 999px;
+  --shadow-1: 0 1px 2px oklch(23% 0.03 165 / 0.06), 0 6px 18px -10px oklch(23% 0.03 165 / 0.2);
+  --shadow-2: 0 2px 4px oklch(23% 0.03 165 / 0.05), 0 30px 60px -30px oklch(22% 0.045 165 / 0.5);
+  --shadow-accent: 0 30px 60px -30px oklch(22% 0.045 165 / 0.8);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+.cl-root {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.cl-root {
+  min-height: 100%;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+.cl-stage {
+  padding: var(--space-6) var(--space-5);
+}
+
+.cl-tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+.cl-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+::selection { background: var(--accent); color: var(--accent-ink); }
+.cl-root { accent-color: var(--accent); caret-color: var(--accent); }
+.cl-root h1, .cl-root h2, .cl-root h3, .cl-root h4 { text-wrap: balance; }
+
+/* ---------- Shared helpers ---------- */
+
+/* Icon: inline Phosphor SVG produced by the {{icon:name}} macro. render.js picks the weight per skin
+   (light / duotone / thin). Size with font-size or width; colour with color. */
+.cl-icon { display: inline-block; flex: none; width: 1.25em; height: 1.25em; vertical-align: -0.22em; color: var(--icon); }
+.cl-icon svg { display: block; width: 100%; height: 100%; }
+/* Icon on a tinted tile */
+.cl-icon-tile { display: inline-grid; place-items: center; flex: none; width: 2.75em; height: 2.75em; border-radius: var(--radius-s); background: var(--icon-soft); color: var(--icon); }
+.cl-icon-tile > .cl-icon { width: 1.5em; height: 1.5em; color: inherit; }
+[data-theme="elegant"] .cl-icon-tile { border-radius: 50%; background: none; box-shadow: inset 0 0 0 1px var(--hairline); }
+.cl-icon-tile.is-solid { background: var(--accent); color: var(--accent-ink); }
+[data-theme="elegant"] .cl-icon-tile.is-solid { box-shadow: none; }
+
+/* Photo: real photography from assets/photos via the {{photo:name}} macro.
+   The wrapper keeps the aspect; add data-label for a caption chip. */
+.cl-photo { position: relative; display: block; overflow: hidden; aspect-ratio: 4 / 3; border-radius: var(--radius-m); background: var(--surface-2); }
+.cl-photo > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+[data-theme="dark"] .cl-photo > img { filter: brightness(0.92) contrast(1.04); }
+[data-theme="elegant"] .cl-photo > img { filter: sepia(0.12) saturate(0.92); }
+.cl-photo[data-label]::after { content: attr(data-label); position: absolute; left: 10px; bottom: 10px; max-width: calc(100% - 20px); padding: 5px 9px; border-radius: var(--radius-s); background: oklch(100% 0 0 / 0.86); color: oklch(20% 0.01 255); font: 500 11px/1.25 var(--font-text); backdrop-filter: blur(8px); }
+[data-theme="dark"] .cl-photo[data-label]::after { background: oklch(16.5% 0.018 258 / 0.6); color: var(--ink); border: 1px solid oklch(100% 0 0 / 0.1); }
+/* Elegant photos get the engraved double frame when wrapped in .cl-frame */
+.cl-frame { padding: 8px; box-shadow: inset 0 0 0 1px var(--line); }
+[data-theme="elegant"] .cl-frame { box-shadow: inset 0 0 0 1px var(--line), inset 0 0 0 5px var(--surface), inset 0 0 0 6px var(--line); padding: 12px; }
+[data-theme="dark"] .cl-frame { padding: 6px; border-radius: var(--radius-l); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+[data-theme="dark"] .cl-frame > .cl-photo { border-radius: calc(var(--radius-l) - 6px); }
+
+/* Avatar: <span class="cl-avatar">{{photo:f-woman-1}}</span>, or initials as text */
+.cl-avatar { --h: 250; --size: 40px; position: relative; display: inline-grid; place-items: center; flex: none; width: var(--size); height: var(--size); overflow: hidden; border-radius: 50%; background: var(--surface-2); color: var(--ink-2); font: 600 calc(var(--size) * 0.36) / 1 var(--font-text); letter-spacing: 0.02em; box-shadow: 0 0 0 2px var(--paper); }
+.cl-avatar > img { width: 100%; height: 100%; object-fit: cover; }
+[data-theme="elegant"] .cl-avatar > img { filter: sepia(0.12); }
+
+/* Product: <div class="cl-product">{{photo:p-serum}}</div> (square, soft studio ground) */
+.cl-product { position: relative; display: block; overflow: hidden; aspect-ratio: 1; border-radius: var(--radius-m); background: var(--surface-2); }
+.cl-product > img { width: 100%; height: 100%; object-fit: cover; }
+[data-theme="dark"] .cl-product > img { filter: brightness(0.92); }
+
+/* Stars: <span class="cl-stars" style="--rating:4.6" role="img" aria-label="Rated 4.6 out of 5"></span> */
+.cl-stars { --rating: 5; --star-size: 1em; display: inline-block; flex: none; width: calc(var(--star-size) * 5.6); height: var(--star-size); vertical-align: -0.12em; background: linear-gradient(90deg, var(--star) calc(var(--rating) / 5 * 100%), var(--star-off) 0); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 112 20'%3E%3Cpath id='s' d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3Cuse href='%23s' x='22.5'/%3E%3Cuse href='%23s' x='45'/%3E%3Cuse href='%23s' x='67.5'/%3E%3Cuse href='%23s' x='90'/%3E%3C/svg%3E") left center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 112 20'%3E%3Cpath id='s' d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3Cuse href='%23s' x='22.5'/%3E%3Cuse href='%23s' x='45'/%3E%3Cuse href='%23s' x='67.5'/%3E%3Cuse href='%23s' x='90'/%3E%3C/svg%3E") left center / contain no-repeat; }
+
+/* Fictional wordmark: <span class="cl-logo" data-style="1">Northwind</span>  (data-style 1-8) */
+.cl-logo { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-3); font: 700 20px/1 var(--font-text); letter-spacing: -0.02em; white-space: nowrap; }
+.cl-logo[data-style="2"] { font-family: "Boska", Georgia, serif; font-style: italic; font-weight: 500; font-size: 22px; }
+.cl-logo[data-style="3"] { font-family: var(--font-mono); font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; font-size: 15px; }
+.cl-logo[data-style="4"] { font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; font-size: 14px; }
+.cl-logo[data-style="5"] { font-family: "Boska", Georgia, serif; font-weight: 700; font-size: 22px; }
+.cl-logo[data-style="6"] { font-family: "Satoshi", sans-serif; font-weight: 400; letter-spacing: 0.02em; }
+.cl-logo[data-style="7"] { font-family: "Satoshi", sans-serif; font-weight: 900; letter-spacing: -0.04em; }
+.cl-logo[data-style="8"] { font-family: "General Sans", sans-serif; font-weight: 600; text-transform: lowercase; }
+.cl-logo::before { content: ""; width: 0.8em; height: 0.8em; background: currentColor; border-radius: 50%; }
+.cl-logo[data-style="2"]::before, .cl-logo[data-style="5"]::before, .cl-logo[data-style="8"]::before { display: none; }
+.cl-logo[data-style="3"]::before { border-radius: 2px; transform: rotate(45deg); width: 0.6em; height: 0.6em; }
+.cl-logo[data-style="4"]::before { border-radius: 0; height: 0.25em; width: 1em; }
+.cl-logo[data-style="6"]::before { background: none; border: 2px solid currentColor; }
+
+/* Emphasis mark on the key phrase: cobalt underline bar / bronze italic / champagne text */
+.cl-mark { background: linear-gradient(var(--em), var(--em)) left 94% / 100% 0.09em no-repeat; padding-bottom: 0.03em; }
+[data-theme="dark"] .cl-mark { background: none; color: var(--em); }
+[data-theme="elegant"] .cl-mark { background: none; color: var(--em); font-style: italic; }
+
+/* Display text: carries the skin's display face, weight and tracking */
+.cl-display { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--display-tracking); line-height: var(--display-leading); }
+
+/* Primary and secondary buttons that follow the skin (square / pill + shine / pill) */
+.cl-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 0.6em; min-height: 52px; padding: 0 26px; overflow: hidden; border: 0; border-radius: var(--radius-btn); background: var(--accent); color: var(--accent-ink); font: 600 16px/1.1 var(--font-text); text-decoration: none; cursor: pointer; transition: background-color .2s, transform .3s var(--ease-out), box-shadow .3s; }
+.cl-btn:hover { background: var(--accent-hover); }
+.cl-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.cl-btn > .cl-icon { color: inherit; transition: transform .3s var(--ease-out); }
+.cl-btn:hover > .cl-icon:last-child { transform: translateX(3px); }
+[data-theme="dark"] .cl-btn { font-weight: 700; box-shadow: var(--shadow-accent); }
+[data-theme="dark"] .cl-btn::after { content: ""; position: absolute; inset: 0 auto 0 -50%; width: 34%; transform: skewX(-14deg); background: oklch(100% 0 0 / 0.5); filter: blur(10px); opacity: 0; transition: left .7s var(--ease-out), opacity .7s; pointer-events: none; }
+[data-theme="dark"] .cl-btn:hover::after { left: 120%; opacity: 1; }
+[data-theme="elegant"] .cl-btn { font-weight: 500; letter-spacing: 0.01em; box-shadow: inset 0 1px 0 oklch(100% 0 0 / 0.2), 0 10px 24px -12px oklch(27% 0.045 165 / 0.7); }
+[data-theme="elegant"] .cl-btn:hover { transform: translateY(-1px); }
+.cl-btn.is-ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--hairline); }
+.cl-btn.is-ghost:hover { background: var(--ink); color: var(--paper); }
+[data-theme="dark"] .cl-btn.is-ghost { box-shadow: inset 0 0 0 1px var(--line); }
+[data-theme="dark"] .cl-btn.is-ghost:hover { background: var(--surface-2); color: var(--ink); }
+.cl-btn.is-ghost::after { display: none; }
+.cl-btn[disabled] { opacity: .6; cursor: progress; }
+
+/* Recommended / featured highlight: crop marks (light), travelling light (dark), inner engraved frame (elegant) */
+.cl-feature { position: relative; isolation: isolate; }
+.cl-feature::before { content: ""; position: absolute; inset: -7px; pointer-events: none; z-index: 2; --c: var(--accent);
+  background: linear-gradient(var(--c),var(--c)) top left/14px 1.5px, linear-gradient(var(--c),var(--c)) top left/1.5px 14px, linear-gradient(var(--c),var(--c)) top right/14px 1.5px, linear-gradient(var(--c),var(--c)) top right/1.5px 14px, linear-gradient(var(--c),var(--c)) bottom left/14px 1.5px, linear-gradient(var(--c),var(--c)) bottom left/1.5px 14px, linear-gradient(var(--c),var(--c)) bottom right/14px 1.5px, linear-gradient(var(--c),var(--c)) bottom right/1.5px 14px; background-repeat: no-repeat; }
+[data-theme="dark"] .cl-feature::before { inset: -1px; border-radius: inherit; padding: 1px; z-index: 0; background: conic-gradient(from var(--cl-beam, 0deg), transparent 0 62%, oklch(85% 0.085 85 / 0.9) 80%, oklch(95% 0.04 85) 84%, transparent 92%), var(--line); -webkit-mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); animation: cl-beam 6s linear infinite; }
+[data-theme="elegant"] .cl-feature::before { inset: 8px; background: none; border: 1px solid color-mix(in oklch, var(--hairline) 55%, transparent); }
+@property --cl-beam { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes cl-beam { to { --cl-beam: 360deg; } }
+
+/* Small divider ornament: hairline / thin line / bronze rule with a diamond */
+.cl-rule { display: flex; align-items: center; gap: 10px; width: 100%; color: var(--hairline); }
+.cl-rule::before, .cl-rule::after { content: ""; flex: 1; height: 1px; background: currentColor; }
+.cl-rule::after { display: none; }
+[data-theme="elegant"] .cl-rule::after { display: block; }
+[data-theme="elegant"] .cl-rule > i { display: block; width: 7px; height: 7px; transform: rotate(45deg); background: currentColor; }
+.cl-rule > i { display: none; }
+
+/* Live dot for real-time indicators */
+.cl-live { position: relative; display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--positive); }
+.cl-live::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: inherit; animation: cl-ping 1.6s var(--ease-out) infinite; }
+@keyframes cl-ping { 75%, 100% { transform: scale(2.4); opacity: 0; } }
+
+/* Dark skin: a soft champagne glow behind bleed sections, opt-in with .cl-glow */
+[data-theme="dark"] .cl-glow { background-image: radial-gradient(60% 55% at 80% -10%, oklch(85% 0.085 85 / 0.12), transparent 60%), radial-gradient(50% 50% at 0% 100%, oklch(45% 0.08 258 / 0.3), transparent 70%); }
+
+/* Pointer-tracked light on dark-skin cards, opt-in with .cl-spot (set by render.js) */
+[data-theme="dark"] .cl-spot { position: relative; isolation: isolate; }
+[data-theme="dark"] .cl-spot::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: -1; background: radial-gradient(480px circle at var(--mx, 50%) var(--my, -30%), oklch(85% 0.085 85 / 0.08), transparent 50%); }
+
+/* Entrance, one per skin, applied by render.js to [data-reveal] blocks: wipe / focus-in / shutter */
+.cl-skin { background: var(--paper); color: var(--ink); font-family: var(--font-text); }
+.cl-js [data-reveal] .cl-photo > img { transition: clip-path 1.2s var(--ease-out), filter 1.3s var(--ease-out), transform 1.6s var(--ease-out); }
+.cl-js [data-reveal]:not(.is-in) .cl-photo > img { clip-path: inset(0 100% 0 0); }
+.cl-js [data-reveal][data-theme="dark"]:not(.is-in) .cl-photo > img { clip-path: none; filter: blur(14px) saturate(.6); transform: scale(1.05); }
+.cl-js [data-reveal][data-theme="elegant"]:not(.is-in) .cl-photo > img { clip-path: inset(100% 0 0 0); transform: scale(1.06); }
+.cl-js [data-reveal] .cl-mark { transition: background-size 1.2s var(--ease-out) .35s; }
+.cl-js [data-reveal]:not(.is-in) .cl-mark { background-size: 0% 0.09em; }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-theme="dark"] .cl-feature::before { animation: none; }
+  .cl-live::after { animation: none; }
+}

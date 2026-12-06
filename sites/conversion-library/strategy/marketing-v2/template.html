@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Report v2 lato marketing · Conversion Library</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#F6F5F2;--fg:#1D1B22;--mut:#5E5A66;--line:#DDD9D2;--card:#FFFFFF;--wf:#ECEAF0;--wf2:#D9D5E0;--acc:#2F5D50;--acc2:#E4EFE9;--todo:#FFE9A8;
+--ft:'Avenir Next','Segoe UI',Helvetica,Arial,sans-serif;--fm:ui-monospace,Menlo,monospace}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{color:var(--fg);font:400 16px/1.58 var(--ft)}
+a{color:var(--acc);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+code{font:13px var(--fm);background:#EEEBE6;padding:1px 4px;border-radius:4px;word-break:break-word}
+mark.todo{background:var(--todo);padding:3px 5px;line-height:1.7;border-radius:3px;font-size:.92em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header.top{padding:48px 0 28px;border-bottom:1px solid var(--line)}
+h1{font:600 clamp(34px,5vw,58px)/1.05 var(--ft);letter-spacing:-.025em;max-width:16ch}
+.lede{font-size:19px;color:var(--mut);max-width:62ch;margin-top:16px}
+h2{font:600 clamp(26px,3.4vw,36px)/1.15 var(--ft);letter-spacing:-.015em;margin:0 0 14px}
+h3{font:600 22px/1.25 var(--ft);margin-bottom:14px}
+h4{font:600 17px/1.3 var(--ft);margin:22px 0 8px}
+.part{padding:56px 0;border-bottom:1px solid var(--line)}
+.part > .wrap > p{max-width:70ch;margin-bottom:12px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:28px}
+.kp div{background:var(--card);padding:16px}
+.kp b{display:block;font:600 30px/1 var(--ft);letter-spacing:-.02em}
+.kp span{font-size:13.5px;color:var(--mut)}
+ol.team{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;counter-reset:t;margin-top:20px}
+ol.team li{counter-increment:t;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+ol.team li::before{content:counter(t);font:600 28px/1 var(--ft);color:var(--acc)}
+ol.team b{font-size:17px}
+ol.team span{font-size:14.5px;color:var(--mut);flex:1}
+ol.team a{font:13px var(--fm)}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px;font-size:14px}
+.flow span{background:var(--acc2);color:var(--acc);padding:6px 12px;border-radius:999px;font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mut);margin:14px 0 4px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+.toc{position:sticky;top:0;z-index:5;background:color-mix(in oklab,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;scrollbar-width:thin}
+.toc a{flex:none;font-size:13px;font-weight:600;text-decoration:none;color:var(--fg);padding:6px 10px;border-radius:8px;background:var(--card);border:1px solid var(--line);white-space:nowrap;min-height:34px;display:inline-flex;align-items:center}
+.toc a:hover{border-color:var(--acc)}
+.sec{padding:36px 0;border-top:1px solid var(--line);scroll-margin-top:60px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+@media(min-width:960px){.cols{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px}.wire{position:sticky;top:70px;align-self:start}}
+.copy p,.copy li{max-width:70ch}
+.copy,.note,.wire{overflow-wrap:anywhere;min-width:0}
+.copy p{margin:0 0 10px}
+.copy ul,.copy ol{padding-left:20px;margin:0 0 10px}
+.copy li{margin:4px 0}
+.copy li b:first-child{color:var(--acc)}
+.modline{font-size:14px;color:var(--mut);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.modline b{color:var(--fg);margin-right:6px}
+details.why{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:14.5px;color:var(--mut)}
+details.why summary{cursor:pointer;font-weight:600;color:var(--fg);min-height:28px}
+details.why p{margin-top:8px}
+.tw{overflow-x:auto;margin:8px 0 14px;padding:4px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:9px 11px;border-bottom:1px solid var(--line)}
+th{background:#F1EFEB;font-weight:600}
+/* wireframes */
+.wire{display:flex;flex-direction:column;gap:12px;background:var(--wf);border-radius:16px;padding:16px}
+.wire > *{position:relative}
+[data-mod]::before{content:attr(data-mod);display:block;font:600 12px/1.35 var(--fm);text-transform:uppercase;letter-spacing:.04em;color:var(--acc);margin-bottom:6px}
+.wf{background:var(--card);border:1.5px dashed var(--wf2);border-radius:12px;padding:12px}
+.wire .eb{font-size:12px;color:var(--mut)}
+.wire .h{font:600 21px/1.3 var(--ft);letter-spacing:-.01em}
+.wire .sb{font-size:14px;color:var(--mut)}
+.form label{display:block;font-size:12.5px;font-weight:600;margin-bottom:4px}
+.form .in{border:1.5px solid var(--wf2);border-radius:8px;padding:10px;color:#6A6674;font-size:14px}
+.form .btn{margin-top:8px;background:var(--fg);color:#fff;border-radius:8px;padding:12px;text-align:center;font-weight:600;font-size:14.5px}
+.form .micro{font-size:12px;color:var(--mut);margin-top:6px}
+.nums{display:grid;gap:1px;background:var(--wf2);border:1.5px dashed var(--wf2);border-radius:12px;overflow:hidden}
+.nums.n3{grid-template-columns:repeat(3,1fr)}.nums.n4{grid-template-columns:repeat(2,1fr)}
+@media(min-width:520px){.nums.n4{grid-template-columns:repeat(4,1fr)}}
+.nums::before{grid-column:1/-1;background:var(--wf);margin:0;padding:0 0 6px}
+.nums div{background:var(--card);padding:10px}
+.nums b{display:block;font:600 22px/1.05 var(--ft)}
+.nums span{font-size:12px;color:var(--mut)}
+.ph{min-height:90px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-weight:600;font-size:14px;background:#F6F5F9}
+.ph.tall{min-height:170px}
+.ph small{display:block;font-weight:400;color:var(--mut);margin-top:6px;font-size:12.5px}
+.myths{list-style:none;padding:12px;display:grid;gap:10px;font-size:13.5px}
+.myths li{display:grid;gap:3px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.myths s{color:var(--mut)}
+.big b{display:block;font:600 34px/1 var(--ft);letter-spacing:-.02em}
+.big span{font-size:13.5px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;font-size:13px;font-weight:600}
+.grid::before{grid-column:1/-1}
+.grid div{display:flex;flex-direction:column;gap:3px}
+.grid .thumb{display:block;height:44px;border-radius:6px;background:var(--wf)}
+.grid small{font-weight:400;color:var(--mut)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;font-size:12px}
+.tabs::before{flex-basis:100%}
+.tabs span{border:1px solid var(--wf2);border-radius:999px;padding:4px 9px}
+.tabs .on{background:var(--fg);color:#fff;border-color:var(--fg)}
+.ba,.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px}
+.ba::before,.two::before{grid-column:1/-1}
+.ba div,.two div{min-height:46px;background:var(--wf);border-radius:6px;padding:8px}
+.ba div:nth-child(even){background:var(--acc2)}
+.two div{min-height:80px}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;font-size:12.5px;font-weight:600}
+.skills::before{grid-column:1/-1}
+.skills div{background:var(--wf);border-radius:6px;padding:10px 6px;text-align:center}
+.skills .lg{grid-column:span 2;background:var(--acc2);color:var(--acc);padding:18px 6px}
+.code{font:12.5px/1.5 var(--fm);background:#1D1B22;color:#E9E6EE;border-style:solid;border-color:#1D1B22}
+.code::before{color:#9FD3BD}
+.steps{list-style:none;padding:12px;display:flex;gap:6px;flex-wrap:wrap;counter-reset:s;font-size:13px;font-weight:600}
+.steps::before{flex-basis:100%}
+.steps li{counter-increment:s;flex:1 1 70px;background:var(--wf);border-radius:6px;padding:8px;text-align:center}
+.steps li::before{content:counter(s) ". ";color:var(--acc)}
+.bar{display:flex;gap:2px;height:30px;border-radius:6px;overflow:hidden;font:600 12px/30px var(--ft);color:#fff;text-align:center;white-space:nowrap}
+.bar i{font-style:normal;overflow:hidden}
+.gA{background:#2F5D50}.gB{background:#3E6B53}.gC{background:#6B6544}.gD{background:#8F4A40}
+.list{list-style:none;padding:12px;display:grid;gap:6px}
+.list::before{margin:0}
+.list li{height:14px;background:var(--wf);border-radius:4px}
+.list li:nth-child(odd){width:86%}
+.faq{display:grid;gap:4px;font-size:13.5px}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{cursor:pointer;min-height:28px}
+.sticky{background:var(--fg);color:#fff;border-style:solid;text-align:center;font-weight:600}
+.sticky::before{color:#9FD3BD}
+/* search (working) */
+.search label{display:block;font-weight:600;font-size:13.5px;margin-bottom:6px}
+.srow{display:flex;gap:6px}
+.search input{flex:1;min-width:0;font:inherit;font-size:14.5px;padding:10px 12px;border:1.5px solid var(--wf2);border-radius:8px;min-height:44px}
+.search input:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px var(--acc2)}
+.search button{font:600 13px var(--ft);border:1.5px solid var(--wf2);background:#fff;border-radius:8px;padding:0 12px;min-height:44px;cursor:pointer}
+.search button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.cnt{font-size:12.5px;color:var(--mut);margin:8px 0 4px}
+.res{list-style:none;padding:0;font-size:13.5px;max-height:330px;overflow:auto}
+.res li{padding:8px 0;border-bottom:1px solid var(--line)}
+.res li b{display:block;font-weight:600}
+.res li span{color:var(--mut);font-size:12.5px}
+.more{font-size:13.5px;margin-top:8px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:16px}
+.note h3{font-size:18px;margin:22px 0 8px}.note h3:first-child{margin-top:0}
+footer{padding:40px 0 60px;color:var(--mut);font-size:14px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Lo studio, riscritto per chi deve lasciare l'email</h1>
+    <p class="lede">Report v2, lato marketing. Il report v1 diceva cosa c'è nello studio. Questo dice la stessa cosa al nostro lettore, chi fa landing per sé o per i clienti, come pagina di lead generation: libreria e skill gratis in cambio dell'email. Il testo lo ha scritto un team di cinque ruoli che ha lavorato in parallelo. A destra di ogni sezione c'è il modulo da costruire: box di numeri, ricerca, form, FAQ.</p>
+    <div class="kp">
+      <div><b>5</b><span>ruoli, in parallelo</span></div>
+      <div><b>13</b><span>sezioni più la barra fissa</span></div>
+      <div><b>4</b><span>form identici</span></div>
+      <div><b>5</b><span>headline da testare</span></div>
+      <div><b>__BOARDN__</b><span>scambi in bacheca</span></div>
+      <div><b>8,5/10</b><span>voto del copy chief, seconda lettura</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="part" id="team">
+  <div class="wrap">
+    <h2>Il team</h2>
+    <p>Per passare da un testo tecnico a copy operativo servono cinque competenze diverse. Ognuna è stata una chat separata, con un file suo e una bacheca comune (<a href="BOARD.md">BOARD.md</a>) per farsi domande e correggersi. Regole, fatti verificati e divieti comuni sono in <a href="BRIEF.md">BRIEF.md</a>. Il copy è scritto con la skill <code>cs-copy</code>, la stessa che regaliamo.</p>
+    <ol class="team">__TEAM__</ol>
+    <div class="flow"><span>Audience</span>→<span>Prova</span>→<span>Architettura</span>→<span>Copy</span>→<span>Revisione</span>→<span>Correzioni</span>→<span>Seconda lettura</span></div>
+    <p style="margin-top:14px;font-size:14.5px;color:var(--mut)">I primi tre ruoli hanno lavorato in contemporanea. Il copywriter è partito dalla bozza di mappa pubblicata in bacheca, il copy chief ha verificato i numeri mentre gli altri scrivevano. Cosa hanno trovato: "822 studi" era inesatto (sono 822 tecniche da 1.935 fonti), i rami sono 16 più 52 modelli, "144 miti" non regge ("oltre cento"), due ID di schede erano sbagliati, e il costo e i giorni di lavoro allontanano questo pubblico invece di convincerlo.</p>
+  </div>
+</section>
+
+<section class="part" id="headline">
+  <div class="wrap">
+    <h2>Headline, sottotitolo e meta</h2>
+    __HEADLINES__
+    <div class="note">__META__</div>
+  </div>
+</section>
+
+<nav class="toc" aria-label="Sezioni della pagina"><div class="wrap">__NAV__</div></nav>
+
+<section class="part" id="pagina" style="padding-top:36px">
+  <div class="wrap">
+    <h2>La pagina, sezione per sezione</h2>
+    <p>A sinistra c'è il copy definitivo, parola per parola. A destra c'è lo schema del modulo: non è il design, indica cosa va dove. La ricerca delle fonti nella sezione 10 funziona già sui dati veri. Sotto ogni sezione, "Perché queste parole" riporta le schede della libreria da cui viene il testo.</p>
+    <div class="legend"><span><i style="background:var(--todo)"></i>da confermare o da raccogliere prima di pubblicare</span><span><i style="background:var(--card);border:1.5px dashed var(--wf2)"></i>modulo</span></div>
+    __SECTIONS__
+  </div>
+</section>
+
+<section class="part" id="lettore">
+  <div class="wrap">
+    <h2>Per chi scriviamo</h2>
+    <p>Il riassunto del ricercatore di audience. Il file completo, con le 44 frasi del target e le loro fonti, è <a href="01-AUDIENCE.md">01-AUDIENCE.md</a>.</p>
+    <div class="note">__AUDIENCE__</div>
+  </div>
+</section>
+
+<section class="part" id="architettura">
+  <div class="wrap">
+    <h2>Le scelte dell'architetto</h2>
+    <p>Messaggio, pilastri, cosa abbiamo tagliato dal report v1, prima schermata e piano per la prova sociale che ancora manca. Il file completo è <a href="03-ARCHITECTURE.md">03-ARCHITECTURE.md</a>.</p>
+    <div class="note">__ARCH__</div>
+  </div>
+</section>
+
+<section class="part" id="aperto">
+  <div class="wrap">
+    <h2>Cosa resta da fare prima di pubblicare</h2>
+    <div class="note"><h3>Da confermare e da raccogliere</h3>__TODO__</div>
+    <div class="note"><h3>Seconda lettura del copy chief</h3>__REVIEW2__</div>
+    <div class="note"><h3>Test previsti</h3>__TESTS__</div>
+  </div>
+</section>
+
+<footer><div class="wrap">Generato da <code>build.py</code> leggendo i file del team (01–05). I dati delle fonti vengono dal report v1. Se un file cambia, rilancia lo script.</div></footer>
+
+<script>
+const SRC = __SOURCES__;
+const KNOWN = /cialdini|kahneman|tversky|thaler|sunstein|fogg|krug|hopkins|caples|ogilvy|schwartz|sugarman|halbert|wiebe|hormozi|nielsen|baymard|cxl|goodui|aagaard|wroblewski|kohavi/i;
+const q = document.getElementById('q');
+if (q) {
+  const res = document.getElementById('res'), cnt = document.getElementById('cnt'), chip = document.getElementById('chip'), all = document.getElementById('all');
+  let limit = 5;
+  const esc = (s) => String(s || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  function draw() {
+    const term = q.value.trim().toLowerCase(), known = chip.getAttribute('aria-pressed') === 'true';
+    const list = SRC.filter((s) => s.s === 'verificata' && (!known || KNOWN.test(s.a + ' ' + s.t)) && (!term || (s.t + ' ' + s.a + ' ' + s.k + ' ' + s.area).toLowerCase().includes(term)));
+    cnt.textContent = list.length ? list.length.toLocaleString('it-IT') + ' fonti' : 'Nessuna fonte per «' + q.value + '». Prova con il cognome di un autore, o con la parola in inglese.';
+    res.innerHTML = list.slice(0, limit).map((s) => '<li><b>' + (s.u ? '<a href="' + esc(s.u) + '" target="_blank" rel="noopener">' + esc(s.t) + '</a>' : esc(s.t)) + '</b><span>' + [s.a, s.y, s.k, s.area].filter(Boolean).map(esc).join(' · ') + '</span></li>').join('');
+    all.textContent = limit < list.length ? 'Vedi tutte le ' + list.length.toLocaleString('it-IT') + ' fonti' : 'Mostra le prime 5';
+  }
+  q.addEventListener('input', () => { limit = 5; draw(); });
+  chip.addEventListener('click', () => { chip.setAttribute('aria-pressed', chip.getAttribute('aria-pressed') !== 'true'); limit = 5; draw(); });
+  all.addEventListener('click', (e) => { e.preventDefault(); limit = limit === 5 ? 1e5 : 5; draw(); });
+  draw();
+}
+</script>
+</body>
+</html>

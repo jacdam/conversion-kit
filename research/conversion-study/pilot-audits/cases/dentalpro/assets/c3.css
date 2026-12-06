@@ -1,0 +1,167 @@
+body{padding:0;margin:0;font-family:sans-serif;font-size:1em;line-height:1.5;color:#555;background:#fff;}
+h1{font-size:1.5em;font-weight:normal;}
+small {
+font-size: .66666667em;
+} a{color:#e74c3c;text-decoration:none;}
+a:hover, a:focus{box-shadow:0 1px #e74c3c;}
+.bshadow0, input{box-shadow:inset 0 -2px #e7e7e7;}
+input:hover{box-shadow:inset 0 -2px #ccc;}
+input, fieldset{font-family:sans-serif;font-size:1em;margin:0;padding:0;border:0;}
+input{color:inherit;line-height:1.5;height:1.5em;padding:.25em 0;}
+input:focus{outline:none;box-shadow:inset 0 -2px #449fdb;}
+.glyph{font-size:16px;width:15em;padding-bottom:1em;margin-right:4em;margin-bottom:1em;float:left;overflow:hidden;}
+.liga{width:80%;width:calc(100% - 2.5em);}
+.talign-right{text-align:right;}
+.talign-center{text-align:center;}
+.bgc1{background:#f1f1f1;}
+.fgc1{color:#999;}
+.fgc0 {
+color: #000;
+} p{margin-top:1em;margin-bottom:1em;}
+.mvm{margin-top:.75em;margin-bottom:.75em;}
+.mtn{margin-top:0;}
+.mtl, .mal{margin-top:1.5em;}
+.mbl, .mal{margin-bottom:1.5em;}
+.mal, .mhl{margin-left:1.5em;margin-right:1.5em;}
+.mhmm{margin-left:1em;margin-right:1em;}
+.mls{margin-left:.25em;}
+.ptl{padding-top:1.5em;}
+.pbs, .pvs{padding-bottom:.25em;}
+.pvs, .pts{padding-top:.25em;}
+.unit{float:left;}
+.unitRight{float:right;}
+.size1of2{width:50%;}
+.size1of1{width:100%;}
+.clearfix:before, .clearfix:after{content:" ";display:table;}
+.clearfix:after{clear:both;}
+.hidden-true{display:none;}
+.textbox0{width:3em;background:#f1f1f1;padding:.25em .5em;line-height:1.5;height:1.5em;}
+#testDrive{display:block;padding-top:24px;line-height:1.5;}
+.fs0{font-size:16px;}
+.fs1 {
+font-size: 32px;
+}@font-face{font-family:'icomoon';src:url(//www.dentalpro.it/wp-content/themes/dentalpro4/static/fonts/fonts/icomoon.eot?g7e0le);src:url(//www.dentalpro.it/wp-content/themes/dentalpro4/static/fonts/fonts/icomoon.eot?g7e0le#iefix) format('embedded-opentype'), url(//www.dentalpro.it/wp-content/themes/dentalpro4/static/fonts/fonts/icomoon.ttf?g7e0le) format('truetype'), url(//www.dentalpro.it/wp-content/themes/dentalpro4/static/fonts/fonts/icomoon.woff?g7e0le) format('woff'), url(//www.dentalpro.it/wp-content/themes/dentalpro4/static/fonts/fonts/icomoon.svg?g7e0le#icomoon) format('svg');font-weight:normal;font-style:normal;font-display:block;}
+@font-face{font-family:'icodashboard';src:url(//www.dentalpro.it/wp-content/themes/dentalpro4/static/fonts/fonts/icodashboard.eot?1bvv10);src:url(//www.dentalpro.it/wp-content/themes/dentalpro4/static/fonts/fonts/icodashboard.eot?1bvv10#iefix) format('embedded-opentype'), url(//www.dentalpro.it/wp-content/themes/dentalpro4/static/fonts/fonts/icodashboard.ttf?1bvv10) format('truetype'), url(//www.dentalpro.it/wp-content/themes/dentalpro4/static/fonts/fonts/icodashboard.woff?1bvv10) format('woff'), url(//www.dentalpro.it/wp-content/themes/dentalpro4/static/fonts/fonts/icodashboard.svg?1bvv10#icodashboard) format('svg');font-weight:normal;font-style:normal;font-display:block;}
+[class^="icon-"], [class*=" icon-"]{font-family:'icomoon' !important;speak:never;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
+[class^="icona-"], [class*=" icona-"]{font-family:'icodashboard' !important;speak:never;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;}
+.icon-Accessibilit::before{content:"\e900";}
+.icon-Arrow::before{content:"\e901";}
+.icon-Calendar::before{content:"\e902";}
+.icon-Calendar_TYP::before{content:"\e903";}
+.icon-Call-center::before{content:"\e904";}
+.icon-Call::before{content:"\e905";}
+.icon-Chat::before{content:"\e906";color:#ffffff;}
+.icon-Chevron::before{content:"\e907";}
+.icon-Close::before{content:"\e908";}
+.icon-Emoji::before{content:"\e909";}
+.icon-Facebook::before{content:"\e90a";color:var(--bs-secondary, #215682);}
+.icon-hamburger::before{content:"\e90b";}
+.icon-info-tooltip::before{content:"\e90c";}
+.icon-input-error::before{content:"\e90d";color:#dc3545;}
+.icon-Input-ok::before{content:"\e90e";color:#21966c;}
+.icon-Instagram::before{content:"\e90f";color:var(--bs-secondary, #215682);}
+.icon-Linkedin .path1::before{content:"\e910";color:var(--bs-secondary, #215682);}
+.icon-Linkedin .path2::before{content:"\e911";margin-left:-1em;color:#ffffff;}
+.icon-List-indice::before{content:"\e912";}
+.icon-localization::before{content:"\e913";color:var(--bs-secondary, #215682);}
+.icon-Location::before{content:"\e914";}
+.icon-Login::before{content:"\e915";}
+.icon-Messages::before{content:"\e916";}
+.icon-Pagamenti-flessibili::before{content:"\e917";}
+.icon-Search::before{content:"\e918";}
+.icon-Staff::before{content:"\e919";}
+.icon-Tecnologia::before{content:"\e91a";}
+.icon-Upload::before{content:"\e91b";color:var(--bs-dp-primary, #565658);}
+.icon-Videocall::before{content:"\e91c";}
+.icon-Youtube .path1::before{content:"\e91d";color:var(--bs-secondary, #215682);}
+.icon-Youtube .path2::before{content:"\e91e";margin-left:-1em;color:#ffffff;}
+.icona-Alert::before{content:"\e900";}
+.icona-Alert-1::before{content:"\e901";color:#dc3545;}
+.icona-Arrow::before{content:"\e902";}
+.icona-Arrow_right::before{content:"\e903";}
+.icona-Chat::before{content:"\e904";color:#ffffff;}
+.icona-Check::before{content:"\e905";}
+.icona-Doctor::before{content:"\e906";}
+.icona-Download::before{content:"\e907";}
+.icona-Erase::before{content:"\e908";color:#6c757d;}
+.icona-help-icon-with-tooltip .path1::before{content:"\e909";color:#ffffff;opacity:0.0100;}
+.icona-help-icon-with-tooltip .path2::before{content:"\e90a";margin-left:-1em;color:#6c757d;}
+.icona-help-icon-with-tooltip .path3::before{content:"\e90b";margin-left:-1em;color:#6c757d;}
+.icona-Il-mio-dottore::before{content:"\e90c";}
+.icona-Importanti_pieno::before{content:"\e90d";color:var(--bs-accent, #79e2d9);}
+.icona-Importanti_vuoto::before{content:"\e90e";}
+.icona-Location::before{content:"\e90f";}
+.icona-Logo_quadrato .path1::before{content:"\e910";color:#66c1bf;}
+.icona-Logo_quadrato .path2::before{content:"\e911";margin-left:-1em;color:#ffffff;}
+.icona-Logo_quadrato .path3::before{content:"\e912";margin-left:-1em;color:#66c1bf;}
+.icona-Logo_quadrato .path4::before{content:"\e913";margin-left:-1em;color:#ffffff;}
+.icona-Logo_quadrato .path5::before{content:"\e914";margin-left:-1em;color:#66c1bf;}
+.icona-Logo_quadrato .path6::before{content:"\e915";margin-left:-1em;color:#ffffff;}
+.icona-Logo_quadrato .path7::before{content:"\e916";margin-left:-1em;color:#66c1bf;}
+.icona-Logo_quadrato .path8::before{content:"\e917";margin-left:-1em;color:#ffffff;}
+.icona-Logo_quadrato .path9::before{content:"\e918";margin-left:-1em;color:#66c1bf;}
+.icona-Logo_quadrato .path10::before{content:"\e919";margin-left:-1em;color:#ffffff;}
+.icona-Logo_quadrato .path11::before{content:"\e91a";margin-left:-1em;color:#66c1bf;}
+.icona-Logo_quadrato .path12::before{content:"\e91b";margin-left:-1em;color:#ffffff;}
+.icona-Logo_quadrato .path13::before{content:"\e91c";margin-left:-1em;color:#295782;}
+.icona-Logo_quadrato .path14::before{content:"\e91d";margin-left:-1em;color:#ffffff;}
+.icona-Logo_quadrato .path15::before{content:"\e91e";margin-left:-1em;color:#295782;}
+.icona-Logo_quadrato .path16::before{content:"\e91f";margin-left:-1em;color:#ffffff;}
+.icona-Logo_quadrato .path17::before{content:"\e920";margin-left:-1em;color:#295782;}
+.icona-Logo_quadrato .path18::before{content:"\e921";margin-left:-1em;color:#ffffff;}
+.icona-Logo_quadrato .path19::before{content:"\e922";margin-left:-1em;color:#ffffff;}
+.icona-Logo_quadrato .path20::before{content:"\e923";margin-left:-1em;color:#ffffff;}
+.icona-Logo_quadrato .path21::before{content:"\e924";margin-left:-1em;color:#ffffff;}
+.icona-Logo-orizzontale .path1::before{content:"\e925";color:#66c1bf;}
+.icona-Logo-orizzontale .path2::before{content:"\e926";margin-left:-1em;color:#ffffff;}
+.icona-Logo-orizzontale .path3::before{content:"\e927";margin-left:-1em;color:#66c1bf;}
+.icona-Logo-orizzontale .path4::before{content:"\e928";margin-left:-1em;color:#ffffff;}
+.icona-Logo-orizzontale .path5::before{content:"\e929";margin-left:-1em;color:#66c1bf;}
+.icona-Logo-orizzontale .path6::before{content:"\e92a";margin-left:-1em;color:#ffffff;}
+.icona-Logo-orizzontale .path7::before{content:"\e92b";margin-left:-1em;color:#66c1bf;}
+.icona-Logo-orizzontale .path8::before{content:"\e92c";margin-left:-1em;color:#ffffff;}
+.icona-Logo-orizzontale .path9::before{content:"\e92d";margin-left:-1em;color:#66c1bf;}
+.icona-Logo-orizzontale .path10::before{content:"\e92e";margin-left:-1em;color:#ffffff;}
+.icona-Logo-orizzontale .path11::before{content:"\e92f";margin-left:-1em;color:#66c1bf;}
+.icona-Logo-orizzontale .path12::before{content:"\e930";margin-left:-1em;color:#ffffff;}
+.icona-Logo-orizzontale .path13::before{content:"\e931";margin-left:-1em;color:#295782;}
+.icona-Logo-orizzontale .path14::before{content:"\e932";margin-left:-1em;color:#ffffff;}
+.icona-Logo-orizzontale .path15::before{content:"\e933";margin-left:-1em;color:#295782;}
+.icona-Logo-orizzontale .path16::before{content:"\e934";margin-left:-1em;color:#ffffff;}
+.icona-Logo-orizzontale .path17::before{content:"\e935";margin-left:-1em;color:#295782;}
+.icona-Logo-orizzontale .path18::before{content:"\e936";margin-left:-1em;color:#ffffff;}
+.icona-Logo-orizzontale .path19::before{content:"\e937";margin-left:-1em;color:#ffffff;}
+.icona-Logo-orizzontale .path20::before{content:"\e938";margin-left:-1em;color:#ffffff;}
+.icona-Logo-orizzontale .path21::before{content:"\e939";margin-left:-1em;color:#ffffff;}
+.icona-Logout::before{content:"\e93a";color:#ffffff;}
+.icona-Mail::before{content:"\e93b";color:var(--bs-dp-primary, #565658);}
+.icona-Meatball_menu::before{content:"\e93c";color:var(--bs-dp-primary, #565658);}
+.icona-MOdifica_centro::before{content:"\e93d";color:#ffffff;}
+.icona-Navbar_Anagrafica::before{content:"\e93e";color:#ffffff;}
+.icona-Navbar_Appuntamenti::before{content:"\e93f";color:#ffffff;}
+.icona-Navbar_Documenti::before{content:"\e940";color:#ffffff;}
+.icona-Navbar_Home::before{content:"\e941";color:#ffffff;}
+.icona-Navbar_il-mio-dentista::before{content:"\e942";color:#ffffff;}
+.icona-Navbar_Piani-di-cura::before{content:"\e943";color:#ffffff;}
+.icona-Navbar_recensioni::before{content:"\e944";color:#ffffff;}
+.icona-Navbar_videoconsulto::before{content:"\e945";color:#ffffff;}
+.icona-Notifiche_no::before{content:"\e946";}
+.icona-Notifiche_Si .path1::before{content:"\e947";color:var(--bs-primary, #323235);}
+.icona-Notifiche_Si .path2::before{content:"\e948";margin-left:-1em;color:rgb(121, 226, 217);}
+.icona-Orario::before{content:"\e949";}
+.icona-Ordina-colonne::before{content:"\e94a";color:var(--bs-dp-primary, #565658);}
+.icona-Phone::before{content:"\e94b";}
+.icona-Profili-correlati::before{content:"\e94c";color:#ffffff;}
+.icona-Recensioni_pieno::before{content:"\e94d";color:var(--bs-secondary, #215682);}
+.icona-Recensioni_vuoto::before{content:"\e94e";color:#cbdfea;}
+.icona-Search::before{content:"\e94f";}
+.icona-Upload .path1::before{content:"\e950";color:#ffffff;opacity:0.0100;}
+.icona-Upload .path2::before{content:"\e951";margin-left:-1em;color:var(--bs-primary, #323235);}
+.icona-Upload .path3::before{content:"\e952";margin-left:-1em;color:var(--bs-primary, #323235);}
+.icona-Verification-badge .path1::before{content:"\e953";color:rgb(30, 161, 241);}
+.icona-Verification-badge .path2::before{content:"\e954";margin-left:-1em;color:rgb(47, 128, 237);}
+.icona-Verification-badge .path3::before {
+content: "\e955";
+margin-left: -1em;
+color: #ffffff;
+}

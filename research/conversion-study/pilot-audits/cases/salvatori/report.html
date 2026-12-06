@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit · salvatorinorcia.com</title>
+<style>
+:root{--ink:#1d1d1f;--mut:#6b6b6b;--acc:#7a5c2e;--bg:#fafaf8;--line:#e4e2dd;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.65}
+main{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px}
+h2{font-size:20px;margin:44px 0 12px;padding-top:20px;border-top:1px solid var(--line)}
+h3{font-size:16px;margin:26px 0 8px}
+p{margin:0 0 14px}
+ul{margin:0 0 14px;padding-left:22px}
+li{margin-bottom:8px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;background:#f0ede7;border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.meta{color:#5a5a5a;font-size:14px;margin-bottom:28px}
+.score{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:0 0 10px}
+.score .n{font-size:40px;font-weight:700;color:var(--acc);line-height:1;white-space:nowrap}
+.score .n small{font-size:18px;color:#5a5a5a;font-weight:400}
+.score .t{font-size:15px}
+.badge{display:inline-block;font-size:11px;font-weight:700;line-height:1;padding:3px 6px;border-radius:4px;vertical-align:1px;margin-left:2px}
+.badge.a{background:#1d5c2e;color:#fff}
+.badge.b{background:#6a4e23;color:#fff}
+.badge.c{background:#8a7549;color:#fff}
+.badge.d{background:#e7e2d6;color:#3a3a3a;border:1px solid #c9c4b8}
+.tablewrap{overflow-x:auto;margin:0 0 14px}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f0ede7;font-weight:600}
+.lever{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin:0 0 16px}
+.lever h3{margin:0 0 8px}
+.changes li{margin-bottom:10px}
+.changes code{background:#efe7d8;border-color:#ddd0b8}
+footer{margin-top:50px;padding-top:16px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<h1>Audit di conversione · salvatorinorcia.com</h1>
+<p class="meta">Salvatori Norcia — salumificio artigianale familiare, a Norcia dal 1980. E-commerce proprio su WooCommerce. Spedizione gratuita sopra 89&nbsp;€. Obiettivo della homepage: portare all'acquisto nello shop.<br>Base: rilievo strumentale del 20/11/2026 su mobile (390×664) e desktop (1366×768) + catalogo di tecniche di conversione con evidenza graduata (A–D). Ogni raccomandazione cita la scheda che la sostiene. Dove serve l'occhio umano, è scritto «da verificare a occhio».</p>
+
+<div class="score">
+  <div class="n">4<small>/10</small></div>
+  <div class="t"><strong>Vetrina solida, macchina di vendita assente.</strong> Il sito è veloce e ordinato, con un asset raro — 45 anni di storia a Norcia — ma la prima schermata vende il logo invece del prodotto, la spedizione gratuita non dice la soglia e in homepage non c'è una sola recensione, stella o logo di pagamento.</div>
+</div>
+<p>Per un e-commerce alimentare la prova sociale è la leva con l'evidenza più solida del catalogo (<code>SP-017</code> <span class="badge a">A</span>): oggi è a zero. LCP 0,8&nbsp;s desktop, 1,8&nbsp;s mobile: la velocità non è il problema.</p>
+
+<h2>Le 3 leve</h2>
+
+<div class="lever">
+<h3>1 · Rifare la prima schermata: promessa al posto del logo</h3>
+<p>Sopra la piega oggi ci sono due loghi (header 133×70 + hero 300×158, tre su desktop per via dello slider) e l'H1 è «Salvatori Norcia» — il nome, non una promessa. Il titolo è addirittura sotto la piega su entrambi i dispositivi (Y&nbsp;966 su schermo da 664; Y&nbsp;928 su 768). La scheda <code>ATF-002</code> <span class="badge b">B</span> chiede un blocco autosufficiente: headline con il risultato («Salumi di Norcia, dal nostro laboratorio a casa tua in 48&nbsp;h» — tempi da verificare col titolare), sottotitolo, <strong>una</strong> CTA, un elemento di prova. «A Norcia dal 1980» è il segnale di autorità più forte del sito (<code>AU-008</code> <span class="badge c">C</span>) ed è sepolto a 8.000&nbsp;px su mobile, dodici schermate sotto: va nell'hero.</p>
+<p>Sostenuto da: <code>CP-015</code> (chiarezza della promessa), <code>CP-026</code> (specificità), <code>ATF-003</code> (il 52% dello spazio sopra la piega in media è sprecato: qui lo occupa un logo), <code>FD-019</code> (effetto alone: il primo elemento visto decide il giudizio su tutto).</p>
+</div>
+
+<div class="lever">
+<h3>2 · Costruire la prova sociale da zero</h3>
+<p>Nessuna recensione, nessuna stella, nessun badge in tutta la pagina. Le prime 5 recensioni per prodotto sono il salto più grande (<code>SP-015</code> <span class="badge b">B</span>); numero e media insieme contano più della sola media (<code>SP-017</code> <span class="badge a">A</span>); le stelle vanno vicino a titolo, prezzo e pulsante (<code>SP-046</code> <span class="badge c">C</span>).</p>
+<p>Piano concreto: attivare le recensioni WooCommerce con email post-ordine e badge «acquisto verificato» (<code>SP-019</code>), concentrare la raccolta sui bestseller, poi rating aggregato (Google o Trustpilot) accanto alla CTA dell'hero (<code>SP-062</code>). Nel footer e al checkout: ragione sociale, P.IVA, indirizzo del laboratorio (<code>AU-009</code>) e loghi dei metodi di pagamento (<code>AU-024</code>) — fiducia di base che ai piccoli e-commerce rende più che ai grandi (<code>AU-022</code>).</p>
+</div>
+
+<div class="lever">
+<h3>3 · Dire la soglia: «Spedizione gratuita sopra 89&nbsp;€», ovunque</h3>
+<p>La top bar oggi recita solo «SPEDIZIONE GRATUITA»: senza soglia è ambigua, e l'ambiguità su costi e condizioni frena (<code>FD-030</code> <span class="badge b">B</span>). La spedizione gratuita è l'asset vero del sito: va comunicata come regalo con la soglia esplicita in top bar e pagina prodotto (<code>RE-019</code>), e in carrello con barra di avanzamento «ti mancano X&nbsp;€ per la spedizione gratuita» (<code>PR-031</code>; <code>IP-007</code> goal gradient <span class="badge b">B</span>; <code>RR-013</code> <span class="badge b">B</span>). Costo quasi nullo, è configurazione WooCommerce.</p>
+</div>
+
+<h2>Lettura sezione per sezione</h2>
+
+<h3>Hero</h3>
+<p>Slider a 2 slide con logo bianco e CTA «Scopri i Prodotti» duplicata (Y&nbsp;497 e Y&nbsp;550 su desktop). Lo slider raddoppia gli elementi senza aggiungere informazione; con il «VISITA LO SHOP» del header, l'utente ha 3 CTA equivalenti nella prima schermata: Hick-Hyman dice di ridurre le opzioni dove serve velocità (<code>AT-017</code> <span class="badge b">B</span>). Un solo hero statico, una sola CTA. Foto di prodotto al posto del logo: per un alimentare l'appetibilità visiva è la prova — da verificare a occhio la qualità delle foto attuali.</p>
+
+<h3>Prova</h3>
+<p>Assente (vedi leva 2). Unico segnale: «dal 1980», mal posizionato.</p>
+
+<h3>Offerta / spedizione</h3>
+<p>Soglia 89&nbsp;€ mai dichiarata in pagina (vedi leva 3). Nessun riferimento a tempi di consegna o confezionamento refrigerato: per salumi spediti è un'obiezione reale da anticipare (<code>FD-030</code>).</p>
+
+<h3>Categorie / prodotti</h3>
+<p>8 categorie in lista verticale, ognuna con titolo H2 + link identico al titolo: struttura ridondante che su mobile occupa ~3.800&nbsp;px (Y&nbsp;3.039 → 6.817). Nessun prodotto, prezzo o bestseller in homepage: il playbook e-commerce mette bestseller e segnali di domanda (<code>SP-028</code>) davanti alle categorie. Mostrare 4–6 prodotti di punta con prezzo e stelle accorcia il percorso all'acquisto.</p>
+
+<h3>CTA</h3>
+<p>Testi generici («Scopri i Prodotti», «Salumi»): nessuna CTA parla di comprare o di cosa succede dopo. I link di categoria su mobile sono alti 37&nbsp;px, sotto il minimo pratico di 44&nbsp;px per i bersagli touch (<code>MO-002</code>).</p>
+
+<h3>Form e newsletter</h3>
+<p>In fondo convivono un form contatti (3 campi) e la newsletter (email + consenso privacy). La newsletter non offre nulla in cambio: un incentivo (es. ricettario o soglia sconto primo ordine) e una riga di prova («unisciti a N iscritti» solo sopra soglia, <code>SP-038</code>) sono il minimo. Il consenso non preselezionato è corretto (<code>DP-016</code>). I campi non hanno attributi <code>autocomplete</code>: attrito evitabile. A 10.700&nbsp;px di profondità la vede quasi nessuno: valutare un invito a metà pagina.</p>
+
+<h3>Mobile</h3>
+<p>Pagina da 11.167&nbsp;px (~17 schermate), nessun elemento fisso: niente menu persistente né barra CTA sticky, che su mobile e-commerce ha evidenza di test positiva (<code>MO-003</code>). H1 sotto la piega; la prima schermata contiene telefono, email, «SPEDIZIONE GRATUITA» e due CTA — densa ma senza promessa (<code>ATF-001</code>, <code>ATF-002</code>).</p>
+
+<h2>Appendice: fatti misurati</h2>
+<p>Rilievo del 20/11/2026, homepage.</p>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Metrica</th><th>Mobile 390×664</th><th>Desktop 1366×768</th></tr></thead>
+<tbody>
+<tr><td>Altezza pagina</td><td>11.167 px (~16,8 schermate)</td><td>7.192 px (~9,4 schermate)</td></tr>
+<tr><td>Load / LCP</td><td>1.817 ms / 1.836 ms</td><td>1.247 ms / 808 ms</td></tr>
+<tr><td>H1 «Salvatori Norcia»</td><td>Y 966 (sotto la piega)</td><td>Y 928 (sotto la piega)</td></tr>
+<tr><td>Loghi sopra la piega</td><td>2 (65×34 header; 288×152 hero)</td><td>3 (133×70; 2× 300×158, slider)</td></tr>
+<tr><td>CTA «Scopri i Prodotti»</td><td>1 (Y 595)</td><td>2 duplicate (Y 497, Y 550)</td></tr>
+<tr><td>CTA totali in pagina</td><td>12</td><td>21 (8 di menu fisso)</td></tr>
+<tr><td>Link categorie</td><td>8, altezza 37 px (&lt;44 px touch)</td><td>8, altezza 37 px</td></tr>
+<tr><td>«A NORCIA DAL 1980»</td><td>Y 8.000</td><td>Y 5.032</td></tr>
+<tr><td>Form contatti</td><td>3 campi, Y 10.163, senza <code>autocomplete</code></td><td>3 campi, Y 6.615</td></tr>
+<tr><td>Newsletter</td><td>email + checkbox privacy, Y 10.709, nessun incentivo</td><td>Y 6.615</td></tr>
+<tr><td>Elementi fissi</td><td>0</td><td>menu di navigazione</td></tr>
+<tr><td>Recensioni / stelle / trust badge / loghi pagamento</td><td>0</td><td>0</td></tr>
+<tr><td>Soglia spedizione gratuita dichiarata</td><td>no (solo «SPEDIZIONE GRATUITA»)</td><td>no</td></tr>
+<tr><td>Title / meta description</td><td>presenti e sensati</td><td>presenti e sensati</td></tr>
+</tbody>
+</table>
+</div>
+<p>Schede citate: <code>ATF-001</code>, <code>ATF-002</code>, <code>ATF-003</code>, <code>CP-015</code>, <code>CP-026</code>, <code>AT-017</code>, <code>FD-019</code>, <code>FD-030</code>, <code>AU-008</code>, <code>AU-009</code>, <code>AU-022</code>, <code>AU-024</code>, <code>SP-015</code>, <code>SP-017</code>, <code>SP-019</code>, <code>SP-028</code>, <code>SP-038</code>, <code>SP-046</code>, <code>SP-062</code>, <code>RR-013</code>, <code>PR-031</code>, <code>IP-007</code>, <code>RE-019</code>, <code>MO-002</code>, <code>MO-003</code>, <code>DP-016</code>.</p>
+
+<h2>Limiti di questo audit</h2>
+<ul>
+<li>Analisi basata su dati strumentali della sola homepage: <strong>non</strong> sono stati esaminati pagine prodotto, carrello e checkout, dove in e-commerce si decide gran parte della conversione (guest checkout, costi totali, wallet: <code>AF-022</code>, <code>AF-041</code>, <code>AF-027</code>). Meritano un audit dedicato.</li>
+<li>Nessun dato di analytics (traffico, tasso di conversione, punti di abbandono): le priorità sono ipotesi fondate sull'evidenza del catalogo, non su misure di questo sito.</li>
+<li>Qualità di foto, colori e resa tipografica: da verificare a occhio.</li>
+<li>Le schede di grado C/D (es. <code>AU-008</code>, <code>SP-046</code>) vanno trattate come test da misurare, non come certezze; nessuna stima di incremento percentuale è possibile né seria senza dati.</li>
+</ul>
+
+<h2>Cosa è stato cambiato nella versione migliorata</h2>
+<ul class="changes">
+<li><code>data-jd="leva-1"</code> — Hero rifatto: slider ridotto a un'unica slide statica (slide extra, frecce e pallini nascosti via CSS), logo sostituito da un blocco promessa con un solo H1 «Salumi artigianali di Norcia, dal 1980», sottotitolo con i fatti già in pagina (tre generazioni, carni selezionate, senza coloranti/glutine) e un'unica CTA «Acquista nello shop». Il vecchio H1 «Salvatori Norcia» a metà pagina è stato declassato a H2 mantenendo lo stesso stile calligrafico.</li>
+<li><code>data-jd="leva-1-hide"</code> — CTA «VISITA LO SHOP» del header nascosta: nella prima schermata resta una sola CTA primaria (AT-017).</li>
+<li><code>data-jd="leva-2"</code> — Prova sociale onesta: segnaposto «[recensioni dei clienti con stelle: da attivare in WooCommerce]» sotto la CTA dell'hero e sotto «Visita lo Shop» prima delle categorie; riga di fiducia con dati veri già in pagina («A Norcia dal 1980 · Azienda di famiglia, tre generazioni»; «Salumificio artigianale a Norcia dal 1980 · SALVATORI NORCIA SRL»); segnaposto «[loghi dei metodi di pagamento sicuri: da inserire]» nel footer accanto a ragione sociale e P.IVA.</li>
+<li><code>data-jd="leva-3"</code> — Soglia esplicita: top bar riscritta in «SPEDIZIONE GRATUITA sopra 89&nbsp;€ di ordine», riga «Spedizione gratuita sopra 89&nbsp;€» ripetuta sotto la CTA dell'hero e sotto «Visita lo Shop».</li>
+<li><code>data-jd="sezioni-touch"</code> — Link delle 8 categorie portati sopra i 44&nbsp;px di bersaglio touch con padding aggiuntivo (MO-002), in entrambe le versioni desktop e mobile della sezione.</li>
+<li><code>data-jd="sezioni-newsletter"</code> — Incentivo newsletter con segnaposto onesto «[incentivo iscrizione da definire: es. ricettario della tradizione norcina o sconto sul primo ordine]».</li>
+<li><code>data-jd="sezioni-form"</code> — Attributi <code>autocomplete</code> aggiunti ai campi nome ed email del form contatti e all'email della newsletter.</li>
+<li><code>data-jd="sezioni-sticky"</code> — Barra CTA sticky su mobile (MO-003) che appare dopo ~700&nbsp;px di scroll: soglia spedizione gratuita + pulsante «Vai allo shop», colori del brand (#303030 / #c39d63).</li>
+</ul>
+<p>Nota: la voce di categoria «Salumi/Formaggi» compare due volte nel DOM (sezioni 4 e 5) ma non è un duplicato visibile — il tema mostra la sezione 4 solo su desktop e la 5 solo su mobile via media query; non è stato necessario intervenire.</p>
+
+<footer>Audit · salvatorinorcia.com · rilievo del 20/11/2026 · catalogo tecniche di conversione con evidenza graduata A–D.</footer>
+</main>
+</body>
+</html>

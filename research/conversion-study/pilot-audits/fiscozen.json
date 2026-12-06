@@ -1,0 +1,867 @@
+{
+ "url": "https://www.fiscozen.it",
+ "slug": "fiscozen",
+ "collectedAt": "2026-11-20T18:58:59.220Z",
+ "viewports": {
+  "mobile": {
+   "title": "Fiscozen - La Partita IVA, semplice",
+   "desc": "",
+   "lang": "it-IT",
+   "vh": 664,
+   "pageH": 6014,
+   "sw": 390,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Mai stato così semplice gestire la Partita IVA",
+     "y": 85,
+     "h": 122,
+     "w": 390
+    },
+    {
+     "tag": "H3",
+     "text": "Partita IVAAAAAAAA! Sì, anche in TV",
+     "y": 674,
+     "h": 64,
+     "w": 290
+    },
+    {
+     "tag": "H3",
+     "text": "Apertura della tua Partita IVA in meno di 72 ore con Fiscozen",
+     "y": 1169,
+     "h": 96,
+     "w": 326
+    },
+    {
+     "tag": "H3",
+     "text": "Il tuo commercialista dedicato, ogni volta che ti serve",
+     "y": 1725,
+     "h": 96,
+     "w": 310
+    },
+    {
+     "tag": "H3",
+     "text": "Tutto in una sola app. Anche le fatture elettroniche",
+     "y": 2388,
+     "h": 96,
+     "w": 290
+    },
+    {
+     "tag": "H3",
+     "text": "Dubbi o domande. Rispondono persone vere",
+     "y": 2965,
+     "h": 96,
+     "w": 253
+    },
+    {
+     "tag": "H3",
+     "text": "Compilata e inviata. Anche la dichiarazione è inclusa",
+     "y": 3518,
+     "h": 96,
+     "w": 310
+    },
+    {
+     "tag": "H3",
+     "text": "Da buone recensioni, derivano grandi responsabilità",
+     "y": 4148,
+     "h": 96,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "FP",
+     "y": 4313,
+     "h": 27,
+     "w": 32
+    },
+    {
+     "tag": "H3",
+     "text": "Scelta consapevole",
+     "y": 4412,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "VA",
+     "y": 4309,
+     "h": 27,
+     "w": 32
+    },
+    {
+     "tag": "H3",
+     "text": "top!",
+     "y": 4408,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "SA",
+     "y": 4309,
+     "h": 27,
+     "w": 32
+    },
+    {
+     "tag": "H3",
+     "text": "Mi sono trovata davvero bene",
+     "y": 4408,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "Ottima esperienza!",
+     "y": 4438,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "Preparata e disponibile",
+     "y": 4438,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "Comodo e affidabile",
+     "y": 4438,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "GI",
+     "y": 4309,
+     "h": 27,
+     "w": 32
+    },
+    {
+     "tag": "H3",
+     "text": "Assolutamente da consigliare",
+     "y": 4408,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "MP",
+     "y": 4309,
+     "h": 27,
+     "w": 32
+    },
+    {
+     "tag": "H3",
+     "text": "Chiari, veloci, professionali.",
+     "y": 4408,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "DA",
+     "y": 4309,
+     "h": 27,
+     "w": 32
+    },
+    {
+     "tag": "H3",
+     "text": "Senza pensieri",
+     "y": 4408,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "Professionale e disponibile",
+     "y": 4438,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "MV",
+     "y": 4309,
+     "h": 27,
+     "w": 32
+    },
+    {
+     "tag": "H3",
+     "text": "Al sicuro e accompagnata",
+     "y": 4408,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "GI",
+     "y": 4309,
+     "h": 27,
+     "w": 32
+    },
+    {
+     "tag": "H3",
+     "text": "Fiscozen voto 10/10",
+     "y": 4408,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "Semplicemente perfetto!",
+     "y": 4438,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "MN",
+     "y": 4309,
+     "h": 27,
+     "w": 32
+    },
+    {
+     "tag": "H3",
+     "text": "Soddisfazione del cliente",
+     "y": 4408,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "GM",
+     "y": 4309,
+     "h": 27,
+     "w": 32
+    },
+    {
+     "tag": "H3",
+     "text": "Competente e gentile",
+     "y": 4408,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "Tutto perfetto",
+     "y": 4438,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "FC",
+     "y": 4309,
+     "h": 27,
+     "w": 32
+    },
+    {
+     "tag": "H3",
+     "text": "Felicissimo di Fiscozen",
+     "y": 4408,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "Sono preparati e gentili",
+     "y": 4438,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "PI",
+     "y": 4309,
+     "h": 27,
+     "w": 32
+    },
+    {
+     "tag": "H3",
+     "text": "Servizio ottimo a 360 gradi",
+     "y": 4408,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "Ottima esperienza",
+     "y": 4438,
+     "h": 32,
+     "w": 288
+    },
+    {
+     "tag": "H3",
+     "text": "Parla con un nostro consulente fiscale",
+     "y": 4813,
+     "h": 64,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "Richiedi una consulenza fiscale gratuita",
+     "y": 4935,
+     "h": 62,
+     "w": 350
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Parla con noi",
+     "y": 239,
+     "h": 46,
+     "w": 326,
+     "fixed": false
+    },
+    {
+     "text": "Come funziona",
+     "y": 295,
+     "h": 46,
+     "w": 326,
+     "fixed": false
+    },
+    {
+     "text": "Parla con noi",
+     "y": 1552,
+     "h": 46,
+     "w": 270,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 1924,
+     "h": 46,
+     "w": 270,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 2532,
+     "h": 46,
+     "w": 280,
+     "fixed": false
+    },
+    {
+     "text": "Parla con noi",
+     "y": 3342,
+     "h": 46,
+     "w": 200,
+     "fixed": false
+    },
+    {
+     "text": "Iniziamo",
+     "y": 3973,
+     "h": 46,
+     "w": 270,
+     "fixed": false
+    },
+    {
+     "text": "Consulenza gratuita",
+     "y": 5111,
+     "h": 50,
+     "w": 350,
+     "fixed": false
+    },
+    {
+     "text": "Diventa commercialista partner",
+     "y": 5427,
+     "h": 67,
+     "w": 140,
+     "fixed": false
+    }
+   ],
+   "inputs": [
+    {
+     "name": "email",
+     "type": "email",
+     "label": "",
+     "placeholder": "La tua email",
+     "autocomplete": null,
+     "y": 5009
+    },
+    {
+     "name": "terms-n-condition",
+     "type": "checkbox",
+     "label": "Ho letto e accetto l'informativa Privacy",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 5078
+    }
+   ],
+   "screen1": "Partita IVA | Parla con noi | Come funziona",
+   "screen2": "Apertura P.IVA | Apertura della tua Partita IVA in meno di 72 ore con Fiscozen",
+   "screen3": "Parla con noi | Un partner fiscale | Un network di +80 professionisti | Scopri di più",
+   "imgsAbove": [
+    {
+     "alt": "",
+     "w": 138,
+     "h": 20
+    },
+    {
+     "alt": "",
+     "w": 350,
+     "h": 177
+    },
+    {
+     "alt": "Recensioni Fiscozen",
+     "w": 346,
+     "h": 36
+    }
+   ],
+   "loadMs": 1245,
+   "lcp": 480
+  },
+  "desktop": {
+   "title": "Fiscozen - La Partita IVA, semplice",
+   "desc": "",
+   "lang": "it-IT",
+   "vh": 768,
+   "pageH": 5397,
+   "sw": 1366,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Mai stato così semplice gestire la Partita IVA",
+     "y": 110,
+     "h": 112,
+     "w": 586
+    },
+    {
+     "tag": "H3",
+     "text": "Partita IVAAAAAAAA! Sì, anche in TV",
+     "y": 933,
+     "h": 80,
+     "w": 372
+    },
+    {
+     "tag": "H2",
+     "text": "Lavorare con la Partita IVA, ma senza burocrazia",
+     "y": 1268,
+     "h": 96,
+     "w": 1166
+    },
+    {
+     "tag": "H3",
+     "text": "Apertura della tua Partita IVA in meno di 72 ore con Fiscozen",
+     "y": 1584,
+     "h": 120,
+     "w": 441
+    },
+    {
+     "tag": "H3",
+     "text": "Il tuo commercialista dedicato, ogni volta che ti serve",
+     "y": 2058,
+     "h": 120,
+     "w": 455
+    },
+    {
+     "tag": "H3",
+     "text": "Tutto in una sola app. Anche le fatture elettroniche",
+     "y": 2576,
+     "h": 120,
+     "w": 372
+    },
+    {
+     "tag": "H3",
+     "text": "Dubbi o domande. Rispondono persone vere",
+     "y": 3067,
+     "h": 120,
+     "w": 444
+    },
+    {
+     "tag": "H3",
+     "text": "Compilata e inviata. Anche la dichiarazione è inclusa",
+     "y": 3496,
+     "h": 160,
+     "w": 344
+    },
+    {
+     "tag": "H3",
+     "text": "Da buone recensioni, derivano grandi responsabilità",
+     "y": 3982,
+     "h": 120,
+     "w": 392
+    },
+    {
+     "tag": "H3",
+     "text": "FP",
+     "y": 4007,
+     "h": 39,
+     "w": 47
+    },
+    {
+     "tag": "H3",
+     "text": "Scelta consapevole",
+     "y": 4118,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "VA",
+     "y": 4003,
+     "h": 39,
+     "w": 47
+    },
+    {
+     "tag": "H3",
+     "text": "top!",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "SA",
+     "y": 4003,
+     "h": 39,
+     "w": 47
+    },
+    {
+     "tag": "H3",
+     "text": "Mi sono trovata davvero bene",
+     "y": 4114,
+     "h": 48,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "Ottima esperienza!",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "Preparata e disponibile",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "Comodo e affidabile",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "GI",
+     "y": 4003,
+     "h": 39,
+     "w": 47
+    },
+    {
+     "tag": "H3",
+     "text": "Assolutamente da consigliare",
+     "y": 4114,
+     "h": 48,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "MP",
+     "y": 4003,
+     "h": 39,
+     "w": 47
+    },
+    {
+     "tag": "H3",
+     "text": "Chiari, veloci, professionali.",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "DA",
+     "y": 4003,
+     "h": 39,
+     "w": 47
+    },
+    {
+     "tag": "H3",
+     "text": "Senza pensieri",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "Professionale e disponibile",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "MV",
+     "y": 4003,
+     "h": 39,
+     "w": 47
+    },
+    {
+     "tag": "H3",
+     "text": "Al sicuro e accompagnata",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "GI",
+     "y": 4003,
+     "h": 39,
+     "w": 47
+    },
+    {
+     "tag": "H3",
+     "text": "Fiscozen voto 10/10",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "Semplicemente perfetto!",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "MN",
+     "y": 4003,
+     "h": 39,
+     "w": 47
+    },
+    {
+     "tag": "H3",
+     "text": "Soddisfazione del cliente",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "GM",
+     "y": 4003,
+     "h": 39,
+     "w": 47
+    },
+    {
+     "tag": "H3",
+     "text": "Competente e gentile",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "Tutto perfetto",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "FC",
+     "y": 4003,
+     "h": 39,
+     "w": 47
+    },
+    {
+     "tag": "H3",
+     "text": "Felicissimo di Fiscozen",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "Sono preparati e gentili",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "PI",
+     "y": 4003,
+     "h": 39,
+     "w": 47
+    },
+    {
+     "tag": "H3",
+     "text": "Servizio ottimo a 360 gradi",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "Ottima esperienza",
+     "y": 4114,
+     "h": 24,
+     "w": 283
+    },
+    {
+     "tag": "H3",
+     "text": "Parla con un nostro consulente fiscale",
+     "y": 4431,
+     "h": 40,
+     "w": 960
+    },
+    {
+     "tag": "H3",
+     "text": "Richiedi una consulenza fiscale gratuita",
+     "y": 4509,
+     "h": 62,
+     "w": 380
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Chi siamo",
+     "y": 15,
+     "h": 39,
+     "w": 106,
+     "fixed": true
+    },
+    {
+     "text": "Commercialisti",
+     "y": 15,
+     "h": 39,
+     "w": 147,
+     "fixed": true
+    },
+    {
+     "text": "App",
+     "y": 15,
+     "h": 39,
+     "w": 59,
+     "fixed": true
+    },
+    {
+     "text": "Prezzi",
+     "y": 15,
+     "h": 39,
+     "w": 76,
+     "fixed": true
+    },
+    {
+     "text": "Accedi",
+     "y": 12,
+     "h": 45,
+     "w": 113,
+     "fixed": true
+    },
+    {
+     "text": "Consulenza gratuita",
+     "y": 12,
+     "h": 45,
+     "w": 197,
+     "fixed": true
+    },
+    {
+     "text": "Parla con noi",
+     "y": 272,
+     "h": 46,
+     "w": 137,
+     "fixed": false
+    },
+    {
+     "text": "Come funziona",
+     "y": 272,
+     "h": 46,
+     "w": 153,
+     "fixed": false
+    },
+    {
+     "text": "Parla con noi",
+     "y": 1752,
+     "h": 46,
+     "w": 137,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 2252,
+     "h": 46,
+     "w": 134,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 2744,
+     "h": 46,
+     "w": 134,
+     "fixed": false
+    },
+    {
+     "text": "Parla con noi",
+     "y": 3235,
+     "h": 46,
+     "w": 153,
+     "fixed": false
+    },
+    {
+     "text": "Iniziamo",
+     "y": 3808,
+     "h": 46,
+     "w": 123,
+     "fixed": false
+    },
+    {
+     "text": "Consulenza gratuita",
+     "y": 4685,
+     "h": 50,
+     "w": 380,
+     "fixed": false
+    }
+   ],
+   "inputs": [
+    {
+     "name": "email",
+     "type": "email",
+     "label": "",
+     "placeholder": "La tua email",
+     "autocomplete": null,
+     "y": 4583
+    },
+    {
+     "name": "terms-n-condition",
+     "type": "checkbox",
+     "label": "Ho letto e accetto l'informativa Privacy",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 4652
+    }
+   ],
+   "screen1": "Chi siamo | Commercialisti | App | Prezzi | Accedi | Consulenza gratuita | Partita IVA | Parla con noi | Come funziona",
+   "screen2": "Apertura P.IVA",
+   "screen3": "Apertura della tua Partita IVA in meno di 72 ore con Fiscozen | Parla con noi | Un partner fiscale | Un network di +80 professionisti | Scopri di più",
+   "imgsAbove": [
+    {
+     "alt": "",
+     "w": 125,
+     "h": 18
+    },
+    {
+     "alt": "",
+     "w": 765,
+     "h": 387
+    },
+    {
+     "alt": "Recensioni Fiscozen",
+     "w": 450,
+     "h": 47
+    }
+   ],
+   "loadMs": 1293,
+   "lcp": 432
+  }
+ }
+}

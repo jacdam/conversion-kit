@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit · studiodentisticobertonisergio.it</title>
+<style>
+:root{
+  --ink:#1c2228;
+  --body:#3a434c;
+  --muted:#6b7580;
+  --accent:#8a4a2a;
+  --line:#e3e0dc;
+  --bg:#fcfbfa;
+  --card:#ffffff;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:16px;line-height:1.65;color:var(--body);background:var(--bg);
+}
+.wrap{max-width:720px;margin:0 auto;padding:48px 20px 80px}
+header.masthead{border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:36px}
+
+h1{font-size:28px;line-height:1.25;color:var(--ink);margin:0 0 14px;font-weight:700}
+h2{font-size:21px;color:var(--ink);margin:44px 0 14px;font-weight:700}
+h3{font-size:17px;color:var(--ink);margin:30px 0 8px;font-weight:700}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin-bottom:8px}
+a{color:var(--accent)}
+strong{color:var(--ink)}
+.meta{font-size:14px;color:var(--muted)}
+.grade-box{
+  display:flex;align-items:center;gap:18px;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:6px;padding:22px 24px;margin:26px 0 8px;
+}
+.grade-letter{
+  flex:0 0 auto;width:64px;height:64px;border-radius:6px;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--accent);color:#fff;font-size:36px;font-weight:700;
+}
+.grade-exp{font-size:15px;color:var(--body);margin:0}
+.grade-exp b{color:var(--ink)}
+code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;
+  background:#f1eeea;border:1px solid var(--line);border-radius:4px;padding:3px 8px;
+  color:var(--ink);white-space:nowrap;
+}
+.badge{
+  display:inline-block;min-width:18px;text-align:center;
+  font-size:12px;font-weight:700;line-height:1;
+  padding:4px 8px;border-radius:4px;vertical-align:middle;margin-left:2px;
+}
+.badge-A{background:#2e5d3a;color:#fff}
+.badge-B{background:#4a6d8c;color:#fff}
+.badge-C{background:#8c7a4a;color:#fff}
+.badge-D{background:#8c4a4a;color:#fff}
+.lever{
+  background:var(--card);border:1px solid var(--line);border-radius:6px;
+  padding:22px 24px;margin:0 0 18px;
+}
+.lever h3{margin-top:0}
+.lever .cards{font-size:14px;color:var(--muted);margin-bottom:0;border-top:1px dashed var(--line);padding-top:10px;margin-top:14px}
+.table-scroll{overflow-x:auto;margin:0 0 16px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f5f2ef;color:var(--ink);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.section-read dt{font-weight:700;color:var(--ink);margin-top:16px}
+.section-read dd{margin:4px 0 0 0}
+.changes li{margin-bottom:12px}
+.changes code{white-space:nowrap}
+footer.colophon{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;font-size:13px;color:var(--muted)}
+@media (max-width:480px){
+  .wrap{padding:32px 16px 64px}
+  h1{font-size:24px}
+  .grade-box{flex-direction:row}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="masthead">
+  <h1>Audit di conversione · studiodentisticobertonisergio.it</h1>
+  <p class="meta"><strong>Cliente:</strong> Studio Dentistico Dr. Sergio Bertoni, Pavia (singolo professionista, reperibilità 24h, visite domiciliari, riceve anche a Cava Manara e Giovenzano).<br>
+  <strong>Obiettivo della pagina:</strong> far prenotare una visita (telefonata o appuntamento).<br>
+  <strong>Base dell'audit:</strong> misurazioni automatiche del 20/11/2026 su mobile 390×664 e desktop 1366×768 (titoli, testi dei primi 3 schermi, pulsanti, immagini, tempi di caricamento) + lo studio di conversione interno (schede citate con sigla e grado di evidenza A–D, dove A è la prova più solida). Non ho visto gli screenshot: dove serve l'occhio lo dichiaro.</p>
+</header>
+
+<h2>Verdetto</h2>
+<div class="grade-box">
+  <div class="grade-letter">D</div>
+  <p class="grade-exp"><b>La pagina parla del dentista, non fa prenotare il paziente</b> — scala A–E: A = pagina che fa il suo lavoro; E = pagina che lavora contro di te.</p>
+</div>
+
+<p>Chi cerca "dentista Pavia" ha spesso già deciso di andare dal dentista: sta solo scegliendo <em>chi</em> chiamare. In quel momento contano tre cose: un numero di telefono immediato, un motivo per fidarsi (recensioni), la conferma di essere nel posto giusto (zona, disponibilità). Sulla pagina misurata, su mobile <strong>il numero di telefono non compare in nessun pulsante nei primi 3 schermi</strong> (il "Tel. 0382 422272" è stato rilevato solo nel footer desktop, a 2.705&nbsp;px dall'alto, cioè in fondo); <strong>non esiste nessun form</strong> (zero campi rilevati su entrambi i dispositivi); il titolo in pagina è "DENTISTA DR.BERTONI" e il secondo schermo mobile è la biografia ("Sergio Bertoni | laurea in Medicina e Chirurgia | Università degli Studi di Pavia"). È l'ordine inverso rispetto al playbook per servizi locali sanitari (studio, cap.&nbsp;7 "Lead generation locale": prima servizio+zona+disponibilità, poi azione immediata, poi prove).</p>
+
+<p>Perché non E: la base tecnica è sana (caricamento 0,5&nbsp;s, LCP 536&nbsp;ms mobile — ottimo), il title SEO è corretto ("Dentista Pavia - 24H"), e i veri punti di forza esistono già nei contenuti (24h, domicilio, 25+ anni). Il materiale c'è; è messo nell'ordine sbagliato.</p>
+
+<h2>Le 3 leve</h2>
+
+<div class="lever">
+  <h3>1. Telefono cliccabile sempre visibile + un modo per prenotare</h3>
+  <p>Oggi l'unico recapito misurato è nel footer desktop; su mobile, nei pulsanti dei primi 3 schermi, non c'è. Per un paziente con mal di denti alle 22 il percorso deve essere: apre la pagina → tocca il numero → chiama. Serve una barra fissa su mobile con "Chiama ora · 0382 422272" e, in alternativa, un form breve di richiamo (nella lead gen locale il telefono come campo è atteso e accettato). La reperibilità 24h — il vostro argomento più raro — oggi è un'iconcina da 60×60&nbsp;px al secondo schermo, non una promessa in testa alla pagina.</p>
+  <p class="cards">Schede: <code>AU-010</code> Contatti visibili <span class="badge badge-C">C</span>, <code>RC-024</code> Speed-to-lead <span class="badge badge-B">B</span> (rispondere entro minuti moltiplica la probabilità di contatto), <code>AF-021</code> Telefono nella lead gen locale <span class="badge badge-C">C</span>, <code>FD-050</code> Fogg <span class="badge badge-C">C</span> (motivazione c'è, manca la facilità e l'innesco). Dove: barra fissa mobile + primo schermo.</p>
+</div>
+
+<div class="lever">
+  <h3>2. Il primo schermo deve dire cosa ottiene il paziente, non chi è il dottore</h3>
+  <p>Il title ("Dentista Pavia - 24H") promette la cosa giusta; l'H1 in pagina ("DENTISTA DR.BERTONI") la butta via: chi arriva da Google trova meno informazione di quella su cui ha cliccato. L'H1 risulta inoltre spezzato lettera per lettera nei dati (D | E | N | T…), segno di un'animazione del template: da verificare a occhio, ma su una pagina medica la leggibilità immediata vale più dell'effetto. Riscrittura proposta: <strong>"Dentista a Pavia, reperibile 24 ore su 24"</strong> + riga sotto con "Visite anche a domicilio · Cava Manara e Giovenzano" + i due pulsanti (Chiama / Prenota). I pulsanti attuali sopra la piega sono alti 30&nbsp;px: sotto il minimo di 44&nbsp;px per il tocco su mobile (regola cta-buttons.md, WCAG 2.5.5).</p>
+  <p class="cards">Schede: <code>PE-001</code> Message match <span class="badge badge-C">C</span>, <code>CP-026</code> Specificità <span class="badge badge-C">C</span>, <code>CP-078</code> Eyebrow con la zona <span class="badge badge-C">C</span>, <code>AT-002</code> Salienza sul CTA <span class="badge badge-B">B</span>. Dove: H1, sottotitolo, pulsanti hero.</p>
+</div>
+
+<div class="lever">
+  <h3>3. Prove che contano per un paziente, non credenziali autoreferenziali</h3>
+  <p>Nei dati misurati non c'è una sola recensione, stella o parola di un paziente. Ci sono invece "150+ Corsi Frequentati", "Vice Presidente in Carica", "Visiona il Curriculum": credenziali vere ma scritte dal punto di vista del medico. Un paziente si fida delle recensioni Google locali (media + numero, con link al profilo) e di foto reali di studio e dottore. Le credenziali restano, ma in seconda fila e tradotte ("25 anni di pazienti a Pavia" invece di "25+ Anni di Servizio"). Il lorem ipsum residuo nel footer segnalato in briefing non compare nei testi misurati (i primi 3 schermi): <strong>da verificare a occhio</strong> su tutto il footer — se presente va rimosso subito, perché un dettaglio trascurato abbassa il giudizio sull'intera competenza percepita (effetto alone/corno).</p>
+  <p class="cards">Schede: <code>SP-062</code> Rating Google di terze parti <span class="badge badge-C">C</span>, <code>SP-046</code> Stelle vicino al CTA <span class="badge badge-C">C</span>, <code>AU-030</code> Foto reali, non stock <span class="badge badge-C">C</span>, <code>FD-019</code> Effetto alone <span class="badge badge-B">B</span>. Dove: primo schermo (stelle) + sezione dedicata con 3–4 recensioni con nome e quartiere (<code>SP-039</code>).</p>
+</div>
+
+<h2>Lettura sezione per sezione</h2>
+<dl class="section-read">
+  <dt>Hero</dt>
+  <dd>H1 autoreferenziale e animato lettera per lettera; sottotitolo "Da oltre venticinque anni ci occupiamo dei nostri sorrisi…" (refuso: i sorrisi sono dei pazienti, non "nostri" — da correggere, <code>FD-019</code>). Due CTA da 30&nbsp;px ("Approfondisci" / "Prenota Visita"): la prima è un invito debole che compete con la seconda. Un solo CTA primario + telefono.</dd>
+  <dt>Prova</dt>
+  <dd>Loghi UniPV e AIO sopra la piega: buoni segnali di autorità, ma senza spiegazione. Contatori "150+ Corsi / 25+ Anni": il secondo è utile (<code>AU-008</code> <span class="badge badge-C">C</span>), il primo non significa nulla per un paziente. Recensioni: assenti. È il buco più grande della pagina.</dd>
+  <dt>Offerta</dt>
+  <dd>L'elenco prestazioni (igiene, endodonzia, implantologia…) è un menù, non un'offerta. Manca il primo passo esplicito: cosa succede alla prima visita, quanto costa o se è gratuita, tempi per un appuntamento. Anche solo "Prima visita con preventivo scritto" ridurrebbe l'ambiguità (<code>FD-030</code> <span class="badge badge-B">B</span>).</dd>
+  <dt>Obiezioni</dt>
+  <dd>Nessuna FAQ misurata: dolore, costi, pagamenti rateali, urgenze notturne (come funziona davvero il 24h?) restano senza risposta sulla pagina.</dd>
+  <dt>CTA</dt>
+  <dd>"Fissa Appuntamento" ricorre (hero, metà pagina, menu desktop) ma non è mai accompagnato dal numero; su mobile nessun elemento fisso. Nessun form in tutto il sito misurato.</dd>
+  <dt>Mobile</dt>
+  <dd>Pagina 3.940&nbsp;px (~6 schermi): accettabile. Velocità ottima. Problemi: niente telefono toccabile in alto, target da 30&nbsp;px, biografia al secondo schermo al posto dell'azione.</dd>
+</dl>
+
+<h2>Appendice: fatti misurati</h2>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Dato</th><th>Mobile 390×664</th><th>Desktop 1366×768</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Title</td><td>Dentista Pavia - 24H - Bertoni Sergio</td><td>idem</td></tr>
+    <tr><td>Meta description</td><td>presente, coerente (24h, domicilio, zone)</td><td>idem</td></tr>
+    <tr><td>H1</td><td>DENTISTA DR.BERTONI (y 65)</td><td>idem (y 77)</td></tr>
+    <tr><td>Altezza pagina</td><td>3.940 px</td><td>2.873 px</td></tr>
+    <tr><td>CTA sopra la piega</td><td>Approfondisci, Prenota Visita (30×104 px, y 223)</td><td>idem (y 211)</td></tr>
+    <tr><td>CTA totali</td><td>5 (incl. cookie)</td><td>12 (incl. menu fisso, footer)</td></tr>
+    <tr><td>Telefono</td><td><strong>non rilevato in alcun CTA</strong></td><td>solo footer, y 2.705 ("Tel. 0382 422272")</td></tr>
+    <tr><td>Campi form</td><td><strong>0</strong></td><td><strong>0</strong></td></tr>
+    <tr><td>Primi schermi</td><td>1: H1+sub+2 CTA · 2: badge 24h/domicilio/cure + biografia · 3: Curriculum/Appuntamento</td><td>1: idem · 2: biografia + prestazioni · 3: menu + contatori (150+ Corsi, 25+ Anni)</td></tr>
+    <tr><td>Immagini ATF</td><td>logo, 3 icone 60 px, 4 badge 165 px (UniPV, AIO, Corsi, 25+ Anni)</td><td>idem</td></tr>
+    <tr><td>Load / LCP</td><td>531 ms / 536 ms</td><td>478 ms / 408 ms</td></tr>
+    <tr><td>Lang</td><td>it-it</td><td>it-it</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Limiti di questo audit</h2>
+<ul>
+  <li>Giudizio basato su dati strutturati, <strong>senza screenshot</strong>: qualità delle foto, contrasti, resa dell'animazione dell'H1 e il lorem ipsum nel footer sono da verificare a occhio.</li>
+  <li>Nessun dato di traffico o conversione reale (Analytics, Search Console, telefonate): le priorità sono fondate sull'evidenza delle schede, non su numeri del sito.</li>
+  <li>Misurazione su homepage sola; pagine interne (Prestazioni, Dove Siamo) non analizzate.</li>
+  <li>Nessuna stima di impatto percentuale: le schede citate indicano direzione ed evidenza (A–D), non promesse di risultato.</li>
+  <li>Le schede grado C sono pratiche consolidate ma con prove limitate: da trattare come ipotesi forti, idealmente verificate dopo l'implementazione contando le telefonate.</li>
+</ul>
+
+<h2>Cosa è stato cambiato nella versione migliorata</h2>
+<ul class="changes">
+  <li><code>data-jd="leva-1"</code> — Telefono cliccabile <code>tel:0382422272</code> nell'header desktop (pulsante "Tel. 0382 422272" accanto al menu) e nella barra mobile accanto al logo; barra fissa in basso su mobile "Chiama lo studio · 0382 422272"; riga con il numero e la reperibilità 24h sotto i CTA di metà pagina; nuova sezione "Prenota una visita" prima del footer con form semplice (nome, telefono, messaggio — label visibili, campi ≥48&nbsp;px) con <code>action="#"</code> e nota "[da collegare alla mail dello studio]".</li>
+  <li><code>data-jd="leva-2"</code> — Hero riscritta per il paziente: eyebrow "Studio Dentistico Dr. Sergio Bertoni · Pavia", H1 "Dentista a Pavia, reperibile 24 ore su 24" (senza animazione lettera per lettera), sottotitolo "Visite anche a domicilio · Riceve anche a Cava Manara e Giovenzano", due CTA ≥48&nbsp;px: "Chiama ora · 0382 422272" (primario, tel:) e "Prenota una visita" (ancora al form). Rimosso il link debole "Approfondisci" e il refuso "dei nostri sorrisi".</li>
+  <li><code>data-jd="leva-3"</code> — Segnaposto onesto "[stelle Google con numero recensioni: da collegare]" nel primo schermo; credenziali vere spostate in riga di supporto sotto la promessa ("Oltre 25 anni di pazienti a Pavia · Laurea in Medicina e Chirurgia (Università di Pavia) · 150+ corsi di aggiornamento"); badge "25+ Anni di Servizio" riscritto in "25+ anni di pazienti a Pavia".</li>
+  <li><code>data-jd="sezioni-cta"</code> — A metà pagina: "Fissa Appuntamento" promosso a CTA primario ≥48&nbsp;px (punta al form), "Visiona il Curriculum" retrocesso a pulsante secondario.</li>
+  <li><code>data-jd="sezioni-footer"</code> — Rimosso il lorem ipsum residuo nel pannello laterale "Follow us" e i link social finti (Twitter/Google che puntavano a "#"); sostituiti con indirizzo e telefono reali dello studio e il solo link Facebook vero.</li>
+</ul>
+
+<footer class="colophon">
+  Audit del 20/11/2026 · Le sigle tra parentesi (es. <code>SP-062</code>) citano le schede dello studio di conversione interno, con grado di evidenza A–D.
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit · fiscozen.it</title>
+<style>
+:root{
+  --ink:#1c2430;
+  --muted:#5b6673;
+  --accent:#16425b;
+  --line:#dde3e9;
+  --bg:#ffffff;
+  --soft:#f4f6f8;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.6;
+  font-size:16px;
+}
+main{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+header.jd-head{border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:32px}
+h1{font-size:28px;line-height:1.25;margin:0 0 6px}
+.jd-meta{color:var(--muted);font-size:14px;margin:0 0 20px}
+.jd-grade{display:flex;align-items:center;gap:16px;margin-top:8px}
+.jd-grade-badge{
+  flex:none;width:64px;height:64px;border-radius:10px;background:var(--accent);
+  color:#fff;font-size:34px;font-weight:700;display:flex;align-items:center;justify-content:center;
+}
+.jd-grade p{margin:0;font-size:15px;color:var(--muted)}
+h2{font-size:21px;margin:40px 0 12px;padding-top:8px}
+h3{font-size:17px;margin:28px 0 8px}
+p{margin:0 0 14px}
+ul{margin:0 0 14px;padding-left:22px}
+li{margin-bottom:6px}
+code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:13px;background:var(--soft);border:1px solid var(--line);
+  border-radius:4px;padding:2px 7px;white-space:nowrap;
+}
+.jd-ev{
+  display:inline-block;font-size:11px;font-weight:700;line-height:1;
+  padding:3px 6px;border-radius:4px;vertical-align:middle;margin-left:2px;
+  color:#fff;background:var(--muted);
+}
+.jd-ev-A{background:#1e6b3c}
+.jd-ev-B{background:#16425b}
+.jd-ev-C{background:#8a6d1a}
+.jd-ev-D{background:#8a3b1a}
+.jd-lever{border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin-bottom:16px;background:var(--soft)}
+.jd-lever h3{margin-top:0}
+.jd-table-wrap{overflow-x:auto;margin:0 0 14px;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-weight:600}
+tbody tr:last-child td{border-bottom:none}
+.jd-changes li{margin-bottom:10px}
+.jd-note{font-size:14px;color:var(--muted)}
+strong{font-weight:650}
+</style>
+</head>
+<body>
+<main>
+<header class="jd-head">
+  <h1>Audit · fiscozen.it</h1>
+  <p class="jd-meta">Home di https://www.fiscozen.it · SaaS/servizio (gestione Partita IVA) · Obiettivo: lead — consulenza fiscale gratuita / registrazione · Rilievo strumentale del 20/11/2026 su mobile 390×664 e desktop 1366×768. Niente screenshot né analytics: dove servirebbe l'occhio o il dato di traffico, lo dico.</p>
+  <div class="jd-grade">
+    <div class="jd-grade-badge">B</div>
+    <p>Pagina costruita da chi fa CRO di mestiere — above the fold mobile quasi perfetta — ma la raccolta del lead dipende interamente dalla volontà di scorrere fino all'83% di una pagina di 6.014&nbsp;px, senza alcuna CTA fissa su mobile.</p>
+  </div>
+</header>
+
+<h2>Verdetto</h2>
+<p>Il punto di forza n.1 è l'<strong>above the fold mobile</strong>: in 664&nbsp;px ci stanno H1 di promessa («Mai stato così semplice gestire la Partita IVA», y&nbsp;85), due CTA da 46&nbsp;px di altezza (y&nbsp;239 e 295) e un badge recensioni (img «Recensioni Fiscozen», 346×36). È il pattern raccomandato da <code>ATF-001</code> (regole design, base NN/g: +102% di visione appena sopra la fold) eseguito quasi alla lettera, con LCP a 480&nbsp;ms.</p>
+<p>Il problema n.1 è <strong>l'ultimo miglio su mobile</strong>: la pagina è lunga 6.014&nbsp;px, l'unico form (email, y&nbsp;5009) sta all'83% dello scroll, e <strong>nessuna CTA è fissa</strong> (<code>fixed:false</code> su tutte e 9). Tra «Iniziamo» (y&nbsp;3973) e «Consulenza gratuita» (y&nbsp;5111) ci sono ~1.100&nbsp;px di sole recensioni senza azione possibile. Non è A perché la raccolta del lead dipende interamente dalla volontà di scorrere fino in fondo.</p>
+
+<h2>Le 3 leve</h2>
+
+<div class="jd-lever">
+  <h3>1 · Barra CTA sticky su mobile</h3>
+  <p>Aggiungere una barra fissa in basso con la CTA primaria, che compare quando la CTA dell'hero esce dalla vista e apre il form sul posto (bottom sheet), non uno scroll. Scheda <code>MO-003</code> <span class="jd-ev jd-ev-B">B</span> (regole design/mobile): GrowthRock, test su PDP mobile &gt;3.000 ordini/variante, barra sticky con drawer → +5,2% ordini (98% sig.); GoodUI pattern #41 «Sticky CTA», 29 test, il pattern di bottone più replicato del loro database. Dove: tutta la fascia mobile da y&nbsp;~700 a y&nbsp;5111, oggi priva di azione persistente.</p>
+</div>
+
+<div class="jd-lever">
+  <h3>2 · Un'etichetta primaria sola, ripetuta, con rassicurazione</h3>
+  <p>Oggi la stessa azione ha quattro nomi: «Parla con noi» (y&nbsp;239, 1552, 3342), «Iniziamo» (y&nbsp;3973), «Consulenza gratuita» (y&nbsp;5111), più due «Scopri di più». Scheda <code>CP-080</code> <span class="jd-ev jd-ev-A">A</span> (Hasher/Goldstein/Toppino 1977; meta-analisi Dechêne et al. 2010): la promessa ripetuta con le stesse parole è giudicata più vera; <code>AF-007</code> <span class="jd-ev jd-ev-C">C</span>: una CTA primaria per pagina. E vicino alla CTA dell'hero manca il microcopy che dice cosa succede dopo il clic — mi chiamano? è gratis? — <code>RR-029</code> <span class="jd-ev jd-ev-B">B</span> (GoodUI #11) e <code>FD-030</code> avversione all'ambiguità <span class="jd-ev jd-ev-B">B</span> (Heath &amp; Tversky): «Consulenza gratuita, senza impegno — ti richiamiamo noi» sotto il bottone a y&nbsp;239. Da verificare a occhio quale sia oggi la CTA visivamente dominante.</p>
+</div>
+
+<div class="jd-lever">
+  <h3>3 · Testimonianze specifiche al posto delle generiche</h3>
+  <p>Il muro recensioni (y&nbsp;4148–4438 mobile) è fatto di titoli come «top!», «Tutto perfetto», «Senza pensieri», «Ottima esperienza». Scheda <code>SP-035</code> <span class="jd-ev jd-ev-B">B</span> (CXL: «your testimonials need to counter actual objections»): le testimonianze devono smontare obiezioni reali — costo vs commercialista tradizionale, «funziona per il mio regime?», paura di sbagliare con l'Agenzia delle Entrate — con situazione iniziale e risultato. Tre recensioni-obiezione ben scelte valgono più di venti elogi. In più <code>PR-079</code> (NN/g, Loranger 2013): in home non compare nessun prezzo né «a partire da» (solo il link «Prezzi» nel nav desktop); un'ancora di prezzo prima del form ridurrebbe l'ansia residua.</p>
+</div>
+
+<h2>Lettura sezione per sezione</h2>
+
+<h3>Hero</h3>
+<p>«Mai stato così semplice gestire la Partita IVA» è chiara su categoria e beneficio (<code>CP-015</code>, soddisfatta) ma senza elemento differenziante o numero. Il numero forte c'è, ma tre schermi sotto: «Apertura della tua Partita IVA in meno di 72 ore» (y&nbsp;1169 mobile). Portare «72 ore» nell'hero sfrutterebbe <code>CP-026</code>/<code>AU-013</code> (specificità) nel punto più visto. Nota tecnica: <strong>meta description vuota</strong> su entrambe le viewport — snippet in SERP lasciato a Google.</p>
+
+<h3>Prova</h3>
+<p>Molto presidiata: badge recensioni ATF (<code>SP-046</code>, ben fatto), «Sì, anche in TV» (y&nbsp;674, autorità mainstream), «+80 professionisti», «Rispondono persone vere» (<code>AU-033</code>, leva giusta per un servizio fiscale). Il limite è la genericità delle recensioni (leva 3).</p>
+
+<h3>Offerta</h3>
+<p>I benefici sono concreti e ben sequenziati: 72 ore, commercialista dedicato, app con fatture elettroniche, dichiarazione inclusa («Compilata e inviata. Anche la dichiarazione è inclusa», y&nbsp;3518). Manca solo il prezzo (<code>PR-079</code>).</p>
+
+<h3>Obiezioni</h3>
+<p>Gestite implicitamente dai benefici («persone vere» risponde alla paura del chatbot). Non risultano FAQ né garanzie esplicite nei dati raccolti — da verificare a occhio se esistano sotto forma grafica.</p>
+
+<h3>CTA</h3>
+<p>Altezze 46–50&nbsp;px, conformi al minimo touch (<code>MO-002</code>: ≥44&nbsp;px). Problemi: etichette incoerenti (leva 2), nessuna sticky mobile (leva 1). Eccezione: «Diventa commercialista partner» (140×67) è un'audience diversa, correttamente relegata al fondo.</p>
+
+<h3>Form</h3>
+<p>Esemplare per attrito: un campo email («La tua email») + checkbox privacy (<code>AF-018</code>, soddisfatta). Difetti minori: <code>label</code> vuota (solo placeholder) e <code>autocomplete</code> assente — costano digitazione su mobile (regole design/forms).</p>
+
+<h3>Mobile</h3>
+<p>Load 1.245&nbsp;ms, LCP 480&nbsp;ms: eccellente. ATF perfetta. Il desktop ha il nav fisso con «Consulenza gratuita» sempre visibile (y&nbsp;12, fixed); il mobile no — ed è lì che serve di più.</p>
+
+<h2>Appendice: fatti misurati</h2>
+<div class="jd-table-wrap">
+<table>
+  <thead>
+    <tr><th>Metrica</th><th>Mobile 390×664</th><th>Desktop 1366×768</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Title</td><td>Fiscozen - La Partita IVA, semplice</td><td>idem</td></tr>
+    <tr><td>Meta description</td><td><strong>vuota</strong></td><td><strong>vuota</strong></td></tr>
+    <tr><td>Altezza pagina</td><td>6.014 px</td><td>5.397 px</td></tr>
+    <tr><td>H1</td><td>«Mai stato così semplice gestire la Partita IVA» (y 85)</td><td>idem (y 110)</td></tr>
+    <tr><td>CTA ATF</td><td>«Parla con noi» (y 239, 326×46), «Come funziona» (y 295)</td><td>«Parla con noi»/«Come funziona» (y 272) + nav fisso con «Consulenza gratuita»</td></tr>
+    <tr><td>CTA fisse</td><td>0 su 9</td><td>6 (nav)</td></tr>
+    <tr><td>Form</td><td>email (y 5009) + checkbox privacy (y 5078); label vuota, autocomplete assente</td><td>email (y 4583) + checkbox (y 4652)</td></tr>
+    <tr><td>Prova ATF</td><td>img «Recensioni Fiscozen» 346×36</td><td>idem 450×47</td></tr>
+    <tr><td>Recensioni</td><td>~20 titoli generici, y 4148–4438</td><td>y 3982–4162</td></tr>
+    <tr><td>Load / LCP</td><td>1.245 ms / 480 ms</td><td>1.293 ms / 432 ms</td></tr>
+    <tr><td>Prezzo in pagina</td><td>assente</td><td>assente (solo link nav «Prezzi»)</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Limiti di questo audit</h2>
+<ul>
+  <li>Giudizio basato solo su dati strumentali (DOM, posizioni, testi): niente valutazione visiva di gerarchia, colore, immagini; i punti segnalati «da verificare a occhio» vanno controllati su screenshot.</li>
+  <li>Nessun dato di analytics: non so il tasso di conversione reale, le fonti di traffico né dove avviene il drop-off. Le tre leve sono ipotesi da A/B test, non certezze.</li>
+  <li>Il rilievo copre la sola home; il funnel dopo il clic («Parla con noi» → ?) non è stato ispezionato.</li>
+  <li>Le schede citate hanno voti di evidenza A–D: <code>MO-003</code> e <code>SP-035</code> si basano su test di practitioner, non su studi replicati; <code>CP-080</code> è l'unica leva con base A.</li>
+</ul>
+
+<h2>Cosa è stato cambiato nella versione migliorata</h2>
+<ul class="jd-changes">
+  <li><code>data-jd="leva-1"</code> — Barra CTA sticky in basso, solo mobile (≤700&nbsp;px), con etichetta unica «Parla con noi» che scrolla al form. Compare solo dopo che la CTA dell'hero è uscita dallo schermo (poche righe di JS inline con IntersectionObserver, come consentito dalle istruzioni). Rispetta <code>prefers-reduced-motion</code> e la safe area iOS.</li>
+  <li><code>data-jd="leva-2"</code> — Etichetta primaria unificata: «Consulenza gratuita» (nav, 2×), «Iniziamo» (2×), «Scopri di più» (2×) e il bottone del form sono diventati tutti «Parla con noi» (stesso testo della CTA hero). Sotto la CTA hero aggiunto il microcopy «Consulenza gratuita, senza impegno — ti richiamiamo noi».</li>
+  <li><code>data-jd="leva-3"</code> — Sopra il muro recensioni, nota di struttura con segnaposto onesto: [3 recensioni-obiezione da selezionare dal profilo Trustpilot reale — costo vs commercialista tradizionale, «funziona per il mio regime?», paura di sbagliare con l'Agenzia delle Entrate]. Nessuna recensione è stata inventata.</li>
+  <li><code>data-jd="sezioni-hero"</code> — Portato «72 ore» nell'hero: riga di prova «Apertura della tua Partita IVA in meno di 72 ore» sotto l'H1 (il dato esiste già in pagina a y&nbsp;1169).</li>
+  <li><code>data-jd="sezioni-form"</code> — Campo email del form: aggiunta <code>&lt;label&gt;</code> associata (visivamente nascosta, accessibile agli screen reader) e <code>autocomplete="email"</code> + <code>inputmode="email"</code>.</li>
+  <li><code>data-jd="sezioni-meta"</code> — Aggiunta la meta description mancante, riusando il testo già presente nella <code>og:description</code> della pagina.</li>
+</ul>
+<p class="jd-note">Non applicato: l'ancora di prezzo prima del form (<code>PR-079</code>) — nessun prezzo o «a partire da» esiste in pagina o nel report, e inventarlo violerebbe la regola «dati veri soltanto».</p>
+
+</main>
+</body>
+</html>

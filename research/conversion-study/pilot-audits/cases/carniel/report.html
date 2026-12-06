@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit · carnielgplmetano.it</title>
+<style>
+:root{
+  --accent:#0b5d73;
+  --ink:#1c2127;
+  --muted:#5b6470;
+  --line:#e3e6ea;
+  --bg:#fafbfc;
+}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.65;}
+main{max-width:720px;margin:0 auto;padding:48px 20px 80px;}
+header.doc{border-bottom:2px solid var(--accent);padding-bottom:24px;margin-bottom:32px;}
+
+h1{font-size:28px;line-height:1.25;margin:0 0 16px;}
+h2{font-size:21px;margin:48px 0 12px;color:var(--accent);}
+h3{font-size:17px;margin:32px 0 8px;}
+p{margin:0 0 14px;}
+ul,ol{margin:0 0 14px;padding-left:24px;}
+li{margin-bottom:8px;}
+strong{color:var(--ink);}
+.meta{font-size:14.5px;color:var(--muted);}
+.meta strong{color:var(--ink);}
+.grade-box{display:flex;align-items:center;gap:18px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);padding:18px 20px;margin:24px 0;}
+.grade{flex:0 0 auto;width:64px;height:64px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700;}
+.grade-box p{margin:0;font-size:15px;}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;background:#eef1f4;border:1px solid var(--line);border-radius:4px;padding:2px 7px;white-space:nowrap;}
+.badge{display:inline-block;font-size:11px;font-weight:700;line-height:1;padding:4px 7px;border-radius:3px;color:#fff;vertical-align:1px;margin-left:2px;}
+.badge-A{background:#176b3a;}
+.badge-B{background:#4a7a1e;}
+.badge-C{background:#9a6b12;}
+.badge-D{background:#9e3c1f;}
+.table-wrap{overflow-x:auto;margin:16px 0;border:1px solid var(--line);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:14px;}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;}
+th{background:#f0f2f5;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);}
+tr:last-child td{border-bottom:none;}
+.changes{background:#fff;border:1px solid var(--line);padding:24px 24px 12px;margin-top:16px;}
+.changes li{margin-bottom:12px;}
+.changes code{background:#e8f1f4;border-color:#cfdfe5;color:var(--accent);}
+footer.doc{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);}
+</style>
+</head>
+<body>
+<main>
+<header class="doc">
+<h1>Audit di conversione · carnielgplmetano.it</h1>
+<p class="meta"><strong>Cliente:</strong> Autofficina Carniel, Carbonera (TV) — installazione e manutenzione impianti GPL e metano, centro autorizzato Landirenzo, certificata UNI ISO 9001.</p>
+<p class="meta"><strong>Obiettivo della pagina:</strong> generare una chiamata o una richiesta di preventivo.</p>
+<p class="meta"><strong>Base dell'analisi:</strong> rilevazione automatica del 20/11/2026 su mobile (390×664) e desktop (1366×768) — posizioni, testi e dimensioni degli elementi — più il catalogo di tecniche di conversione del nostro studio (ogni affermazione cita la scheda, con grado di evidenza A–D). Dove servirebbe vedere la pagina a occhio, lo scriviamo.</p>
+</header>
+
+<div class="grade-box">
+<div class="grade">D</div>
+<p><strong>Voto complessivo: D (4/10).</strong> Fondamenta vere (autorità, servizi chiari, pagina veloce: LCP ~1,9&nbsp;s), esecuzione che le spreca: il telefono compare nell'ultimo 15% della pagina e l'asset più forte è sepolto a tre quarti.</p>
+</div>
+
+<h2>Verdetto</h2>
+<p>Il sito presenta l'officina ma non le fa squillare il telefono. È una vetrina istituzionale: su mobile il numero di telefono compare per la prima volta a 5.570&nbsp;px su 6.583 di pagina — l'ultimo 15% — e non esiste alcun bottone "Chiama" né un form (zero campi rilevati su entrambe le viewport). Per un servizio locale, dove chi cerca ha già deciso <em>cosa</em> e sta scegliendo <em>chi</em>, questa è la singola causa più probabile di dispersione (playbook lead gen locale §7; <code>MO-014</code>, evidenza practitioner).</p>
+<p>Nel frattempo l'asset più forte — centro autorizzato Landirenzo + ISO 9001, raro tra le officine — è sepolto a tre quarti di pagina, mentre in alto il visitatore trova una frase autoreferenziale ("un vero punto di riferimento nel settore"). Infine, i segni di fretta — refuso "HAI BISOGONO" proprio nella CTA finale, card servizi duplicate, foto stock — abbassano il giudizio sull'intera officina per effetto corno (<code>FD-019</code><span class="badge badge-B">B</span>): il visitatore non distingue tra la cura del sito e la cura del suo impianto a gas.</p>
+
+<h2>Le 3 leve</h2>
+<ol>
+<li><strong>Telefono dove sta il pollice.</strong> Numero cliccabile (<code>tel:</code>) nell'header mobile e barra sticky in basso con [Chiama ora] + [Preventivo], orari di risposta accanto (<code>MO-014</code>; <code>AU-010</code>). Oggi la chiamata — l'obiettivo dichiarato — richiede di scorrere ~8 schermate.</li>
+<li><strong>L'autorità in cima, con una promessa specifica.</strong> Headline tipo "Impianti GPL e metano a Treviso — centro autorizzato Landirenzo, certificati ISO 9001" al posto di "un vero punto di riferimento" (<code>CP-015</code>, <code>CP-026</code>; <code>AU-004</code> via playbook §7.2; <code>PE-001</code> per chi arriva da ricerca "impianto GPL Treviso"). I badge Landirenzo/ISO vicino alla prima CTA, non in una sezione a y≈4.900.</li>
+<li><strong>Pulizia che vende.</strong> Correggere "HAI BISOGONO", eliminare le card duplicate (IMPIANTI GPL E METANO compare due volte, RISPARMIO/AMBIENTE/QUALITA' duplicate su entrambe le viewport), sostituire le foto stock (<code>car-mechanic-g142912400_1920</code>, <code>toolbox-…</code>) con foto vere di officina, titolare e lavori (<code>FD-019</code><span class="badge badge-B">B</span> effetto corno; <code>AU-030</code>). Costo quasi nullo, rimuove il freno di credibilità su tutto il resto.</li>
+</ol>
+
+<h2>Lettura sezione per sezione</h2>
+<h3>Hero</h3>
+<p>H1 "AUTOFFICINA CARNIEL" + H2 descrittivo troncato nella rilevazione ("…manutenzi"): da verificare a occhio se il taglio è solo del rilevatore o visibile. La prima schermata mobile contiene solo nome, frase istituzionale e il titolo della prima card: nessuna CTA, nessun telefono, nessuna prova. Manca la risposta alle tre domande della value proposition — cosa, per chi, perché voi (<code>CP-015</code>, <code>FW-001</code>: clarity bassa). La parola "PREVENTIVO" esiste già nel menu: va trasformata in bottone nell'hero.</p>
+<h3>Prova e certificazioni</h3>
+<p>Landirenzo + UNI ISO 9001 compaiono nel testo "Chi siamo" (desktop, ~2ª schermata) e in una sezione dedicata a y 4.931 mobile / 3.311 desktop. È prova vera e verificabile — esattamente ciò che il playbook locale mette al punto 2 dell'ordine di pagina — ma arriva dopo la decisione, non prima. Assenti del tutto: recensioni Google con numero e stelle (<code>SP-046</code><span class="badge badge-A">A</span>, <code>SP-062</code><span class="badge badge-B">B</span>), anni di attività ("dal 19xx", <code>AU-008</code>), foto reali di team e lavori (<code>AU-030</code>).</p>
+<h3>Offerta</h3>
+<p>Sei servizi elencati con descrizioni generiche ("servizio preciso e puntuale") e due card identiche. Nessun prezzo, fascia o "a partire da", nessuna indicazione di tempi: per un confronto locale è uno svantaggio diretto (<code>PR-079</code>, <code>AF-041</code> costo totale in anticipo). Anche solo "installazione GPL da X&nbsp;€, 1 giornata" cambierebbe la qualificazione delle chiamate.</p>
+<h3>Obiezioni</h3>
+<p>Esiste una pagina FAQS nel menu, ma in home nessuna obiezione trova risposta: durata dell'impianto, garanzia sul lavoro, compatibilità con la propria auto, revisione bombole. Portare 3–4 FAQ in home vicino alla CTA finale (<code>CP-075</code>) e formulare una garanzia di servizio esplicita (<code>RR-034</code>).</p>
+<h3>CTA e telefono</h3>
+<p>In 6.583&nbsp;px mobile ci sono due "SCOPRI DI PIÙ" (y 2.653 e 3.383), un "CONTATTI" a y 5.680 e il blocco finale col refuso. Nessun bottone è fisso (<code>fixed: false</code> su tutti), il telefono è testo in un H3, non un link rilevato come azione. Da verificare a occhio se il numero è almeno tappabile. È l'inverso di <code>MO-014</code>: "numero solo in fondo" è letteralmente l'errore comune citato dalla regola.</p>
+<h3>Mobile</h3>
+<p>Pagina da ~10 schermate con prima azione utile alla 4ª. Velocità buona (load 1,7&nbsp;s, LCP 1,9&nbsp;s): il problema non è tecnico, è di architettura persuasiva. Il logo above-the-fold ha alt vuoto (dettaglio SEO/accessibilità). Meta description assente su entrambe le viewport: Google compone lo snippet da solo — occasione persa per il message match in SERP (<code>PE-001</code>).</p>
+
+<h2>Appendice: fatti misurati</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Fatto</th><th>Mobile (390×664)</th><th>Desktop (1366×768)</th></tr></thead>
+<tbody>
+<tr><td>Altezza pagina</td><td>6.583 px (~9,9 schermate)</td><td>4.478 px (~5,8)</td></tr>
+<tr><td>Title / meta description</td><td>"Home - Autofficina Carniel" / <strong>vuota</strong></td><td>idem</td></tr>
+<tr><td>Prima menzione telefono (+39 0422445266)</td><td>H3 a y 5.570 (84,6% pagina)</td><td>H3 a y 3.891 (86,9%)</td></tr>
+<tr><td>CTA rilevate</td><td>4, prima a y 2.653; nessuna fixed</td><td>12 (8 voci menu), prima post-hero a y 1.703</td></tr>
+<tr><td>Form / input</td><td>0</td><td>0</td></tr>
+<tr><td>Refuso</td><td>"HAI BISOGONO DI MAGGIORI INFORMAZIONI?" y 5.500</td><td>idem, y 3.801</td></tr>
+<tr><td>Card duplicate</td><td>"IMPIANTI GPL E METANO" ×2 (y 615, 807); RISPARMIO/AMBIENTE/QUALITA' ×2</td><td>"IMPIANTI GPL E METANO" ×2 stesso y; idem punti di forza</td></tr>
+<tr><td>Immagini</td><td>1 above-the-fold, alt vuoto</td><td>file stock: <code>car-mechanic-g142912400_1920</code>, <code>toolbox-g4d862fd57_1920</code></td></tr>
+<tr><td>Performance</td><td>load 1.678 ms, LCP 1.916 ms</td><td>load 1.536 ms, LCP 1.816 ms</td></tr>
+<tr><td>Certificazioni nel testo</td><td>sezione CERTIFICAZIONI y 4.931</td><td>"centro autorizzato LANDIRENZO e officina certificata UNI ISO 9001" in Chi siamo; sezione y 3.311</td></tr>
+</tbody>
+</table>
+</div>
+<p class="meta">Schede citate: <code>MO-014</code> (click-to-call, practitioner) · <code>FD-019</code><span class="badge badge-B">B</span> (effetto alone/corno) · <code>CP-015</code> (value proposition) · <code>CP-026</code> (specificità) · <code>PE-001</code> (message match) · <code>AU-008</code>/<code>AU-009</code>/<code>AU-010</code>/<code>AU-013</code>/<code>AU-030</code> (autorità e realtà locale) · <code>SP-046</code><span class="badge badge-A">A</span>/<code>SP-062</code><span class="badge badge-B">B</span> (rating Google) · <code>PR-079</code> (prezzo vs "contattaci") · <code>AF-041</code> (costo anticipato) · <code>RR-034</code> (garanzia di servizio) · <code>CP-075</code> (FAQ) · <code>FW-001</code> (MECLABS) · playbook "Lead generation locale" §7.</p>
+
+<h2>Limiti di questo audit</h2>
+<ul>
+<li>Analisi basata su dati strutturali (posizioni, testi, dimensioni), <strong>senza screenshot</strong>: contrasto, qualità delle foto, leggibilità reale e l'eventuale troncatura dell'H2 sono "da verificare a occhio".</li>
+<li>Nessun dato di traffico o analytics: i problemi indicati sono ipotesi ad alta probabilità fondate su evidenze di letteratura e benchmark, non misure sul sito. Le priorità andrebbero confermate con i dati di chiamate e visite.</li>
+<li>Esaminata la sola home page: le pagine Preventivo, FAQS e Contatti non sono state rilevate.</li>
+<li>Nessuna stima numerica di miglioramento: le fonti citate non permettono di promettere percentuali su questo sito.</li>
+</ul>
+
+<h2>Cosa è stato cambiato nella versione migliorata</h2>
+<div class="changes">
+<ul>
+<li><code>leva-1</code> — Numero di telefono cliccabile (<code>tel:+390422445266</code>) aggiunto nella barra header, desktop e mobile, accanto all'icona Facebook.</li>
+<li><code>leva-1-sticky</code> — Barra sticky in basso su mobile con due bottoni: "Chiama l'officina" (verde, <code>tel:</code>) e "Preventivo" (blu, link alla pagina Preventivo).</li>
+<li><code>leva-1-hero</code> — Bottone "Chiama +39 0422 445266" nell'hero, primo CTA della pagina.</li>
+<li><code>leva-1-footer</code> — Il numero nel blocco CTA finale e nel footer è ora un link <code>tel:</code> tappabile.</li>
+<li><code>leva-2</code> — H2 dell'hero riscritto con promessa specifica: "Impianti GPL e metano a Treviso — installazione, revisione e manutenzione. Centro autorizzato Landirenzo, officina certificata UNI ISO 9001, a Carbonera (TV)."</li>
+<li><code>leva-2-badge</code> — Tre badge testuali di autorità sotto l'headline, vicino alla prima CTA: Landirenzo, UNI ISO 9001, installatori certificati Ellebi (tutti dati già in pagina).</li>
+<li><code>leva-2-cta</code> — Bottone secondario "Richiedi un preventivo" nell'hero (il link Preventivo esisteva solo nel menu).</li>
+<li><code>leva-3-refuso</code> — Corretto "HAI BISOGONO" → "HAI BISOGNO" nella CTA finale.</li>
+<li><code>leva-3-dup</code> — Nascosta via CSS la seconda card identica "Impianti gpl e metano"; le due card rimanenti della prima riga si allargano al 50%.</li>
+<li><code>leva-3-flip</code> — Le card "Punti di forza" (Risparmio/Ambiente/Qualità) non sono più flip-box con titolo duplicato: resa statica la faccia posteriore con titolo unico e descrizione sempre visibile.</li>
+<li><code>leva-3-foto</code> — Didascalia onesta "[foto reali dell'officina e degli impianti montati]" sotto lo slideshow dell'hero e sotto il carosello foto della sezione Servizi (immagini stock mantenute, nessuna rimossa).</li>
+<li><code>meta-description</code> — Aggiunta la meta description mancante con message match su "impianti GPL e metano a Treviso" + certificazioni + telefono.</li>
+<li><code>sezioni-faq</code> — Blocco "Domande frequenti" in home prima della CTA finale (4 FAQ dal report; risposte non presenti in pagina come segnaposto onesti, link alla pagina FAQS).</li>
+<li><code>sezioni-alt</code> — Testi alt descrittivi su logo header/footer, immagine "Chi siamo" e loghi certificazioni (prima tutti vuoti).</li>
+</ul>
+</div>
+
+<footer class="doc">
+<p>Audit basato sul catalogo di tecniche di conversione dello studio (schede con grado di evidenza A–D). Versione migliorata: <code>improved.html</code> nella stessa cartella.</p>
+</footer>
+</main>
+</body>
+</html>

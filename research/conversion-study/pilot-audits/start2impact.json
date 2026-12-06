@@ -1,0 +1,956 @@
+{
+ "url": "https://www.start2impact.it",
+ "slug": "start2impact",
+ "collectedAt": "2026-11-20T18:59:31.379Z",
+ "viewports": {
+  "mobile": {
+   "title": "start2impact",
+   "desc": "Master online in Digital Marketing, Sviluppo, UX/UI Design, Data Science, Analytics e Blockchain. Ricevi rimborso se non trovi lavoro*.",
+   "lang": "it-IT",
+   "vh": 664,
+   "pageH": 11964,
+   "sw": 390,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Diventa un professionista digitale e crea un impatto positivo.",
+     "y": 167,
+     "h": 110,
+     "w": 342
+    },
+    {
+     "tag": "H2",
+     "text": "Un metodo che funziona",
+     "y": 1492,
+     "h": 34,
+     "w": 313
+    },
+    {
+     "tag": "H3",
+     "text": "Master 100% online, on demand",
+     "y": 1591,
+     "h": 51,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Progetti reali, impatto positivo",
+     "y": 2047,
+     "h": 51,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Correzioni 1:1 da top professionisti",
+     "y": 2526,
+     "h": 51,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Career Service dedicato",
+     "y": 2982,
+     "h": 25,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Garanzia Money Back",
+     "y": 3438,
+     "h": 25,
+     "w": 264
+    },
+    {
+     "tag": "H2",
+     "text": "Scopri cosa ci rende diversi",
+     "y": 3886,
+     "h": 68,
+     "w": 342
+    },
+    {
+     "tag": "H3",
+     "text": "Master start2impact",
+     "y": 4038,
+     "h": 30,
+     "w": 302
+    },
+    {
+     "tag": "H3",
+     "text": "Corsi in aula",
+     "y": 4039,
+     "h": 30,
+     "w": 300
+    },
+    {
+     "tag": "H3",
+     "text": "Corsi online",
+     "y": 4039,
+     "h": 30,
+     "w": 300
+    },
+    {
+     "tag": "H2",
+     "text": "Scegli il tuo percorso",
+     "y": 4558,
+     "h": 34,
+     "w": 262
+    },
+    {
+     "tag": "H2",
+     "text": "Non studi mai da solo",
+     "y": 6697,
+     "h": 34,
+     "w": 271
+    },
+    {
+     "tag": "H2",
+     "text": "Cosa include ogni Master",
+     "y": 8905,
+     "h": 34,
+     "w": 322
+    },
+    {
+     "tag": "H2",
+     "text": "Da zero al lavoro",
+     "y": 9669,
+     "h": 34,
+     "w": 207
+    },
+    {
+     "tag": "H2",
+     "text": "Parliamone su WhatsApp",
+     "y": 10641,
+     "h": 34,
+     "w": 322
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Menu",
+     "y": 21,
+     "h": 48,
+     "w": 48,
+     "fixed": true
+    },
+    {
+     "text": "Scopri i Master",
+     "y": 692,
+     "h": 44,
+     "w": 342,
+     "fixed": false
+    },
+    {
+     "text": "Precedente",
+     "y": 4326,
+     "h": 48,
+     "w": 48,
+     "fixed": false
+    },
+    {
+     "text": "Successivo",
+     "y": 4326,
+     "h": 48,
+     "w": 48,
+     "fixed": false
+    },
+    {
+     "text": "Tutti",
+     "y": 4550,
+     "h": 44,
+     "w": 47,
+     "fixed": false
+    },
+    {
+     "text": "Universitari",
+     "y": 4550,
+     "h": 44,
+     "w": 91,
+     "fixed": false
+    },
+    {
+     "text": "Professionalizzanti",
+     "y": 4550,
+     "h": 44,
+     "w": 138,
+     "fixed": false
+    },
+    {
+     "text": "Universitario Growth Marketing e Agenti AI Scopri il Master →",
+     "y": 4634,
+     "h": 112,
+     "w": 358,
+     "fixed": false
+    },
+    {
+     "text": "Universitario AI e Agenti AI per il Business Scopri il Master →",
+     "y": 4762,
+     "h": 112,
+     "w": 358,
+     "fixed": false
+    },
+    {
+     "text": "Universitario Digital Marketing e Agenti AI Scopri il Master →",
+     "y": 4890,
+     "h": 112,
+     "w": 358,
+     "fixed": false
+    },
+    {
+     "text": "Professionalizzante Digital Marketing e Agenti AI Scopri il Master →",
+     "y": 5018,
+     "h": 112,
+     "w": 358,
+     "fixed": false
+    },
+    {
+     "text": "Professionalizzante UX/UI Design e Agenti AI Scopri il Master →",
+     "y": 5146,
+     "h": 112,
+     "w": 358,
+     "fixed": false
+    },
+    {
+     "text": "Professionalizzante Full Stack Development e Agenti AI Scopri il Maste",
+     "y": 5274,
+     "h": 116,
+     "w": 358,
+     "fixed": false
+    },
+    {
+     "text": "Professionalizzante Data Science, Analytics e Agenti AI Scopri il Mast",
+     "y": 5406,
+     "h": 116,
+     "w": 358,
+     "fixed": false
+    },
+    {
+     "text": "Professionalizzante AI e Agenti AI per il Business Scopri il Master →",
+     "y": 5538,
+     "h": 112,
+     "w": 358,
+     "fixed": false
+    },
+    {
+     "text": "Ricevi una consulenza immediata",
+     "y": 5780,
+     "h": 44,
+     "w": 318,
+     "fixed": false
+    },
+    {
+     "text": "Precedente",
+     "y": 6461,
+     "h": 48,
+     "w": 48,
+     "fixed": false
+    },
+    {
+     "text": "Successivo",
+     "y": 6461,
+     "h": 48,
+     "w": 48,
+     "fixed": false
+    },
+    {
+     "text": "Precedente",
+     "y": 10139,
+     "h": 48,
+     "w": 48,
+     "fixed": false
+    },
+    {
+     "text": "Successivo",
+     "y": 10139,
+     "h": 48,
+     "w": 48,
+     "fixed": false
+    },
+    {
+     "text": "Scopri tutte le storie di successo",
+     "y": 10219,
+     "h": 44,
+     "w": 358,
+     "fixed": false
+    },
+    {
+     "text": "Scrivici su WhatsApp",
+     "y": 10797,
+     "h": 42,
+     "w": 358,
+     "fixed": false
+    },
+    {
+     "text": "Scopri i Master",
+     "y": 10977,
+     "h": 46,
+     "w": 320,
+     "fixed": false
+    },
+    {
+     "text": "Prenota una consulenza",
+     "y": 11033,
+     "h": 46,
+     "w": 320,
+     "fixed": false
+    },
+    {
+     "text": "Chi siamo",
+     "y": 11290,
+     "h": 24,
+     "w": 74,
+     "fixed": false
+    },
+    {
+     "text": "Lavora con noi",
+     "y": 11326,
+     "h": 24,
+     "w": 110,
+     "fixed": false
+    },
+    {
+     "text": "Per le aziende",
+     "y": 11362,
+     "h": 24,
+     "w": 106,
+     "fixed": false
+    },
+    {
+     "text": "Master",
+     "y": 11290,
+     "h": 24,
+     "w": 52,
+     "fixed": false
+    },
+    {
+     "text": "Supporto Ricerca Lavoro",
+     "y": 11326,
+     "h": 48,
+     "w": 155,
+     "fixed": false
+    },
+    {
+     "text": "Garanzia Money Back",
+     "y": 11386,
+     "h": 48,
+     "w": 155,
+     "fixed": false
+    },
+    {
+     "text": "Orientamento",
+     "y": 11502,
+     "h": 24,
+     "w": 102,
+     "fixed": false
+    },
+    {
+     "text": "Storie di successo",
+     "y": 11538,
+     "h": 24,
+     "w": 138,
+     "fixed": false
+    },
+    {
+     "text": "Blog",
+     "y": 11574,
+     "h": 24,
+     "w": 33,
+     "fixed": false
+    },
+    {
+     "text": "WhatsApp",
+     "y": 11502,
+     "h": 24,
+     "w": 78,
+     "fixed": false
+    },
+    {
+     "text": "FAQ",
+     "y": 11538,
+     "h": 24,
+     "w": 31,
+     "fixed": false
+    },
+    {
+     "text": "Recensioni",
+     "y": 11574,
+     "h": 24,
+     "w": 82,
+     "fixed": false
+    },
+    {
+     "text": "Login",
+     "y": 11610,
+     "h": 24,
+     "w": 41,
+     "fixed": false
+    },
+    {
+     "text": "YouTube",
+     "y": 11702,
+     "h": 24,
+     "w": 65,
+     "fixed": false
+    },
+    {
+     "text": "Instagram",
+     "y": 11738,
+     "h": 24,
+     "w": 75,
+     "fixed": false
+    },
+    {
+     "text": "LinkedIn",
+     "y": 11774,
+     "h": 24,
+     "w": 63,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "Menu | 3.500+ studenti assunti | Diventa un professionista digitale e crea un impatto positivo. | Acquisisci le competenze più richieste dalle aziende. | Erica Giagnorio | Dalle Lingue a Brand Manager | Chef in Camicia | Francesco Dellacà | Dal liceo a Performance Marketer | WeRoad | Letizia Negri | Da Interior Design a Graphic Designer | LifeGate | Filippo Andreello | Dall'Autogrill a Content Creator | Caffeina | Emanuele Immesi | Da biologo a Data Analyst | MioDottore | Anthony Dei Medici | Dal palcoscenico a Web Developer | NTT Data",
+   "screen2": "Scopri i Master | Alcune delle aziende in cui hanno trovato lavoro | Metti in pausa le animazioni | Chi siamo | start2impact è una delle prime scuole di formazione sul digitale create in Italia. Con il nostro metodo +3.500 studenti hanno trovato lavoro in startup, agenzie e grandi aziende, anche partendo da zero.",
+   "screen3": "Il nostro metodo | Un metodo che funziona | Pratica, flessibilità e supporto in un unico percorso. | Master 100% online, on demand",
+   "imgsAbove": [
+    {
+     "alt": "start2impact",
+     "w": 130,
+     "h": 28
+    },
+    {
+     "alt": "Erica Giagnorio",
+     "w": 228,
+     "h": 289
+    },
+    {
+     "alt": "Francesco Dellacà",
+     "w": 228,
+     "h": 289
+    },
+    {
+     "alt": "Letizia Negri",
+     "w": 228,
+     "h": 286
+    },
+    {
+     "alt": "Filippo Andreello",
+     "w": 228,
+     "h": 289
+    },
+    {
+     "alt": "Emanuele Immesi",
+     "w": 243,
+     "h": 304
+    },
+    {
+     "alt": "Anthony Dei Medici",
+     "w": 228,
+     "h": 286
+    }
+   ],
+   "loadMs": 2761,
+   "lcp": 2228
+  },
+  "desktop": {
+   "title": "start2impact",
+   "desc": "Master online in Digital Marketing, Sviluppo, UX/UI Design, Data Science, Analytics e Blockchain. Ricevi rimborso se non trovi lavoro*.",
+   "lang": "it-IT",
+   "vh": 768,
+   "pageH": 11202,
+   "sw": 1366,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Diventa un professionista digitale e crea un impatto positivo.",
+     "y": 211,
+     "h": 173,
+     "w": 560
+    },
+    {
+     "tag": "H2",
+     "text": "Un metodo che funziona",
+     "y": 1465,
+     "h": 50,
+     "w": 553
+    },
+    {
+     "tag": "H3",
+     "text": "Master 100% online, on demand",
+     "y": 1708,
+     "h": 35,
+     "w": 480
+    },
+    {
+     "tag": "H3",
+     "text": "Progetti reali, impatto positivo",
+     "y": 2092,
+     "h": 35,
+     "w": 480
+    },
+    {
+     "tag": "H3",
+     "text": "Correzioni 1:1 da top professionisti",
+     "y": 2476,
+     "h": 35,
+     "w": 480
+    },
+    {
+     "tag": "H3",
+     "text": "Career Service dedicato",
+     "y": 2860,
+     "h": 35,
+     "w": 480
+    },
+    {
+     "tag": "H3",
+     "text": "Garanzia Money Back",
+     "y": 3244,
+     "h": 35,
+     "w": 480
+    },
+    {
+     "tag": "H2",
+     "text": "Scopri cosa ci rende diversi",
+     "y": 3817,
+     "h": 50,
+     "w": 607
+    },
+    {
+     "tag": "H2",
+     "text": "Scegli il tuo percorso",
+     "y": 4691,
+     "h": 50,
+     "w": 461
+    },
+    {
+     "tag": "H2",
+     "text": "Non studi mai da solo",
+     "y": 6744,
+     "h": 50,
+     "w": 478
+    },
+    {
+     "tag": "H2",
+     "text": "Cosa include ogni Master",
+     "y": 7904,
+     "h": 50,
+     "w": 568
+    },
+    {
+     "tag": "H2",
+     "text": "Da zero al lavoro",
+     "y": 8782,
+     "h": 50,
+     "w": 365
+    },
+    {
+     "tag": "H2",
+     "text": "Parliamone su WhatsApp",
+     "y": 9995,
+     "h": 50,
+     "w": 569
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Scopri i Master",
+     "y": 21,
+     "h": 48,
+     "w": 148,
+     "fixed": true
+    },
+    {
+     "text": "Scopri i Master",
+     "y": 458,
+     "h": 48,
+     "w": 164,
+     "fixed": false
+    },
+    {
+     "text": "Tutti",
+     "y": 4723,
+     "h": 48,
+     "w": 73,
+     "fixed": false
+    },
+    {
+     "text": "Universitari",
+     "y": 4723,
+     "h": 48,
+     "w": 127,
+     "fixed": false
+    },
+    {
+     "text": "Professionalizzanti",
+     "y": 4723,
+     "h": 48,
+     "w": 183,
+     "fixed": false
+    },
+    {
+     "text": "Universitario Growth Marketing e Agenti AI Scopri il Master →",
+     "y": 4819,
+     "h": 168,
+     "w": 576,
+     "fixed": false
+    },
+    {
+     "text": "Universitario AI e Agenti AI per il Business Scopri il Master →",
+     "y": 4819,
+     "h": 168,
+     "w": 576,
+     "fixed": false
+    },
+    {
+     "text": "Universitario Digital Marketing e Agenti AI Scopri il Master →",
+     "y": 5003,
+     "h": 168,
+     "w": 576,
+     "fixed": false
+    },
+    {
+     "text": "Professionalizzante Digital Marketing e Agenti AI Scopri il Master →",
+     "y": 5003,
+     "h": 168,
+     "w": 576,
+     "fixed": false
+    },
+    {
+     "text": "Professionalizzante UX/UI Design e Agenti AI Scopri il Master →",
+     "y": 5187,
+     "h": 168,
+     "w": 576,
+     "fixed": false
+    },
+    {
+     "text": "Professionalizzante Full Stack Development e Agenti AI Scopri il Maste",
+     "y": 5187,
+     "h": 168,
+     "w": 576,
+     "fixed": false
+    },
+    {
+     "text": "Professionalizzante Data Science, Analytics e Agenti AI Scopri il Mast",
+     "y": 5371,
+     "h": 168,
+     "w": 576,
+     "fixed": false
+    },
+    {
+     "text": "Professionalizzante AI e Agenti AI per il Business Scopri il Master →",
+     "y": 5371,
+     "h": 168,
+     "w": 576,
+     "fixed": false
+    },
+    {
+     "text": "Ricevi una consulenza immediata",
+     "y": 5607,
+     "h": 48,
+     "w": 304,
+     "fixed": false
+    },
+    {
+     "text": "Marketing Erica Giagnorio Da zero a Brand Manager · Chef in Camicia",
+     "y": 9004,
+     "h": 121,
+     "w": 490,
+     "fixed": false
+    },
+    {
+     "text": "Design Letizia Negri Da zero a Graphic Designer · LifeGate",
+     "y": 9137,
+     "h": 121,
+     "w": 490,
+     "fixed": false
+    },
+    {
+     "text": "Sviluppo Anthony Dei Medici Da zero a Web Developer · NTT Data",
+     "y": 9270,
+     "h": 121,
+     "w": 490,
+     "fixed": false
+    },
+    {
+     "text": "Data Emanuele Immesi Da zero a Data Analyst · MioDottore",
+     "y": 9403,
+     "h": 121,
+     "w": 490,
+     "fixed": false
+    },
+    {
+     "text": "Scopri tutte le storie di successo",
+     "y": 9432,
+     "h": 48,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "Scrivici su WhatsApp",
+     "y": 10188,
+     "h": 48,
+     "w": 238,
+     "fixed": false
+    },
+    {
+     "text": "Scopri i Master",
+     "y": 10494,
+     "h": 52,
+     "w": 168,
+     "fixed": false
+    },
+    {
+     "text": "Prenota una consulenza",
+     "y": 10494,
+     "h": 52,
+     "w": 237,
+     "fixed": false
+    },
+    {
+     "text": "Chi siamo",
+     "y": 10799,
+     "h": 24,
+     "w": 74,
+     "fixed": false
+    },
+    {
+     "text": "Lavora con noi",
+     "y": 10835,
+     "h": 24,
+     "w": 110,
+     "fixed": false
+    },
+    {
+     "text": "Per le aziende",
+     "y": 10871,
+     "h": 24,
+     "w": 106,
+     "fixed": false
+    },
+    {
+     "text": "Master",
+     "y": 10799,
+     "h": 24,
+     "w": 52,
+     "fixed": false
+    },
+    {
+     "text": "Supporto Ricerca Lavoro",
+     "y": 10835,
+     "h": 24,
+     "w": 185,
+     "fixed": false
+    },
+    {
+     "text": "Garanzia Money Back",
+     "y": 10871,
+     "h": 24,
+     "w": 164,
+     "fixed": false
+    },
+    {
+     "text": "Orientamento",
+     "y": 10799,
+     "h": 24,
+     "w": 102,
+     "fixed": false
+    },
+    {
+     "text": "Storie di successo",
+     "y": 10835,
+     "h": 24,
+     "w": 138,
+     "fixed": false
+    },
+    {
+     "text": "Blog",
+     "y": 10871,
+     "h": 24,
+     "w": 33,
+     "fixed": false
+    },
+    {
+     "text": "WhatsApp",
+     "y": 10799,
+     "h": 24,
+     "w": 78,
+     "fixed": false
+    },
+    {
+     "text": "FAQ",
+     "y": 10835,
+     "h": 24,
+     "w": 31,
+     "fixed": false
+    },
+    {
+     "text": "Recensioni",
+     "y": 10871,
+     "h": 24,
+     "w": 82,
+     "fixed": false
+    },
+    {
+     "text": "Login",
+     "y": 10907,
+     "h": 24,
+     "w": 41,
+     "fixed": false
+    },
+    {
+     "text": "YouTube",
+     "y": 10799,
+     "h": 24,
+     "w": 65,
+     "fixed": false
+    },
+    {
+     "text": "Instagram",
+     "y": 10835,
+     "h": 24,
+     "w": 75,
+     "fixed": false
+    },
+    {
+     "text": "LinkedIn",
+     "y": 10871,
+     "h": 24,
+     "w": 63,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "Master | Orientamento | Lavoro | Accedi | Scopri i Master | 3.500+ studenti assunti | Diventa un professionista digitale e crea un impatto positivo. | Acquisisci le competenze più richieste dalle aziende. | Scopri i Master | Erica Giagnorio | Dalle Lingue a Brand Manager | Chef in Camicia | Francesco Dellacà | Dal liceo a Performance Marketer | WeRoad | Letizia Negri | Da Interior Design a Graphic Designer | LifeGate | Filippo Andreello | Dall'Autogrill a Content Creator | Caffeina | Emanuele Immesi | Da biologo a Data Analyst | MioDottore | Anthony Dei Medici | Dal palcoscenico a Web Developer | NTT Data | Alcune delle aziende in cui hanno trovato lavoro | Metti in pausa le animazioni",
+   "screen2": "Chi siamo | start2impact è una delle prime scuole di formazione sul digitale create in Italia. Con il nostro metodo +3.500 studenti hanno trovato lavoro in startup, agenzie e grandi aziende, anche partendo da zero. | Il nostro metodo | Un metodo che funziona | Pratica, flessibilità e supporto in un unico percorso.",
+   "screen3": "Master 100% online, on demand | Progetti reali, impatto positivo",
+   "imgsAbove": [
+    {
+     "alt": "start2impact",
+     "w": 130,
+     "h": 28
+    },
+    {
+     "alt": "Erica Giagnorio",
+     "w": 320,
+     "h": 404
+    },
+    {
+     "alt": "Francesco Dellacà",
+     "w": 320,
+     "h": 404
+    },
+    {
+     "alt": "Letizia Negri",
+     "w": 320,
+     "h": 400
+    },
+    {
+     "alt": "Filippo Andreello",
+     "w": 320,
+     "h": 404
+    },
+    {
+     "alt": "Emanuele Immesi",
+     "w": 340,
+     "h": 425
+    },
+    {
+     "alt": "Anthony Dei Medici",
+     "w": 320,
+     "h": 400
+    },
+    {
+     "alt": "Meta",
+     "w": 108,
+     "h": 22
+    },
+    {
+     "alt": "Accenture",
+     "w": 95,
+     "h": 25
+    },
+    {
+     "alt": "IKEA",
+     "w": 81,
+     "h": 29
+    },
+    {
+     "alt": "MioDottore",
+     "w": 120,
+     "h": 20
+    },
+    {
+     "alt": "Deloitte",
+     "w": 112,
+     "h": 21
+    },
+    {
+     "alt": "Capgemini",
+     "w": 102,
+     "h": 22
+    },
+    {
+     "alt": "Bending Spoons",
+     "w": 166,
+     "h": 14
+    },
+    {
+     "alt": "Serenis",
+     "w": 109,
+     "h": 21
+    },
+    {
+     "alt": "PwC",
+     "w": 70,
+     "h": 34
+    },
+    {
+     "alt": "LifeGate",
+     "w": 106,
+     "h": 22
+    },
+    {
+     "alt": "Maserati",
+     "w": 76,
+     "h": 31
+    },
+    {
+     "alt": "Treedom",
+     "w": 79,
+     "h": 30
+    },
+    {
+     "alt": "",
+     "w": 108,
+     "h": 22
+    },
+    {
+     "alt": "",
+     "w": 95,
+     "h": 25
+    },
+    {
+     "alt": "",
+     "w": 81,
+     "h": 29
+    },
+    {
+     "alt": "",
+     "w": 120,
+     "h": 20
+    },
+    {
+     "alt": "",
+     "w": 112,
+     "h": 21
+    },
+    {
+     "alt": "",
+     "w": 102,
+     "h": 22
+    }
+   ],
+   "loadMs": 2299,
+   "lcp": 676
+  }
+ }
+}

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[OD] A letter about the landing page you are about to rebuild · Conversion Library</title>
+<meta name="description" content="Why most conversion advice is guesswork, and how 471 layouts graded against 822 studies change it. Get 3 elements free." />
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=sentient@400,500,700,400i&f[]=general-sans@400,500,600,700&f[]=gambetta@600&f[]=zodiak@700&f[]=satoshi@900&f[]=clash-display@600&f[]=cabinet-grotesk@800&display=swap" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap" />
+<link rel="stylesheet" href="kit.css" />
+<style>
+/* L3 The letter: long-form direct response told as a signed letter. Lilac paper, aubergine ink, marker highlight. */
+:root{
+  --k-bg:#F1EFF5; --k-fg:#24152E; --k-muted:#5E5068; --k-line:#D9D3E0; --k-surface:#FAF9FC;
+  --k-accent:#24152E; --k-accent-fg:#F1EFF5; --k-star:#E8A300; --k-r:10px;
+  --k-fd:'Sentient',serif; --k-ft:'General Sans',sans-serif;
+  --mark:#C8F27A;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;background:var(--k-bg)}
+body{color:var(--k-fg);font:400 20px/1.7 var(--k-fd)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--k-fg);outline-offset:3px}
+.col{max-width:700px;margin:0 auto;padding:0 24px}
+.wide{max-width:1080px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;max-width:1080px;margin:0 auto;padding:22px 24px;font:500 15px var(--k-ft)}
+header b{font:700 17px var(--k-fd)}
+header button{font:600 15px var(--k-ft);border:1.5px solid var(--k-fg);background:transparent;color:var(--k-fg);border-radius:999px;padding:10px 18px;cursor:pointer;min-height:44px}
+header button:hover{background:var(--k-fg);color:var(--k-bg)}
+mark{background:linear-gradient(transparent 55%,var(--mark) 55%);color:inherit;padding:0 .1em}
+.hero{padding:72px 0 40px}
+.qual{font:500 16px/1.5 var(--k-ft);color:var(--k-muted);margin-bottom:28px;padding-left:16px;border-left:3px solid var(--mark)}
+h1{font:500 clamp(42px,6vw,78px)/1.02 var(--k-fd);letter-spacing:-.03em}
+.dek{font-style:italic;color:var(--k-muted);margin-top:24px;font-size:22px}
+.byline{display:flex;gap:14px;align-items:center;margin-top:32px;font:500 15px/1.4 var(--k-ft);color:var(--k-muted)}
+.byline img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.byline strong{display:block;color:var(--k-fg)}
+.hero-cap{margin-top:40px;padding:28px;background:var(--k-surface);border-radius:16px;font-family:var(--k-ft);box-shadow:0 20px 50px -30px rgba(36,21,46,.35)}
+.hero-cap .k-capture{max-width:none}
+.hero-cap .row{display:flex;gap:24px;flex-wrap:wrap;align-items:center;margin-top:18px;padding-top:18px;border-top:1px solid var(--k-line)}
+.letter p{margin:0 0 1.2em}
+.letter h2{font:500 clamp(30px,3.6vw,44px)/1.1 var(--k-fd);letter-spacing:-.02em;margin:2.2em 0 .8em}
+.letter .k-problems li{font-size:20px;border-color:var(--k-line)}
+.pull{font:400 italic clamp(28px,3.4vw,40px)/1.25 var(--k-fd);margin:1.6em 0;padding:0;color:var(--k-fg)}
+.fig{margin:2em -60px;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 30px 70px -40px rgba(36,21,46,.5)}
+.figcap{font:500 14px var(--k-ft);color:var(--k-muted);text-align:center;margin:-1.2em 0 2em}
+.k-inside{font-size:19px}
+.k-inside li::before{border-color:var(--k-fg)}
+.k-inside li{border-bottom:1px solid var(--k-line)}
+.band{background:#24152E;color:#F1EFF5;padding:96px 0;margin:80px 0;--k-fg:#F1EFF5;--k-muted:#C4B8CE;--k-line:#41304D;--k-surface:#2F1F3A}
+.band .k-stats dt{color:var(--mark)}
+.band h2{font:500 clamp(30px,3.6vw,44px)/1.1 var(--k-fd);margin-bottom:48px;max-width:20ch}
+.band .k-quote{background:var(--k-surface)}
+.band .k-quote blockquote{font-family:var(--k-fd);font-size:18px}
+.band .k-verified::before{color:var(--mark)}
+.summary-wrap{margin:56px 0 0;padding-top:40px;border-top:1px solid var(--k-line)}
+.k-founder{font-family:var(--k-ft);font-size:16px}
+.order{margin:72px auto;max-width:760px;padding:0 24px}
+.order > div{border:2px dashed var(--k-fg);border-radius:20px;padding:44px;background:var(--k-surface);display:grid;gap:26px;font-family:var(--k-ft);font-size:16px}
+.order h2{font:500 36px/1.1 var(--k-fd);letter-spacing:-.02em;text-align:center}
+.order .k-price{justify-items:center;text-align:center}
+.order .k-cd{justify-items:center;text-align:center}
+.order .k-cd-t{justify-content:center}
+.order .k-buy{border-radius:999px;font-size:19px}
+.order .k-stack{font-size:15px}
+.k-guarantee{font-family:var(--k-ft)}
+.sig{font:italic 400 34px/1 var(--k-fd);margin-top:8px}
+.ps p{margin-bottom:1em}
+.k-faq{font-family:var(--k-ft)}
+.k-fit{font-family:var(--k-ft);font-size:16px}
+.k-compare{font-family:var(--k-ft)}
+footer{padding:56px 24px 120px;text-align:center;font:500 14px var(--k-ft);color:var(--k-muted)}
+@media (max-width:820px){.fig{margin:2em 0}.order > div{padding:26px}}
+
+/* Overdrive: the editor's pen. Highlights paint as you read, margin notes write themselves, the signature is traced. */
+:root{--pen:#C8202F;--hand:'Caveat',cursive}
+mark{background:linear-gradient(var(--mark),var(--mark)) 0 88%/0% 42% no-repeat;transition:background-size 1.1s cubic-bezier(.65,0,.35,1)}
+mark.ink{background-size:100% 42%}
+.note-host{position:relative}
+.note{position:absolute;top:-6px;width:230px;font:600 24px/1.05 var(--hand);color:var(--pen);pointer-events:none}
+.note.r{left:calc(100% + 36px)} .note.l{right:calc(100% + 36px);text-align:right}
+.note svg{display:block;width:90px;height:50px;overflow:visible;margin-bottom:2px}
+.note.l svg{margin-left:auto;transform:scaleX(-1)}
+.note path{fill:none;stroke:var(--pen);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:var(--len);stroke-dashoffset:var(--len);transition:stroke-dashoffset .9s cubic-bezier(.65,0,.35,1)}
+.note .tx{display:block;clip-path:inset(0 100% 0 0);transition:clip-path 1.2s cubic-bezier(.65,0,.35,1) .5s}
+.note.l .tx{clip-path:inset(0 0 0 100%)}
+.note .id{display:block;font:600 12px/1.4 var(--k-ft);letter-spacing:.02em;opacity:0;transition:opacity .4s 1.5s;margin-top:4px}
+.note.on path{stroke-dashoffset:0} .note.on .tx{clip-path:inset(0 0 0 0)} .note.on .id{opacity:.8}
+.swash{display:block;width:min(560px,90%);height:28px;margin-top:6px;overflow:visible}
+.swash path{fill:none;stroke:var(--pen);stroke-width:3;stroke-linecap:round;stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.4s cubic-bezier(.65,0,.35,1) .6s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.sigsvg{width:260px;height:96px;display:block;overflow:visible}
+.sigsvg text{font:700 86px var(--hand);fill:transparent;stroke:var(--k-fg);stroke-width:1.1;stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 2.6s cubic-bezier(.45,0,.2,1),fill .8s 2.2s}
+.sigsvg.on text{stroke-dashoffset:0;fill:var(--k-fg)}
+.pentoggle{position:fixed;right:16px;bottom:72px;z-index:32;font:600 13px var(--k-ft);border:1.5px solid var(--pen);color:var(--pen);background:var(--k-bg);border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer}
+.nopen .note,.nopen .swash{display:none}
+@media (max-width:1180px){.note{position:static;width:auto;margin:-.4em 0 1.2em;display:flex;gap:10px;align-items:flex-start;text-align:left!important}.note svg{width:44px;height:30px;flex:none;transform:rotate(80deg)!important;margin:0}.note.l .tx{clip-path:inset(0 100% 0 0)}}
+@media (max-width:760px){.pentoggle{bottom:188px;right:12px}}
+@media (prefers-reduced-motion:reduce){mark{background-size:100% 42%}.note path,.swash path{stroke-dashoffset:0;animation:none}.note .tx{clip-path:none}.note .id{opacity:.8}.sigsvg text{stroke-dashoffset:0;fill:var(--k-fg)}}
+</style>
+</head>
+<body>
+<button class="pentoggle" type="button" aria-pressed="true" id="pen">Editor's notes on</button>
+<header><b>Conversion Library</b><button data-checkout>Get access</button></header>
+<main>
+<article class="col hero" data-hero>
+  <p class="qual" data-tech="CP-078 qualifying pre-headline · C">For anyone who builds, writes or pays for landing pages, and is tired of guessing.</p>
+  <h1 data-tech="CP-016 headline · C;CP-045 story headline · C">I graded 822 conversion studies so you can stop arguing about where the button goes.</h1>
+  <svg class="swash" viewBox="0 0 560 28" aria-hidden="true"><path d="M4 18 C 90 6, 180 26, 280 14 S 470 4, 556 16"/></svg>
+  <p class="dek" data-tech="CP-013 mechanism · C">Then I turned what held up into 471 layouts you can paste into a page tonight.</p>
+  <div class="byline" data-tech="SP-043 real face · B;AU-001 authority · B"><img src="assets/jacopo.jpg" alt="Jacopo Damiani" width="52" height="52" /><span><strong>Jacopo Damiani</strong>Software engineer, CTO at Geosnap.ai, former frontend team leader at Oakley</span></div>
+  <div class="hero-cap">
+    <div data-render="capture" data-id="h-em" data-tech="IP-002 foot-in-the-door · A;FD-076 because · B"></div>
+    <div class="row" data-tech="SP-017 rating + count · A;SP-039 similarity · B"><span data-render="rating"></span><span data-render="avatars"></span></div>
+  </div>
+</article>
+
+<article class="col letter">
+  <p data-note="Open with the reader's own story, not with us" data-note-side="r" data-note-id="CP-044 · lead">If you have ever rebuilt a landing page, you know how it goes. You read that the button should be green. Then orange. Then that colour does not matter. You read that long pages win, that short pages win. <mark>Every source sounds certain, and they cannot all be right.</mark></p>
+  <h2 data-note="Name the false remedies before the cure" data-note-side="l" data-note-id="CP-034 · C" data-tech="CP-034 agitation · C;CP-087 villain · D">The problem is not you. It is the advice.</h2>
+  <div data-render="problems"></div>
+  <p style="margin-top:1.2em">I have written production code since 2009. I led the frontend team at Oakley and I am CTO of an AI company today. I kept rebuilding the same pages from blog posts that contradicted each other, so I did the boring thing: I read the studies.</p>
+  <p data-note="Admit what does not work. Credibility goes up" data-note-side="r" data-note-id="AU-019 · A" class="pull" data-tech="AU-019 two-sided · A">Some famous tactics held up. Some were never tested. A few were fines waiting to happen.</p>
+  <p>I graded every principle from A, for meta-analyses and replicated field experiments, to D, for contested or unproven. 61 made grade A. 120 are grade D, including some you have seen on every sales page this year.</p>
+  <h2 data-note="The mechanism is the new idea" data-note-side="l" data-note-id="CP-013 · C" data-tech="CP-013 unique mechanism · C">What I built from it</h2>
+  <p>For each of the 47 elements a page uses to sell, from the rating line to the guarantee, the library gives you three things: <mark>the layout to copy, the rule that decides where it goes, and how strong the evidence is.</mark></p>
+  <div class="fig" id="demo" data-tech="AT-020 picture · B;RR-014 try first · B"></div>
+  <p class="figcap" data-note="Show the real thing. Pictures beat claims" data-note-side="r" data-note-id="AT-020 · B">A real layout from the library, rendered live: the pricing tiers element.</p>
+  <h2 data-tech="CP-049 fascinations · C">A few things you will know by tonight</h2>
+  <div data-render="inside"></div>
+</article>
+
+<section class="band" id="reviews">
+  <div class="wide">
+    <h2 data-tech="SP-035 specific results · C;SP-059 verified · B;AU-018 one flaw · B">What happened when people used it on real pages</h2>
+    <div data-render="testimonials"></div>
+    <div class="summary-wrap" data-render="stats" data-tech="AU-013 specific numbers · B;SP-007 dynamic norm · B"></div>
+  </div>
+</section>
+
+<article class="col letter">
+  <h2 data-tech="AF-011 comparison · B;PR-001 anchor · B">What your other options cost</h2>
+  <p>An agency audit is €3,000 to €10,000 and takes a month. Blog posts are free and you have read where that leads. UI kits are cheap and say nothing about why a layout works.</p>
+</article>
+<div class="wide" style="margin-top:32px" data-render="compare"></div>
+
+<article class="col letter">
+  <h2 data-note="Telling some people not to buy builds trust" data-note-side="l" data-note-id="CP-079 · C" data-tech="CP-079 for / not for · C">Who should not buy it</h2>
+  <div data-render="fit"></div>
+</article>
+
+<section class="order" id="pricing">
+  <div data-tech="PR-069 value stack · C;PR-080 price after value · B">
+    <h2>Here is everything you get</h2>
+    <div data-render="stack" data-tech="PR-071 bonus · C;IP-005 that's not all · B"></div>
+    <div data-render="price" data-tech="PR-013 charm · A;PR-025 per day · B"></div>
+    <div data-render="countdown" data-tech="SC-050 credible urgency · B;SC-012 short deadline · B"></div>
+    <div data-render="seats" data-tech="SC-023 seats · B;SC-031 fast-action bonus · C"></div>
+    <div data-render="buy" data-label="Yes, give me the library" data-tech="AT-001 isolation · B;CTA cluster"></div>
+    <div data-render="guarantee" data-tech="RR-010 60 days · A;RR-016 named · C"></div>
+  </div>
+</section>
+
+<article class="col letter">
+  <h2 data-tech="CP-075 FAQ · D">The questions people ask me before buying</h2>
+  <div data-render="faq"></div>
+  <p style="margin-top:2em">Whatever you decide, start with the free sample. If the three elements do not change how you look at your page, the library will not either.</p>
+  <div data-render="capture" data-id="c-em" style="font-family:var(--k-ft)"></div>
+  <p style="margin-top:2em">Talk soon,</p>
+  <svg class="sigsvg" id="sig" viewBox="0 0 260 96" role="img" aria-label="Signed, Jacopo"><text x="4" y="78">Jacopo</text></svg>
+  <div class="ps" data-tech="CP-069 P.S. · C">
+    <p><strong>P.S.</strong> The founding price is €149 for <span data-days-left></span> more. On 1 December the library leaves beta and it becomes €299.</p>
+    <p><strong>P.P.S.</strong> I record the founder teardowns myself, so they stop at 50. When they are gone, they are gone.</p>
+  </div>
+  <div style="margin-top:24px;font-family:var(--k-ft)" data-render="founder"></div>
+</article>
+</main>
+<footer>Conversion Library by Jacopo Damiani. This letter uses the elements it sells: press “Show the techniques”.</footer>
+<script src="data.js"></script>
+<script src="kit.js"></script>
+<script src="../explore/live.js"></script>
+<script>CLLive.ready.then(()=>CLLive.mount(demo,'pricing-tiers',{width:900}));</script>
+
+<script>
+/* Overdrive: the letter annotates itself. Notes are decoration for sighted readers (aria-hidden); the
+   same content is in "Show the techniques". */
+(function(){
+  const arrows=['M88 44 C 60 46, 30 30, 6 6 M6 6 L 8 20 M6 6 L 20 7','M88 40 C 55 10, 25 20, 6 8 M6 8 L 12 21 M6 8 L 19 3','M86 46 C 70 20, 40 40, 6 14 M6 14 L 10 27 M6 14 L 20 12'];
+  document.querySelectorAll('[data-note]').forEach((el,i)=>{
+    el.classList.add('note-host');
+    const n=document.createElement('span');n.className='note '+(el.dataset.noteSide||'r');n.setAttribute('aria-hidden','true');
+    n.innerHTML=`<svg viewBox="0 0 90 50"><path d="${arrows[i%3]}"/></svg><span class="tx">${el.dataset.note}</span><span class="id">${el.dataset.noteId}</span>`;
+    if(innerWidth<=1180)el.after(n);else el.appendChild(n);
+  });
+  document.querySelectorAll('.note path,.swash path').forEach(p=>p.style.setProperty('--len',Math.ceil(p.getTotalLength())+1));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add(e.target.tagName==='MARK'?'ink':'on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -38% 0px'});
+  document.querySelectorAll('mark,.note,#sig').forEach(x=>io.observe(x));
+  const b=document.getElementById('pen');
+  b.onclick=()=>{const off=document.documentElement.classList.toggle('nopen');b.setAttribute('aria-pressed',!off);b.textContent=off?'Editor\'s notes off':'Editor\'s notes on'};
+})();
+</script>
+</body>
+</html>

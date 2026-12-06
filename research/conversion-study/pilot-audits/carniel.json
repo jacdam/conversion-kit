@@ -1,0 +1,449 @@
+{
+ "url": "https://www.carnielgplmetano.it/",
+ "slug": "carniel",
+ "collectedAt": "2026-11-20T20:48:16.614Z",
+ "viewports": {
+  "mobile": {
+   "title": "Home - Autofficina Carniel",
+   "desc": "",
+   "lang": "it-IT",
+   "vh": 664,
+   "pageH": 6583,
+   "sw": 390,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "AUTOFFICINA CARNIEL",
+     "y": 178,
+     "h": 160,
+     "w": 330
+    },
+    {
+     "tag": "H2",
+     "text": "Con sede a Carbonera - in provincia di Treviso - l'Autofficina Carniel rappresenta un vero punto di riferimento nel settore dell'installazione e della manutenzi",
+     "y": 358,
+     "h": 90,
+     "w": 330
+    },
+    {
+     "tag": "H3",
+     "text": "IMPIANTI GPL E METANO",
+     "y": 615,
+     "h": 32,
+     "w": 270
+    },
+    {
+     "tag": "H3",
+     "text": "IMPIANTI GPL E METANO",
+     "y": 807,
+     "h": 32,
+     "w": 270
+    },
+    {
+     "tag": "H3",
+     "text": "CONTROLLO GAS DI SCARICO",
+     "y": 1050,
+     "h": 64,
+     "w": 270
+    },
+    {
+     "tag": "H3",
+     "text": "GANCIO TRAINO",
+     "y": 1340,
+     "h": 32,
+     "w": 270
+    },
+    {
+     "tag": "H3",
+     "text": "MANUTENZIONE",
+     "y": 1558,
+     "h": 32,
+     "w": 270
+    },
+    {
+     "tag": "H3",
+     "text": "TAGLIANDO AUTO",
+     "y": 1801,
+     "h": 32,
+     "w": 270
+    },
+    {
+     "tag": "H3",
+     "text": "CHI SIAMO",
+     "y": 2351,
+     "h": 25,
+     "w": 310
+    },
+    {
+     "tag": "H3",
+     "text": "SERVIZI",
+     "y": 3126,
+     "h": 25,
+     "w": 330
+    },
+    {
+     "tag": "H3",
+     "text": "PUNTI DI FORZA",
+     "y": 3558,
+     "h": 25,
+     "w": 370
+    },
+    {
+     "tag": "H3",
+     "text": "RISPARMIO",
+     "y": 3799,
+     "h": 28,
+     "w": 280
+    },
+    {
+     "tag": "H3",
+     "text": "RISPARMIO",
+     "y": 3731,
+     "h": 28,
+     "w": 322
+    },
+    {
+     "tag": "H3",
+     "text": "AMBIENTE",
+     "y": 4179,
+     "h": 28,
+     "w": 270
+    },
+    {
+     "tag": "H3",
+     "text": "AMBIENTE",
+     "y": 4111,
+     "h": 28,
+     "w": 312
+    },
+    {
+     "tag": "H3",
+     "text": "QUALITA'",
+     "y": 4539,
+     "h": 28,
+     "w": 280
+    },
+    {
+     "tag": "H3",
+     "text": "QUALITA'",
+     "y": 4447,
+     "h": 28,
+     "w": 322
+    },
+    {
+     "tag": "H3",
+     "text": "CERTIFICAZIONI",
+     "y": 4931,
+     "h": 25,
+     "w": 290
+    },
+    {
+     "tag": "H3",
+     "text": "HAI BISOGONO DI MAGGIORI INFORMAZIONI?",
+     "y": 5500,
+     "h": 50,
+     "w": 358
+    },
+    {
+     "tag": "H3",
+     "text": "Chiamaci al +39 0422445266 o scopri come metterti in contatto con noi",
+     "y": 5570,
+     "h": 75,
+     "w": 358
+    }
+   ],
+   "ctas": [
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2653,
+     "h": 45,
+     "w": 191,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 3383,
+     "h": 45,
+     "w": 191,
+     "fixed": false
+    },
+    {
+     "text": "CONTATTI",
+     "y": 5680,
+     "h": 49,
+     "w": 158,
+     "fixed": false
+    },
+    {
+     "text": "Vicolo Biban 4 31030 - Biban Di Carbonera (Tv)",
+     "y": 6151,
+     "h": 48,
+     "w": 155,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "PREVENTIVO | AUTOFFICINA CARNIEL | Con sede a Carbonera - in provincia di Treviso - l'Autofficina Carniel rappresenta un vero punto di riferimento nel settore dell'installazione e della manutenzione di impianti GPL e Metano. | IMPIANTI GPL E METANO",
+   "screen2": "Offriamo un servizio preciso e puntuale nella manutenzione e nella sostituzione di impianti GPL e a Metano. | IMPIANTI GPL E METANO | Offriamo un servizio preciso e puntuale nella manutenzione e nella sostituzione di impianti GPL e a Metano. | CONTROLLO GAS DI SCARICO | Siamo dotati di impianti di ultima generazione per il controllo delle emissioni prodotte dai vostri veicoli.",
+   "screen3": "GANCIO TRAINO | montaggio e nel collaudo di ganci traino | MANUTENZIONE | Rivolgiti a noi per qualsiasi attività di manutenzione della tua auto, saremo pronti ad aiutarti. | TAGLIANDO AUTO | Effettuiamo il tagliando auto per analizzare in maniera approfondita lo stato della vettura.",
+   "imgsAbove": [
+    {
+     "alt": "",
+     "w": 216,
+     "h": 42
+    }
+   ],
+   "loadMs": 1678,
+   "lcp": 1916
+  },
+  "desktop": {
+   "title": "Home - Autofficina Carniel",
+   "desc": "",
+   "lang": "it-IT",
+   "vh": 768,
+   "pageH": 4478,
+   "sw": 1366,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "AUTOFFICINA CARNIEL",
+     "y": 271,
+     "h": 80,
+     "w": 800
+    },
+    {
+     "tag": "H2",
+     "text": "Con sede a Carbonera - in provincia di Treviso - l'Autofficina Carniel rappresenta un vero punto di riferimento nel settore dell'installazione e della manutenzi",
+     "y": 371,
+     "h": 104,
+     "w": 800
+    },
+    {
+     "tag": "H3",
+     "text": "IMPIANTI GPL E METANO",
+     "y": 684,
+     "h": 64,
+     "w": 192
+    },
+    {
+     "tag": "H3",
+     "text": "IMPIANTI GPL E METANO",
+     "y": 684,
+     "h": 64,
+     "w": 192
+    },
+    {
+     "tag": "H3",
+     "text": "CONTROLLO GAS DI SCARICO",
+     "y": 684,
+     "h": 64,
+     "w": 192
+    },
+    {
+     "tag": "H3",
+     "text": "GANCIO TRAINO",
+     "y": 950,
+     "h": 32,
+     "w": 192
+    },
+    {
+     "tag": "H3",
+     "text": "MANUTENZIONE",
+     "y": 950,
+     "h": 32,
+     "w": 192
+    },
+    {
+     "tag": "H3",
+     "text": "TAGLIANDO AUTO",
+     "y": 950,
+     "h": 32,
+     "w": 192
+    },
+    {
+     "tag": "H3",
+     "text": "CHI SIAMO",
+     "y": 1373,
+     "h": 35,
+     "w": 440
+    },
+    {
+     "tag": "H3",
+     "text": "SERVIZI",
+     "y": 1935,
+     "h": 35,
+     "w": 463
+    },
+    {
+     "tag": "H3",
+     "text": "PUNTI DI FORZA",
+     "y": 2498,
+     "h": 35,
+     "w": 1020
+    },
+    {
+     "tag": "H3",
+     "text": "RISPARMIO",
+     "y": 2819,
+     "h": 28,
+     "w": 250
+    },
+    {
+     "tag": "H3",
+     "text": "RISPARMIO",
+     "y": 2727,
+     "h": 28,
+     "w": 242
+    },
+    {
+     "tag": "H3",
+     "text": "AMBIENTE",
+     "y": 2819,
+     "h": 28,
+     "w": 250
+    },
+    {
+     "tag": "H3",
+     "text": "AMBIENTE",
+     "y": 2727,
+     "h": 28,
+     "w": 242
+    },
+    {
+     "tag": "H3",
+     "text": "QUALITA'",
+     "y": 2819,
+     "h": 28,
+     "w": 250
+    },
+    {
+     "tag": "H3",
+     "text": "QUALITA'",
+     "y": 2727,
+     "h": 28,
+     "w": 242
+    },
+    {
+     "tag": "H3",
+     "text": "CERTIFICAZIONI",
+     "y": 3311,
+     "h": 35,
+     "w": 1120
+    },
+    {
+     "tag": "H3",
+     "text": "HAI BISOGONO DI MAGGIORI INFORMAZIONI?",
+     "y": 3801,
+     "h": 70,
+     "w": 550
+    },
+    {
+     "tag": "H3",
+     "text": "Chiamaci al +39 0422445266 o scopri come metterti in contatto con noi",
+     "y": 3891,
+     "h": 46,
+     "w": 550
+    }
+   ],
+   "ctas": [
+    {
+     "text": "HOME",
+     "y": 81,
+     "h": 46,
+     "w": 75,
+     "fixed": false
+    },
+    {
+     "text": "CHI SIAMO",
+     "y": 81,
+     "h": 46,
+     "w": 106,
+     "fixed": false
+    },
+    {
+     "text": "SERVIZI",
+     "y": 81,
+     "h": 46,
+     "w": 88,
+     "fixed": false
+    },
+    {
+     "text": "IMPIANTI A METANO",
+     "y": 81,
+     "h": 46,
+     "w": 181,
+     "fixed": false
+    },
+    {
+     "text": "IMPIANTI A GPL",
+     "y": 81,
+     "h": 46,
+     "w": 156,
+     "fixed": false
+    },
+    {
+     "text": "FAQS",
+     "y": 81,
+     "h": 46,
+     "w": 71,
+     "fixed": false
+    },
+    {
+     "text": "CONTATTI",
+     "y": 81,
+     "h": 46,
+     "w": 98,
+     "fixed": false
+    },
+    {
+     "text": "PREVENTIVO",
+     "y": 81,
+     "h": 46,
+     "w": 135,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 1703,
+     "h": 45,
+     "w": 191,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2216,
+     "h": 45,
+     "w": 191,
+     "fixed": false
+    },
+    {
+     "text": "CONTATTI",
+     "y": 3854,
+     "h": 45,
+     "w": 154,
+     "fixed": false
+    },
+    {
+     "text": "Vicolo Biban 4 31030 - Biban Di Carbonera (Tv)",
+     "y": 4158,
+     "h": 48,
+     "w": 260,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "HOME | CHI SIAMO | SERVIZI | FAQS | CONTATTI | PREVENTIVO | AUTOFFICINA CARNIEL | Con sede a Carbonera - in provincia di Treviso - l'Autofficina Carniel rappresenta un vero punto di riferimento nel settore dell'installazione e della manutenzione di impianti GPL e Metano. | IMPIANTI GPL E METANO | IMPIANTI GPL E METANO | CONTROLLO GAS DI SCARICO",
+   "screen2": "Offriamo un servizio preciso e puntuale nella manutenzione e nella sostituzione di impianti GPL e a Metano. | Offriamo un servizio preciso e puntuale nella manutenzione e nella sostituzione di impianti GPL e a Metano. | Siamo dotati di impianti di ultima generazione per il controllo delle emissioni prodotte dai vostri veicoli. | GANCIO TRAINO | montaggio e nel collaudo di ganci traino | MANUTENZIONE | Rivolgiti a noi per qualsiasi attività di manutenzione della tua auto, saremo pronti ad aiutarti. | TAGLIANDO AUTO | Effettuiamo il tagliando auto per analizzare in maniera approfondita lo stato della vettura. | CHI SIAMO | Siamo un centro autorizzato LANDIRENZO e officina certificata UNI ISO 9001.",
+   "screen3": "Eseguiamo la revisione delle bombole a gas a metano e siamo specializzati nel montaggio di ganci traino completi di collaudo. | SCOPRI DI PIÙ | SERVIZI | Scopri tutti i nostri servizi: assistenza impianti gpl e metano, analisi e Controllo gas di scarico, revisione bombole a metano, installazione e collaudo Gancio traino, revisione auto, tagliando auto, manutenzione | SCOPRI DI PIÙ | car-mechanic-g142912400_1920 | toolbox-g4d862fd57_1920 | 3749aaa8ee129d7e919bddcc7e09cd36_XL | 19f9cefdfb07230a68581d617885a3af_XL | car-mechanic-g142912400_1920 | toolbox-g4d862fd57_1920 | 3749aaa8ee129d7e919bddcc7e09cd36_XL | 19f9cefdfb07230a68581d617885a3af_XL",
+   "imgsAbove": [
+    {
+     "alt": "",
+     "w": 316,
+     "h": 61
+    }
+   ],
+   "loadMs": 1536,
+   "lcp": 1816
+  }
+ }
+}

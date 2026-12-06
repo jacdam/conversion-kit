@@ -1,0 +1,330 @@
+{
+ "url": "https://www.studiodentisticobertonisergio.it/",
+ "slug": "bertoni",
+ "collectedAt": "2026-11-20T20:47:25.768Z",
+ "viewports": {
+  "mobile": {
+   "title": "Dentista Pavia - 24H - Bertoni Sergio",
+   "desc": "Lo Studio Dentistico Dr. Sergio Bertoni di Pavia oltre a essere reperibile 24 h su 24 offre ai più anziani visite domiciliari e riceve anche a Cava manara e a Giovenzano.",
+   "lang": "it-it",
+   "vh": 664,
+   "pageH": 3940,
+   "sw": 390,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "DENTISTA DR.BERTONI",
+     "y": 65,
+     "h": 46,
+     "w": 351
+    },
+    {
+     "tag": "H2",
+     "text": "Servizi & Presentazione",
+     "y": 558,
+     "h": 122,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "Prestazioni Offerte",
+     "y": 2090,
+     "h": 34,
+     "w": 350
+    },
+    {
+     "tag": "H3",
+     "text": "Odontoiatria protesica",
+     "y": 2354,
+     "h": 34,
+     "w": 350
+    },
+    {
+     "tag": "H2",
+     "text": "Curiosità",
+     "y": 2598,
+     "h": 72,
+     "w": 350
+    },
+    {
+     "tag": "H2",
+     "text": "Studio Odontoiatrico",
+     "y": 3100,
+     "h": 42,
+     "w": 350
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Approfondisci",
+     "y": 223,
+     "h": 30,
+     "w": 104,
+     "fixed": false
+    },
+    {
+     "text": "Prenota Visita",
+     "y": 223,
+     "h": 30,
+     "w": 103,
+     "fixed": false
+    },
+    {
+     "text": "Visiona il Curriculum",
+     "y": 1620,
+     "h": 40,
+     "w": 187,
+     "fixed": false
+    },
+    {
+     "text": "Fissa Appuntamento",
+     "y": 1660,
+     "h": 40,
+     "w": 187,
+     "fixed": false
+    },
+    {
+     "text": "Preferenze cookie",
+     "y": 3884,
+     "h": 44,
+     "w": 164,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "D | E | N | T | I | S | T | A | D | R | . | B | E | R | T | O | N | I | Da oltre venti cinque anni ci occupiamo dei nostri sorrisi... | Approfondisci | Prenota Visita | Servizi &",
+   "screen2": "Dentista 24h | Visite Domiciliari | Cure professionali | Sergio Bertoni | laurea in “Medicina e Chirurgia” | Universita degli Studi di Pavia",
+   "screen3": "Visiona il Curriculum | Fissa Appuntamento",
+   "imgsAbove": [
+    {
+     "alt": "Dentista Pavia 24H - Bertoni Sergio",
+     "w": 201,
+     "h": 35
+    },
+    {
+     "alt": "Dentista 24h",
+     "w": 60,
+     "h": 60
+    },
+    {
+     "alt": "Visita a Domicilio",
+     "w": 60,
+     "h": 60
+    },
+    {
+     "alt": "Cure professionali",
+     "w": 62,
+     "h": 60
+    },
+    {
+     "alt": "UniPV",
+     "w": 165,
+     "h": 88
+    },
+    {
+     "alt": "AIO",
+     "w": 165,
+     "h": 100
+    },
+    {
+     "alt": "Corsi",
+     "w": 165,
+     "h": 100
+    },
+    {
+     "alt": "25+ Anni",
+     "w": 165,
+     "h": 100
+    }
+   ],
+   "loadMs": 531,
+   "lcp": 536
+  },
+  "desktop": {
+   "title": "Dentista Pavia - 24H - Bertoni Sergio",
+   "desc": "Lo Studio Dentistico Dr. Sergio Bertoni di Pavia oltre a essere reperibile 24 h su 24 offre ai più anziani visite domiciliari e riceve anche a Cava manara e a Giovenzano.",
+   "lang": "it-it",
+   "vh": 768,
+   "pageH": 2873,
+   "sw": 1366,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "DENTISTA DR.BERTONI",
+     "y": 77,
+     "h": 58,
+     "w": 820
+    },
+    {
+     "tag": "H2",
+     "text": "Servizi & Presentazione",
+     "y": 608,
+     "h": 122,
+     "w": 369
+    },
+    {
+     "tag": "H3",
+     "text": "Prestazioni Offerte",
+     "y": 1176,
+     "h": 34,
+     "w": 369
+    },
+    {
+     "tag": "H3",
+     "text": "Odontoiatria protesica",
+     "y": 1176,
+     "h": 34,
+     "w": 369
+    },
+    {
+     "tag": "H2",
+     "text": "Curiosità",
+     "y": 1600,
+     "h": 72,
+     "w": 1186
+    },
+    {
+     "tag": "H2",
+     "text": "Studio Odontoiatrico",
+     "y": 2053,
+     "h": 42,
+     "w": 1186
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Home",
+     "y": 2105,
+     "h": 100,
+     "w": 39,
+     "fixed": true
+    },
+    {
+     "text": "Prestazioni Offerte",
+     "y": 2105,
+     "h": 100,
+     "w": 119,
+     "fixed": true
+    },
+    {
+     "text": "Dove Siamo",
+     "y": 2105,
+     "h": 100,
+     "w": 76,
+     "fixed": true
+    },
+    {
+     "text": "Fissa Appuntamento",
+     "y": 2105,
+     "h": 100,
+     "w": 132,
+     "fixed": true
+    },
+    {
+     "text": "Approfondisci",
+     "y": 211,
+     "h": 30,
+     "w": 104,
+     "fixed": false
+    },
+    {
+     "text": "Prenota Visita",
+     "y": 211,
+     "h": 30,
+     "w": 103,
+     "fixed": false
+    },
+    {
+     "text": "Visiona il Curriculum",
+     "y": 1400,
+     "h": 40,
+     "w": 187,
+     "fixed": false
+    },
+    {
+     "text": "Fissa Appuntamento",
+     "y": 1440,
+     "h": 40,
+     "w": 187,
+     "fixed": false
+    },
+    {
+     "text": "Tel. 0382 422272",
+     "y": 2705,
+     "h": 30,
+     "w": 119,
+     "fixed": false
+    },
+    {
+     "text": "Privacy Policy",
+     "y": 2705,
+     "h": 30,
+     "w": 92,
+     "fixed": false
+    },
+    {
+     "text": "Note Legali",
+     "y": 2705,
+     "h": 30,
+     "w": 77,
+     "fixed": false
+    },
+    {
+     "text": "Preferenze cookie",
+     "y": 2817,
+     "h": 44,
+     "w": 164,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "D | E | N | T | I | S | T | A | D | R | . | B | E | R | T | O | N | I | Da oltre venti cinque anni ci occupiamo dei nostri sorrisi... | Approfondisci | Prenota Visita | Servizi &",
+   "screen2": "Dentista 24h | Visite Domiciliari | Cure professionali | Sergio Bertoni | laurea in “Medicina e Chirurgia” | Universita degli Studi di Pavia | Visiona il Curriculum | Fissa Appuntamento | 01 | / 01 | Prestazioni Offerte | Igiene orale | Endodonzia | Parodontologia | Sbiancamento Denti | Trattamenti Estetici | Odontoiatria protesica | Corone e ponti fissi | Faccette Dentali | Protesi mobile e scheletrica | Implantologia",
+   "screen3": "Home | Prestazioni Offerte | Dove Siamo | Fissa Appuntamento | Curiosità | Laurea in “Medicina e Chirurgia” | Vice Presidente in Carica | 150+ Corsi Frequentati | 25+ Anni di Servizio | Studio Odontoiatrico",
+   "imgsAbove": [
+    {
+     "alt": "Dentista Pavia 24H - Bertoni Sergio",
+     "w": 332,
+     "h": 50
+    },
+    {
+     "alt": "Dentista 24h",
+     "w": 60,
+     "h": 60
+    },
+    {
+     "alt": "Visita a Domicilio",
+     "w": 60,
+     "h": 60
+    },
+    {
+     "alt": "Cure professionali",
+     "w": 62,
+     "h": 60
+    },
+    {
+     "alt": "UniPV",
+     "w": 168,
+     "h": 89
+    },
+    {
+     "alt": "AIO",
+     "w": 168,
+     "h": 101
+    },
+    {
+     "alt": "Corsi",
+     "w": 168,
+     "h": 101
+    },
+    {
+     "alt": "25+ Anni",
+     "w": 168,
+     "h": 101
+    }
+   ],
+   "loadMs": 478,
+   "lcp": 408
+  }
+ }
+}

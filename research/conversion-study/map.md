@@ -1,0 +1,1750 @@
+---
+markmap:
+  colorFreezeLevel: 3
+  initialExpandLevel: 2
+  maxWidth: 320
+---
+
+# Studio sulla conversione
+
+## Principi e tecniche (822)
+### FD · Fondamenti e bias (84 · A9 B49 C21 D5)
+#### principio (78)
+- `FD-008` A · Framing (effetto cornice)
+- `FD-009` A · Messaggi di guadagno vs di perdita (gain/loss framing persuasivo)
+- `FD-012` A · Effetto default (principio)
+- `FD-015` A · Effetto mera esposizione
+- `FD-016` A · Fluidità di elaborazione (processing fluency)
+- `FD-038` A · Effetto Zeigarnik ed effetto Ovsiankina
+- `FD-043` A · Piede nella porta (principio)
+- `FD-047` A · Simpatia e somiglianza (liking)
+- `FD-005` B · Loss aversion (avversione alla perdita)
+- `FD-006` B · Dipendenza dal punto di riferimento
+- `FD-007` B · Ancoraggio
+- `FD-010` B · Effetto dotazione (endowment effect)
+- `FD-011` B · Bias dello status quo
+- `FD-013` B · Euristica della disponibilità
+- `FD-014` B · Euristica della rappresentatività
+- `FD-018` B · Euristica dell'affetto
+- `FD-019` B · Effetto alone (halo effect)
+- `FD-021` B · Bias di conferma
+- `FD-024` B · Effetto IKEA
+- `FD-025` B · Contabilità mentale (mental accounting)
+- `FD-026` B · Dolore del pagare (pain of paying)
+- `FD-027` B · Sconto iperbolico e present bias
+- `FD-028` B · Distanza psicologica e livello di costrutto (CLT)
+- `FD-029` B · Avversione al rimpianto (regret aversion)
+- `FD-030` B · Avversione all'ambiguità
+- `FD-031` B · Effetto incertezza (uncertainty effect)
+- `FD-032` B · Bias di omissione
+- `FD-034` B · Effetto certezza
+- `FD-036` B · Regola picco-fine (peak-end)
+- `FD-037` B · Effetto posizione seriale (primacy e recency)
+- `FD-039` B · Curiosità e information gap
+- `FD-040` B · Effetto teasing ed effetto Pandora
+- `FD-041` B · Dissonanza cognitiva
+- `FD-045` B · Reattanza psicologica
+- `FD-051` B · Satisficing (razionalità limitata)
+- `FD-052` B · Maximizers e satisficers
+- `FD-056` B · Effetto riflettore (spotlight effect)
+- `FD-058` B · Effetto prezzo zero (gratis)
+- `FD-059` B · Illusione di controllo
+- `FD-060` B · Bias ottimistico
+- `FD-062` B · Valutabilità (evaluability) e less-is-better
+- `FD-065` B · Bias di distinzione (distinction bias)
+- `FD-066` B · Effetto contrasto
+- `FD-067` B · Effetto placebo del marketing (prezzo e aspettative)
+- `FD-071` B · Illusione del lavoro e trasparenza operativa (labor illusion)
+- `FD-073` B · Divario di empatia caldo-freddo (hot-cold empathy gap)
+- `FD-074` B · Bias di proiezione
+- `FD-075` B · Diversificazione ingenua
+- `FD-076` B · Effetto "perché" (informazione placebo)
+- `FD-079` B · Effetto struzzo ed evitamento delle informazioni
+- `FD-080` B · Effetto house money e break-even
+- `FD-082` B · Rinvio della decisione sotto conflitto
+- `FD-083` B · Gradiente dell'obiettivo e progresso regalato (principio)
+- `FD-084` B · Avversione all'ozio e bisogno di giustificazione
+- `FD-001` C · Doppio processo (Sistema 1 / Sistema 2)
+- `FD-017` C · Rima come ragione (rhyme-as-reason)
+- `FD-020` C · Effetto carrozzone (bandwagon)
+- `FD-022` C · Bias a favore della scelta fatta (choice-supportive bias)
+- `FD-023` C · Costo irrecuperabile (sunk cost)
+- `FD-033` C · Bias del rischio zero
+- `FD-035` C · Pseudo-certezza
+- `FD-042` C · Impegno e coerenza
+- `FD-044` C · Effetto Ben Franklin
+- `FD-048` C · Unità (unity)
+- `FD-055` C · Confronto sociale
+- `FD-057` C · Effetto taglio (denomination effect)
+- `FD-064` C · Segnalazione costosa (costly signaling)
+- `FD-068` C · Marca e preferenza nel cervello (Coca-Cola vs Pepsi)
+- `FD-069` C · Dopamina, errore di previsione e ricompensa variabile
+- `FD-070` C · Euristica dello sforzo
+- `FD-072` C · Validità predittiva del neuromarketing
+- `FD-077` C · Bias di autorità (principio)
+- `FD-078` C · Effetto Barnum (Forer)
+- `FD-053` D · Affaticamento decisionale ed ego depletion
+- `FD-054` D · Priming (comportamentale vs semantico)
+- `FD-061` D · Mentalità della scarsità (tunneling)
+- `FD-063` D · Marcatori somatici
+- `FD-081` D · Sovraccarico di scelta (choice overload)
+#### tecnica (1)
+- `FD-046` B · "Ma sei libero di…" (But You Are Free)
+#### framework (5)
+- `FD-004` A · Prospect theory
+- `FD-002` B · Elaboration Likelihood Model (ELM)
+- `FD-003` B · Heuristic-Systematic Model (HSM)
+- `FD-049` C · I sette principi di Cialdini (panoramica)
+- `FD-050` C · Fogg Behavior Model
+#### regole di design collegate (27)
+- `FI-001` I primi 50 ms decidono l'appeal: progetta la "silhouette" della pagina
+- `FI-002` Layout prototipico, identità distintiva
+- `FI-003` Complessità visiva bassa o media, mai alta
+- `FI-004` Effetto estetica-usabilità: la bellezza rende la pagina "più facile"
+- `FI-005` Credibilità visiva: il "design look" è il primo criterio dichiarato
+- `FI-006` Un ordine evidente vince sulla novità
+- `FI-007` Fluidità percettiva: ciò che si legge facilmente sembra più vero e più gradevole
+- `IC-011` Il colore della CTA conta per contrasto e isolamento, non per tinta
+- `IC-013` Palette per appropriatezza e contesto, non per "significato dei colori"
+- `IC-016` Fluidità: claim, prezzi e garanzie in caratteri facili da leggere
+- `MM-001` Un solo inizio di movimento, poi fermo
+- `ND-015` Neuro design come vocabolario, A/B test come verdetto
+- `PT-001` Tre o quattro piani, con il target al centro
+- `PT-002` Il piano evidenziato: badge, scala, colore, elevazione
+- `PT-003` Decoy: dominato su attributi numerici
+- `PT-004` Ordine: dal più caro al più economico per spingere l'upsell
+- `PT-006` Charm pricing e cifra di sinistra; lo 0 per il prestigio
+- `PT-007` Prezzo barrato: àncora precisa, prezzo scontato non enorme
+- `PT-008` Toggle annuale/mensile
+- `PT-009` Riformulazione temporale: al giorno, al mese
+- `PT-010` Gratis, prova gratuita e "gratis" negli extra
+- `PT-012` Value stack: componenti con valore, totale, poi il prezzo
+- `PT-018` Layout mobile: target per primo, toggle sticky
+- `SP-012` Contatori aggregati: numeri grandi e norma locale
+- `US-015` Quando la scarsità non funziona: contesto e fase
+- `VH-007` Isolamento e spazio delle feature: l'elemento che conta è l'unico diverso
+- `VH-015` Raggruppa in blocchi (chunking), ignora il "7 ± 2" come limite
+### AT · Attenzione (22 · A1 B16 C5 D0)
+#### principio (22)
+- `AT-015` A · Limiti della memoria di lavoro (7±2, 4±1)
+- `AT-001` B · Effetto isolamento (von Restorff)
+- `AT-002` B · Cattura attentiva e salienza (bottom-up)
+- `AT-004` B · Cecità da disattenzione (inattentional blindness)
+- `AT-005` B · Banner blindness
+- `AT-006` B · Prima impressione in 50 ms
+- `AT-007` B · Effetto estetica-usabilità
+- `AT-008` B · Complessità visiva e prototipicità
+- `AT-010` B · Attenzione selettiva, cocktail party e auto-rilevanza
+- `AT-012` B · I volti (e il testo) catturano lo sguardo
+- `AT-013` B · Movimento e comparsa improvvisa
+- `AT-016` B · Chunking
+- `AT-017` B · Legge di Hick-Hyman
+- `AT-018` B · Legge di Fitts (principio)
+- `AT-019` B · Principi della Gestalt (raggruppamento percettivo)
+- `AT-020` B · Superiorità delle immagini
+- `AT-022` B · Effetto concretezza
+- `AT-003` C · Gaze cueing (lo sguardo guida lo sguardo)
+- `AT-009` C · Lettura a scansione e F-pattern
+- `AT-011` C · Novità
+- `AT-014` C · Carico cognitivo
+- `AT-021` C · Effetto bizzarria
+#### regole di design collegate (99)
+- `ATF-001` Budget della fold per dispositivo
+- `ATF-002` Il blocco value proposition completo nella prima schermata
+- `ATF-003` Riempi la prima schermata: densità ordinata, non hero vuoto
+- `ATF-004` Tutto il messaggio nella metà alta del viewport
+- `ATF-005` Allinea a sinistra il blocco messaggio su desktop
+- `ATF-006` Evita il falso fondo: fai "sbirciare" la sezione successiva
+- `ATF-007` CTA nella prima schermata sempre; richiesta "dura" dopo l'argomentazione se l'offerta è complessa
+- `ATF-009` Il visual mostra la cosa, il risultato o la persona vera
+- `ATF-010` Niente carosello nel hero
+- `ATF-014` Test dei 5 secondi come criterio di accettazione
+- `CTA-001` Dimensioni: altezza, larghezza, area di tocco
+- `CTA-002` Il colore è contrasto e isolamento, non tinta
+- `CTA-003` Il test "rosso batte verde" non dice niente sulla tinta
+- `CTA-004` Forma: deve sembrare un bottone
+- `CTA-005` La primaria è sempre piena: il ghost serve a declassare
+- `CTA-006` Gerarchia primaria / secondaria / terziaria
+- `CTA-012` CTA accanto a prezzo, prova e ultimo beneficio
+- `CTA-013` Posizionamento e ripetizione
+- `CTA-014` CTA sticky su mobile: barra in basso che agisce sul posto
+- `CTA-015` CTA sticky su desktop
+- `CTA-016` Animazioni di richiamo: un solo inizio di movimento, nel momento giusto
+- `CTA-017` Frecce e indizi direzionali verso la CTA
+- `CTA-019` Bottone a due righe stile direct response
+- `FI-001` I primi 50 ms decidono l'appeal: progetta la "silhouette" della pagina
+- `FI-003` Complessità visiva bassa o media, mai alta
+- `FI-006` Un ordine evidente vince sulla novità
+- `FC-003` Una colonna, con una sola eccezione
+- `FC-004` Label sopra il campo, sempre visibile; niente placeholder al posto della label
+- `FC-020` Il form nell'hero: quando il primo campo è la headline operativa
+- `IC-001` Le immagini devono portare informazione
+- `IC-003` Volti: lo sguardo punta alla headline o alla CTA
+- `IC-004` Hero shot: il prodotto in uso, non l'atmosfera
+- `IC-007` Video: sopra la fold, 401–600 px, CTA dentro o accanto
+- `IC-008` Autoplay: solo muto, con pausa
+- `IC-011` Il colore della CTA conta per contrasto e isolamento, non per tinta
+- `IC-012` Il colore d'accento è riservato a ciò che si clicca
+- `IC-019` Display e testo, maiuscolo, serif o sans
+- `MO-001` La zona del pollice corretta: il centro, non solo il fondo
+- `MO-003` Barra CTA sticky in basso che apre l'azione sul posto
+- `MO-004` L'ordine della prima schermata mobile
+- `MO-006` Navigazione: destinazioni principali visibili, menu etichettato
+- `MO-007` Leggere su mobile: stessa comprensione, meno pazienza
+- `MO-015` Il budget dello schermo per gli elementi fissi
+- `MM-001` Un solo inizio di movimento, poi fermo
+- `MM-002` CTA animata: nessun dato di conversione, usala come test
+- `MM-010` Il momento di motion del hero: uno, breve, senza far aspettare il testo
+- `MM-011` Caroselli: niente rotazione automatica per l'offerta principale
+- `MM-012` Parallax: solo per pagine di racconto, mai sulle pagine di compito
+- `MM-013` Niente scroll-jacking sulle pagine che devono convertire
+- `ND-001` La salienza bottom-up è il primo filtro: progetta la "mappa" prima dei dettagli
+- `ND-002` Volti e testo sono canali di salienza a sé: usali come ancore
+- `ND-003` I benchmark di salienza misurano visione libera, non pagine con un compito
+- `ND-004` Workflow: predizione AI dell'attenzione sull'hero
+- `ND-005` Come leggere "X% accurato" e scegliere lo strumento
+- `ND-006` Eyetracking vero: compito realistico e almeno 39 partecipanti per un heatmap
+- `ND-007` Heatmap di clic e scroll: dati veri, con traffico sufficiente
+- `ND-008` Su pagine e-commerce con un compito, volti, font grandi e "FREE" pesano meno del previsto
+- `ND-009` Il mouse non è lo sguardo (tranne al momento del clic)
+- `ND-010` Rage click e dead click come lista di difetti di gerarchia
+- `ND-013` Test dei 5 secondi come misura economica della gerarchia
+- `ND-014` La finestra temporale dell'attenzione: cosa si gioca in 17 ms, 600 ms, 5 s e 10 s
+- `ND-015` Neuro design come vocabolario, A/B test come verdetto
+- `PS-004` Ritmo delle sezioni: prova, beneficio, CTA, ripeti
+- `PS-007` Pagina VSL (video sales letter)
+- `PS-009` SaaS landing per traffico a pagamento
+- `PS-010` Pagina prodotto e-commerce (PDP, Baymard)
+- `PS-019` Anatomia della landing secondo Oli Gardner (Conversion-Centered Design)
+- `PS-020` Le 10 regole di Harry Dry (Marketing Examples)
+- `PO-007` Formati: modal centrato, slide-in, barra, welcome mat, teaser
+- `PO-008` Anatomia del popup: misure, titolo, immagine, chiusura
+- `PO-011` Mobile e Google: niente overlay all'atterraggio organico
+- `PT-002` Il piano evidenziato: badge, scala, colore, elevazione
+- `PT-005` Tipografia del prezzo: cifra, valuta, decimali
+- `PT-011` Tabella di confronto delle feature
+- `PT-013` Una CTA per piano, testo legato al piano
+- `PT-018` Layout mobile: target per primo, toggle sticky
+- `SP-001` Riga di rating sintetica accanto a titolo e CTA
+- `SP-008` Testimonial attaccati al punto di decisione
+- `SP-009` Il testimonial-hero: una faccia grande che regge la pagina
+- `SP-011` Logo bar e press bar: solo nomi riconoscibili
+- `US-001` Countdown a scadenza fissa vicino alla CTA
+- `US-009` Barra di annuncio in alto
+- `US-014` Prossimità del messaggio di scarsità alla CTA
+- `VH-001` Progetta per la scansione "a torta a strati" (layer-cake)
+- `VH-002` Il pattern F è un sintomo di fallimento, non un layout da copiare
+- `VH-003` Usa spotted, bypassing, marking e zigzag a tuo favore
+- `VH-004` Z e diagramma di Gutenberg: guide di composizione, non comportamento
+- `VH-005` La metà sinistra comanda su desktop
+- `VH-006` Non sembrare una pubblicità (banner blindness)
+- `VH-007` Isolamento e spazio delle feature: l'elemento che conta è l'unico diverso
+- `VH-008` Volti reali con lo sguardo verso headline o CTA
+- `VH-009` Colore d'azione riservato e segnali di cliccabilità forti
+- `VH-010` Indizi direzionali espliciti: frecce che toccano il bersaglio
+- `VH-011` Incapsulamento: chiudi l'azione in un'area propria
+- `VH-012` Rapporto di attenzione 1:1 e rimozione della navigazione
+- `VH-016` Jakob: interazioni convenzionali, identità nello strato di brand
+- `VH-017` Spazio bianco al servizio della gerarchia, densità al servizio della prova
+- `VH-018` Progetta la sequenza di pensiero, non solo il percorso dell'occhio
+- `VH-020` Titoli, bullet e label che iniziano con le parole che portano informazione
+### SP · Social proof (63 · A6 B23 C28 D6)
+#### principio (24)
+- `SP-003` A · Norme descrittive vs ingiuntive (focus theory)
+- `SP-017` A · Volume vs valenza delle recensioni (meta-analisi)
+- `SP-044` A · Saggezza degli amici: cue sociali dai legami forti (Bakshy et al. 2012)
+- `SP-001` B · Social proof: principio generale (Cialdini)
+- `SP-002` B · Conformità di Asch e meta-analisi Bond & Smith
+- `SP-006` B · Effetto boomerang e correttivo ingiuntivo (Schultz et al. 2007)
+- `SP-008` B · MusicLab: la popolarità visibile crea disuguaglianza e imprevedibilità
+- `SP-009` B · Social influence bias e herding asimmetrico (Muchnik, Aral & Taylor 2013)
+- `SP-012` B · Contesto emotivo: paura potenzia la social proof, il romanticismo la indebolisce (Griskevicius et al. 2009)
+- `SP-013` B · Recensioni e vendite: l'impatto asimmetrico delle 1 stella (Chevalier & Mayzlin 2006)
+- `SP-014` B · Rating e fatturato: +1 stella Yelp = +5-9% ricavi (Luca 2011/2016)
+- `SP-016` B · Rating ottimale sotto il 5: "too good to be true" (Maslowska et al. 2017)
+- `SP-018` B · Le recensioni pesano di più su prodotti costosi e rischiosi
+- `SP-021` B · Pubblicità negativa che aiuta i prodotti sconosciuti (Berger, Sorensen & Rasmussen 2010)
+- `SP-030` B · La popolarità favorisce la nicchia (Tucker & Zhang 2011)
+- `SP-039` B · Somiglianza: "persone come te"
+- `SP-043` B · Volto e affidabilità percepita: foto dell'host (Ert, Fleischer & Magen 2016)
+- `SP-045` B · Saggezza della folla minata dall'influenza sociale (Lorenz et al. 2011)
+- `SP-024` C · Coerenza del sentiment e gestione del dissenso
+- `SP-031` C · Backfire dei numeri bassi (negative social proof)
+- `SP-050` C · Il passaparola è il formato più fidato (Nielsen Trust in Advertising)
+- `SP-060` C · Unità / prova di tribù ("una di noi")
+- `SP-061` C · La folla visibile attira la folla (code, persone che guardano)
+- `SP-063` C · Herding nelle scelte online frenato dai commenti negativi (Huang & Chen 2006)
+#### tecnica (34)
+- `SP-010` A · Lettere fiscali con norma sociale: "9 su 10 pagano" (Hallsworth et al. 2017, BIT/HMRC)
+- `SP-011` A · Confronto con i vicini (Opower Home Energy Reports, Allcott 2011)
+- `SP-052` A · Endorsement di celebrità (meta-analisi Knoll & Matthes 2017)
+- `SP-007` B · Norme dinamiche: "sempre più persone…" (Sparkman & Walton 2017)
+- `SP-015` B · Le prime 5 recensioni: +270% di probabilità di acquisto (Spiegel / Askalidis & Malthouse)
+- `SP-022` B · Risposte del titolare alle recensioni (Proserpio & Zervas 2017)
+- `SP-028` B · Badge "Bestseller" / "Più venduto" / "Il più popolare"
+- `SP-029` B · "Trending", classifiche di popolarità e ordinamento per popolarità
+- `SP-053` B · Influencer marketing e ads UGC (Leung et al. 2022)
+- `SP-019` C · Badge "acquirente verificato"
+- `SP-020` C · Le recensioni negative aumentano la credibilità
+- `SP-023` C · Recency: recensioni recenti
+- `SP-025` C · Foto e video dei clienti (UGC visivo)
+- `SP-026` C · Video testimonianze
+- `SP-027` C · Testimonianze sulla landing e nel funnel
+- `SP-032` C · Contatori sociali ("social counts"): "X clienti", "X persone hanno acquistato"
+- `SP-033` C · Notifiche di attività live ("Marco da Milano ha appena acquistato")
+- `SP-034` C · Casi studio con numeri
+- `SP-035` C · Specificità della testimonianza (obiezione → risultato)
+- `SP-036` C · Crescita degli utenti e milestone ("da 0 a 10.000 in 12 mesi")
+- `SP-037` C · Loghi dei clienti ("Scelto da…")
+- `SP-038` C · "Unisciti a 10.000+ iscritti": prova nella newsletter e nei lead magnet
+- `SP-040` C · "Piano più scelto" / "Most popular" nel pricing
+- `SP-041` C · "Chi ha comprato questo ha comprato anche…"
+- `SP-046` C · Stelle e rating vicino a CTA, titolo e annunci
+- `SP-048` C · Menzioni sui media ("Come visto su…")
+- `SP-055` C · Testimonianza con nome, foto e ruolo
+- `SP-062` C · Rating aggregati di terze parti (Trustpilot, Google, widget)
+- `SP-004` D · Norme provinciali e asciugamani in hotel (Goldstein, Cialdini & Griskevicius 2008)
+- `SP-047` D · Sezione Domande & Risposte (Q&A della community)
+- `SP-054` D · "Wall of love" (muro di testimonianze)
+- `SP-056` D · Messaggi di popolarità stile Booking.com ("X persone stanno guardando questa struttura")
+- `SP-057` D · Contatore della waitlist ("Sei il n. 4.218 in lista")
+- `SP-058` D · Dimensione della community
+#### framework (5)
+- `SP-005` B · Replica Bohner & Schlüter: lezione metodologica
+- `SP-059` B · Autenticità contro prova falsa: segnali che rendono credibile la social proof
+- `SP-042` C · Prova degli esperti vs prova dei pari
+- `SP-049` C · Benchmark recensioni locali (BrightLocal Local Consumer Review Survey 2026)
+- `SP-051` C · Ratings & reviews come primo fattore dichiarato d'acquisto (PowerReviews 2023)
+#### regole di design collegate (37)
+- `ATF-002` Il blocco value proposition completo nella prima schermata
+- `ATF-008` La prova sociale entra nella prima schermata
+- `CTA-012` CTA accanto a prezzo, prova e ultimo beneficio
+- `IC-002` Una persona reale, grande, e una pagina più corta
+- `IC-020` Numeri formattati per essere letti al primo colpo
+- `PS-004` Ritmo delle sezioni: prova, beneficio, CTA, ripeti
+- `PS-005` Long-form sales page (Brunson / ClickFunnels)
+- `PS-008` SaaS homepage (pagina di validazione per buyer già informati)
+- `PS-010` Pagina prodotto e-commerce (PDP, Baymard)
+- `PS-012` Lead gen per servizi locali (click-to-call)
+- `PS-013` Pagina servizi / consulenza
+- `PS-014` Personal brand
+- `PS-020` Le 10 regole di Harry Dry (Marketing Examples)
+- `SP-001` Riga di rating sintetica accanto a titolo e CTA
+- `SP-002` La zona 4,0–4,7 e le recensioni negative visibili
+- `SP-003` Distribuzione dei voti come grafico e come filtro
+- `SP-004` Anatomia della singola recensione
+- `SP-005` UGC: foto e video dei clienti in testa alle recensioni
+- `SP-006` Recensioni di terze parti in formato grande
+- `SP-007` Testimonial card: foto, nome, ruolo, risultato specifico
+- `SP-008` Testimonial attaccati al punto di decisione
+- `SP-009` Il testimonial-hero: una faccia grande che regge la pagina
+- `SP-010` Video testimonial
+- `SP-011` Logo bar e press bar: solo nomi riconoscibili
+- `SP-012` Contatori aggregati: numeri grandi e norma locale
+- `SP-013` Messaggi di popolarità inline: "acquistati" batte "visti"
+- `SP-014` Notifiche di attività live (toast "X ha appena acquistato")
+- `SP-015` Badge "Più popolare" e "Bestseller"
+- `SP-018` Blocchi caso studio con numeri e prima/dopo
+- `SP-019` Tabella di confronto contro alternative e concorrenti
+- `SP-020` Blocco fondatore/autorità, "per chi è / per chi non è" e FAQ come obiezioni
+- `US-005` Scarsità per quantità inquadrata come domanda
+- `US-006` "N persone stanno guardando" (visitatori live)
+- `US-007` "Prenotato N volte nelle ultime 24 ore"
+- `US-008` Lo stack di pressione stile Booking
+- `US-017` Catalogo Mathur 2019: le tecniche di pressione misurate
+- `VH-019` Prova e riduttori d'ansia attaccati alla CTA
+### AU · Autorità e fiducia (45 · A3 B10 C23 D9)
+#### principio (14)
+- `AU-021` A · Trasparenza operativa e labor illusion
+- `AU-038` A · Effetto alone dell'attrattività
+- `AU-001` B · Principio di autorità
+- `AU-012` B · "Design look": il giudizio di credibilità passa dall'aspetto
+- `AU-018` B · Blemishing effect (una piccola dose di negativo)
+- `AU-020` B · Segnali costosi (costly signals)
+- `AU-025` B · Certezza della fonte (expert incerto, non-expert sicuro)
+- `AU-026` B · Preferenza per il potenziale
+- `AU-031` B · Calore e competenza (warmth/competence)
+- `AU-036` B · Similarità e simpatia (liking)
+- `AU-017` C · Effetto pratfall (l'errore umanizza i competenti)
+- `AU-023` C · Sicurezza percepita al checkout
+- `AU-032` C · "Professionale" o "ugly converts"
+- `AU-045` D · Fonte certa ed effetto sleeper
+#### tecnica (28)
+- `AU-019` A · Messaggi two-sided (ammettere i limiti)
+- `AU-004` B · Premi e certificazioni
+- `AU-013` B · Specificità e precisione dei numeri
+- `AU-002` C · Credenziali e titoli espliciti
+- `AU-005` C · Endorsement di esperti
+- `AU-006` C · Volto e storia del fondatore
+- `AU-008` C · Anni di attività ("dal 19xx")
+- `AU-009` C · Indirizzo fisico e dati aziendali
+- `AU-010` C · Contatti visibili (telefono, email)
+- `AU-014` C · Verificabilità e terze parti
+- `AU-022` C · Trust seal e sigilli di sicurezza
+- `AU-024` C · Loghi dei metodi di pagamento
+- `AU-027` C · Aggiornamento e assenza di errori
+- `AU-030` C · Foto di persone reali, non stock
+- `AU-034` C · Numero di clienti e volumi
+- `AU-037` C · Abbigliamento, uniforme e segni di ruolo
+- `AU-039` C · Rassicurazione privacy vicino al form ("niente spam")
+- `AU-040` C · Politica di reso visibile
+- `AU-042` C · Libri, talk e pubblicazioni
+- `AU-044` C · Sigillo della garanzia
+- `AU-003` D · "Come visto su" / loghi media
+- `AU-007` D · Firma autografa
+- `AU-015` D · Ricerca originale e dati proprietari
+- `AU-016` D · Case study strutturati
+- `AU-033` D · Live chat e assistenza umana visibile
+- `AU-035` D · Benchmark e dati comparativi
+- `AU-041` D · Campione gratuito di competenza
+- `AU-043` D · Badge "verificato" e identità confermata
+#### framework (3)
+- `AU-011` C · Linee guida Stanford sulla credibilità web
+- `AU-028` C · Messenger effect: "hard" e "soft"
+- `AU-029` C · Contenuti come prova di expertise (They Ask, You Answer)
+#### regole di design collegate (39)
+- `ATF-002` Il blocco value proposition completo nella prima schermata
+- `ATF-008` La prova sociale entra nella prima schermata
+- `ATF-009` Il visual mostra la cosa, il risultato o la persona vera
+- `CTA-010` Micro-copy sotto il bottone: rassicurazione in positivo
+- `FI-002` Layout prototipico, identità distintiva
+- `FI-004` Effetto estetica-usabilità: la bellezza rende la pagina "più facile"
+- `FI-005` Credibilità visiva: il "design look" è il primo criterio dichiarato
+- `FI-008` Bellezza come leva di valore percepito (prezzo)
+- `FC-012` Telefono e CAPTCHA: due costi nascosti
+- `FC-016` Fiducia accanto ai campi della carta, non in fondo alla pagina
+- `IC-001` Le immagini devono portare informazione
+- `IC-002` Una persona reale, grande, e una pagina più corta
+- `IC-005` Schede prodotto: almeno un'immagine in scala e una in uso
+- `IC-006` Risoluzione e zoom sufficienti
+- `IC-010` Illustrazione o fotografia: decide l'informazione, non il mezzo
+- `IC-013` Palette per appropriatezza e contesto, non per "significato dei colori"
+- `IC-014` Soglie di contrasto: WCAG come minimo, APCA come obiettivo
+- `IC-016` Fluidità: claim, prezzi e garanzie in caratteri facili da leggere
+- `IC-019` Display e testo, maiuscolo, serif o sans
+- `PS-006` Offer page alla Hormozi (Grand Slam Offer)
+- `PS-008` SaaS homepage (pagina di validazione per buyer già informati)
+- `PS-012` Lead gen per servizi locali (click-to-call)
+- `PS-013` Pagina servizi / consulenza
+- `PS-014` Personal brand
+- `PS-017` Registrazione a un webinar
+- `PS-018` Wireframe StoryBrand (Donald Miller)
+- `PS-019` Anatomia della landing secondo Oli Gardner (Conversion-Centered Design)
+- `PT-014` Garanzia attaccata al prezzo
+- `PT-015` FAQ sotto la tabella
+- `PT-016` Enterprise "Contattaci" e prezzo su richiesta
+- `SP-002` La zona 4,0–4,7 e le recensioni negative visibili
+- `SP-004` Anatomia della singola recensione
+- `SP-006` Recensioni di terze parti in formato grande
+- `SP-011` Logo bar e press bar: solo nomi riconoscibili
+- `SP-016` Sigilli di sicurezza attaccati ai campi di pagamento
+- `SP-017` Badge di garanzia accanto alla CTA
+- `SP-018` Blocchi caso studio con numeri e prima/dopo
+- `SP-020` Blocco fondatore/autorità, "per chi è / per chi non è" e FAQ come obiezioni
+- `VH-008` Volti reali con lo sguardo verso headline o CTA
+### SC · Scarsità e urgenza (50 · A3 B25 C13 D9)
+#### principio (23)
+- `SC-001` A · Principio di scarsità (Cialdini)
+- `SC-003` A · Meta-analisi Lynn (1991)
+- `SC-002` B · Commodity theory (Brock 1968)
+- `SC-005` B · Esperimento dei biscotti (Worchel, Lee, Adewole 1975)
+- `SC-006` B · Scarsità da domanda vs da offerta
+- `SC-007` B · Quantità limitata vs tempo limitato (Aggarwal, Jun, Huh 2011)
+- `SC-008` B · Reattanza psicologica (Brehm 1966)
+- `SC-012` B · Scadenze brevi battono scadenze lunghe (Shu & Gneezy 2010)
+- `SC-013` B · Effetto scadenza: il picco prima della chiusura
+- `SC-014` B · Le restrizioni segnalano un buon affare
+- `SC-015` B · Fresh start effect e urgenza da calendario
+- `SC-034` B · Effetto sold-out e prodotti esauriti adiacenti
+- `SC-036` B · Scarsità artificiale: efficacia vs credibilità
+- `SC-037` B · Aspettativa di scarsità come moderatore (Mukherjee & Lee 2016)
+- `SC-039` B · Costo di UX e fiducia dei cue di scarsità (Tuncer et al. 2023)
+- `SC-041` B · Emozione di contesto: paura vs desiderio romantico (Griskevicius 2009)
+- `SC-046` B · Differenze culturali e individuali nella sensibilità alla scarsità
+- `SC-047` B · Effetto "terza persona" negli appelli di scarsità (Eisend 2008)
+- `SC-049` B · Stock-out che respingono (Fitzsimons 2000)
+- `SC-038` C · La scarsità aumenta lo scrutinio, non solo l'impulso
+- `SC-040` C · Quando la scarsità si ritorce: B2B, bassa fiducia, alto rischio
+- `SC-009` D · FOMO (Fear of Missing Out)
+- `SC-011` D · Scadenze e procrastinazione (Ariely & Wertenbroch 2002)
+#### tecnica (21)
+- `SC-020` B · Messaggi di alta domanda ("Molto richiesto", "Venduto N volte oggi")
+- `SC-023` B · Posti limitati e cohort
+- `SC-024` B · Limite per cliente ("Max 2 a persona")
+- `SC-026` B · Edizioni limitate e drop (modello Supreme)
+- `SC-030` B · Esclusività e accesso riservato
+- `SC-044` B · Codici sconto a scadenza
+- `SC-045` B · Urgenza stagionale e di calendario
+- `SC-016` C · Countdown timer reale
+- `SC-019` C · Indicatore di stock basso ("Solo 3 rimasti")
+- `SC-025` C · Slot cliente limitati per servizi e consulenza
+- `SC-028` C · Waitlist e invite-only
+- `SC-031` C · Bonus a scadenza (fast action bonus)
+- `SC-033` C · Early-bird pricing
+- `SC-035` C · Cut-off di spedizione ("Ordina entro 2 h per riceverlo domani")
+- `SC-043` C · Urgenza nel copy ("oggi", "ora", "subito")
+- `SC-017` D · Countdown evergreen per utente (Deadline Funnel)
+- `SC-018` D · Timer di prenotazione del carrello
+- `SC-021` D · "X persone stanno guardando" (visitatori concorrenti)
+- `SC-027` D · Flash sale
+- `SC-029` D · Offerte su candidatura (application-only)
+- `SC-042` D · Annuncio di aumento di prezzo
+#### framework (6)
+- `SC-004` A · Meta-analisi Barton, Zlatevska, Oppewal (2022): quale scarsità per quale prodotto
+- `SC-050` B · Stack di urgenza credibile per landing (checklist operativa)
+- `SC-010` C · Octalysis: Core Drive 6 (Scarcity & Impatience) e 8 (Loss & Avoidance)
+- `SC-032` C · Lancio con apertura/chiusura del carrello (Product Launch Formula)
+- `SC-048` C · Evidenza A/B su urgenza e scarsità: cosa sappiamo davvero
+- `SC-022` D · Scarsità nelle prenotazioni (pattern Booking.com)
+#### regole di design collegate (28)
+- `FC-019` Lead form o embed di prenotazione: scegli in base al passo successivo
+- `PS-005` Long-form sales page (Brunson / ClickFunnels)
+- `PS-006` Offer page alla Hormozi (Grand Slam Offer)
+- `PS-017` Registrazione a un webinar
+- `PO-005` Exit-intent: per carrello e checkout, non per la lista
+- `PO-006` Overlay del carrello abbandonato
+- `PO-010` Offerta: sconto, contenuto, countdown
+- `PO-012` Spin-to-win e popup gamificati
+- `SP-013` Messaggi di popolarità inline: "acquistati" batte "visti"
+- `SP-014` Notifiche di attività live (toast "X ha appena acquistato")
+- `US-001` Countdown a scadenza fissa vicino alla CTA
+- `US-002` Copy della scadenza: finestra esplicita e intensità calibrata
+- `US-003` Countdown evergreen per visitatore e reset fittizio
+- `US-004` Badge di stock basso
+- `US-005` Scarsità per quantità inquadrata come domanda
+- `US-006` "N persone stanno guardando" (visitatori live)
+- `US-007` "Prenotato N volte nelle ultime 24 ore"
+- `US-008` Lo stack di pressione stile Booking
+- `US-009` Barra di annuncio in alto
+- `US-010` Banner "il saldo finisce" e prezzi barrati
+- `US-011` Posti limitati per webinar, coorti e consulenze
+- `US-012` Avviso di aumento prezzo
+- `US-013` Timer di riserva del carrello e del checkout
+- `US-014` Prossimità del messaggio di scarsità alla CTA
+- `US-015` Quando la scarsità non funziona: contesto e fase
+- `US-016` Scarsità + inversione del rischio nello stesso blocco
+- `US-017` Catalogo Mathur 2019: le tecniche di pressione misurate
+- `US-018` Caso CMA e impegni Booking.com: le formulazioni qualificate
+### PR · Prezzo e offerta (88 · A5 B36 C34 D13)
+#### principio (24)
+- `PR-051` A · Prezzo come segnale di qualità
+- `PR-001` B · Ancoraggio di prezzo (ancora alta per prima)
+- `PR-003` B · Ancore incidentali (prezzi non correlati vicini)
+- `PR-004` B · Prezzo di riferimento: come si forma
+- `PR-007` B · Effetto compromesso ed extremeness aversion
+- `PR-009` B · Effetto center-stage
+- `PR-011` B · Opzione "non scegliere" e scelta dei piani
+- `PR-014` B · Left-digit effect
+- `PR-016` B · Facilità di calcolo della differenza
+- `PR-019` B · Prezzi tondi vs prezzi precisi
+- `PR-023` B · Valutabilità: "less is better"
+- `PR-026` B · Tempistica del pagamento e consumo
+- `PR-032` B · Effetto prezzo zero ("gratis")
+- `PR-037` B · Bundling e consumo (transaction decoupling)
+- `PR-044` B · Dolore di pagare (pain of paying)
+- `PR-046` B · Metodo di pagamento: carta e strumenti "disaccoppiati"
+- `PR-049` B · Contabilità mentale e valore di transazione
+- `PR-050` B · Sunk cost e prepagato
+- `PR-054` B · Equità percepita del prezzo
+- `PR-085` B · Numero di piani e choice overload
+- `PR-030` C · Costi extra e totale visibile (abbandono)
+- `PR-067` C · Prezzo premium per scelta ("Charge what it's worth")
+- `PR-079` C · Mostrare il prezzo vs "contattaci"
+- `PR-005` D · Decoy / dominanza asimmetrica
+#### tecnica (47)
+- `PR-002` A · Prezzo di riferimento barrato ("era / ora")
+- `PR-013` A · Prezzi che finiscono in 9 (charm pricing)
+- `PR-027` A · Prezzo partizionato
+- `PR-055` A · Pay what you want (PWYW)
+- `PR-012` B · Ordine dei prezzi: dal più caro al più economico
+- `PR-015` B · Right-digit effect negli sconti
+- `PR-017` B · Distanza fisica tra prezzo pieno e scontato
+- `PR-018` B · Congruenza visiva: prezzo scontato più piccolo
+- `PR-020` B · Prezzi "corti" a voce: niente virgole e centesimi
+- `PR-022` B · Ordine prezzo/quantità nei pacchetti
+- `PR-024` B · Toggle mensile/annuale con risparmio esplicito
+- `PR-025` B · Pennies-a-day (riformulazione temporale)
+- `PR-028` B · Partizionare per far notare i benefici
+- `PR-029` B · Drip pricing (costi rivelati durante il funnel)
+- `PR-040` B · Bonus (più prodotto) vs sconto (meno prezzo)
+- `PR-042` B · Parola "saldo/offerta" accanto al prezzo
+- `PR-047` B · Rate e Buy Now Pay Later
+- `PR-052` B · Prestige pricing e prezzi tondi nel lusso
+- `PR-080` B · Tempistica del prezzo in sales page e VSL
+- `PR-088` B · Assortimento con taglia grande aggiunta (alzare il default)
+- `PR-021` C · Rimozione del simbolo di valuta
+- `PR-036` C · Price bundling
+- `PR-039` C · Sconto percentuale vs assoluto (rule of 100)
+- `PR-043` C · Garanzia del prezzo più basso (price matching)
+- `PR-045` C · "Una piccola commissione": minimizzare a parole
+- `PR-048` C · Piano di pagamento interno con sovrapprezzo
+- `PR-068` C · Lista ostacoli → soluzioni come struttura dell'offerta
+- `PR-069` C · Value stack ("la pila")
+- `PR-070` C · Naming dell'offerta (MAGIC)
+- `PR-071` C · Bonus
+- `PR-073` C · Order bump
+- `PR-076` C · Tripwire / offerta low-ticket di ingresso
+- `PR-081` C · Ancora del costo dell'inazione e ROI
+- `PR-082` C · Garanzia come componente dell'offerta
+- `PR-083` C · Scarsità e urgenza dentro l'offerta
+- `PR-087` C · Prezzo per unità e metrica di prezzo
+- `PR-006` D · Decoy a prezzo identico (caso The Economist)
+- `PR-010` D · Piano consigliato / "più scelto"
+- `PR-031` D · Soglia di spedizione gratuita
+- `PR-038` D · Unbundling (scomporre per abbassare l'ingresso)
+- `PR-041` D · BOGO e sconti di quantità
+- `PR-053` D · Aumento di prezzo annunciato
+- `PR-060` D · Localizzazione del prezzo e PPP
+- `PR-061` D · Pricing a pilota (pilot pricing)
+- `PR-064` D · Loyalty pricing e prezzo per clienti esistenti
+- `PR-084` D · Framing con "solo" e importi minimizzati
+- `PR-086` D · Prezzi che finiscono in 7
+#### framework (17)
+- `PR-056` B · Abbonamento vs acquisto una tantum
+- `PR-008` C · Good-better-best (tre livelli)
+- `PR-033` C · Freemium
+- `PR-034` C · Free trial
+- `PR-035` C · Reverse trial
+- `PR-057` C · Pricing basato sul valore
+- `PR-058` C · WTP prima di costruire (Monetizing Innovation)
+- `PR-059` C · Van Westendorp Price Sensitivity Meter
+- `PR-063` C · Servizi "productized" a prezzo fisso
+- `PR-065` C · Value Equation (Hormozi)
+- `PR-066` C · Grand Slam Offer
+- `PR-072` C · Irresistible Offer (Joyner)
+- `PR-074` C · Upsell, downsell, cross-sell: logica di prezzo
+- `PR-075` C · Value ladder
+- `PR-077` C · Livelli DIY / DWY / DFY
+- `PR-078` C · Godfather Offer (Suby)
+- `PR-062` D · Retainer vs progetto
+#### regole di design collegate (33)
+- `CTA-012` CTA accanto a prezzo, prova e ultimo beneficio
+- `CTA-019` Bottone a due righe stile direct response
+- `FI-008` Bellezza come leva di valore percepito (prezzo)
+- `FC-014` Totale visibile presto e riepilogo ordine sempre presente
+- `FC-015` Il campo coupon non deve essere un invito a uscire
+- `IC-020` Numeri formattati per essere letti al primo colpo
+- `MM-009` Attesa artificiale "sto analizzando…" (labor illusion)
+- `ND-008` Su pagine e-commerce con un compito, volti, font grandi e "FREE" pesano meno del previsto
+- `PS-001` La lunghezza si decide con prezzo, ansia e tipo di motivazione
+- `PS-005` Long-form sales page (Brunson / ClickFunnels)
+- `PS-006` Offer page alla Hormozi (Grand Slam Offer)
+- `PS-013` Pagina servizi / consulenza
+- `PO-006` Overlay del carrello abbandonato
+- `PO-010` Offerta: sconto, contenuto, countdown
+- `PT-001` Tre o quattro piani, con il target al centro
+- `PT-003` Decoy: dominato su attributi numerici
+- `PT-004` Ordine: dal più caro al più economico per spingere l'upsell
+- `PT-005` Tipografia del prezzo: cifra, valuta, decimali
+- `PT-006` Charm pricing e cifra di sinistra; lo 0 per il prestigio
+- `PT-007` Prezzo barrato: àncora precisa, prezzo scontato non enorme
+- `PT-008` Toggle annuale/mensile
+- `PT-009` Riformulazione temporale: al giorno, al mese
+- `PT-010` Gratis, prova gratuita e "gratis" negli extra
+- `PT-012` Value stack: componenti con valore, totale, poi il prezzo
+- `PT-016` Enterprise "Contattaci" e prezzo su richiesta
+- `PT-017` Rate e piani di pagamento
+- `SP-015` Badge "Più popolare" e "Bestseller"
+- `SP-019` Tabella di confronto contro alternative e concorrenti
+- `US-008` Lo stack di pressione stile Booking
+- `US-010` Banner "il saldo finisce" e prezzi barrati
+- `US-012` Avviso di aumento prezzo
+- `US-018` Caso CMA e impegni Booking.com: le formulazioni qualificate
+- `VH-014` Hick: meno alternative equiprobabili, una evidenziata
+### RR · Inversione del rischio (37 · A2 B6 C19 D10)
+#### principio (6)
+- `RR-010` A · Durata della garanzia
+- `RR-011` A · Leniency della politica di reso
+- `RR-001` B · Principio di inversione del rischio
+- `RR-013` B · Spedizione gratuita e l'effetto zero
+- `RR-017` B · Garanzie e warranty come segnale di qualità
+- `RR-033` D · Riduzione del rischio sociale
+#### tecnica (29)
+- `RR-002` B · Garanzia "soddisfatti o rimborsati" incondizionata
+- `RR-012` B · Reso gratuito
+- `RR-014` B · Prova prima di comprare (try before you buy)
+- `RR-003` C · Garanzia condizionata
+- `RR-004` C · Garanzia di risultato (performance guarantee)
+- `RR-007` C · Anti-garanzia ("tutte le vendite sono definitive")
+- `RR-008` C · Garanzia implicita
+- `RR-015` C · Campioni e dimostrazioni
+- `RR-016` C · Garanzia con nome proprio
+- `RR-018` C · Free trial con carta (opt-out) o senza carta (opt-in)
+- `RR-019` C · Freemium
+- `RR-023` C · Demo del prodotto
+- `RR-025` C · Paga dopo i risultati
+- `RR-027` C · Escrow e pagamento protetto da terzi
+- `RR-028` C · Testimonianze che smontano un'obiezione
+- `RR-029` C · Microcopy di rassicurazione vicino alla CTA
+- `RR-030` C · FAQ come gestione delle obiezioni
+- `RR-031` C · "Per chi è / per chi non è"
+- `RR-032` C · Framing "senza rischio" nel copy
+- `RR-034` C · Garanzia di servizio ("lavoriamo finché")
+- `RR-005` D · Garanzia "meglio del rimborso"
+- `RR-006` D · Rimborso doppio (double-your-money-back)
+- `RR-020` D · "Disdici quando vuoi" e nessun vincolo
+- `RR-021` D · Pilota o progetto di prova
+- `RR-022` D · Consulenza o call gratuita
+- `RR-024` D · Blocco del prezzo (price-lock)
+- `RR-026` D · Deposito o acconto rimborsabile
+- `RR-035` D · Garanzia di prezzo (price match / rimborso differenza)
+- `RR-036` D · Rassicurazione post-acquisto e survey di soddisfazione
+#### framework (2)
+- `RR-009` C · Tassonomia delle garanzie di Hormozi
+- `RR-037` C · Matrice dei rischi del buyer
+#### regole di design collegate (20)
+- `CTA-010` Micro-copy sotto il bottone: rassicurazione in positivo
+- `CTA-011` Parole-stop accanto alla CTA
+- `CTA-012` CTA accanto a prezzo, prova e ultimo beneficio
+- `CTA-019` Bottone a due righe stile direct response
+- `FC-011` Il bottone del form dice cosa si riceve
+- `FC-016` Fiducia accanto ai campi della carta, non in fondo alla pagina
+- `PS-005` Long-form sales page (Brunson / ClickFunnels)
+- `PS-006` Offer page alla Hormozi (Grand Slam Offer)
+- `PS-009` SaaS landing per traffico a pagamento
+- `PS-010` Pagina prodotto e-commerce (PDP, Baymard)
+- `PS-011` Landing di lead generation
+- `PS-013` Pagina servizi / consulenza
+- `PS-015` Booking page (prenotazione di una call o di un appuntamento)
+- `PS-017` Registrazione a un webinar
+- `PT-014` Garanzia attaccata al prezzo
+- `SP-016` Sigilli di sicurezza attaccati ai campi di pagamento
+- `SP-017` Badge di garanzia accanto alla CTA
+- `US-009` Barra di annuncio in alto
+- `US-016` Scarsità + inversione del rischio nello stesso blocco
+- `VH-019` Prova e riduttori d'ansia attaccati alla CTA
+### AF · Attrito e scelta (44 · A4 B9 C27 D4)
+#### principio (16)
+- `AF-002` A · Effetto default
+- `AF-008` B · Legge di Hick (Hick–Hyman)
+- `AF-016` B · Labor illusion ed effort heuristic
+- `AF-028` B · Costo dei CAPTCHA
+- `AF-040` B · Paralisi decisionale e rinvio (deferral)
+- `AF-013` C · Attrito come killer della conversione
+- `AF-015` C · Attrito buono: qualificazione e valore percepito
+- `AF-018` C · Numero di campi del form
+- `AF-021` C · Campi sensibili (telefono, dati personali)
+- `AF-023` C · Account forzato e password come attrito
+- `AF-024` C · Abbandono del carrello e le sue cause
+- `AF-025` C · Velocità della pagina e conversione
+- `AF-038` C · Chiarezza su "cosa succede dopo"
+- `AF-039` C · Trasparenza del processo e stato del sistema
+- `AF-006` D · Sovraccarico di scelta (choice overload)
+- `AF-034` D · Quanto funzionano davvero i nudge (Mertens 2022 vs Maier 2022)
+#### tecnica (21)
+- `AF-003` A · Opt-out vs opt-in (iscrizione automatica)
+- `AF-035` A · Implementation intentions (piano "quando e dove")
+- `AF-009` B · Partizionare le opzioni (partition dependence)
+- `AF-010` B · Scelta sequenziale (restringere per passi)
+- `AF-011` B · Decision aids e tabelle di confronto
+- `AF-036` B · Prompt e promemoria tempestivi (Timely)
+- `AF-044` B · Scelta attiva (forced choice) vs default
+- `AF-004` C · Add-on e opzioni preselezionate
+- `AF-005` C · Default intelligenti (smart defaults)
+- `AF-007` C · Ridurre e curare le opzioni
+- `AF-012` C · Raccomandazioni che riducono lo sforzo
+- `AF-019` C · Il campo che confonde: caso Expedia "Company"
+- `AF-020` C · Form multi-step (breadcrumb technique)
+- `AF-022` C · Guest checkout: il "pulsante da 300 milioni"
+- `AF-027` C · Checkout accelerati e wallet (Shop Pay, Apple Pay, Google Pay, PayPal)
+- `AF-037` C · Autofill e dati precompilati
+- `AF-041` C · Costo totale visibile in anticipo
+- `AF-042` C · Metodi di pagamento attesi e pagamenti mobile
+- `AF-043` C · Attrito asimmetrico (facile entrare, difficile uscire)
+- `AF-026` D · One-click e dati salvati
+- `AF-029` D · Social login e registrazione delegata
+#### framework (7)
+- `AF-001` A · Architettura della scelta (choice architecture)
+- `AF-014` C · Sludge e sludge audit
+- `AF-017` C · EAST (Easy, Attractive, Social, Timely)
+- `AF-030` C · Digital nudging
+- `AF-031` C · 23 Ways to Nudge (Caraban et al.)
+- `AF-032` C · Design with Intent (lenti)
+- `AF-033` C · Fogg Behavior Model (B = MAP)
+#### regole di design collegate (128)
+- `ATF-001` Budget della fold per dispositivo
+- `ATF-003` Riempi la prima schermata: densità ordinata, non hero vuoto
+- `ATF-006` Evita il falso fondo: fai "sbirciare" la sezione successiva
+- `ATF-007` CTA nella prima schermata sempre; richiesta "dura" dopo l'argomentazione se l'offerta è complessa
+- `ATF-010` Niente carosello nel hero
+- `ATF-012` Densità diversa per traffico freddo e caldo
+- `ATF-013` Velocità del primo viewport
+- `CTA-001` Dimensioni: altezza, larghezza, area di tocco
+- `CTA-006` Gerarchia primaria / secondaria / terziaria
+- `CTA-009` Impegno del copy adeguato alla fase del funnel
+- `CTA-010` Micro-copy sotto il bottone: rassicurazione in positivo
+- `CTA-013` Posizionamento e ripetizione
+- `CTA-014` CTA sticky su mobile: barra in basso che agisce sul posto
+- `CTA-015` CTA sticky su desktop
+- `CTA-018` Stati: hover, pressed, focus, loading, disabled, successo
+- `CTA-020` Acquisto in un clic e "Compra ora"
+- `CTA-021` Campo email + bottone in linea
+- `CTA-022` Bottoni SSO come CTA primaria
+- `CTA-023` Accessibilità del bottone come requisito di conversione
+- `FI-002` Layout prototipico, identità distintiva
+- `FI-004` Effetto estetica-usabilità: la bellezza rende la pagina "più facile"
+- `FC-001` Il budget dei campi: 8 nel checkout, 3–5 nel lead form a passo unico
+- `FC-002` Cinque campi da tagliare o nascondere sempre
+- `FC-003` Una colonna, con una sola eccezione
+- `FC-004` Label sopra il campo, sempre visibile; niente placeholder al posto della label
+- `FC-005` Segna sia gli obbligatori sia i facoltativi
+- `FC-006` Validazione inline all'uscita dal campo, mai mentre si scrive
+- `FC-007` Messaggi di errore: dove, cosa dire, cosa conservare
+- `FC-008` Tipo di input, autocomplete e autofill: fai scrivere il browser
+- `FC-009` Multi-step: primo passo facile, dati sensibili per ultimi
+- `FC-011` Il bottone del form dice cosa si riceve
+- `FC-012` Telefono e CAPTCHA: due costi nascosti
+- `FC-013` Guest checkout come bottone principale; account e password dopo
+- `FC-014` Totale visibile presto e riepilogo ordine sempre presente
+- `FC-015` Il campo coupon non deve essere un invito a uscire
+- `FC-017` Pagamenti express in cima, prima dei campi
+- `FC-018` Indirizzo con autocompletamento
+- `FC-019` Lead form o embed di prenotazione: scegli in base al passo successivo
+- `FC-020` Il form nell'hero: quando il primo campo è la headline operativa
+- `IC-005` Schede prodotto: almeno un'immagine in scala e una in uso
+- `IC-006` Risoluzione e zoom sufficienti
+- `IC-008` Autoplay: solo muto, con pausa
+- `IC-009` 3D e AR dove decidono misura, vestibilità o materiale
+- `IC-012` Il colore d'accento è riservato a ciò che si clicca
+- `IC-014` Soglie di contrasto: WCAG come minimo, APCA come obiettivo
+- `IC-015` Dark mode: contrasto misurato con APCA, non con il rapporto WCAG
+- `IC-017` Corpo del testo: 16 px è il minimo, 18–20 px per le pagine di testo
+- `IC-018` Misura e interlinea
+- `MO-001` La zona del pollice corretta: il centro, non solo il fondo
+- `MO-002` Bersagli: 48 px come standard, 44 come minimo pratico, angoli più grandi
+- `MO-003` Barra CTA sticky in basso che apre l'azione sul posto
+- `MO-004` L'ordine della prima schermata mobile
+- `MO-005` Il divario di conversione mobile/desktop: dati in conflitto
+- `MO-006` Navigazione: destinazioni principali visibili, menu etichettato
+- `MO-008` Velocità e conversione: i dati che reggono
+- `MO-009` Core Web Vitals come criterio di accettazione
+- `MO-010` Peso del hero e delle immagini
+- `MO-011` Popup su mobile: niente interstiziali all'ingresso
+- `MO-012` Tastiera giusta per ogni campo
+- `MO-013` Form compilabili con un pollice
+- `MO-014` Click-to-call per servizi locali e urgenti
+- `MO-015` Il budget dello schermo per gli elementi fissi
+- `MM-003` Durate: 100 ms per il feedback, 200–300 ms per le transizioni, mai oltre ~500 ms
+- `MM-004` Easing: ease-out in entrata, ease-in in uscita, mai lineare sugli oggetti
+- `MM-005` Rispondi entro 400 ms, mostra l'avanzamento oltre 10 s
+- `MM-006` Micro-interazioni come coppie trigger–feedback
+- `MM-007` Aggiunta al carrello: animazione breve contro la cecità al cambiamento
+- `MM-008` Skeleton, spinner o niente: dipende dall'attesa e dalla fedeltà
+- `MM-011` Caroselli: niente rotazione automatica per l'offerta principale
+- `MM-013` Niente scroll-jacking sulle pagine che devono convertire
+- `MM-014` Reduced motion: alternativa progettata, non solo spenta
+- `MM-016` Prestazioni: anima solo trasformazioni e opacità
+- `ND-007` Heatmap di clic e scroll: dati veri, con traffico sufficiente
+- `ND-010` Rage click e dead click come lista di difetti di gerarchia
+- `ND-011` Soglia di Doherty: feedback sotto i 400 ms
+- `ND-012` I tre limiti di tempo: 0,1 s, 1 s, 10 s
+- `ND-014` La finestra temporale dell'attenzione: cosa si gioca in 17 ms, 600 ms, 5 s e 10 s
+- `PS-001` La lunghezza si decide con prezzo, ansia e tipo di motivazione
+- `PS-002` Misura la lunghezza sulla conversazione di vendita reale
+- `PS-003` Livello di lettura basso e budget di parole per settore
+- `PS-004` Ritmo delle sezioni: prova, beneficio, CTA, ripeti
+- `PS-009` SaaS landing per traffico a pagamento
+- `PS-010` Pagina prodotto e-commerce (PDP, Baymard)
+- `PS-011` Landing di lead generation
+- `PS-012` Lead gen per servizi locali (click-to-call)
+- `PS-015` Booking page (prenotazione di una call o di un appuntamento)
+- `PS-016` Quiz funnel
+- `PS-019` Anatomia della landing secondo Oli Gardner (Conversion-Centered Design)
+- `PS-020` Le 10 regole di Harry Dry (Marketing Examples)
+- `PO-001` Leggere i benchmark: quale numero usare come obiettivo
+- `PO-002` Trigger on-click: il popup che l'utente chiede
+- `PO-003` Popup a tempo: 11–15 secondi, mai all'arrivo
+- `PO-004` Scroll e fine contenuto
+- `PO-005` Exit-intent: per carrello e checkout, non per la lista
+- `PO-007` Formati: modal centrato, slide-in, barra, welcome mat, teaser
+- `PO-008` Anatomia del popup: misure, titolo, immagine, chiusura
+- `PO-009` Campi: un'email al primo passo, segmentazione in un passo separato
+- `PO-011` Mobile e Google: niente overlay all'atterraggio organico
+- `PO-013` Multi-step e opt-in in due passi (Yes/No)
+- `PO-014` Testo del rifiuto: confirmshaming e "Maybe later"
+- `PO-015` Frequenza e niente popup in sequenza
+- `PO-016` Inattività come trigger
+- `PT-001` Tre o quattro piani, con il target al centro
+- `PT-002` Il piano evidenziato: badge, scala, colore, elevazione
+- `PT-008` Toggle annuale/mensile
+- `PT-011` Tabella di confronto delle feature
+- `PT-013` Una CTA per piano, testo legato al piano
+- `PT-015` FAQ sotto la tabella
+- `PT-016` Enterprise "Contattaci" e prezzo su richiesta
+- `PT-017` Rate e piani di pagamento
+- `PT-018` Layout mobile: target per primo, toggle sticky
+- `SP-003` Distribuzione dei voti come grafico e come filtro
+- `SP-008` Testimonial attaccati al punto di decisione
+- `SP-015` Badge "Più popolare" e "Bestseller"
+- `SP-016` Sigilli di sicurezza attaccati ai campi di pagamento
+- `SP-019` Tabella di confronto contro alternative e concorrenti
+- `SP-020` Blocco fondatore/autorità, "per chi è / per chi non è" e FAQ come obiezioni
+- `US-013` Timer di riserva del carrello e del checkout
+- `VH-009` Colore d'azione riservato e segnali di cliccabilità forti
+- `VH-011` Incapsulamento: chiudi l'azione in un'area propria
+- `VH-012` Rapporto di attenzione 1:1 e rimozione della navigazione
+- `VH-013` Fitts: CTA grandi e vicine al punto di decisione
+- `VH-014` Hick: meno alternative equiprobabili, una evidenziata
+- `VH-015` Raggruppa in blocchi (chunking), ignora il "7 ± 2" come limite
+- `VH-016` Jakob: interazioni convenzionali, identità nello strato di brand
+- `VH-017` Spazio bianco al servizio della gerarchia, densità al servizio della prova
+- `VH-018` Progetta la sequenza di pensiero, non solo il percorso dell'occhio
+- `VH-019` Prova e riduttori d'ansia attaccati alla CTA
+### IP · Impegno progressivo (43 · A3 B14 C19 D7)
+#### principio (8)
+- `IP-013` A · Open loop (effetto Zeigarnik / Ovsiankina)
+- `IP-007` B · Goal gradient (gradiente dell'obiettivo)
+- `IP-010` B · Effetto IKEA
+- `IP-011` B · Effort justification
+- `IP-001` C · Impegno e coerenza (commitment & consistency)
+- `IP-012` C · Costi irrecuperabili nel funnel (sunk cost)
+- `IP-023` C · Attivazione e "aha moment"
+- `IP-029` C · Valore memorizzato (stored value)
+#### tecnica (33)
+- `IP-002` A · Foot-in-the-door (piede nella porta)
+- `IP-004` A · Low-ball (impegno, poi costo)
+- `IP-003` B · Door-in-the-face (porta in faccia)
+- `IP-005` B · That's-not-all ("e non è finita")
+- `IP-006` B · Labeling (etichettare l'identità)
+- `IP-008` B · Endowed progress (progresso regalato)
+- `IP-014` B · Disrupt-then-reframe
+- `IP-026` B · Punti, soglie e programmi fedeltà
+- `IP-030` B · Personalizzazione fatta dall'utente (customization)
+- `IP-032` B · Impegno scritto e commitment contract
+- `IP-034` B · Pre-commitment (impegnarsi oggi per domani)
+- `IP-038` B · Prenotare una call come impegno
+- `IP-009` C · Barre di progresso nei funnel
+- `IP-015` C · Micro-impegni e yes-ladder
+- `IP-016` C · Quiz funnel (Ask Method e simili)
+- `IP-017` C · Calcolatori e configuratori
+- `IP-024` C · Streak (serie di giorni consecutivi)
+- `IP-027` C · Badge, livelli e status
+- `IP-031` C · Impegno pubblico
+- `IP-035` C · Scegliere presto un'opzione (impegno precoce sulla scelta)
+- `IP-036` C · Funnel webinar: registrazione → presenza → offerta
+- `IP-037` C · Application funnel (candidatura per l'high-ticket)
+- `IP-039` C · Depositi e acconti
+- `IP-041` C · Breadcrumb technique (domande facili prima, dati personali dopo)
+- `IP-042` C · Prova del prodotto prima della registrazione ("shift left")
+- `IP-043` C · Checklist di onboarding
+- `IP-018` D · Scorecard e self-assessment
+- `IP-019` D · Lead magnet
+- `IP-020` D · Tripwire (prima piccola transazione)
+- `IP-021` D · Free tool (strumento gratuito)
+- `IP-022` D · Freemium come impegno
+- `IP-033` D · Etichette d'identità ("diventa un…" vs "fai…")
+- `IP-040` D · Two-step opt-in (clic prima del form)
+#### framework (2)
+- `IP-025` B · Gamification (evidenza e framework)
+- `IP-028` C · Fase "Investment" del modello Hooked
+#### regole di design collegate (22)
+- `CTA-008` Prima persona come ipotesi da testare
+- `CTA-009` Impegno del copy adeguato alla fase del funnel
+- `CTA-021` Campo email + bottone in linea
+- `CTA-022` Bottoni SSO come CTA primaria
+- `FC-001` Il budget dei campi: 8 nel checkout, 3–5 nel lead form a passo unico
+- `FC-009` Multi-step: primo passo facile, dati sensibili per ultimi
+- `FC-010` Indicatore di progresso: solo se parte veloce o se i passi sono pochi
+- `FC-019` Lead form o embed di prenotazione: scegli in base al passo successivo
+- `FC-020` Il form nell'hero: quando il primo campo è la headline operativa
+- `MO-013` Form compilabili con un pollice
+- `MM-006` Micro-interazioni come coppie trigger–feedback
+- `MM-007` Aggiunta al carrello: animazione breve contro la cecità al cambiamento
+- `MM-009` Attesa artificiale "sto analizzando…" (labor illusion)
+- `PS-011` Landing di lead generation
+- `PS-015` Booking page (prenotazione di una call o di un appuntamento)
+- `PS-016` Quiz funnel
+- `PS-017` Registrazione a un webinar
+- `PO-002` Trigger on-click: il popup che l'utente chiede
+- `PO-009` Campi: un'email al primo passo, segmentazione in un passo separato
+- `PO-013` Multi-step e opt-in in due passi (Yes/No)
+- `US-003` Countdown evergreen per visitatore e reset fittizio
+- `US-011` Posti limitati per webinar, coorti e consulenze
+### EM · Emozione e narrativa (38 · A4 B9 C17 D8)
+#### principio (19)
+- `EM-001` A · Trasporto narrativo
+- `EM-003` A · Effetto vittima identificabile (il singolo batte la massa)
+- `EM-011` A · Appelli alla paura con efficacia (EPPM)
+- `EM-013` A · Umorismo
+- `EM-002` B · Storie vs statistiche
+- `EM-014` B · Nostalgia
+- `EM-015` B · Meraviglia (awe)
+- `EM-016` B · Emozioni ad alta attivazione e viralità
+- `EM-021` B · Affetto positivo e umore (Isen)
+- `EM-030` B · Simulazione motoria dalla raffigurazione del prodotto
+- `EM-005` C · Accoppiamento neurale narratore–ascoltatore
+- `EM-018` C · Emozione vs razionalità: brand building di lungo periodo (Binet & Field)
+- `EM-029` C · Rimpianto anticipato
+- `EM-032` C · Appartenenza e unità ("noi")
+- `EM-036` C · Immagini vivide e concretezza
+- `EM-037` C · Musica (cenno)
+- `EM-004` D · Storytelling e ossitocina (Zak)
+- `EM-022` D · Desiderio aspirazionale e identità
+- `EM-038` D · Emozione del colore (cenno)
+#### tecnica (9)
+- `EM-012` B · Appelli alla colpa (e loro inversione)
+- `EM-023` B · Future pacing e simulazione mentale del "dopo"
+- `EM-026` B · Linguaggio sensoriale e multisensoriale
+- `EM-031` C · Orgoglio e autostima del cliente
+- `EM-034` C · Sorpresa e delight
+- `EM-035` C · Empatia esplicita (rispecchiare la situazione)
+- `EM-008` D · Storia del fondatore / origin story
+- `EM-027` D · Framing del "nemico"
+- `EM-028` D · Framing della trasformazione
+#### framework (10)
+- `EM-006` C · StoryBrand SB7: il cliente è l'eroe
+- `EM-007` C · Viaggio dell'eroe (struttura narrativa)
+- `EM-009` C · Before–After–Bridge
+- `EM-010` C · Problema–Agitazione–Soluzione (PAS) come meccanismo emotivo
+- `EM-017` C · Emotional targeting (metodo GetUplift)
+- `EM-019` C · Emisfero destro e "Lemon" (Orlando Wood)
+- `EM-020` C · Star Rating System1 (misura dell'emozione)
+- `EM-033` C · Momenti di picco (Power of Moments)
+- `EM-024` D · Life-Force 8 (Cashvertising, Whitman)
+- `EM-025` D · One Sentence Persuasion (Blair Warren)
+#### regole di design collegate (23)
+- `ATF-009` Il visual mostra la cosa, il risultato o la persona vera
+- `IC-001` Le immagini devono portare informazione
+- `IC-002` Una persona reale, grande, e una pagina più corta
+- `IC-003` Volti: lo sguardo punta alla headline o alla CTA
+- `IC-007` Video: sopra la fold, 401–600 px, CTA dentro o accanto
+- `IC-009` 3D e AR dove decidono misura, vestibilità o materiale
+- `IC-013` Palette per appropriatezza e contesto, non per "significato dei colori"
+- `MM-010` Il momento di motion del hero: uno, breve, senza far aspettare il testo
+- `MM-012` Parallax: solo per pagine di racconto, mai sulle pagine di compito
+- `MM-015` Celebrazioni e "delight" (coriandoli): effetto non verificato
+- `ND-002` Volti e testo sono canali di salienza a sé: usali come ancore
+- `PS-002` Misura la lunghezza sulla conversazione di vendita reale
+- `PS-005` Long-form sales page (Brunson / ClickFunnels)
+- `PS-007` Pagina VSL (video sales letter)
+- `PS-014` Personal brand
+- `PS-018` Wireframe StoryBrand (Donald Miller)
+- `PO-012` Spin-to-win e popup gamificati
+- `SP-005` UGC: foto e video dei clienti in testa alle recensioni
+- `SP-007` Testimonial card: foto, nome, ruolo, risultato specifico
+- `SP-009` Il testimonial-hero: una faccia grande che regge la pagina
+- `SP-010` Video testimonial
+- `SP-018` Blocchi caso studio con numeri e prima/dopo
+- `VH-008` Volti reali con lo sguardo verso headline o CTA
+### RE · Reciprocità (20 · A1 B6 C4 D9)
+#### principio (5)
+- `RE-003` A · Incentivi prepagati (incondizionati) vs promessi (condizionati)
+- `RE-001` B · Norma di reciprocità
+- `RE-002` B · Dono inatteso e personalizzato (studio delle caramelle)
+- `RE-008` C · Content marketing "give first"
+- `RE-018` C · Limiti della reciprocità: quando il dono sembra un'esca
+#### tecnica (12)
+- `RE-004` B · Nota scritta a mano / messaggio personale
+- `RE-013` B · Concessioni reciproche (door-in-the-face)
+- `RE-014` B · "That's-not-all" (aggiungere prima che decida)
+- `RE-015` B · Bonus a sorpresa dopo l'acquisto
+- `RE-005` C · Lead magnet come dono
+- `RE-009` D · Strumenti gratuiti (free tools)
+- `RE-010` D · Audit / analisi gratuita
+- `RE-011` D · Campioni gratuiti
+- `RE-012` D · Free trial come dono (non solo come riduzione del rischio)
+- `RE-016` D · Doni non richiesti per posta (B2B / hospitality)
+- `RE-017` D · Webinar "value-first"
+- `RE-019` D · Spedizione gratuita come dono
+#### framework (3)
+- `RE-007` C · Jab, Jab, Jab, Right Hook (Gary Vaynerchuk)
+- `RE-006` D · "Regala i segreti, vendi l'implementazione" (Hormozi)
+- `RE-020` D · Intent-based branding (Frank Kern)
+#### regole di design collegate (6)
+- `PS-016` Quiz funnel
+- `PO-004` Scroll e fine contenuto
+- `PO-010` Offerta: sconto, contenuto, countdown
+- `PO-012` Spin-to-win e popup gamificati
+- `PT-010` Gratis, prova gratuita e "gratis" negli extra
+- `PT-012` Value stack: componenti con valore, totale, poi il prezzo
+### PE · Pertinenza (25 · A3 B6 C10 D6)
+#### principio (9)
+- `PE-007` A · Messaggi su misura (tailoring): quanto vale davvero
+- `PE-008` A · Effetto di autoreferenza
+- `PE-004` B · Persuasion profiling (Kaptein)
+- `PE-006` B · Targeting psicologico (tratti di personalità)
+- `PE-012` B · Pertinenza e coinvolgimento (ELM)
+- `PE-019` B · Paradosso privacy–personalizzazione ("creepy")
+- `PE-020` B · Adattamento culturale e localizzazione
+- `PE-001` C · Message match (annuncio ↔ headline)
+- `PE-013` C · Effetto cocktail party
+#### tecnica (15)
+- `PE-009` A · Nome nell'oggetto email (e personalizzazione "non informativa")
+- `PE-015` B · Raccomandazioni personalizzate
+- `PE-002` C · Dynamic Text Replacement (DTR)
+- `PE-003` C · Segmentazione per sorgente di traffico
+- `PE-005` C · CTA personalizzate (HubSpot smart CTA)
+- `PE-014` C · Linguaggio "per te" e focus sul lettore
+- `PE-016` C · Auto-segmentazione in home ("Sono un…")
+- `PE-017` C · Landing per persona (lookalike pages)
+- `PE-021` C · Pagine ABM (account-based)
+- `PE-010` D · Riconoscimento del visitatore di ritorno
+- `PE-018` D · Personalizzazione via quiz
+- `PE-022` D · Video personalizzati
+- `PE-023` D · Personalizzazione contestuale (tempo, meteo, luogo, dispositivo)
+- `PE-024` D · Personalizzazione del momento d'invio
+- `PE-025` D · Prezzi personalizzati e dinamici
+#### framework (1)
+- `PE-011` C · Targeting per livello di consapevolezza (Schwartz)
+#### regole di design collegate (14)
+- `ATF-011` Message match con l'annuncio o la fonte
+- `ATF-012` Densità diversa per traffico freddo e caldo
+- `FC-009` Multi-step: primo passo facile, dati sensibili per ultimi
+- `MO-005` Il divario di conversione mobile/desktop: dati in conflitto
+- `MO-014` Click-to-call per servizi locali e urgenti
+- `PS-008` SaaS homepage (pagina di validazione per buyer già informati)
+- `PS-009` SaaS landing per traffico a pagamento
+- `PS-016` Quiz funnel
+- `PS-019` Anatomia della landing secondo Oli Gardner (Conversion-Centered Design)
+- `PO-001` Leggere i benchmark: quale numero usare come obiettivo
+- `PO-003` Popup a tempo: 11–15 secondi, mai all'arrivo
+- `PO-004` Scroll e fine contenuto
+- `PO-015` Frequenza e niente popup in sequenza
+- `US-015` Quando la scarsità non funziona: contesto e fase
+### RC · Recupero (31 · A1 B6 C17 D7)
+#### principio (9)
+- `RC-012` A · Retargeting: effetto causale, frequenza e tempismo
+- `RC-011` B · Retargeting: generico vs dinamico (stadio della decisione)
+- `RC-019` B · Targeting delle azioni di retention per sensibilità, non per rischio
+- `RC-024` B · Speed-to-lead (tempo di risposta ai lead)
+- `RC-028` B · Promemoria "lasciato a metà" (Zeigarnik vs Ovsiankina)
+- `RC-029` B · Promemoria in framing di perdita
+- `RC-002` C · Timing dei popup: ritardo e pagine viste
+- `RC-008` C · Incentivo nel recupero vs "allenare ad abbandonare"
+- `RC-026` C · Numero e cadenza dei follow-up
+#### tecnica (20)
+- `RC-016` B · Winback dei clienti persi
+- `RC-001` C · Exit-intent offer
+- `RC-003` C · Spin-to-win e popup gamificati
+- `RC-004` C · Popup a due step (yes/no, click-to-open)
+- `RC-005` C · Popup: incentivo, countdown e segmentazione del pubblico
+- `RC-006` C · Email di carrello abbandonato
+- `RC-007` C · Timing della sequenza di carrello abbandonato
+- `RC-009` C · SMS di carrello abbandonato
+- `RC-010` C · Browse abandonment
+- `RC-013` C · Back-in-stock (avvisami quando torna disponibile)
+- `RC-017` C · Flusso di cancellazione con offerte di salvataggio (save flow)
+- `RC-018` C · Dunning e churn involontario
+- `RC-030` C · Promemoria con social proof e scarsità
+- `RC-031` C · Push notification e chat proattiva
+- `RC-014` D · Avviso di calo prezzo
+- `RC-015` D · Promemoria wishlist e "salvati per dopo"
+- `RC-020` D · Re-engagement degli iscritti inattivi
+- `RC-022` D · Sequenza di urgenza a scadenza (chiusura lancio)
+- `RC-023` D · Replay del webinar con scadenza
+- `RC-025` D · Missed-call text back (richiamata via SMS automatica)
+#### framework (2)
+- `RC-027` C · Lead nurturing (sequenze drip)
+- `RC-021` D · Downsell dopo un'obiezione
+#### regole di design collegate (5)
+- `FC-007` Messaggi di errore: dove, cosa dire, cosa conservare
+- `PO-005` Exit-intent: per carrello e checkout, non per la lista
+- `PO-006` Overlay del carrello abbandonato
+- `PO-016` Inattività come trigger
+- `US-013` Timer di riserva del carrello e del checkout
+### PC · Dopo la conversione (30 · A3 B5 C12 D10)
+#### principio (6)
+- `PC-009` A · Peak-end rule nell'esperienza cliente
+- `PC-015` A · Dimensione e destinatario del premio referral
+- `PC-006` B · Scelte reversibili e soddisfazione
+- `PC-014` B · Valore dei clienti referenziati
+- `PC-022` B · IKEA effect nell'onboarding
+- `PC-005` C · Riduzione del rimorso dell'acquirente (dissonanza post-acquisto)
+#### tecnica (17)
+- `PC-020` A · Programmi fedeltà: endowed progress e goal gradient
+- `PC-001` C · Thank-you page con un solo prossimo passo
+- `PC-004` C · Cross-sell post-acquisto e email di riacquisto
+- `PC-007` C · Welcome sequence
+- `PC-011` C · Unboxing experience
+- `PC-013` C · Programma referral: struttura e casi (Dropbox, PayPal)
+- `PC-021` C · Status a livelli (tier)
+- `PC-023` C · Community e membership
+- `PC-025` C · Conversione degli acquirenti in abbonati (continuity)
+- `PC-002` D · Upsell one-click post-acquisto
+- `PC-003` D · Order bump (pre-acquisto, nel checkout)
+- `PC-012` D · Surprise & delight e talk trigger
+- `PC-017` D · UGC e programma ambassador
+- `PC-018` D · Richiesta di recensioni: tempistica
+- `PC-026` D · Affermazione della scelta ("hai fatto un'ottima scelta")
+- `PC-028` D · Email di rassicurazione e "cosa succede ora"
+- `PC-029` D · Sondaggio post-acquisto "Come ci hai conosciuto?"
+#### framework (7)
+- `PC-016` B · Passaparola progettato (STEPPS, Contagious)
+- `PC-019` B · NPS (Net Promoter Score) e i suoi limiti
+- `PC-008` C · Onboarding verso il primo valore (time to value)
+- `PC-010` C · Momenti memorabili (Power of Moments: elevation, insight, pride, connection)
+- `PC-027` C · Retention, espansione e check-in di customer success
+- `PC-024` D · Habit loop (Hooked)
+- `PC-030` D · Funnel LTV-first (Money Models di Hormozi)
+#### regole di design collegate (3)
+- `CTA-020` Acquisto in un clic e "Compra ora"
+- `FC-013` Guest checkout come bottone principale; account e password dopo
+- `MM-015` Celebrazioni e "delight" (coriandoli): effetto non verificato
+### CP · Copywriting (96 · A2 B11 C77 D6)
+#### principio (28)
+- `CP-080` A · Ripetizione e illusory truth effect
+- `CP-023` B · Curiosity gap (Loewenstein)
+- `CP-054` B · "Perché" — la giustificazione (Langer 1978)
+- `CP-055` B · Pronomi: "tu" e "io" nel copy
+- `CP-057` B · "Ti consiglio" vs "mi è piaciuto" (endorsement esplicito)
+- `CP-059` B · Linguaggio di certezza
+- `CP-060` B · Linguaggio che tiene l'attenzione (facilità + emozioni ad alto arousal)
+- `CP-062` B · Concretezza linguistica
+- `CP-081` B · Rima come ragione (rhyme-as-reason) e figure retoriche
+- `CP-001` C · Canalizzare il desiderio di massa
+- `CP-012` C · Big Idea e Regola dell'Uno
+- `CP-014` C · USP — Unique Selling Proposition (Reeves)
+- `CP-015` C · Value proposition in una riga (chiarezza prima di tutto)
+- `CP-016` C · Primato della headline
+- `CP-025` C · Limiti del clickbait (curiosità senza beneficio)
+- `CP-026` C · Specificità
+- `CP-046` C · Slippery slide e prima frase (Sugarman)
+- `CP-051` C · Starving crowd (Halbert)
+- `CP-052` C · Reason-why e salesmanship in print (Hopkins)
+- `CP-063` C · Luntz: parole che funzionano (framing lessicale)
+- `CP-065` C · Leggibilità e livello di lettura
+- `CP-066` C · Copy lungo vs corto
+- `CP-067` C · Contro il "marketese": linguaggio oggettivo e conciso
+- `CP-085` C · Reframing (Sutherland)
+- `CP-089` C · Tono conversazionale
+- `CP-090` C · Outcome / jobs messaging (vendere la situazione e il risultato)
+- `CP-091` C · Differenziazione esplicita (B2B messaging, Wynter/Laja)
+- `CP-093` C · Category design
+#### tecnica (40)
+- `CP-024` A · Parole negative nelle headline
+- `CP-022` B · Headline a domanda
+- `CP-061` B · Domande nel copy e nella conversazione
+- `CP-072` B · "Scopri di più" vs "Iscriviti" (Obama 2008)
+- `CP-013` C · Unique mechanism (meccanismo del problema e della soluzione)
+- `CP-018` C · Headline di notizia (news, "nuovo", "finalmente")
+- `CP-020` C · Headline "Come…" (how-to)
+- `CP-021` C · Numeri nelle headline
+- `CP-027` C · Proof stacking (accumulo di prove)
+- `CP-029` C · Test "E quindi?" (so what?)
+- `CP-030` C · Voice of customer e message mining
+- `CP-031` C · Review mining
+- `CP-045` C · Headline-storia di Caples ("They laughed when I sat down at the piano")
+- `CP-047` C · Seeds of curiosity
+- `CP-048` C · Open loops
+- `CP-049` C · Fascination bullets
+- `CP-053` C · Test con risposta tracciata, campioni e "Free" (Hopkins, Caples)
+- `CP-056` C · "Ma sei libero di…" (BYAF)
+- `CP-064` C · Power words (con cautela)
+- `CP-068` C · Sottotitoli per chi scansiona
+- `CP-069` C · Il P.S.
+- `CP-070` C · CTA che comunica valore (non compito)
+- `CP-071` C · CTA in prima persona ("Inizia la **mia** prova")
+- `CP-073` C · Microcopy vicino alla CTA (anxiety reducers)
+- `CP-074` C · Copy per gestire le obiezioni
+- `CP-076` C · Testimonial: editing per risultati specifici
+- `CP-077` C · Damaging admission (ammettere un difetto)
+- `CP-078` C · Pre-headline / eyebrow
+- `CP-079` C · "Per chi è / per chi non è"
+- `CP-082` C · Metafore e analogie
+- `CP-083` C · Loss frame nel copy
+- `CP-084` C · Copy di urgenza
+- `CP-086` C · Nominare l'offerta e il metodo
+- `CP-088` C · Umorismo
+- `CP-094` C · "Only statement" (Neumeier, *Zag*)
+- `CP-095` C · Riscritture concrete prima/dopo (Marketing Examples)
+- `CP-096` C · Microcopy dei form (reason-why per ogni campo)
+- `CP-058` D · Nomi invece di verbi (identità: "essere un…")
+- `CP-075` D · FAQ come copy di vendita
+- `CP-087` D · Nemico / villain framing
+#### framework (28)
+- `CP-002` C · Consapevolezza 1 — Most aware
+- `CP-003` C · Consapevolezza 2 — Product aware
+- `CP-004` C · Consapevolezza 3 — Solution aware
+- `CP-005` C · Consapevolezza 4 — Problem aware
+- `CP-006` C · Consapevolezza 5 — Unaware
+- `CP-007` C · Sofisticazione 1 — Primo nel mercato
+- `CP-008` C · Sofisticazione 2 — Promessa ampliata
+- `CP-009` C · Sofisticazione 3 — Nuovo meccanismo
+- `CP-010` C · Sofisticazione 4 — Meccanismo ampliato
+- `CP-011` C · Sofisticazione 5 — Identificazione
+- `CP-017` C · Tre classi di headline di Caples (self-interest > news > curiosità)
+- `CP-019` C · 4U (urgente, unico, ultra-specifico, utile)
+- `CP-028` C · Features → advantages → benefits (FAB)
+- `CP-032` C · Jobs to be Done e le 4 forze del cambiamento
+- `CP-033` C · AIDA
+- `CP-034` C · PAS (Problem–Agitate–Solve)
+- `CP-035` C · BAB (Before–After–Bridge)
+- `CP-036` C · QUEST (Michel Fortin)
+- `CP-037` C · ACCA / DAGMAR
+- `CP-039` C · PASTOR (Ray Edwards)
+- `CP-040` C · Star–Story–Solution
+- `CP-041` C · StoryBrand SB7
+- `CP-044` C · I sei tipi di lead (Masterson & Forde)
+- `CP-050` C · Trigger psicologici di Sugarman
+- `CP-092` C · Posizionamento (April Dunford, 5 componenti)
+- `CP-038` D · 4P (Promise–Picture–Proof–Push)
+- `CP-042` D · 16-word sales letter (Albuquerque)
+- `CP-043` D · RMBC (Research, Mechanism, Brief, Copy — Stefan Georgi)
+#### regole di design collegate (50)
+- `ATF-002` Il blocco value proposition completo nella prima schermata
+- `ATF-007` CTA nella prima schermata sempre; richiesta "dura" dopo l'argomentazione se l'offerta è complessa
+- `ATF-011` Message match con l'annuncio o la fonte
+- `ATF-014` Test dei 5 secondi come criterio di accettazione
+- `CTA-007` Copy: verbo di ciò che si riceve + oggetto specifico
+- `CTA-008` Prima persona come ipotesi da testare
+- `CTA-009` Impegno del copy adeguato alla fase del funnel
+- `CTA-011` Parole-stop accanto alla CTA
+- `CTA-019` Bottone a due righe stile direct response
+- `FI-007` Fluidità percettiva: ciò che si legge facilmente sembra più vero e più gradevole
+- `FC-011` Il bottone del form dice cosa si riceve
+- `IC-004` Hero shot: il prodotto in uso, non l'atmosfera
+- `IC-007` Video: sopra la fold, 401–600 px, CTA dentro o accanto
+- `IC-010` Illustrazione o fotografia: decide l'informazione, non il mezzo
+- `IC-016` Fluidità: claim, prezzi e garanzie in caratteri facili da leggere
+- `IC-017` Corpo del testo: 16 px è il minimo, 18–20 px per le pagine di testo
+- `IC-018` Misura e interlinea
+- `IC-020` Numeri formattati per essere letti al primo colpo
+- `MO-007` Leggere su mobile: stessa comprensione, meno pazienza
+- `ND-008` Su pagine e-commerce con un compito, volti, font grandi e "FREE" pesano meno del previsto
+- `ND-013` Test dei 5 secondi come misura economica della gerarchia
+- `PS-001` La lunghezza si decide con prezzo, ansia e tipo di motivazione
+- `PS-002` Misura la lunghezza sulla conversazione di vendita reale
+- `PS-003` Livello di lettura basso e budget di parole per settore
+- `PS-004` Ritmo delle sezioni: prova, beneficio, CTA, ripeti
+- `PS-005` Long-form sales page (Brunson / ClickFunnels)
+- `PS-006` Offer page alla Hormozi (Grand Slam Offer)
+- `PS-007` Pagina VSL (video sales letter)
+- `PS-008` SaaS homepage (pagina di validazione per buyer già informati)
+- `PS-009` SaaS landing per traffico a pagamento
+- `PS-011` Landing di lead generation
+- `PS-013` Pagina servizi / consulenza
+- `PS-014` Personal brand
+- `PS-018` Wireframe StoryBrand (Donald Miller)
+- `PS-020` Le 10 regole di Harry Dry (Marketing Examples)
+- `PO-008` Anatomia del popup: misure, titolo, immagine, chiusura
+- `PO-013` Multi-step e opt-in in due passi (Yes/No)
+- `PO-014` Testo del rifiuto: confirmshaming e "Maybe later"
+- `PT-009` Riformulazione temporale: al giorno, al mese
+- `PT-013` Una CTA per piano, testo legato al piano
+- `PT-015` FAQ sotto la tabella
+- `SP-007` Testimonial card: foto, nome, ruolo, risultato specifico
+- `SP-012` Contatori aggregati: numeri grandi e norma locale
+- `SP-020` Blocco fondatore/autorità, "per chi è / per chi non è" e FAQ come obiezioni
+- `US-002` Copy della scadenza: finestra esplicita e intensità calibrata
+- `VH-001` Progetta per la scansione "a torta a strati" (layer-cake)
+- `VH-002` Il pattern F è un sintomo di fallimento, non un layout da copiare
+- `VH-003` Usa spotted, bypassing, marking e zigzag a tuo favore
+- `VH-018` Progetta la sequenza di pensiero, non solo il percorso dell'occhio
+- `VH-020` Titoli, bullet e label che iniziano con le parole che portano informazione
+### DP · Dark pattern (54 · A11 B23 C13 D7)
+#### principio (8)
+- `DP-003` A · Effetto dose-risposta: dark pattern "mild" vs "aggressive" (Luguri & Strahilevitz)
+- `DP-004` A · Classifica di efficacia per singolo pattern (Luguri & Strahilevitz Studio 2)
+- `DP-050` A · Layering: i pattern combinati sono cumulativi
+- `DP-051` A · Suscettibilità differenziale (istruzione, età, pressione temporale, dispositivo)
+- `DP-009` B · Prevalenza nelle app mobile e "cecità" degli utenti (Di Geronimo 2020; Gunawan 2021)
+- `DP-022` B · Sfruttare l'inattenzione sui rinnovi (sludge passivo)
+- `DP-023` B · Auto-renew come default: effetto netto può essere negativo
+- `DP-052` B · Backfire: fiducia, rabbia e disimpegno (sintesi delle misure)
+#### tecnica (34)
+- `DP-016` A · Preselection (opzione favorevole all'azienda già selezionata)
+- `DP-018` A · Drip pricing / hidden costs (StubHub)
+- `DP-019` A · Hidden information (condizioni o prezzo in piccolo e in grigio)
+- `DP-034` A · Reference price fittizio ("prima €199, ora €99")
+- `DP-053` A · "All-in pricing" e junk fees nei biglietti e negli hotel (contesto per DP-018)
+- `DP-010` B · Countdown timer falso / che si resetta
+- `DP-012` B · Fake low stock / high demand
+- `DP-013` B · Activity notification falsa ("Maria da Milano ha appena comprato")
+- `DP-014` B · Recensioni false acquistate (mercato delle fake reviews)
+- `DP-015` B · Review fraud sulle piattaforme locali (Yelp)
+- `DP-020` B · Hidden subscription / forced continuity (trial gratuito che diventa pagamento)
+- `DP-021` B · Hard to cancel / roach motel ("Iliad" di Amazon Prime)
+- `DP-024` B · Obstruction generale (sforzo asimmetrico tra opzioni)
+- `DP-025` B · Trick question / trick wording (doppia negazione, conferma ambigua)
+- `DP-026` B · Confirmshaming (rifiuto formulato per far vergognare)
+- `DP-027` B · Visual interference / false hierarchy
+- `DP-028` B · Cookie consent con dark pattern (Nouwens et al. 2020)
+- `DP-030` B · Forced action / forced registration
+- `DP-033` B · Disguised ads (pubblicità travestita da contenuto o da UI)
+- `DP-040` B · BNPL (buy now, pay later) come spinta all'acquisto
+- `DP-042` B · Loot box e ricompense casuali a pagamento
+- `DP-043` B · Infinite scroll e autoplay
+- `DP-054` B · Toying with emotion (leva emotiva nel flusso di scelta)
+- `DP-011` C · "Limited time" senza scadenza e "solo per oggi"
+- `DP-029` C · Nagging (richieste ripetute) e permission prompt insistenti
+- `DP-036` C · Comparison prevention
+- `DP-038` C · Bait and switch
+- `DP-039` C · Currency confusion / valuta intermedia
+- `DP-044` C · Streak (serie giornaliera) e ansia da perdita
+- `DP-017` D · Sneak into basket
+- `DP-031` D · Friend spam / address book leeching (LinkedIn)
+- `DP-035` D · Saldo permanente (sconto che non finisce mai)
+- `DP-037` D · Decoy come dark pattern (opzione esca)
+- `DP-045` D · FOMO notification ed email di urgenza falsa ("ultimo avviso")
+#### framework (12)
+- `DP-005` A · Studio Commissione Europea 2022: prevalenza (97%) ed esperimento su 7.430 consumatori
+- `DP-006` A · OECD 2022: tassonomia "dark commercial patterns" e sintesi di efficacia
+- `DP-002` B · Tassonomia Mathur et al. 2019: 15 tipi in 7 categorie, misurati su 11K siti
+- `DP-001` C · Tassonomia Brignull / deceptive.design
+- `DP-007` C · Gray et al. 2018: 5 strategie (nagging, obstruction, sneaking, interface interference, forced action)
+- `DP-008` C · Attributi di un dark pattern (Mathur, Mayer, Kshirsagar 2021)
+- `DP-032` C · Privacy dark strategies (Bösch et al. 2016) e privacy zuckering
+- `DP-041` C · Dark game design patterns (Zagal, Björk, Lewis 2013)
+- `DP-046` C · Origini dei dark pattern: retail, nudging, growth hacking (Narayanan et al. 2020)
+- `DP-049` C · Malicious interface design (Conti & Sobiesk 2010)
+- `DP-047` D · Evil by Design: pattern per peccato capitale (Nodder 2013)
+- `DP-048` D · Machiavellian Lens (Design with Intent, Lockton et al.)
+#### regole di design collegate (24)
+- `CTA-016` Animazioni di richiamo: un solo inizio di movimento, nel momento giusto
+- `FC-010` Indicatore di progresso: solo se parte veloce o se i passi sono pochi
+- `FC-014` Totale visibile presto e riepilogo ordine sempre presente
+- `MO-011` Popup su mobile: niente interstiziali all'ingresso
+- `MM-002` CTA animata: nessun dato di conversione, usala come test
+- `MM-009` Attesa artificiale "sto analizzando…" (labor illusion)
+- `ND-011` Soglia di Doherty: feedback sotto i 400 ms
+- `PO-010` Offerta: sconto, contenuto, countdown
+- `PO-012` Spin-to-win e popup gamificati
+- `PO-014` Testo del rifiuto: confirmshaming e "Maybe later"
+- `PT-003` Decoy: dominato su attributi numerici
+- `PT-007` Prezzo barrato: àncora precisa, prezzo scontato non enorme
+- `PT-012` Value stack: componenti con valore, totale, poi il prezzo
+- `PT-017` Rate e piani di pagamento
+- `SP-014` Notifiche di attività live (toast "X ha appena acquistato")
+- `US-003` Countdown evergreen per visitatore e reset fittizio
+- `US-004` Badge di stock basso
+- `US-006` "N persone stanno guardando" (visitatori live)
+- `US-008` Lo stack di pressione stile Booking
+- `US-010` Banner "il saldo finisce" e prezzi barrati
+- `US-017` Catalogo Mathur 2019: le tecniche di pressione misurate
+- `US-018` Caso CMA e impegni Booking.com: le formulazioni qualificate
+- `VH-006` Non sembrare una pubblicità (banner blindness)
+- `VH-012` Rapporto di attenzione 1:1 e rimozione della navigazione
+### FW · Framework (52 · A0 B6 C42 D4)
+#### framework (52)
+- `FW-009` B · Cialdini: 7 principi della persuasione
+- `FW-010` B · EAST (Behavioural Insights Team)
+- `FW-035` B · GoodUI evidence method
+- `FW-037` B · ELM (Elaboration Likelihood Model) come framework per copy lungo vs corto
+- `FW-041` B · STEPPS (Jonah Berger)
+- `FW-047` B · Tassonomie dei dark pattern: Brignull e Mathur et al. (breve)
+- `FW-001` C · MECLABS Conversion Sequence Heuristic (Conversion Index)
+- `FW-002` C · MECLABS: altre euristiche (Email, Net Value Force, Incentive, Friction, Optimization Sequence, Ad, Testing)
+- `FW-003` C · LIFT Model (WiderFunnel / Conversion)
+- `FW-004` C · Conversion.com Levers Framework
+- `FW-005` C · Fogg Behavior Model (B = MAP)
+- `FW-007` C · Tiny Habits (ABC: Anchor · Behavior · Celebration)
+- `FW-008` C · Persuasive Systems Design (PSD)
+- `FW-011` C · MINDSPACE
+- `FW-012` C · COM-B e Behaviour Change Wheel
+- `FW-013` C · Octalysis
+- `FW-014` C · Hooked Model (Trigger · Action · Variable Reward · Investment)
+- `FW-015` C · Hormozi Value Equation
+- `FW-016` C · Hormozi Grand Slam Offer + MAGIC naming + enhancers
+- `FW-017` C · Hormozi $100M Leads: Core Four + Lead Getters
+- `FW-018` C · Hormozi $100M Money Models
+- `FW-019` C · Schwartz: 5 livelli di consapevolezza + 5 stadi di sofisticazione
+- `FW-021` C · Formule di copy problema-centriche: PAS, PASTOR, PAPA, ACCA, QUEST, 4P
+- `FW-022` C · Formule di copy beneficio-centriche: BAB, FAB, 4U
+- `FW-023` C · StoryBrand SB7 Framework
+- `FW-024` C · Perfect Webinar (Russell Brunson)
+- `FW-025` C · Value Ladder (Brunson)
+- `FW-026` C · Product Launch Formula (Jeff Walker)
+- `FW-027` C · JTBD Four Forces of Progress (Moesta/Spiek)
+- `FW-028` C · Value Proposition Canvas (Strategyzer)
+- `FW-029` C · April Dunford: Positioning (5 + 1 componenti)
+- `FW-030` C · Jobs-to-be-Done / Outcome-Driven Innovation (Ulwick)
+- `FW-031` C · Customer Value Journey (DigitalMarketer)
+- `FW-032` C · CXL ResearchXL
+- `FW-033` C · CXL PXL prioritization
+- `FW-034` C · ICE, PIE, RICE scoring
+- `FW-038` C · Kahneman System 1 / System 2 come lente d'audit
+- `FW-039` C · Ask Method (Ryan Levesque)
+- `FW-040` C · Pirate Metrics AARRR (Dave McClure)
+- `FW-042` C · SUCCESs (Made to Stick, Heath & Heath)
+- `FW-044` C · 7-Ebenen-Modell / 7 livelli di conversione (André Morys, konversionsKRAFT)
+- `FW-045` C · Online Dialogue: Shopper Mindset (e approccio "Behavioral analysis")
+- `FW-046` C · Nielsen: 10 Usability Heuristics (breve)
+- `FW-048` C · Reforge Growth Loops
+- `FW-049` C · Kano model (per le feature dell'offerta)
+- `FW-050` C · Van Westendorp Price Sensitivity Meter
+- `FW-051` C · Gabor–Granger
+- `FW-052` C · Sean Ellis PMF Survey (test del 40%)
+- `FW-006` D · Fogg Behavior Grid
+- `FW-020` D · Formule di copy sequenziali: AIDA (+AIDCA, AIDAS, IDCA, AIDPPC)
+- `FW-036` D · Think-Feel-Do (FCB Grid / Hierarchy of effects)
+- `FW-043` D · Life Force 8 (Drew Eric Whitman)
+
+## Regole di design (243)
+### Above the fold (ATF) (14)
+- `ATF-001` forte · Budget della fold per dispositivo
+- `ATF-002` convenzione · Il blocco value proposition completo nella prima schermata
+- `ATF-003` forte · Riempi la prima schermata: densità ordinata, non hero vuoto
+- `ATF-004` forte · Tutto il messaggio nella metà alta del viewport
+- `ATF-005` forte · Allinea a sinistra il blocco messaggio su desktop
+- `ATF-006` practitioner · Evita il falso fondo: fai "sbirciare" la sezione successiva
+- `ATF-007` practitioner · CTA nella prima schermata sempre; richiesta "dura" dopo l'argomentazione se l'offerta è complessa
+- `ATF-008` convenzione · La prova sociale entra nella prima schermata
+- `ATF-009` forte · Il visual mostra la cosa, il risultato o la persona vera
+- `ATF-010` practitioner · Niente carosello nel hero
+- `ATF-011` convenzione · Message match con l'annuncio o la fonte
+- `ATF-012` practitioner · Densità diversa per traffico freddo e caldo
+- `ATF-013` forte · Velocità del primo viewport
+- `ATF-014` convenzione · Test dei 5 secondi come criterio di accettazione
+### Bottoni e call to action (CTA) (23)
+- `CTA-001` forte · Dimensioni: altezza, larghezza, area di tocco
+- `CTA-002` forte · Il colore è contrasto e isolamento, non tinta
+- `CTA-003` practitioner · Il test "rosso batte verde" non dice niente sulla tinta
+- `CTA-004` forte · Forma: deve sembrare un bottone
+- `CTA-005` practitioner · La primaria è sempre piena: il ghost serve a declassare
+- `CTA-006` practitioner · Gerarchia primaria / secondaria / terziaria
+- `CTA-007` practitioner · Copy: verbo di ciò che si riceve + oggetto specifico
+- `CTA-008` practitioner · Prima persona come ipotesi da testare
+- `CTA-009` practitioner · Impegno del copy adeguato alla fase del funnel
+- `CTA-010` practitioner · Micro-copy sotto il bottone: rassicurazione in positivo
+- `CTA-011` practitioner · Parole-stop accanto alla CTA
+- `CTA-012` convenzione · CTA accanto a prezzo, prova e ultimo beneficio
+- `CTA-013` forte · Posizionamento e ripetizione
+- `CTA-014` practitioner · CTA sticky su mobile: barra in basso che agisce sul posto
+- `CTA-015` practitioner · CTA sticky su desktop
+- `CTA-016` forte · Animazioni di richiamo: un solo inizio di movimento, nel momento giusto
+- `CTA-017` practitioner · Frecce e indizi direzionali verso la CTA
+- `CTA-018` convenzione · Stati: hover, pressed, focus, loading, disabled, successo
+- `CTA-019` ? · Bottone a due righe stile direct response
+- `CTA-020` ? · Acquisto in un clic e "Compra ora"
+- `CTA-021` ? · Campo email + bottone in linea
+- `CTA-022` ? · Bottoni SSO come CTA primaria
+- `CTA-023` convenzione · Accessibilità del bottone come requisito di conversione
+### Prima impressione ed estetica (8)
+- `FI-001` forte · I primi 50 ms decidono l'appeal: progetta la "silhouette" della pagina
+- `FI-002` forte · Layout prototipico, identità distintiva
+- `FI-003` forte · Complessità visiva bassa o media, mai alta
+- `FI-004` forte · Effetto estetica-usabilità: la bellezza rende la pagina "più facile"
+- `FI-005` forte · Credibilità visiva: il "design look" è il primo criterio dichiarato
+- `FI-006` forte · Un ordine evidente vince sulla novità
+- `FI-007` forte · Fluidità percettiva: ciò che si legge facilmente sembra più vero e più gradevole
+- `FI-008` forte · Bellezza come leva di valore percepito (prezzo)
+### Form e checkout (20)
+- `FC-001` forte · Il budget dei campi: 8 nel checkout, 3–5 nel lead form a passo unico
+- `FC-002` forte · Cinque campi da tagliare o nascondere sempre
+- `FC-003` forte · Una colonna, con una sola eccezione
+- `FC-004` forte · Label sopra il campo, sempre visibile; niente placeholder al posto della label
+- `FC-005` forte · Segna sia gli obbligatori sia i facoltativi
+- `FC-006` forte · Validazione inline all'uscita dal campo, mai mentre si scrive
+- `FC-007` forte · Messaggi di errore: dove, cosa dire, cosa conservare
+- `FC-008` practitioner · Tipo di input, autocomplete e autofill: fai scrivere il browser
+- `FC-009` practitioner · Multi-step: primo passo facile, dati sensibili per ultimi
+- `FC-010` forte · Indicatore di progresso: solo se parte veloce o se i passi sono pochi
+- `FC-011` practitioner · Il bottone del form dice cosa si riceve
+- `FC-012` forte · Telefono e CAPTCHA: due costi nascosti
+- `FC-013` forte · Guest checkout come bottone principale; account e password dopo
+- `FC-014` forte · Totale visibile presto e riepilogo ordine sempre presente
+- `FC-015` forte · Il campo coupon non deve essere un invito a uscire
+- `FC-016` forte · Fiducia accanto ai campi della carta, non in fondo alla pagina
+- `FC-017` forte · Pagamenti express in cima, prima dei campi
+- `FC-018` forte · Indirizzo con autocompletamento
+- `FC-019` convenzione · Lead form o embed di prenotazione: scegli in base al passo successivo
+- `FC-020` convenzione · Il form nell'hero: quando il primo campo è la headline operativa
+### Immagini, colore e tipografia (20)
+- `IC-001` practitioner · Le immagini devono portare informazione
+- `IC-002` practitioner · Una persona reale, grande, e una pagina più corta
+- `IC-003` forte · Volti: lo sguardo punta alla headline o alla CTA
+- `IC-004` practitioner · Hero shot: il prodotto in uso, non l'atmosfera
+- `IC-005` forte · Schede prodotto: almeno un'immagine in scala e una in uso
+- `IC-006` forte · Risoluzione e zoom sufficienti
+- `IC-007` practitioner · Video: sopra la fold, 401–600 px, CTA dentro o accanto
+- `IC-008` convenzione · Autoplay: solo muto, con pausa
+- `IC-009` practitioner · 3D e AR dove decidono misura, vestibilità o materiale
+- `IC-010` convenzione · Illustrazione o fotografia: decide l'informazione, non il mezzo
+- `IC-011` forte · Il colore della CTA conta per contrasto e isolamento, non per tinta
+- `IC-012` forte · Il colore d'accento è riservato a ciò che si clicca
+- `IC-013` forte · Palette per appropriatezza e contesto, non per "significato dei colori"
+- `IC-014` convenzione · Soglie di contrasto: WCAG come minimo, APCA come obiettivo
+- `IC-015` convenzione · Dark mode: contrasto misurato con APCA, non con il rapporto WCAG
+- `IC-016` forte · Fluidità: claim, prezzi e garanzie in caratteri facili da leggere
+- `IC-017` forte · Corpo del testo: 16 px è il minimo, 18–20 px per le pagine di testo
+- `IC-018` forte · Misura e interlinea
+- `IC-019` forte · Display e testo, maiuscolo, serif o sans
+- `IC-020` convenzione · Numeri formattati per essere letti al primo colpo
+### Mobile (15)
+- `MO-001` forte · La zona del pollice corretta: il centro, non solo il fondo
+- `MO-002` forte · Bersagli: 48 px come standard, 44 come minimo pratico, angoli più grandi
+- `MO-003` practitioner · Barra CTA sticky in basso che apre l'azione sul posto
+- `MO-004` forte · L'ordine della prima schermata mobile
+- `MO-005` practitioner · Il divario di conversione mobile/desktop: dati in conflitto
+- `MO-006` forte · Navigazione: destinazioni principali visibili, menu etichettato
+- `MO-007` forte · Leggere su mobile: stessa comprensione, meno pazienza
+- `MO-008` forte · Velocità e conversione: i dati che reggono
+- `MO-009` practitioner · Core Web Vitals come criterio di accettazione
+- `MO-010` practitioner · Peso del hero e delle immagini
+- `MO-011` practitioner · Popup su mobile: niente interstiziali all'ingresso
+- `MO-012` convenzione · Tastiera giusta per ogni campo
+- `MO-013` forte · Form compilabili con un pollice
+- `MO-014` practitioner · Click-to-call per servizi locali e urgenti
+- `MO-015` convenzione · Il budget dello schermo per gli elementi fissi
+### Motion e micro-interazioni (16)
+- `MM-001` forte · Un solo inizio di movimento, poi fermo
+- `MM-002` convenzione · CTA animata: nessun dato di conversione, usala come test
+- `MM-003` convenzione · Durate: 100 ms per il feedback, 200–300 ms per le transizioni, mai oltre ~500 ms
+- `MM-004` convenzione · Easing: ease-out in entrata, ease-in in uscita, mai lineare sugli oggetti
+- `MM-005` practitioner · Rispondi entro 400 ms, mostra l'avanzamento oltre 10 s
+- `MM-006` convenzione · Micro-interazioni come coppie trigger–feedback
+- `MM-007` convenzione · Aggiunta al carrello: animazione breve contro la cecità al cambiamento
+- `MM-008` practitioner · Skeleton, spinner o niente: dipende dall'attesa e dalla fedeltà
+- `MM-009` convenzione · Attesa artificiale "sto analizzando…" (labor illusion)
+- `MM-010` forte · Il momento di motion del hero: uno, breve, senza far aspettare il testo
+- `MM-011` practitioner · Caroselli: niente rotazione automatica per l'offerta principale
+- `MM-012` forte · Parallax: solo per pagine di racconto, mai sulle pagine di compito
+- `MM-013` convenzione · Niente scroll-jacking sulle pagine che devono convertire
+- `MM-014` forte · Reduced motion: alternativa progettata, non solo spenta
+- `MM-015` ? · Celebrazioni e "delight" (coriandoli): effetto non verificato
+- `MM-016` convenzione · Prestazioni: anima solo trasformazioni e opacità
+### Neuro-design: salienza, predizione dell'attenzione e misura (15)
+- `ND-001` forte · La salienza bottom-up è il primo filtro: progetta la "mappa" prima dei dettagli
+- `ND-002` forte · Volti e testo sono canali di salienza a sé: usali come ancore
+- `ND-003` forte · I benchmark di salienza misurano visione libera, non pagine con un compito
+- `ND-004` practitioner · Workflow: predizione AI dell'attenzione sull'hero
+- `ND-005` practitioner · Come leggere "X% accurato" e scegliere lo strumento
+- `ND-006` convenzione · Eyetracking vero: compito realistico e almeno 39 partecipanti per un heatmap
+- `ND-007` practitioner · Heatmap di clic e scroll: dati veri, con traffico sufficiente
+- `ND-008` practitioner · Su pagine e-commerce con un compito, volti, font grandi e "FREE" pesano meno del previsto
+- `ND-009` forte · Il mouse non è lo sguardo (tranne al momento del clic)
+- `ND-010` practitioner · Rage click e dead click come lista di difetti di gerarchia
+- `ND-011` practitioner · Soglia di Doherty: feedback sotto i 400 ms
+- `ND-012` convenzione · I tre limiti di tempo: 0,1 s, 1 s, 10 s
+- `ND-013` convenzione · Test dei 5 secondi come misura economica della gerarchia
+- `ND-014` forte · La finestra temporale dell'attenzione: cosa si gioca in 17 ms, 600 ms, 5 s e 10 s
+- `ND-015` convenzione · Neuro design come vocabolario, A/B test come verdetto
+### Strutture di pagina (page structures) (20)
+- `PS-001` practitioner · La lunghezza si decide con prezzo, ansia e tipo di motivazione
+- `PS-002` practitioner · Misura la lunghezza sulla conversazione di vendita reale
+- `PS-003` practitioner · Livello di lettura basso e budget di parole per settore
+- `PS-004` forte · Ritmo delle sezioni: prova, beneficio, CTA, ripeti
+- `PS-005` convenzione · Long-form sales page (Brunson / ClickFunnels)
+- `PS-006` convenzione · Offer page alla Hormozi (Grand Slam Offer)
+- `PS-007` practitioner · Pagina VSL (video sales letter)
+- `PS-008` practitioner · SaaS homepage (pagina di validazione per buyer già informati)
+- `PS-009` convenzione · SaaS landing per traffico a pagamento
+- `PS-010` forte · Pagina prodotto e-commerce (PDP, Baymard)
+- `PS-011` practitioner · Landing di lead generation
+- `PS-012` forte · Lead gen per servizi locali (click-to-call)
+- `PS-013` practitioner · Pagina servizi / consulenza
+- `PS-014` practitioner · Personal brand
+- `PS-015` practitioner · Booking page (prenotazione di una call o di un appuntamento)
+- `PS-016` practitioner · Quiz funnel
+- `PS-017` convenzione · Registrazione a un webinar
+- `PS-018` convenzione · Wireframe StoryBrand (Donald Miller)
+- `PS-019` convenzione · Anatomia della landing secondo Oli Gardner (Conversion-Centered Design)
+- `PS-020` convenzione · Le 10 regole di Harry Dry (Marketing Examples)
+### Popup e overlay (16)
+- `PO-001` practitioner · Leggere i benchmark: quale numero usare come obiettivo
+- `PO-002` practitioner · Trigger on-click: il popup che l'utente chiede
+- `PO-003` practitioner · Popup a tempo: 11–15 secondi, mai all'arrivo
+- `PO-004` practitioner · Scroll e fine contenuto
+- `PO-005` practitioner · Exit-intent: per carrello e checkout, non per la lista
+- `PO-006` practitioner · Overlay del carrello abbandonato
+- `PO-007` practitioner · Formati: modal centrato, slide-in, barra, welcome mat, teaser
+- `PO-008` practitioner · Anatomia del popup: misure, titolo, immagine, chiusura
+- `PO-009` practitioner · Campi: un'email al primo passo, segmentazione in un passo separato
+- `PO-010` practitioner · Offerta: sconto, contenuto, countdown
+- `PO-011` forte · Mobile e Google: niente overlay all'atterraggio organico
+- `PO-012` practitioner · Spin-to-win e popup gamificati
+- `PO-013` practitioner · Multi-step e opt-in in due passi (Yes/No)
+- `PO-014` practitioner · Testo del rifiuto: confirmshaming e "Maybe later"
+- `PO-015` practitioner · Frequenza e niente popup in sequenza
+- `PO-016` convenzione · Inattività come trigger
+### Pricing tables e presentazione del prezzo (18)
+- `PT-001` forte · Tre o quattro piani, con il target al centro
+- `PT-002` convenzione · Il piano evidenziato: badge, scala, colore, elevazione
+- `PT-003` forte · Decoy: dominato su attributi numerici
+- `PT-004` forte · Ordine: dal più caro al più economico per spingere l'upsell
+- `PT-005` practitioner · Tipografia del prezzo: cifra, valuta, decimali
+- `PT-006` forte · Charm pricing e cifra di sinistra; lo 0 per il prestigio
+- `PT-007` forte · Prezzo barrato: àncora precisa, prezzo scontato non enorme
+- `PT-008` practitioner · Toggle annuale/mensile
+- `PT-009` forte · Riformulazione temporale: al giorno, al mese
+- `PT-010` forte · Gratis, prova gratuita e "gratis" negli extra
+- `PT-011` convenzione · Tabella di confronto delle feature
+- `PT-012` convenzione · Value stack: componenti con valore, totale, poi il prezzo
+- `PT-013` convenzione · Una CTA per piano, testo legato al piano
+- `PT-014` convenzione · Garanzia attaccata al prezzo
+- `PT-015` convenzione · FAQ sotto la tabella
+- `PT-016` forte · Enterprise "Contattaci" e prezzo su richiesta
+- `PT-017` convenzione · Rate e piani di pagamento
+- `PT-018` convenzione · Layout mobile: target per primo, toggle sticky
+### Social proof come componenti UI (20)
+- `SP-001` forte · Riga di rating sintetica accanto a titolo e CTA
+- `SP-002` forte · La zona 4,0–4,7 e le recensioni negative visibili
+- `SP-003` forte · Distribuzione dei voti come grafico e come filtro
+- `SP-004` forte · Anatomia della singola recensione
+- `SP-005` practitioner · UGC: foto e video dei clienti in testa alle recensioni
+- `SP-006` practitioner · Recensioni di terze parti in formato grande
+- `SP-007` practitioner · Testimonial card: foto, nome, ruolo, risultato specifico
+- `SP-008` practitioner · Testimonial attaccati al punto di decisione
+- `SP-009` practitioner · Il testimonial-hero: una faccia grande che regge la pagina
+- `SP-010` convenzione · Video testimonial
+- `SP-011` practitioner · Logo bar e press bar: solo nomi riconoscibili
+- `SP-012` forte · Contatori aggregati: numeri grandi e norma locale
+- `SP-013` practitioner · Messaggi di popolarità inline: "acquistati" batte "visti"
+- `SP-014` forte · Notifiche di attività live (toast "X ha appena acquistato")
+- `SP-015` forte · Badge "Più popolare" e "Bestseller"
+- `SP-016` practitioner · Sigilli di sicurezza attaccati ai campi di pagamento
+- `SP-017` forte · Badge di garanzia accanto alla CTA
+- `SP-018` convenzione · Blocchi caso studio con numeri e prima/dopo
+- `SP-019` practitioner · Tabella di confronto contro alternative e concorrenti
+- `SP-020` practitioner · Blocco fondatore/autorità, "per chi è / per chi non è" e FAQ come obiezioni
+### Urgenza e scarsità come componenti UI (18)
+- `US-001` practitioner · Countdown a scadenza fissa vicino alla CTA
+- `US-002` forte · Copy della scadenza: finestra esplicita e intensità calibrata
+- `US-003` forte · Countdown evergreen per visitatore e reset fittizio
+- `US-004` forte · Badge di stock basso
+- `US-005` forte · Scarsità per quantità inquadrata come domanda
+- `US-006` forte · "N persone stanno guardando" (visitatori live)
+- `US-007` forte · "Prenotato N volte nelle ultime 24 ore"
+- `US-008` forte · Lo stack di pressione stile Booking
+- `US-009` practitioner · Barra di annuncio in alto
+- `US-010` forte · Banner "il saldo finisce" e prezzi barrati
+- `US-011` forte · Posti limitati per webinar, coorti e consulenze
+- `US-012` forte · Avviso di aumento prezzo
+- `US-013` forte · Timer di riserva del carrello e del checkout
+- `US-014` practitioner · Prossimità del messaggio di scarsità alla CTA
+- `US-015` forte · Quando la scarsità non funziona: contesto e fase
+- `US-016` forte · Scarsità + inversione del rischio nello stesso blocco
+- `US-017` forte · Catalogo Mathur 2019: le tecniche di pressione misurate
+- `US-018` forte · Caso CMA e impegni Booking.com: le formulazioni qualificate
+### Gerarchia visiva e attenzione (VH) (20)
+- `VH-001` forte · Progetta per la scansione "a torta a strati" (layer-cake)
+- `VH-002` forte · Il pattern F è un sintomo di fallimento, non un layout da copiare
+- `VH-003` forte · Usa spotted, bypassing, marking e zigzag a tuo favore
+- `VH-004` convenzione · Z e diagramma di Gutenberg: guide di composizione, non comportamento
+- `VH-005` forte · La metà sinistra comanda su desktop
+- `VH-006` forte · Non sembrare una pubblicità (banner blindness)
+- `VH-007` forte · Isolamento e spazio delle feature: l'elemento che conta è l'unico diverso
+- `VH-008` forte · Volti reali con lo sguardo verso headline o CTA
+- `VH-009` forte · Colore d'azione riservato e segnali di cliccabilità forti
+- `VH-010` practitioner · Indizi direzionali espliciti: frecce che toccano il bersaglio
+- `VH-011` convenzione · Incapsulamento: chiudi l'azione in un'area propria
+- `VH-012` convenzione · Rapporto di attenzione 1:1 e rimozione della navigazione
+- `VH-013` forte · Fitts: CTA grandi e vicine al punto di decisione
+- `VH-014` forte · Hick: meno alternative equiprobabili, una evidenziata
+- `VH-015` forte · Raggruppa in blocchi (chunking), ignora il "7 ± 2" come limite
+- `VH-016` forte · Jakob: interazioni convenzionali, identità nello strato di brand
+- `VH-017` forte · Spazio bianco al servizio della gerarchia, densità al servizio della prova
+- `VH-018` practitioner · Progetta la sequenza di pensiero, non solo il percorso dell'occhio
+- `VH-019` practitioner · Prova e riduttori d'ansia attaccati alla CTA
+- `VH-020` forte · Titoli, bullet e label che iniziano con le parole che portano informazione
+
+## Blueprint (6)
+- Blueprint · Product page e-commerce / DTC · 0 regole citate
+- Blueprint · Info product / sales page (long-form e VSL) · 0 regole citate
+- Blueprint · Lead gen locale (servizio sul territorio) · 0 regole citate
+- Blueprint · Personal brand (la persona come business) · 0 regole citate
+- Blueprint · SaaS (homepage + landing per traffico a pagamento) · 0 regole citate
+- Blueprint · Servizi B2B, consulenza, agenzia · 10 regole citate
+
+## Fonti (1811)
+- design (607)
+- papers (328)
+- books (198)
+- researchers (156)
+- practitioners (141)
+- test-databases-and-case-studies (89)
+- institutes-and-research (76)
+- courses-newsletters-podcasts (69)
+- pattern-libraries (63)
+- galleries-and-swipe-files (49)
+- tools (35)

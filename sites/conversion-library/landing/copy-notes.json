@@ -1,0 +1,382 @@
+{
+  "voice": {
+    "title": "Voce e tono, per tutta la pagina",
+    "scelta": "Diretta ma non spavalda, precisa ma non accademica, seria, in prima persona. Zero punti esclamativi, maiuscola solo alla prima parola dei titoli, nessuna parola da televendita (segreto, trucco, incredibile, rivoluzionario) e niente paura o legge.",
+    "perche": "Prima di scrivere la skill fa fissare voce e tono. Su una pagina che chiede fiducia si sceglie la credibilità, non la simpatia (VO-002). L'entusiasmo passa dai fatti, non dalla punteggiatura (VO-015).",
+    "da": [
+      "VO-001",
+      "VO-002",
+      "VO-017",
+      "VO-015",
+      "IT-015",
+      "IT-016"
+    ],
+    "ispirazione": [
+      "SW-156",
+      "SW-159"
+    ],
+    "misura": "0 esclamativi · 0 parole vietate (controllo automatico sul testo della pagina)"
+  },
+  "notes": [
+    {
+      "sel": "h1",
+      "title": "Titolo",
+      "scelta": "«Ho valutato 822 studi sulla conversione.» è la tua prima metà. La seconda, «Solo 61 reggono a ogni prova.», l'ho scelta tra 5 opzioni scritte con 5 template diversi.",
+      "perche": "Il lettore conosce già consigli, template e audit (solution aware, sofisticazione 4): una promessa più grande non lo ferma, un fatto preciso sì. «61 su 822» apre una domanda precisa, «quali sono?», e la pagina la chiude subito sotto. È anche vero alla lettera: 61 principi hanno voto A. Ho scartato «Ecco i 61 che funzionano davvero» perché prometteva un risultato che il voto non garantisce. L'evidenziatore lime sta sulle parole che reggono da sole.",
+      "da": [
+        "FX-016",
+        "HL-035",
+        "CP-023",
+        "HL-005",
+        "HL-003",
+        "HL-013",
+        "VO-023",
+        "HL-008"
+      ],
+      "ispirazione": [
+        "SW-006",
+        "SW-156"
+      ],
+      "misura": "12 parole, 70 caratteri (HL-003: 6–12 parole, 40–80 caratteri)"
+    },
+    {
+      "sel": ".hero .sub",
+      "title": "Sottotitolo",
+      "scelta": "«Una libreria gratuita di 471 layout da copiare, ognuno con la regola che dice dove va e il voto della prova che lo regge.»",
+      "perche": "Il titolo fa la promessa, la sub dice che cos'è, per chi e come funziona. HL-004 vuole la categoria nel titolo o nell'eyebrow; l'eyebrow il design system del workspace la vieta e il titolo era fissato, quindi «libreria gratuita» va nella sub, come fa Slack nel 2014: la sub nomina la categoria che il titolo non dice. «Gratuita» nel testo, «gratis» nel bottone.",
+      "da": [
+        "FX-025",
+        "HL-010",
+        "HL-004",
+        "IT-021"
+      ],
+      "ispirazione": [
+        "SW-157",
+        "SW-155"
+      ],
+      "misura": "24 parole, 121 caratteri (HL-010: 12–30 parole)"
+    },
+    {
+      "sel": "#accesso label",
+      "title": "Etichetta e placeholder",
+      "scelta": "Etichetta «La tua email», placeholder «nome@azienda.it».",
+      "perche": "L'etichetta nomina il dato e resta visibile anche mentre scrivi. Il placeholder è solo un esempio di formato, mai un'istruzione al posto dell'etichetta. Un solo campo, perché è il passo più piccolo possibile prima di dare tutto.",
+      "da": [
+        "CT-013",
+        "CT-015",
+        "IP-002"
+      ],
+      "ispirazione": [],
+      "misura": "Etichetta di 3 parole (CT-013: 1–3) · 1 campo"
+    },
+    {
+      "sel": "#accesso .row button",
+      "title": "Bottone",
+      "scelta": "«Mandami la libreria gratis», identico su tutti e quattro i bottoni della pagina, compresa la barra fissa su mobile.",
+      "perche": "Il verbo dice cosa ricevi e l'oggetto ripete la parola della sub («libreria»): il bottone è la coda del titolo. «Mandami» mette il lettore come destinatario, la forma naturale della prima persona in italiano, senza imitare «la mia prova» tradotto dall'inglese. «Gratis» sta nel bottone e non nel titolo. Stesso verbo e stesso oggetto ovunque, perché l'azione è una sola.",
+      "da": [
+        "FX-053",
+        "CTA-007",
+        "CT-004",
+        "IT-011",
+        "IT-012",
+        "IT-021",
+        "CT-009",
+        "FX-150"
+      ],
+      "ispirazione": [
+        "SW-160"
+      ],
+      "misura": "4 parole, 26 caratteri. CT-004 chiede ≤ 25 caratteri, ≤ 35 con un qualificatore: qui il qualificatore è «gratis». Un carattere sopra la regola base, dentro quella estesa."
+    },
+    {
+      "sel": "#em-m",
+      "title": "Riga sotto il bottone",
+      "scelta": "«Arriva subito · Ti scrivo solo quando aggiungo elementi».",
+      "perche": "Risponde all'ansia di quel passo: cosa succede dopo il clic e cosa ne faccio della tua mail. È scritta in positivo e non dice «niente spam»: in un test la riga «we will never spam you» ha tolto il 18,7% delle iscrizioni, perché nomina un rischio a cui il lettore non pensava. Gli errori del form seguono la stessa logica: dicono quale campo e come correggerlo.",
+      "da": [
+        "FX-058",
+        "CT-011",
+        "CT-012",
+        "CTA-010",
+        "AU-039",
+        "OB-018",
+        "CT-016",
+        "CT-020"
+      ],
+      "ispirazione": [],
+      "misura": "8 parole, 2 elementi separati da «·» (CT-011: ≤ 10 parole)"
+    },
+    {
+      "sel": ".hero .proof",
+      "title": "Numeri sotto il form",
+      "scelta": "47 elementi · 471 layout · 822 studi con voto · 1.044 schede di design e copy.",
+      "perche": "La prima schermata deve avere una prova con i numeri. Non abbiamo ancora iscritti o recensioni da mostrare, e mostrare un numero piccolo farebbe effetto contrario: allora uso i numeri veri della libreria. Gli 822 sono sempre «studi», con lo stesso nome del titolo.",
+      "da": [
+        "SX-025",
+        "FX-027",
+        "PF-019",
+        "ATF-008",
+        "AU-013",
+        "IT-019",
+        "VO-021"
+      ],
+      "ispirazione": [
+        "SW-156"
+      ],
+      "misura": "4 numeri veri; 1.044 = 243 regole di design + 801 schede di copy"
+    },
+    {
+      "sel": ".hero .byline",
+      "title": "Nome e faccia nel hero",
+      "scelta": "Foto, «Jacopo Damiani», «fondatore della Conversion Library».",
+      "perche": "Senza recensioni, la prova che c'è una persona vera dietro la pagina è il fondatore con nome e faccia. Qui serve solo a dirlo; le credenziali e il perché stanno nel blocco in fondo.",
+      "da": [
+        "PF-024"
+      ],
+      "ispirazione": [],
+      "misura": "1 riga"
+    },
+    {
+      "sel": ".hero .shot",
+      "title": "Immagine del hero (desktop)",
+      "scelta": "Un layout vero della libreria, dal vivo (la card recensione in stile Google), con la didascalia «Uno dei 471 layout, dal vivo: la card recensione con il voto.»",
+      "perche": "L'immagine della prima schermata deve mostrare la cosa che ricevi, non una decorazione. Un'immagine concreta si ricorda più di una promessa.",
+      "da": [
+        "ATF-009",
+        "AT-020",
+        "LD-020"
+      ],
+      "ispirazione": [
+        "SW-158"
+      ],
+      "misura": "Su mobile è nascosta, per lasciare il form nella prima schermata"
+    },
+    {
+      "sel": ".lead p:first-child",
+      "title": "Prima frase",
+      "scelta": "«Una landing è fatta di scelte.»",
+      "perche": "Il suo unico compito è farti leggere la seconda, e non porta ancora il beneficio. Breve, parole semplici, nessuna promessa: è lo scivolo di Sugarman.",
+      "da": [
+        "LD-010",
+        "LD-011",
+        "CP-046"
+      ],
+      "ispirazione": [],
+      "misura": "6 parole (LD-010: 3–8)"
+    },
+    {
+      "sel": ".lead p:nth-child(2)",
+      "title": "Il problema, in concreto",
+      "scelta": "Quattro scelte che chiunque ha fatto (bottone, recensioni, riga sotto il campo, lunghezza della pagina) e «dieci articoli che dicono dieci cose diverse».",
+      "perche": "Il problema si nomina con cose che il lettore riconosce, non con aggettivi. Il nemico sono i consigli che si contraddicono, non il lettore e non la paura di sbagliare: un'agitazione leggera, quella che chiede un pubblico che conosce già il problema.",
+      "da": [
+        "VO-008",
+        "CP-034",
+        "FX-038"
+      ],
+      "ispirazione": [],
+      "misura": "Lead totale 71 parole (LD-001: 60–150 per un lettore solution aware)"
+    },
+    {
+      "sel": ".lead p:nth-child(3)",
+      "title": "Il meccanismo",
+      "scelta": "«Per ognuno ho raccolto le fonti… e gli ho dato un voto da A a D. Adesso sai da quale regola partire e quanto è provata.»",
+      "perche": "È la differenza rispetto a blog e template: ogni regola ha la sua prova e il suo voto. È la terza frase del lead breve: problema, cosa cambia, prossimo passo.",
+      "da": [
+        "CP-013",
+        "FX-038",
+        "LD-009"
+      ],
+      "ispirazione": [],
+      "misura": "2 frasi"
+    },
+    {
+      "sel": "#h-ba",
+      "title": "Prima e dopo",
+      "scelta": "Tre coppie: dal «ti piace» al voto della prova, dalla discussione con il designer alla misura in pixel, dalla headline da zero ai 150 template.",
+      "perche": "Ogni «Dopo» porta un'unità concreta (voto, pixel, numero di template), non un aggettivo. Nessuno promette di «vincere»: la libreria dice quanto è provata una regola, non che vincerà sulla tua pagina. Il titolo di sezione si capisce anche da solo.",
+      "da": [
+        "SX-026",
+        "FX-015",
+        "BN-005",
+        "VO-023",
+        "LD-019",
+        "HL-012"
+      ],
+      "ispirazione": [],
+      "misura": "«Dopo» di 9–12 parole (SX-026: ≤ 12)"
+    },
+    {
+      "sel": "#h-how",
+      "title": "Come funziona",
+      "scelta": "Titolo «Ogni elemento ti dice cosa mettere, dove e perché». Tre punti che iniziano con un verbo al tu: «Copi…», «Sai…», «Vedi…».",
+      "perche": "I punti dicono cosa fai tu, non il nome della funzione («Il layout», «La regola»), con il beneficio nelle prime due parole. Sotto c'è un elemento vero, perché vedere batte leggere.",
+      "da": [
+        "SX-027",
+        "BN-003",
+        "BN-001",
+        "FX-039",
+        "AT-020"
+      ],
+      "ispirazione": [],
+      "misura": "Titoli dei punti di 4–7 parole (SX-027: 4–9)"
+    },
+    {
+      "sel": ".figcap",
+      "title": "Didascalia del layout dal vivo",
+      "scelta": "«La recensione critica con la risposta del titolare: mostrare un voto basso, e come lo gestisci, rende credibile tutto il resto. Dal vivo, dalla libreria.»",
+      "perche": "La didascalia è uno dei testi più letti: aggiunge un fatto, invece di descrivere quello che si vede. Il fatto viene dalla regola di design sulle recensioni negative visibili.",
+      "da": [
+        "LD-020",
+        "design:SP-002",
+        "AT-020"
+      ],
+      "ispirazione": [],
+      "misura": "1 frase"
+    },
+    {
+      "sel": "#h-in",
+      "title": "Cosa c'è dentro",
+      "scelta": "Sei righe, ognuna con il numero in testa: 47, 471, 243, 801, 822, «Un».",
+      "perche": "Chi dà la mail deve sapere esattamente cosa riceve. Il numero apre la riga, perché è la parte che si legge scorrendo. «Un composer» è in lettere: in un testo i numeri piccoli si scrivono così.",
+      "da": [
+        "FX-039",
+        "BN-003",
+        "RE-005",
+        "IT-019"
+      ],
+      "ispirazione": [],
+      "misura": "6 righe, numero nelle prime 2 parole (BN-003)"
+    },
+    {
+      "sel": "#h-facts",
+      "title": "Tre esempi da dentro",
+      "scelta": "270% con 5 recensioni rispetto a zero · voto tra 4,0 e 4,7 meglio di 5,0 · «mia» al posto di «tua» nel bottone, +90% di clic in un test.",
+      "perche": "Sono fascination bullet: un fatto preciso che fa venire voglia di sapere il resto, e intanto dimostra che dentro c'è roba vera. Ogni numero viene da una scheda verificata dello studio. Il +90% è un test singolo, e la frase lo dice («in un test»).",
+      "da": [
+        "CP-049",
+        "FX-010",
+        "SP-015",
+        "design:SP-001",
+        "design:SP-002",
+        "CTA-008",
+        "VO-023"
+      ],
+      "ispirazione": [],
+      "misura": "3 righe, numeri in cifre (HL-005)"
+    },
+    {
+      "sel": "#h-fit",
+      "title": "Per chi è",
+      "scelta": "Quattro righe «Fa per te se», due «Non fa per te se».",
+      "perche": "Ogni riga descrive una situazione o un'abitudine del lettore, non un aggettivo. I due «non per te» sono limiti veri: niente pagina chiavi in mano, niente stile pronto. Escludere qualcuno fa fidare chi resta.",
+      "da": [
+        "FX-117",
+        "OB-010",
+        "OB-011"
+      ],
+      "ispirazione": [
+        "SW-036"
+      ],
+      "misura": "4 contro 2 (OB-010: 3–5 contro 2–3)"
+    },
+    {
+      "sel": ".admit",
+      "title": "L'ammissione",
+      "scelta": "«Una regola che ha vinto altrove non vince per forza sulla tua pagina. Il voto ti dice da quale partire, e quale test fare per primo.»",
+      "perche": "Ammettere un limite, e ribaltarlo subito, rende più credibile tutto il resto: i messaggi a due facce hanno il voto A, il più alto della pagina. Sta dopo i benefici, non prima.",
+      "da": [
+        "FX-118",
+        "OB-012",
+        "AU-019"
+      ],
+      "ispirazione": [
+        "SW-024"
+      ],
+      "misura": "2 frasi, 26 parole (OB-012: ammissione di 6–15 parole + ribaltamento)"
+    },
+    {
+      "sel": ".faq details:first-child summary",
+      "title": "Prima domanda: «È davvero gratis?»",
+      "scelta": "La prima risposta parte da «Sì.» e nomina i vincoli che chi legge teme: nessuna carta, nessun piano a pagamento.",
+      "perche": "Con un'offerta gratuita il primo dubbio è sempre «dov'è il trucco»: va messo per primo, e si risponde nominando il vincolo e dicendo che non c'è. Ho tolto «Resterà gratis?» perché contraddiceva questa risposta.",
+      "da": [
+        "OB-018",
+        "OB-006",
+        "FX-109"
+      ],
+      "ispirazione": [],
+      "misura": "Risposta di 20 parole (SX-034: 20–60)"
+    },
+    {
+      "sel": ".faq details:nth-child(2) summary",
+      "title": "Le altre domande",
+      "scelta": "Cinque domande in tutto, ordinate per quanto pesano sulla decisione: gratis, email, differenza dai blog, tipo di sito, codice.",
+      "perche": "Ogni risposta apre con la risposta («Sì.», «No.», «Le fonti.»), poi il motivo, poi il dettaglio. Da sapere: queste domande non vengono da utenti veri, perché ancora non ce ne sono. Andranno sostituite con quelle che arrivano davvero.",
+      "da": [
+        "OB-006",
+        "OB-007",
+        "FX-109",
+        "FX-110",
+        "OB-001"
+      ],
+      "ispirazione": [],
+      "misura": "5 domande · risposte di 20–29 parole"
+    },
+    {
+      "sel": "#h-close",
+      "title": "Titolo finale",
+      "scelta": "«Parti dai 61 che reggono a ogni prova»",
+      "perche": "La chiusura riprende la promessa del titolo e la trasforma in un'azione. Chi arriva in fondo scorrendo ritrova lo stesso «61».",
+      "da": [
+        "SX-035",
+        "FX-129",
+        "FX-017",
+        "LD-024"
+      ],
+      "ispirazione": [],
+      "misura": "8 parole (SX-035: 5–10)"
+    },
+    {
+      "sel": ".recap",
+      "title": "Riepilogo e passi",
+      "scelta": "«47 elementi, 471 layout, 822 studi con voto. Gratis.» e poi «Lasci l'email, apri il primo elemento, guardi il voto della sua regola.»",
+      "perche": "Prima del bottone finale: cosa ricevi in una riga, poi cosa succede dopo il clic, in tre passi. Il form è lo stesso del hero, stesse parole.",
+      "da": [
+        "CT-010",
+        "LD-024",
+        "CT-012",
+        "CT-009"
+      ],
+      "ispirazione": [],
+      "misura": "2 righe"
+    },
+    {
+      "sel": ".founder",
+      "title": "Il fondatore",
+      "scelta": "Prima persona: perché esiste la libreria, una credenziale che c'entra (controllare le fonti come si controlla il codice), un impegno che si può verificare.",
+      "perche": "Quando mancano i numeri, il fondatore è la prova. Una credenziale serve solo se spiega perché fidarsi; quelle che non c'entrano con la conversione le ho tolte da qui. Da confermare: le frasi «nessuno mi diceva quanto fosse provato» e «Rispondo io a ogni mail» le ho scritte io, non sono tue. Vanno confermate o cambiate.",
+      "da": [
+        "PF-024",
+        "PF-021",
+        "FX-128"
+      ],
+      "ispirazione": [],
+      "misura": "56 parole (PF-024: 50–120)"
+    },
+    {
+      "sel": ".ps",
+      "title": "Il P.S.",
+      "scelta": "«Quando ricevi la mail, rispondimi con il link della tua landing. Ti dico i primi tre elementi che cambierei.»",
+      "perche": "In una pagina scritta come una lettera il P.S. è uno dei punti più letti. Qui aggiunge un motivo in più per lasciare la mail e un primo scambio reale. Da confermare: è un impegno a nome tuo, tienilo solo se lo vuoi fare davvero.",
+      "da": [
+        "FX-121",
+        "LD-025",
+        "CP-069"
+      ],
+      "ispirazione": [],
+      "misura": "19 parole (FX-121: 25–50 per un P.S. di riepilogo; questo è più corto perché l'offerta è già sopra)"
+    }
+  ]
+}

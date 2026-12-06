@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[OD] Conversion Library: the evidence-based reference for landing page elements</title>
+<meta name="description" content="A reference of 47 conversion elements and 471 layouts, each with placement rules and principles graded A to D from 822 studies. Free sample by email." />
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=erode@400,500,600,400i&f[]=author@400,500,600&f[]=gambetta@600&f[]=zodiak@700&f[]=general-sans@700&f[]=satoshi@900&f[]=clash-display@600&f[]=cabinet-grotesk@800&display=swap" />
+<link rel="stylesheet" href="kit.css" />
+<style>
+/* L6 Institute: calm, institutional, Swiss-grid documentation. Bone white, deep teal, fine structure. */
+:root{
+  --k-bg:#F7F7F4; --k-fg:#13221F; --k-muted:#4F5E5A; --k-line:#D5DAD6; --k-surface:#FFFFFF;
+  --k-accent:#0E5A4E; --k-accent-fg:#fff; --k-star:#C98A00; --k-r:6px;
+  --k-fd:'Erode',serif; --k-ft:'Author',sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;background:var(--k-bg)}
+body{color:var(--k-fg);font:400 17px/1.65 var(--k-ft)}
+a{color:var(--k-accent)}
+:focus-visible{outline:2px solid var(--k-accent);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding:0 32px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px}
+h2{font:500 clamp(32px,3.6vw,48px)/1.1 var(--k-fd);letter-spacing:-.015em}
+.lead{color:var(--k-muted);font-size:19px;max-width:56ch;margin-top:16px}
+section{padding:104px 0;border-top:1px solid var(--k-line)}
+.side{grid-column:span 4}.main{grid-column:span 8}
+.side .no{font:500 14px var(--k-ft);color:var(--k-muted);display:block;margin-bottom:12px}
+header{border-bottom:1px solid var(--k-line);background:var(--k-surface)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:72px}
+header b{font:600 19px var(--k-fd)}
+header nav{display:flex;gap:28px;font-size:15px}
+header nav a{color:var(--k-muted);text-decoration:none} header nav a:hover{color:var(--k-fg)}
+header button{font:600 15px var(--k-ft);background:var(--k-accent);color:#fff;border:0;border-radius:var(--k-r);padding:0 18px;height:44px;cursor:pointer}
+.hero{padding:88px 0 72px;border:0}
+.hero h1{font:500 clamp(42px,5.2vw,72px)/1.04 var(--k-fd);letter-spacing:-.025em;max-width:18ch}
+.hero .lead{font-size:21px}
+.hero-form{margin-top:36px;padding:28px;background:var(--k-surface);border:1px solid var(--k-line);border-radius:var(--k-r);max-width:600px}
+.hero-form .k-capture input,.hero-form .k-capture button{border-radius:var(--k-r)}
+.cred{grid-column:9/span 4;align-self:end;display:grid;gap:20px;font-size:15px}
+.cred dl{display:grid;grid-template-columns:auto 1fr;gap:12px 16px;margin:0;padding-top:20px;border-top:2px solid var(--k-fg)}
+.cred dt{font:500 32px/1 var(--k-fd)} .cred dd{margin:0;color:var(--k-muted);align-self:center}
+.cred .k-rating,.cred .k-avatars{font-size:14px}
+.logos{padding:32px 0;border-top:1px solid var(--k-line)}
+.logos .w{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.logos p{font-size:14px;color:var(--k-muted)}
+.logos .k-logos{font-size:20px;gap:12px 40px}
+.k-problems li{font-size:18px}
+/* specimen */
+.spec{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--k-line);border-radius:var(--k-r);background:var(--k-surface);margin-top:40px;overflow:hidden}
+.spec > div{padding:28px}
+.spec .pv{border-right:1px solid var(--k-line);background:var(--k-bg);padding:20px}
+.spec .pv > div{border-radius:4px;overflow:hidden}
+.spec h3{font:500 24px var(--k-fd);margin-bottom:6px}
+.spec dl{display:grid;gap:14px;margin:18px 0 0}
+.spec dt{font-weight:600;font-size:14px}
+.spec dd{margin:2px 0 0;color:var(--k-muted);font-size:15px}
+.gr{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:3px;background:var(--k-accent);color:#fff;font-weight:700;font-size:13px;margin-right:8px}
+.scale{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--k-line);border-radius:var(--k-r);margin-top:32px;background:var(--k-surface)}
+.scale > div{padding:22px;border-right:1px solid var(--k-line)} .scale > div:last-child{border:0}
+.scale b{font:500 40px/1 var(--k-fd);display:block}
+.scale span{font-size:14px;color:var(--k-muted)}
+.scale i{display:block;height:4px;margin:12px 0;background:var(--k-accent);opacity:var(--o)}
+.k-inside li::before{border-color:var(--k-accent)}
+.k-inside li{border-bottom:1px solid var(--k-line)}
+.k-quote{background:var(--k-surface);border:1px solid var(--k-line)}
+.k-quote blockquote{font-family:var(--k-fd);font-size:18px}
+.k-stats{border-top:2px solid var(--k-fg);padding-top:24px}
+.k-stats dt{font-weight:500}
+/* offer */
+.offer{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--k-line);border-radius:var(--k-r);background:var(--k-surface);overflow:hidden}
+.offer > div{padding:36px;display:grid;gap:22px;align-content:start}
+.offer > div + div{border-left:1px solid var(--k-line);background:#F1F5F3}
+.offer h3{font:500 22px var(--k-fd)}
+.k-buy{border-radius:var(--k-r)}
+.k-seal{color:var(--k-accent)}
+.k-guarantee{padding:28px;border:1px solid var(--k-line);border-radius:var(--k-r);background:var(--k-surface);margin-top:20px}
+.k-fit > div{background:var(--k-surface);border:1px solid var(--k-line)}
+.close{background:#0E5A4E;color:#fff;border:0;--k-fg:#fff;--k-muted:#C3DCD6;--k-line:rgba(255,255,255,.25);--k-surface:rgba(255,255,255,.1);--k-accent:#fff;--k-accent-fg:#0E5A4E}
+.close .k-capture input{color:#fff}
+footer{padding:40px 0 120px;font-size:14px;color:var(--k-muted)}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media (max-width:960px){.side,.main,.cred{grid-column:1/-1}.spec,.offer{grid-template-columns:1fr}.spec .pv{border-right:0;border-bottom:1px solid var(--k-line)}.offer > div + div{border-left:0;border-top:1px solid var(--k-line)}.scale{grid-template-columns:1fr 1fr}.scale > div:nth-child(2){border-right:0}.scale > div:nth-child(-n+2){border-bottom:1px solid var(--k-line)}header nav{display:none}section{padding:72px 0}}
+@media (max-width:520px){.w{padding:0 18px}.grid{gap:24px}.offer > div,.hero-form{padding:22px}}
+
+/* Overdrive: 822 cards. Each dot is a real principle card; on entering the viewport they settle into the grade distribution. */
+.field{position:relative;margin-top:32px;border:1px solid var(--k-line);border-radius:var(--k-r);background:var(--k-surface);overflow:hidden}
+.field canvas{display:block;width:100%;height:440px;cursor:crosshair;touch-action:pan-y}
+.field-legend{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--k-line)}
+.field-legend button{all:unset;cursor:pointer;padding:16px 20px;border-right:1px solid var(--k-line);display:grid;gap:2px}
+.field-legend button:last-child{border:0}
+.field-legend button:hover,.field-legend button[aria-pressed=true]{background:#F1F5F3}
+.field-legend button:focus-visible{outline:2px solid var(--k-accent);outline-offset:-2px}
+.field-legend b{font:500 32px/1 var(--k-fd)}
+.field-legend span{font-size:13px;color:var(--k-muted)}
+.tip{position:absolute;pointer-events:none;max-width:280px;padding:12px 14px;border-radius:var(--k-r);background:var(--k-fg);color:#fff;font-size:14px;line-height:1.35;opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s;z-index:2}
+.tip.on{opacity:1;transform:none}
+.tip small{display:block;color:#A9C6BF;font-size:12px;margin-bottom:4px}
+.field-cap{position:absolute;left:20px;top:16px;font-size:14px;color:var(--k-muted);pointer-events:none}
+@media (max-width:760px){.field canvas{height:360px}.field-legend{grid-template-columns:1fr 1fr}.field-legend button:nth-child(2){border-right:0}.field-legend button:nth-child(-n+2){border-bottom:1px solid var(--k-line)}}
+</style>
+</head>
+<body>
+<header><div class="w"><b>Conversion Library</b><nav aria-label="Main"><a href="#method">Method</a><a href="#evidence">Evidence</a><a href="#reviews">Members</a><a href="#pricing">Access</a></nav><button data-checkout>Get access</button></div></header>
+<main>
+<section class="hero" data-hero>
+  <div class="w grid">
+    <div style="grid-column:span 8">
+      <h1 data-tech="CP-016 headline · C;AU-012 design look · B">The evidence-based reference for landing page elements.</h1>
+      <p class="lead" data-tech="CP-013 mechanism · C;AU-013 precise numbers · B">47 elements and 471 layouts, each documented with its placement in pixels, operating rules, common mistakes and the principles behind it, graded A to D from 822 sources.</p>
+      <div class="hero-form" data-render="capture" data-id="h-em" data-label="Request the free sample" data-tech="IP-002 foot-in-the-door · A;FD-076 because · B"></div>
+    </div>
+    <aside class="cred" data-tech="SP-017 rating + count · A;AU-001 authority · B">
+      <span data-render="rating"></span>
+      <span data-render="avatars"></span>
+      <dl><dt data-fill="product.cards"></dt><dd>principle cards, sourced and graded</dd><dt data-fill="product.gradeA"></dt><dd>backed by meta-analyses or replicated field experiments</dd><dt data-fill="product.darkPatterns"></dt><dd>layouts marked as dark patterns, with the law they break</dd></dl>
+    </aside>
+  </div>
+</section>
+<div class="logos" data-tech="SP-001 logos · B"><div class="w"><p>Members include teams at</p><div data-render="logos"></div></div></div>
+
+<section><div class="w grid"><div class="side"><span class="no">The problem</span><h2 data-tech="AU-019 two-sided · A">Conversion advice rarely cites how strong it is.</h2></div><div class="main" data-render="problems"></div></div></section>
+
+<section id="method">
+  <div class="w grid">
+    <div class="side"><span class="no">The method</span><h2 data-tech="CP-013 mechanism · C;AU-021 transparency · A">Every element is documented the same way.</h2><p class="lead">So you can compare them, check a page against them, and know what to test first.</p></div>
+    <div class="main">
+      <div class="spec" data-tech="AT-020 picture · B;RR-014 try first · B">
+        <div class="pv"><div id="demo"></div></div>
+        <div><h3>Rating line</h3><p style="color:var(--k-muted);font-size:15px">Stars, the average to one decimal and the number of ratings, next to the title or the CTA.</p>
+          <dl><div><dt>Placement</dt><dd>Within 16–32 px of the headline or the primary CTA, in the first viewport.</dd></div><div><dt>Rule</dt><dd>Always stars + one-decimal average + count. An average without the count is not trusted.</dd></div><div><dt>Strongest principle</dt><dd><span class="gr">A</span>SP-017 Review volume vs valence, meta-analysis</dd></div><div><dt>In the library</dt><dd>10 layouts, from the Amazon inline pattern to a mobile compact line.</dd></div></dl>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="evidence">
+  <div class="w grid">
+    <div class="side"><span class="no">The evidence</span><h2>Four grades, stated on every principle.</h2></div>
+    <div class="main">
+      <p class="lead" style="margin:0">Build the page on A and B. Treat C as hypotheses to test. Use D only knowing it is unproven.</p>
+      <div class="field" data-tech="AU-021 transparency · A;AT-020 picture · B">
+        <canvas id="field" aria-label="822 principle cards arranged by evidence grade: 61 A, 260 B, 381 C, 120 D. Hover a dot to read the card."></canvas>
+        <p class="field-cap" id="field-cap">822 principle cards</p>
+        <div class="tip" id="tip" role="status"></div>
+        <div class="field-legend" role="group" aria-label="Highlight a grade">
+          <button type="button" aria-pressed="false" data-g="A"><b data-fill="product.gradeA"></b><span>A. Meta-analyses or consistent field experiments</span></button>
+          <button type="button" aria-pressed="false" data-g="B"><b data-fill="product.gradeB"></b><span>B. At least one solid study or large real test</span></button>
+          <button type="button" aria-pressed="false" data-g="C"><b>381</b><span>C. Practitioner tests, vendor data, consensus</span></button>
+          <button type="button" aria-pressed="false" data-g="D"><b>120</b><span>D. Contested or unproven</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section><div class="w grid"><div class="side"><span class="no">Contents</span><h2 data-tech="CP-049 fascinations · C">Questions the library answers</h2></div><div class="main" data-render="inside"></div></div></section>
+
+<section id="reviews">
+  <div class="w grid">
+    <div class="side"><span class="no">Members</span><h2 data-tech="SP-035 results · C;SP-059 verified · B">Used on real pages, measured after.</h2><div style="margin-top:32px" data-render="summary" data-tech="SP-016 below 5.0 · B;AU-018 one flaw · B"></div></div>
+    <div class="main"><div data-render="testimonials" data-limit="4"></div><div style="margin-top:48px" data-render="stats" data-tech="AU-013 numbers · B;SP-007 dynamic norm · B"></div></div>
+  </div>
+</section>
+
+<section><div class="w grid"><div class="side"><span class="no">Author</span><h2>Who maintains it</h2></div><div class="main" data-render="founder" data-tech="AU-001 authority · B;SP-043 face · B"></div></div></section>
+
+<section><div class="w"><span class="no" style="display:block;color:var(--k-muted);font-size:14px;margin-bottom:12px">Alternatives</span><h2 data-tech="AF-011 comparison · B;PR-001 anchor · B">How it compares</h2><div style="margin-top:40px" data-render="compare"></div></div></section>
+
+<section id="pricing">
+  <div class="w">
+    <span class="no" style="display:block;color:var(--k-muted);font-size:14px;margin-bottom:12px">Access</span><h2 data-tech="PR-080 price after value · B" style="margin-bottom:40px">One payment, lifetime access</h2>
+    <div class="offer">
+      <div data-tech="PR-069 value stack · C;PR-071 bonus · C"><h3>Included</h3><div data-render="stack"></div></div>
+      <div>
+        <div data-render="price" data-tech="PR-001 anchor · B;PR-013 charm · A;PR-025 per day · B"></div>
+        <div data-render="countdown" data-tech="SC-050 credible urgency · B;FD-076 reason · B"></div>
+        <div data-render="seats" data-tech="SC-023 seats · B;SC-031 bonus · C"></div>
+        <div data-render="buy"></div>
+        <button class="k-plain" data-checkout data-plan="team">Institutional or team licence, up to 5 people: €449</button>
+      </div>
+    </div>
+    <div data-render="guarantee" data-tech="RR-010 60 days · A;RR-016 named · C"></div>
+  </div>
+</section>
+
+<section><div class="w grid"><div class="side"><span class="no">Fit</span><h2 data-tech="CP-079 for / not for · C">Who it is for</h2></div><div class="main" data-render="fit"></div></div></section>
+<section><div class="w grid"><div class="side"><span class="no">FAQ</span><h2 data-tech="CP-075 FAQ · D">Common questions</h2></div><div class="main" data-render="faq"></div></div></section>
+
+<section class="close"><div class="w grid"><div class="side"><h2>Review a sample before you decide.</h2></div><div class="main"><div data-render="capture" data-id="c-em" data-label="Request the free sample"></div><p class="k-micro" style="margin-top:16px" data-tech="CP-069 P.S. · C">Founding price €149 for <span data-days-left></span> more. From 1 December, €299.</p></div></div></section>
+</main>
+<footer><div class="w"><span>Conversion Library, maintained by Jacopo Damiani</span><span>Sources and grades from the conversion study, 822 cards.</span></div></footer>
+<script src="data.js"></script>
+<script src="cards.js"></script>
+<script src="kit.js"></script>
+<script src="../explore/live.js"></script>
+<script>CLLive.ready.then(()=>CLLive.mount(demo,'rating-line',{width:640}));</script>
+
+<script>
+/* Overdrive: canvas 2D, 822 real cards. Scattered on load, they settle into four grade columns when the
+   section enters the viewport. Hover or tap reads the card; legend buttons highlight a grade. Sleeps at rest. */
+(function(){
+  const cv=document.getElementById('field'),ctx=cv.getContext('2d'),tip=document.getElementById('tip'),cap=document.getElementById('field-cap');
+  const C=window.LP_CARDS||[],reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const GR=['A','B','C','D'],col={A:'#0E5A4E',B:'#3F8F7E',C:'#8DBAAE',D:'#C9D6D1'};
+  const P=C.map(([id,name,g],i)=>({id,name,g,x:0,y:0,tx:0,ty:0,sx:0,sy:0,seed:(i*9301+49297)%233280/233280}));
+  let W=0,H=0,dpr=1,R=3,settled=false,t0=0,hover=null,focusG=null,raf=0;
+  function layout(){
+    const r=cv.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    const pad=24,colW=(W-pad*2)/4,top=56,bottom=H-20;
+    const cnt={A:0,B:0,C:0,D:0};
+    // dot size so the tallest column (381) fits
+    const per=Math.max(6,Math.floor(colW*.82/8));R=Math.max(1.6,Math.min(4,per/2.6));
+    const cols=Math.floor(colW*.86/(R*2.6));
+    P.forEach(p=>{const gi=GR.indexOf(p.g),k=cnt[p.g]++;const cx=pad+gi*colW+colW*.07,row=Math.floor(k/cols),c=k%cols;
+      p.tx=cx+c*R*2.6+R;p.ty=bottom-row*R*2.6-R;
+      p.sx=pad+p.seed*(W-pad*2);p.sy=top+((p.seed*7.13)%1)*(bottom-top);
+      if(!settled){p.x=p.sx;p.y=p.sy}else{p.x=p.tx;p.y=p.ty}});
+  }
+  function draw(now){
+    raf=0;const t=settled?Math.min(1,(now-t0)/1600):0;let moving=false;
+    ctx.clearRect(0,0,W,H);
+    for(const p of P){
+      if(settled){const d=Math.min(1,Math.max(0,(t*1.6-p.seed*.6)));const e=1-Math.pow(1-d,4);p.x=p.sx+(p.tx-p.sx)*e;p.y=p.sy+(p.ty-p.sy)*e;if(d<1)moving=true}
+      const dim=focusG&&p.g!==focusG;
+      ctx.globalAlpha=dim?.15:1;ctx.fillStyle=col[p.g];
+      ctx.beginPath();ctx.arc(p.x,p.y,p===hover?R*2:R,0,6.283);ctx.fill();
+    }
+    ctx.globalAlpha=1;
+    if(settled&&t>.9){ctx.fillStyle='#4F5E5A';ctx.font='500 13px Author, sans-serif';const colW=(W-48)/4;GR.forEach((g,i)=>ctx.fillText('Grade '+g,24+i*colW+colW*.07,40))}
+    if(moving)raf=requestAnimationFrame(draw);
+  }
+  const redraw=()=>{if(!raf)raf=requestAnimationFrame(draw)};
+  function pick(x,y){let best=null,bd=(R*3)**2;for(const p of P){const d=(p.x-x)**2+(p.y-y)**2;if(d<bd){bd=d;best=p}}return best}
+  function show(e){const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,p=pick(x,y);
+    if(p!==hover){hover=p;redraw()}
+    if(!p){tip.classList.remove('on');return}
+    tip.innerHTML=`<small>${p.id} · grade ${p.g}</small>${p.name}`;tip.classList.add('on');
+    const tw=tip.offsetWidth;tip.style.left=Math.min(W-tw-8,Math.max(8,p.x-tw/2))+'px';tip.style.top=Math.max(8,p.y-tip.offsetHeight-14)+'px'}
+  cv.addEventListener('pointermove',show);cv.addEventListener('pointerdown',show);
+  cv.addEventListener('pointerleave',()=>{hover=null;tip.classList.remove('on');redraw()});
+  document.querySelectorAll('.field-legend button').forEach(b=>b.onclick=()=>{const on=focusG!==b.dataset.g;focusG=on?b.dataset.g:null;
+    document.querySelectorAll('.field-legend button').forEach(x=>x.setAttribute('aria-pressed',x===b&&on));
+    cap.textContent=on?P.filter(p=>p.g===focusG).length+' cards graded '+focusG:'822 principle cards';redraw()});
+  layout();
+  if(reduce){settled=true;t0=-1e9;layout();redraw()}
+  else{redraw();new IntersectionObserver(([e],o)=>{if(e.isIntersecting){settled=true;t0=performance.now();redraw();o.disconnect()}},{threshold:.45}).observe(cv)}
+  new ResizeObserver(()=>{layout();redraw()}).observe(cv);
+})();
+</script>
+</body>
+</html>

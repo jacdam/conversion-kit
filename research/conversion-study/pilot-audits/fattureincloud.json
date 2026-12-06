@@ -1,0 +1,771 @@
+{
+ "url": "https://www.fattureincloud.it",
+ "slug": "fattureincloud",
+ "collectedAt": "2026-11-20T19:00:38.610Z",
+ "viewports": {
+  "mobile": {
+   "title": "Fattura elettronica e fatturazione online | Fatture in Cloud",
+   "desc": "Prova Gratis Fatture in Cloud: il software di fatturazione elettronica online e su APP che ti aiuta gestire l'attività. Semplificati la vita.",
+   "lang": "it",
+   "vh": 664,
+   "pageH": 16182,
+   "sw": 390,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Il software di fatturazione elettronica semplice ora, potente quando cresci",
+     "y": 126,
+     "h": 186,
+     "w": 360
+    },
+    {
+     "tag": "H2",
+     "text": "Fattura elettronica e gestione aziendale completa, per ogni Partita IVA",
+     "y": 1300,
+     "h": 164,
+     "w": 360
+    },
+    {
+     "tag": "H3",
+     "text": "Imprese",
+     "y": 1757,
+     "h": 28,
+     "w": 308
+    },
+    {
+     "tag": "H3",
+     "text": "Forfettari",
+     "y": 2259,
+     "h": 28,
+     "w": 308
+    },
+    {
+     "tag": "H3",
+     "text": "Professionisti",
+     "y": 2787,
+     "h": 28,
+     "w": 308
+    },
+    {
+     "tag": "H2",
+     "text": "Preventivo, fattura elettronica e incasso: tutto sotto controllo",
+     "y": 3064,
+     "h": 123,
+     "w": 360
+    },
+    {
+     "tag": "H3",
+     "text": "Emetti preventivo e fattura elettronica in pochi secondi",
+     "y": 3306,
+     "h": 56,
+     "w": 340
+    },
+    {
+     "tag": "H3",
+     "text": "Gestisci i pagamenti e verifica i dati della tua attività",
+     "y": 3509,
+     "h": 56,
+     "w": 340
+    },
+    {
+     "tag": "H3",
+     "text": "Il tuo commercialista è connesso",
+     "y": 3761,
+     "h": 28,
+     "w": 340
+    },
+    {
+     "tag": "H2",
+     "text": "Dati concreti, risultati reali: i numeri di Fatture in Cloud",
+     "y": 4255,
+     "h": 123,
+     "w": 360
+    },
+    {
+     "tag": "H3",
+     "text": "Partite IVA",
+     "y": 4437,
+     "h": 20,
+     "w": 310
+    },
+    {
+     "tag": "H3",
+     "text": "Valutazione dei clienti",
+     "y": 4661,
+     "h": 20,
+     "w": 310
+    },
+    {
+     "tag": "H3",
+     "text": "Commercialisti",
+     "y": 4885,
+     "h": 20,
+     "w": 310
+    },
+    {
+     "tag": "H2",
+     "text": "Passa a Fatture in Cloud: è semplice!",
+     "y": 5121,
+     "h": 82,
+     "w": 360
+    },
+    {
+     "tag": "H2",
+     "text": "Le funzionalità di Fatture in Cloud",
+     "y": 6022,
+     "h": 82,
+     "w": 360
+    },
+    {
+     "tag": "H3",
+     "text": "Fatturazione Elettronica veloce",
+     "y": 6138,
+     "h": 71,
+     "w": 360
+    },
+    {
+     "tag": "H3",
+     "text": "Preventivi",
+     "y": 7669,
+     "h": 28,
+     "w": 310
+    },
+    {
+     "tag": "H3",
+     "text": "App mobile",
+     "y": 7987,
+     "h": 28,
+     "w": 310
+    },
+    {
+     "tag": "H3",
+     "text": "Analisi e report",
+     "y": 8304,
+     "h": 28,
+     "w": 310
+    },
+    {
+     "tag": "H3",
+     "text": "Connessione con il commercialista",
+     "y": 8641,
+     "h": 56,
+     "w": 310
+    },
+    {
+     "tag": "H3",
+     "text": "Magazzino",
+     "y": 8983,
+     "h": 28,
+     "w": 310
+    },
+    {
+     "tag": "H3",
+     "text": "Acquisti",
+     "y": 9297,
+     "h": 28,
+     "w": 310
+    },
+    {
+     "tag": "H2",
+     "text": "Cosa dicono i nostri clienti",
+     "y": 9673,
+     "h": 82,
+     "w": 360
+    },
+    {
+     "tag": "H2",
+     "text": "Integrazioni con altri software",
+     "y": 11328,
+     "h": 82,
+     "w": 360
+    },
+    {
+     "tag": "H2",
+     "text": "Prova Fatture in Cloud gratis",
+     "y": 12373,
+     "h": 83,
+     "w": 291
+    },
+    {
+     "tag": "H2",
+     "text": "Domande frequenti su Fatture in Cloud",
+     "y": 13109,
+     "h": 71,
+     "w": 360
+    },
+    {
+     "tag": "H3",
+     "text": "Posso importare i dati dal mio vecchio gestionale?",
+     "y": 13230,
+     "h": 40,
+     "w": 336
+    },
+    {
+     "tag": "H3",
+     "text": "Da quali gestionali posso passare a Fatture in Cloud?",
+     "y": 13303,
+     "h": 40,
+     "w": 336
+    },
+    {
+     "tag": "H3",
+     "text": "Cosa succede dopo la prova gratuita di Fatture in Cloud?",
+     "y": 13376,
+     "h": 40,
+     "w": 336
+    },
+    {
+     "tag": "H3",
+     "text": "Cosa è incluso nel piano da 4€/mese?",
+     "y": 13449,
+     "h": 20,
+     "w": 336
+    },
+    {
+     "tag": "H3",
+     "text": "La conservazione sostitutiva è inclusa?",
+     "y": 13502,
+     "h": 40,
+     "w": 336
+    },
+    {
+     "tag": "H3",
+     "text": "Il mio commercialista deve pagare per accedere?",
+     "y": 13575,
+     "h": 40,
+     "w": 336
+    },
+    {
+     "tag": "H3",
+     "text": "Come funziona l’assistenza di Fatture in Cloud?",
+     "y": 13648,
+     "h": 40,
+     "w": 336
+    },
+    {
+     "tag": "H3",
+     "text": "Posso usare Fatture in Cloud da più dispositivi?",
+     "y": 13721,
+     "h": 40,
+     "w": 336
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Toggle navigation",
+     "y": 4,
+     "h": 50,
+     "w": 54,
+     "fixed": false
+    },
+    {
+     "text": "PROVALO GRATIS",
+     "y": 516,
+     "h": 59,
+     "w": 212,
+     "fixed": false
+    },
+    {
+     "text": "sondaggio di qualità.",
+     "y": 4757,
+     "h": 43,
+     "w": 275,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI TUTTE LE FUNZIONALITÀ",
+     "y": 9544,
+     "h": 58,
+     "w": 308,
+     "fixed": false
+    },
+    {
+     "text": "GUARDA LE TESTIMONIANZE",
+     "y": 11201,
+     "h": 58,
+     "w": 276,
+     "fixed": false
+    },
+    {
+     "text": "TUTTE LE INTEGRAZIONI",
+     "y": 12174,
+     "h": 58,
+     "w": 245,
+     "fixed": false
+    },
+    {
+     "text": "PROVA GRATIS",
+     "y": 12847,
+     "h": 59,
+     "w": 241,
+     "fixed": false
+    },
+    {
+     "text": "Termini e condizioni",
+     "y": 15705,
+     "h": 42,
+     "w": 302,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "Il software di fatturazione elettronica semplice ora, potente quando cresci | Fattura elettronica, preventivi, scadenze e pagamenti. Tutto in un unico programma | Connesso con il tuo commercialista in tempo reale | Arrivi da un altro gestionale? Trasferisci fatture e anagrafiche, senza stress | Registrati gratis* | +",
+   "screen2": "Fattura elettronica e gestione aziendale completa, per ogni Partita IVA",
+   "screen3": "Imprese | gestisci tutto da un posto solo",
+   "imgsAbove": [
+    {
+     "alt": "Fatture in Cloud",
+     "w": 120,
+     "h": 40
+    }
+   ],
+   "loadMs": 1518,
+   "lcp": 1916
+  },
+  "desktop": {
+   "title": "Fattura elettronica e fatturazione online | Fatture in Cloud",
+   "desc": "Prova Gratis Fatture in Cloud: il software di fatturazione elettronica online e su APP che ti aiuta gestire l'attività. Semplificati la vita.",
+   "lang": "it",
+   "vh": 768,
+   "pageH": 9073,
+   "sw": 1366,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Il software di fatturazione elettronica semplice ora, potente quando cresci",
+     "y": 248,
+     "h": 144,
+     "w": 555
+    },
+    {
+     "tag": "H2",
+     "text": "Fattura elettronica e gestione aziendale completa, per ogni Partita IVA",
+     "y": 1010,
+     "h": 100,
+     "w": 790
+    },
+    {
+     "tag": "H3",
+     "text": "Imprese",
+     "y": 1415,
+     "h": 30,
+     "w": 294
+    },
+    {
+     "tag": "H3",
+     "text": "Forfettari",
+     "y": 1417,
+     "h": 30,
+     "w": 294
+    },
+    {
+     "tag": "H3",
+     "text": "Professionisti",
+     "y": 1413,
+     "h": 30,
+     "w": 294
+    },
+    {
+     "tag": "H2",
+     "text": "Preventivo, fattura elettronica e incasso: tutto sotto controllo",
+     "y": 1802,
+     "h": 100,
+     "w": 790
+    },
+    {
+     "tag": "H3",
+     "text": "Emetti preventivo e fattura elettronica in pochi secondi",
+     "y": 2016,
+     "h": 60,
+     "w": 535
+    },
+    {
+     "tag": "H3",
+     "text": "Gestisci i pagamenti e verifica i dati della tua attività",
+     "y": 2200,
+     "h": 60,
+     "w": 535
+    },
+    {
+     "tag": "H3",
+     "text": "Il tuo commercialista è connesso",
+     "y": 2408,
+     "h": 30,
+     "w": 535
+    },
+    {
+     "tag": "H2",
+     "text": "Dati concreti, risultati reali: i numeri di Fatture in Cloud",
+     "y": 2622,
+     "h": 100,
+     "w": 790
+    },
+    {
+     "tag": "H3",
+     "text": "Partite IVA",
+     "y": 2802,
+     "h": 23,
+     "w": 296
+    },
+    {
+     "tag": "H3",
+     "text": "Valutazione dei clienti",
+     "y": 2802,
+     "h": 23,
+     "w": 296
+    },
+    {
+     "tag": "H3",
+     "text": "Commercialisti",
+     "y": 2802,
+     "h": 23,
+     "w": 296
+    },
+    {
+     "tag": "H2",
+     "text": "Passa a Fatture in Cloud: è semplice!",
+     "y": 3101,
+     "h": 50,
+     "w": 663
+    },
+    {
+     "tag": "H2",
+     "text": "Le funzionalità di Fatture in Cloud",
+     "y": 3750,
+     "h": 50,
+     "w": 604
+    },
+    {
+     "tag": "H3",
+     "text": "Fatturazione Elettronica veloce",
+     "y": 3891,
+     "h": 40,
+     "w": 555
+    },
+    {
+     "tag": "H3",
+     "text": "Preventivi",
+     "y": 4799,
+     "h": 30,
+     "w": 296
+    },
+    {
+     "tag": "H3",
+     "text": "App mobile",
+     "y": 4799,
+     "h": 30,
+     "w": 296
+    },
+    {
+     "tag": "H3",
+     "text": "Analisi e report",
+     "y": 4799,
+     "h": 30,
+     "w": 296
+    },
+    {
+     "tag": "H3",
+     "text": "Connessione con il commercialista",
+     "y": 5132,
+     "h": 60,
+     "w": 296
+    },
+    {
+     "tag": "H3",
+     "text": "Magazzino",
+     "y": 5132,
+     "h": 30,
+     "w": 296
+    },
+    {
+     "tag": "H3",
+     "text": "Acquisti",
+     "y": 5132,
+     "h": 30,
+     "w": 296
+    },
+    {
+     "tag": "H2",
+     "text": "Cosa dicono i nostri clienti",
+     "y": 5570,
+     "h": 50,
+     "w": 1140
+    },
+    {
+     "tag": "H2",
+     "text": "Integrazioni con altri software",
+     "y": 6352,
+     "h": 50,
+     "w": 538
+    },
+    {
+     "tag": "H2",
+     "text": "Prova Fatture in Cloud gratis",
+     "y": 7020,
+     "h": 104,
+     "w": 499
+    },
+    {
+     "tag": "H2",
+     "text": "Domande frequenti su Fatture in Cloud",
+     "y": 7483,
+     "h": 40,
+     "w": 1140
+    },
+    {
+     "tag": "H3",
+     "text": "Posso importare i dati dal mio vecchio gestionale?",
+     "y": 7580,
+     "h": 22,
+     "w": 970
+    },
+    {
+     "tag": "H3",
+     "text": "Da quali gestionali posso passare a Fatture in Cloud?",
+     "y": 7635,
+     "h": 22,
+     "w": 970
+    },
+    {
+     "tag": "H3",
+     "text": "Cosa succede dopo la prova gratuita di Fatture in Cloud?",
+     "y": 7690,
+     "h": 22,
+     "w": 970
+    },
+    {
+     "tag": "H3",
+     "text": "Cosa è incluso nel piano da 4€/mese?",
+     "y": 7745,
+     "h": 22,
+     "w": 970
+    },
+    {
+     "tag": "H3",
+     "text": "La conservazione sostitutiva è inclusa?",
+     "y": 7800,
+     "h": 22,
+     "w": 970
+    },
+    {
+     "tag": "H3",
+     "text": "Il mio commercialista deve pagare per accedere?",
+     "y": 7855,
+     "h": 22,
+     "w": 970
+    },
+    {
+     "tag": "H3",
+     "text": "Come funziona l’assistenza di Fatture in Cloud?",
+     "y": 7910,
+     "h": 22,
+     "w": 970
+    },
+    {
+     "tag": "H3",
+     "text": "Posso usare Fatture in Cloud da più dispositivi?",
+     "y": 7965,
+     "h": 22,
+     "w": 970
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Supporto",
+     "y": 16,
+     "h": 56,
+     "w": 100,
+     "fixed": false
+    },
+    {
+     "text": "ACCEDI",
+     "y": 16,
+     "h": 56,
+     "w": 162,
+     "fixed": false
+    },
+    {
+     "text": "Dedicato a",
+     "y": 96,
+     "h": 56,
+     "w": 153,
+     "fixed": false
+    },
+    {
+     "text": "Caratteristiche",
+     "y": 96,
+     "h": 56,
+     "w": 185,
+     "fixed": false
+    },
+    {
+     "text": "Versioni & Prezzi",
+     "y": 96,
+     "h": 56,
+     "w": 169,
+     "fixed": false
+    },
+    {
+     "text": "Commercialisti",
+     "y": 96,
+     "h": 56,
+     "w": 155,
+     "fixed": false
+    },
+    {
+     "text": "Formazione",
+     "y": 96,
+     "h": 56,
+     "w": 163,
+     "fixed": false
+    },
+    {
+     "text": "PROVALO GRATIS",
+     "y": 585,
+     "h": 61,
+     "w": 229,
+     "fixed": false
+    },
+    {
+     "text": "Scopri per le imprese",
+     "y": 1632,
+     "h": 26,
+     "w": 294,
+     "fixed": false
+    },
+    {
+     "text": "Scopri per forfettari",
+     "y": 1632,
+     "h": 26,
+     "w": 294,
+     "fixed": false
+    },
+    {
+     "text": "Scopri per professionisti",
+     "y": 1632,
+     "h": 26,
+     "w": 294,
+     "fixed": false
+    },
+    {
+     "text": "sondaggio di qualità.",
+     "y": 2911,
+     "h": 43,
+     "w": 275,
+     "fixed": false
+    },
+    {
+     "text": "Scopri la fatturazione elettronica",
+     "y": 4141,
+     "h": 24,
+     "w": 320,
+     "fixed": false
+    },
+    {
+     "text": "Scopri la gestione pagamenti",
+     "y": 4598,
+     "h": 24,
+     "w": 289,
+     "fixed": false
+    },
+    {
+     "text": "Vai ai preventivi",
+     "y": 4953,
+     "h": 26,
+     "w": 296,
+     "fixed": false
+    },
+    {
+     "text": "Vai all'app mobile",
+     "y": 4953,
+     "h": 26,
+     "w": 296,
+     "fixed": false
+    },
+    {
+     "text": "Vai a Analisi e Report",
+     "y": 4953,
+     "h": 26,
+     "w": 296,
+     "fixed": false
+    },
+    {
+     "text": "Vai a Commercialista connesso",
+     "y": 5293,
+     "h": 26,
+     "w": 296,
+     "fixed": false
+    },
+    {
+     "text": "Vai alla Gestione Magazzino",
+     "y": 5293,
+     "h": 26,
+     "w": 296,
+     "fixed": false
+    },
+    {
+     "text": "Vai agli Acquisti",
+     "y": 5293,
+     "h": 26,
+     "w": 296,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI TUTTE LE FUNZIONALITÀ",
+     "y": 5399,
+     "h": 58,
+     "w": 308,
+     "fixed": false
+    },
+    {
+     "text": "GUARDA LE TESTIMONIANZE",
+     "y": 6182,
+     "h": 58,
+     "w": 276,
+     "fixed": false
+    },
+    {
+     "text": "TUTTE LE INTEGRAZIONI",
+     "y": 6725,
+     "h": 58,
+     "w": 245,
+     "fixed": false
+    },
+    {
+     "text": "PROVA GRATIS",
+     "y": 7161,
+     "h": 61,
+     "w": 435,
+     "fixed": false
+    }
+   ],
+   "inputs": [
+    {
+     "name": "search",
+     "type": "text",
+     "label": "",
+     "placeholder": "Cerca nel sito",
+     "autocomplete": null,
+     "y": 113
+    }
+   ],
+   "screen1": "Supporto | Versioni & Prezzi | Commercialisti | Il software di fatturazione elettronica semplice ora, potente quando cresci | Fattura elettronica, preventivi, scadenze e pagamenti. Tutto in un unico programma | Connesso con il tuo commercialista in tempo reale | Arrivi da un altro gestionale? Trasferisci fatture e anagrafiche, senza stress | Registrati gratis* | +",
+   "screen2": "Fattura elettronica e gestione aziendale completa, per ogni Partita IVA | Imprese | gestisci tutto da un posto solo | Forfettari | da 4€ al mese | Compili le fatture elettroniche in pochi secondi | Professionisti | Gestisci clienti, preventivi e fatture con un solo gestionale",
+   "screen3": "Preventivo, fattura elettronica e incasso: tutto sotto controllo | Con Fatture in Cloud gestisci la tua attività in modo semplice e con un unico gestionale di fatturazione elettronica. | Emetti preventivo e fattura elettronica in pochi secondi | Crea il preventivo mentre sei ancora dal cliente e trasformalo in fattura in un clic. Zero copia-incolla, zero errori, zero tempo perso. Concentrati su ciò che conta davvero. | Gestisci i pagamenti e verifica i dati della tua attività | Ricevi pagamenti dai clienti, emetti bonifici ai fornitori e registra entrate e uscite in automatico. Fatturato, costi, prodotti e clienti migliori: tutti i dati sono sempre pronti, quando ti servono, per aiutarti a prendere decisioni migliori.",
+   "imgsAbove": [
+    {
+     "alt": "Fatture in Cloud",
+     "w": 109,
+     "h": 36
+    },
+    {
+     "alt": "screenshot-sw",
+     "w": 555,
+     "h": 555
+    }
+   ],
+   "loadMs": 1240,
+   "lcp": 812
+  }
+ }
+}

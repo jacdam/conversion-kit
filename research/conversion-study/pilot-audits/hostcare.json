@@ -1,0 +1,663 @@
+{
+ "url": "https://hostcare.it",
+ "slug": "hostcare",
+ "collectedAt": "2026-11-20T23:50:21.785Z",
+ "viewports": {
+  "mobile": {
+   "title": "Hosting WordPress Performante e Assistenza Tecnica WordPress",
+   "desc": "Lascia che il nostro team di esperti si prenda cura del tuo sito WordPress, offrendoti hosting affidabile, super performante e assistenza professionale",
+   "lang": "it-IT",
+   "vh": 664,
+   "pageH": 14670,
+   "sw": 390,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Hosting WordPress",
+     "y": 132,
+     "h": 114,
+     "w": 323
+    },
+    {
+     "tag": "H2",
+     "text": "Veloce. Sicuro. Professionale.",
+     "y": 266,
+     "h": 70,
+     "w": 323
+    },
+    {
+     "tag": "H2",
+     "text": "Hosting Potente e Affidabile per Ogni Esigenza",
+     "y": 888,
+     "h": 108,
+     "w": 303
+    },
+    {
+     "tag": "H3",
+     "text": "WordPress Starter",
+     "y": 1245,
+     "h": 45,
+     "w": 179
+    },
+    {
+     "tag": "H3",
+     "text": "WordPress PRO Multisite",
+     "y": 2253,
+     "h": 45,
+     "w": 240
+    },
+    {
+     "tag": "H3",
+     "text": "Hosting Reseller",
+     "y": 3281,
+     "h": 45,
+     "w": 157
+    },
+    {
+     "tag": "H2",
+     "text": "La qualità di un Hosting superiore, Assistenza Proattiva",
+     "y": 4332,
+     "h": 230,
+     "w": 310
+    },
+    {
+     "tag": "H2",
+     "text": "Il Pannello di Controllo",
+     "y": 6478,
+     "h": 92,
+     "w": 261
+    },
+    {
+     "tag": "H3",
+     "text": "Assistenza WordPress dedicata",
+     "y": 7562,
+     "h": 138,
+     "w": 343
+    },
+    {
+     "tag": "H3",
+     "text": "Aggiornamento WordPress",
+     "y": 7978,
+     "h": 60,
+     "w": 323
+    },
+    {
+     "tag": "H3",
+     "text": "Aggiornamento Plugins",
+     "y": 8391,
+     "h": 30,
+     "w": 323
+    },
+    {
+     "tag": "H3",
+     "text": "Aggiornamento Temi",
+     "y": 8870,
+     "h": 30,
+     "w": 323
+    },
+    {
+     "tag": "H3",
+     "text": "Piani di Assistenza WordPress / WooCommerce",
+     "y": 9309,
+     "h": 172,
+     "w": 343
+    },
+    {
+     "tag": "H3",
+     "text": "Installa WordPress in un click con Softaculous",
+     "y": 12789,
+     "h": 172,
+     "w": 323
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Preferenze di consenso",
+     "y": 612,
+     "h": 30,
+     "w": 30,
+     "fixed": true
+    },
+    {
+     "text": "Guarda i piani",
+     "y": 588,
+     "h": 58,
+     "w": 215,
+     "fixed": false
+    },
+    {
+     "text": "Richiedi una demo",
+     "y": 666,
+     "h": 58,
+     "w": 272,
+     "fixed": false
+    },
+    {
+     "text": "Scopri i piani",
+     "y": 1502,
+     "h": 58,
+     "w": 281,
+     "fixed": false
+    },
+    {
+     "text": "Scopri i piani",
+     "y": 2487,
+     "h": 56,
+     "w": 281,
+     "fixed": false
+    },
+    {
+     "text": "Scopri i piani",
+     "y": 3516,
+     "h": 58,
+     "w": 281,
+     "fixed": false
+    },
+    {
+     "text": "Voglio essere dei vostri",
+     "y": 7073,
+     "h": 76,
+     "w": 261,
+     "fixed": false
+    },
+    {
+     "text": "Piani di Assistenza WordPress",
+     "y": 8646,
+     "h": 76,
+     "w": 323,
+     "fixed": false
+    },
+    {
+     "text": "Inizia ora",
+     "y": 9994,
+     "h": 58,
+     "w": 263,
+     "fixed": false
+    },
+    {
+     "text": "Inizia ora",
+     "y": 10978,
+     "h": 58,
+     "w": 263,
+     "fixed": false
+    },
+    {
+     "text": "Inizia ora",
+     "y": 12003,
+     "h": 58,
+     "w": 263,
+     "fixed": false
+    },
+    {
+     "text": "Scegli il tuo piano Hosting",
+     "y": 13184,
+     "h": 76,
+     "w": 323,
+     "fixed": false
+    },
+    {
+     "text": "Migrazione da provider esterni",
+     "y": 13675,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    },
+    {
+     "text": "Contratto per la fornitura di servizi",
+     "y": 13715,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    },
+    {
+     "text": "Costi Extra Hostcare",
+     "y": 13755,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    },
+    {
+     "text": "Privacy policy",
+     "y": 13795,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    },
+    {
+     "text": "Informativa Protezione Dati Personali",
+     "y": 13835,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    },
+    {
+     "text": "Hosting WordPress Starter",
+     "y": 13962,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    },
+    {
+     "text": "Hosting WordPress PRO Multidominio",
+     "y": 14002,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    },
+    {
+     "text": "Hosting WordPress Dedicated",
+     "y": 14042,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    },
+    {
+     "text": "Hosting Reseller",
+     "y": 14082,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    },
+    {
+     "text": "Documentazione",
+     "y": 14210,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    },
+    {
+     "text": "Assistenza WordPress",
+     "y": 14250,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    },
+    {
+     "text": "Area Clienti",
+     "y": 14290,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    },
+    {
+     "text": "Supporto Commerciale",
+     "y": 14330,
+     "h": 40,
+     "w": 303,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "WEB | HOSTING | Hosting WordPress | Veloce. Sicuro. Professionale. | LiteSpeed Enterprise | Redis/Memcache | Assistenza WordPress | Guarda i piani",
+   "screen2": "Richiedi una demo | SCEGLI IL TUO PROSSIMO PIANO HOSTING | Hosting Potente e Affidabile per Ogni Esigenza | WordPress | Starter",
+   "screen3": "L’hosting ideale per progetti che hanno bisogno di poco spazio ma al contempo potenza e velocità. | da 49 | EUR / Anno + IVA | Scopri i piani | CloudLinux | da 10GB SSD NVMe | Dominio Gratuito ( .it - .eu ) | 1 | LiteSpeed Enterprise | 1vCPU AMD EPYC + 1GB Ram | cPanel | 30 giorni",
+   "imgsAbove": [
+    {
+     "alt": "Revisit consent button",
+     "w": 30,
+     "h": 30
+    },
+    {
+     "alt": "",
+     "w": 188,
+     "h": 30
+    }
+   ],
+   "loadMs": 601,
+   "lcp": 1340
+  },
+  "desktop": {
+   "title": "Hosting WordPress Performante e Assistenza Tecnica WordPress",
+   "desc": "Lascia che il nostro team di esperti si prenda cura del tuo sito WordPress, offrendoti hosting affidabile, super performante e assistenza professionale",
+   "lang": "it-IT",
+   "vh": 768,
+   "pageH": 6296,
+   "sw": 1366,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Hosting WordPress",
+     "y": 217,
+     "h": 57,
+     "w": 585
+    },
+    {
+     "tag": "H2",
+     "text": "Veloce. Sicuro. Professionale.",
+     "y": 294,
+     "h": 35,
+     "w": 585
+    },
+    {
+     "tag": "H2",
+     "text": "Hosting Potente e Affidabile per Ogni Esigenza",
+     "y": 686,
+     "h": 36,
+     "w": 1189
+    },
+    {
+     "tag": "H3",
+     "text": "WordPress Starter",
+     "y": 866,
+     "h": 45,
+     "w": 179
+    },
+    {
+     "tag": "H3",
+     "text": "WordPress PRO Multisite",
+     "y": 866,
+     "h": 45,
+     "w": 240
+    },
+    {
+     "tag": "H3",
+     "text": "Hosting Reseller",
+     "y": 866,
+     "h": 45,
+     "w": 157
+    },
+    {
+     "tag": "H2",
+     "text": "La qualità di un Hosting superiore, Assistenza Proattiva",
+     "y": 1911,
+     "h": 92,
+     "w": 1229
+    },
+    {
+     "tag": "H2",
+     "text": "Il Pannello di Controllo",
+     "y": 2661,
+     "h": 46,
+     "w": 554
+    },
+    {
+     "tag": "H3",
+     "text": "Assistenza WordPress dedicata",
+     "y": 3358,
+     "h": 46,
+     "w": 1229
+    },
+    {
+     "tag": "H3",
+     "text": "Aggiornamento WordPress",
+     "y": 3789,
+     "h": 30,
+     "w": 370
+    },
+    {
+     "tag": "H3",
+     "text": "Aggiornamento Plugins",
+     "y": 3787,
+     "h": 30,
+     "w": 370
+    },
+    {
+     "tag": "H3",
+     "text": "Aggiornamento Temi",
+     "y": 3787,
+     "h": 30,
+     "w": 370
+    },
+    {
+     "tag": "H3",
+     "text": "Piani di Assistenza WordPress / WooCommerce",
+     "y": 4253,
+     "h": 46,
+     "w": 1229
+    },
+    {
+     "tag": "H3",
+     "text": "Installa WordPress in un click con Softaculous",
+     "y": 5472,
+     "h": 92,
+     "w": 585
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Preferenze di consenso",
+     "y": 716,
+     "h": 30,
+     "w": 30,
+     "fixed": true
+    },
+    {
+     "text": "UPTIME STATUS",
+     "y": 0,
+     "h": 40,
+     "w": 97,
+     "fixed": false
+    },
+    {
+     "text": "ASSISTENZA WORDPRESS",
+     "y": 0,
+     "h": 40,
+     "w": 164,
+     "fixed": false
+    },
+    {
+     "text": "DOCS",
+     "y": 0,
+     "h": 40,
+     "w": 57,
+     "fixed": false
+    },
+    {
+     "text": "DOMINI",
+     "y": 0,
+     "h": 40,
+     "w": 64,
+     "fixed": false
+    },
+    {
+     "text": "CONTATTACI",
+     "y": 0,
+     "h": 40,
+     "w": 95,
+     "fixed": false
+    },
+    {
+     "text": "DATACENTER",
+     "y": 0,
+     "h": 40,
+     "w": 104,
+     "fixed": false
+    },
+    {
+     "text": "WordPress Hosting",
+     "y": 40,
+     "h": 80,
+     "w": 174,
+     "fixed": false
+    },
+    {
+     "text": "Apri il menu a discesa",
+     "y": 68,
+     "h": 24,
+     "w": 24,
+     "fixed": false
+    },
+    {
+     "text": "Hosting WooCommerce",
+     "y": 40,
+     "h": 80,
+     "w": 186,
+     "fixed": false
+    },
+    {
+     "text": "WP Performance",
+     "y": 40,
+     "h": 80,
+     "w": 138,
+     "fixed": false
+    },
+    {
+     "text": "Hosting Reseller",
+     "y": 40,
+     "h": 80,
+     "w": 137,
+     "fixed": false
+    },
+    {
+     "text": "VPS",
+     "y": 40,
+     "h": 80,
+     "w": 71,
+     "fixed": false
+    },
+    {
+     "text": "Apri il menu a discesa",
+     "y": 68,
+     "h": 24,
+     "w": 24,
+     "fixed": false
+    },
+    {
+     "text": "Domini",
+     "y": 40,
+     "h": 80,
+     "w": 91,
+     "fixed": false
+    },
+    {
+     "text": "Apri il menu a discesa",
+     "y": 68,
+     "h": 24,
+     "w": 24,
+     "fixed": false
+    },
+    {
+     "text": "Di Più",
+     "y": 40,
+     "h": 80,
+     "w": 82,
+     "fixed": false
+    },
+    {
+     "text": "Apri il menu a discesa",
+     "y": 68,
+     "h": 24,
+     "w": 24,
+     "fixed": false
+    },
+    {
+     "text": "Area Clienti",
+     "y": 63,
+     "h": 34,
+     "w": 118,
+     "fixed": false
+    },
+    {
+     "text": "Guarda i piani",
+     "y": 475,
+     "h": 58,
+     "w": 215,
+     "fixed": false
+    },
+    {
+     "text": "Richiedi una demo",
+     "y": 475,
+     "h": 58,
+     "w": 272,
+     "fixed": false
+    },
+    {
+     "text": "Scopri i piani",
+     "y": 1100,
+     "h": 58,
+     "w": 334,
+     "fixed": false
+    },
+    {
+     "text": "Scopri i piani",
+     "y": 1100,
+     "h": 56,
+     "w": 334,
+     "fixed": false
+    },
+    {
+     "text": "Scopri i piani",
+     "y": 1100,
+     "h": 58,
+     "w": 334,
+     "fixed": false
+    },
+    {
+     "text": "Voglio essere dei vostri",
+     "y": 3103,
+     "h": 58,
+     "w": 309,
+     "fixed": false
+    },
+    {
+     "text": "Piani di Assistenza WordPress",
+     "y": 4016,
+     "h": 58,
+     "w": 360,
+     "fixed": false
+    },
+    {
+     "text": "Inizia ora",
+     "y": 4785,
+     "h": 58,
+     "w": 316,
+     "fixed": false
+    },
+    {
+     "text": "Inizia ora",
+     "y": 4785,
+     "h": 58,
+     "w": 316,
+     "fixed": false
+    },
+    {
+     "text": "Inizia ora",
+     "y": 4785,
+     "h": 58,
+     "w": 316,
+     "fixed": false
+    },
+    {
+     "text": "Scegli il tuo piano Hosting",
+     "y": 5707,
+     "h": 58,
+     "w": 331,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "UPTIME STATUS | ASSISTENZA WORDPRESS | DOCS | DOMINI | CONTATTACI | Apri il menu a discesa | Hosting WooCommerce | WP Performance | Hosting Reseller | Apri il menu a discesa | Apri il menu a discesa | Apri il menu a discesa | WEB | HOSTING | Hosting WordPress | Veloce. Sicuro. Professionale. | LiteSpeed Enterprise | Redis/Memcache | Assistenza WordPress | Guarda i piani | Richiedi una demo | SCEGLI IL TUO PROSSIMO PIANO HOSTING | Hosting Potente e Affidabile per Ogni Esigenza",
+   "screen2": "WordPress | Starter | L’hosting ideale per progetti che hanno bisogno di poco spazio ma al contempo potenza e velocità. | da 49 | EUR / Anno + IVA | Scopri i piani | CloudLinux | da 10GB SSD NVMe | Dominio Gratuito ( .it - .eu ) | 1 | LiteSpeed Enterprise | 1vCPU AMD EPYC + 1GB Ram | cPanel | 30 giorni | WordPress | PRO Multisite | Più potenza e risorse per i tuoi progetti online. | da 130 | EUR / Anno + IVA | Scopri i piani | CloudLinux | da 15GB SSD NVMe | .it / .com / .net / .org / .info (1°anno) | Illimitati | LiteSpeed Enterprise | 2vCPU + 3GB Ram | cPanel | Hosting | Reseller | Scalabilità, prestazioni e gestione zero: rivendi hosting WordPress senza pensieri! | da 39 | EUR / Mese + IVA | Scopri i piani | CloudLinux | da 50GB SSD NVMe | illimitati | LiteSpeed Enterprise | 2vCPU AMD EPYC + 2GB vRAM (per ogni account) | cPanel | Whitelabel | 30 giorni",
+   "screen3": "LSCache + Redis + Memcache | Italia / Germania | Massima protezione da attacchi e Malware con Imunify360 | 30 giorni (Files 1 al giorno + Database ogni 6 ore) | LSCache + Redis + Memcache | Italia / Germania | Massima protezione da attacchi e Malware con Imunify360 | LSCache + Redis + Memcache | Italia / Germania | Massima protezione da attacchi e Malware con Imunify360 | IL TOP DELL'ASSISTENZA WORDPRESS | Performance Superiori | Con i nostri Server equipaggiati con cPanel + Litespeed + Redis, i tuoi siti WordPress andranno al massimo delle performance | Pannello di controllo cPanel | Con i nostri Server equipaggiati con cPanel + Litespeed, i tuoi siti WordPress andranno al massimo delle performance​ | Backups Offsite | Upgrade delle risorse",
+   "imgsAbove": [
+    {
+     "alt": "Revisit consent button",
+     "w": 30,
+     "h": 30
+    },
+    {
+     "alt": "",
+     "w": 188,
+     "h": 30
+    },
+    {
+     "alt": "Hosting WordPress Professionale",
+     "w": 491,
+     "h": 372
+    },
+    {
+     "alt": "Hosting WordPress",
+     "w": 35,
+     "h": 39
+    },
+    {
+     "alt": "Hosting WordPress",
+     "w": 72,
+     "h": 66
+    }
+   ],
+   "loadMs": 451,
+   "lcp": 384
+  }
+ }
+}

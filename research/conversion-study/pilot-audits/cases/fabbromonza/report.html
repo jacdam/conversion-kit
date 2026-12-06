@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit · fabbromonza.eu</title>
+<style>
+:root{--ink:#1c2430;--muted:#5b6673;--accent:#0b3a6b;--line:#e3e7ec;--bg:#fafbfc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:28px;line-height:1.25;margin:0 0 4px;color:var(--accent)}
+h2{font-size:21px;margin:44px 0 12px;color:var(--accent);border-bottom:2px solid var(--line);padding-bottom:6px}
+h3{font-size:17px;margin:28px 0 8px}
+p{margin:0 0 14px}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:14px;margin:0 0 6px}
+.grade{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:18px 20px;margin:26px 0}
+.grade .letter{font-size:44px;font-weight:800;color:#b42318;line-height:1}
+.grade p{margin:0;font-size:15px}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:#eef1f5;border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.b{display:inline-block;font-size:11px;font-weight:700;border-radius:3px;padding:0 6px;margin-left:2px;vertical-align:1px;color:#fff}
+.bA{background:#1a7f37}.bB{background:#4d7c0f}.bC{background:#b45309}.bD{background:#b42318}
+blockquote{margin:0 0 14px;padding:10px 16px;border-left:3px solid var(--line);color:var(--muted);font-style:italic}
+.lever{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 20px;margin:0 0 16px}
+.lever h3{margin:0 0 8px}
+.tablewrap{overflow-x:auto;margin:0 0 14px}
+table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#eef1f5;font-weight:700}
+ul{margin:0 0 14px;padding-left:22px}
+li{margin:0 0 6px}
+.changes li{margin:0 0 10px}
+.changes code{white-space:nowrap}
+footer{margin-top:50px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>Audit di conversione · fabbromonza.eu</h1>
+<p class="meta"><strong>Pagina analizzata:</strong> homepage (https://www.fabbromonza.eu/cms/), sito WordPress di un fabbro pronto intervento a Monza.</p>
+<p class="meta"><strong>Obiettivo di conversione:</strong> la telefonata (338 168 9649) per le emergenze e il preventivo via WhatsApp con foto della serratura.</p>
+<p class="meta"><strong>Base dati:</strong> rilevazione automatica del 20/11/2026 su mobile 390×664 e desktop 1366×768. Niente screenshot: dove serve l'occhio lo segnalo.</p>
+
+<div class="grade">
+  <div class="letter">D</div>
+  <p>Gli ingredienti ci sono — numero vero, promessa 24h/365, preventivo gratuito via WhatsApp, P.IVA e nome del titolare — ma sono sepolti sotto 8.765&nbsp;px di titoli in maiuscolo, senza un solo bottone di chiamata, una recensione o una foto di lavoro.</p>
+</div>
+
+<h2>Verdetto</h2>
+<p><strong>Il problema n.1: chi arriva dal telefono con la porta bloccata non trova niente da premere.</strong> Su mobile il primo schermo (664&nbsp;px utili) contiene logo, menu e banner cookie. Il numero compare come testo a 826&nbsp;px, cioè <strong>sotto</strong> la prima schermata. Non esiste un bottone fisso "Chiama ora": gli unici elementi fissi sono "Impostazioni" e "Accetto" dei cookie. La regola <code>MO-014</code> (click-to-call per servizi urgenti) dice il contrario: bottone <code>tel:</code> in barra fissa in basso e numero visibile nel primo schermo, perché nei servizi urgenti il mobile è dove si decide (Unbounce, <em>Conversion Benchmark Report</em>: nel legale, altro settore d'emergenza, il mobile converte più del desktop).</p>
+<p><strong>Voto: D.</strong> Non E perché gli ingredienti ci sono: numero vero, promessa 24h/365, preventivo gratuito via WhatsApp, P.IVA e nome del titolare ("Il Fabbro sig. Pietro"). Ma sono sepolti: il preventivo WhatsApp è un titolo di testo a 4.594&nbsp;px (~7 schermi di scorrimento), non un link. La pagina è lunga 8.765&nbsp;px, fatta di 54 heading in maiuscolo usati come testo, senza una recensione, una stella o una foto di lavoro. E su mobile il contenuto principale appare a 3,5&nbsp;s — oltre il limite di 2,5&nbsp;s (<code>ATF-013</code>).</p>
+
+<h2>Le 3 leve</h2>
+
+<div class="lever">
+<h3>1. Bottone "Chiama ora" fisso in basso su mobile + numero nel primo schermo</h3>
+<p>Barra fissa con due bottoni: <strong>[📞 Chiama ora]</strong> pieno + <strong>[WhatsApp]</strong> a contorno, sotto "Attivi 24h/365". Link <code>tel:+393381689649</code> e <code>wa.me/393381689649</code>. In alto, entro i primi 664&nbsp;px: "Fabbro a Monza, arrivo 24h su 24" + numero cliccabile.</p>
+<p><em>Perché:</em> <code>MO-014</code> (click-to-call, evidenza practitioner — Unbounce) e <code>ATF-007</code>/<code>ATF-001</code> (CTA sempre nella prima schermata — NN/g, <em>Scrolling and Attention</em>, 2018: ciò che sta appena sopra la piega è guardato il doppio di ciò che sta appena sotto). Oggi il primo "tasto" utile è a 826&nbsp;px.</p>
+<p><em>Dove:</em> barra fissa y = fondo viewport (~600–664 su mobile); numero in header, sopra i 300&nbsp;px.</p>
+</div>
+
+<div class="lever">
+<h3>2. Prova sociale vera: stelle Google + foto dei lavori</h3>
+<p>In pagina non c'è una sola recensione o foto di cantiere: solo autodichiarazioni ("Affidabilità e Onestà", y&nbsp;4.449). Chiedere la recensione Google dopo ogni intervento e mettere in alto "★ media reale · N recensioni Google" cliccabile verso la scheda, più 3–4 foto di porte aperte e serrature sostituite scattate dal sig. Pietro.</p>
+<p><em>Perché:</em> <code>SP-046</code><span class="b bB">B</span> (stelle vicino alla CTA — GoodUI pattern #6, 7 test, +3,1%), <code>SP-062</code><span class="b bB">B</span> (rating di terze parti — Google Ads Help), <code>AU-030</code><span class="b bB">B</span> (foto reali — NN/g eyetracking: le foto vere vengono guardate, le generiche ignorate). Il playbook "lead generation locale" mette le recensioni come leva n.1 per gli artigiani.</p>
+<p><em>Dove:</em> riga stelle subito sotto la headline nel primo schermo (<code>ATF-008</code>); foto lavori al posto dell'attuale muro di titoli tra y&nbsp;3000 e 4300.</p>
+</div>
+
+<div class="lever">
+<h3>3. Dimezzare il testo e trasformare il preventivo WhatsApp in un percorso di 2 tocchi</h3>
+<p>La promessa migliore della pagina — <em>"Preventivi Gratuiti. Mandate la foto della serratura via WhatsApp… in pochi minuti avrete il preventivo"</em> — è nascosta a 4.594&nbsp;px ed è solo testo. Portarla nel secondo schermo come bottone verde <code>wa.me</code> con messaggio precompilato. Il resto: spostare i ~20 link-città ("Fabbro Barlassina", "Fabbro Lazzate"…) in una pagina separata e riscrivere i titoli urlati in frasi corte.</p>
+<p><em>Perché:</em> <code>FD-016</code><span class="b bA">A</span> (fluidità di elaborazione: frasi brevi e semplici risultano più credibili), <code>AF-041</code> (Baymard: il 40% abbandona per costi non chiari) e <code>RC-024</code><span class="b bA">A</span> (speed-to-lead — Oldroyd et al., <em>HBR</em> 2011: contattare un lead entro un'ora moltiplica per ~7 la probabilità di qualificarlo): rispondere al WhatsApp in minuti vale più di qualunque modifica grafica.</p>
+<p><em>Dove:</em> blocco WhatsApp entro y ≈ 1.300 (secondo schermo mobile), ripetuto prima del footer.</p>
+</div>
+
+<h2>Lettura sezione per sezione</h2>
+<h3>Hero (mobile, 0–664 px)</h3>
+<p>Banner-immagine con alt "Fabbro Monza – SOS 24h/365 giorni – chiama 3381689649" (y&nbsp;137), nome sito, menu, cookie banner fisso in basso (bottoni a y&nbsp;601). La promessa c'è ma il numero non è un bottone, e il banner cookie occupa il fondo dello schermo proprio dove andrebbe la barra di chiamata (<code>MO-015</code>). L'H1 "FABBRO A MONZA" è a y&nbsp;1.078: fuori dalla prima schermata.</p>
+<h3>Prova</h3>
+<p>Assente. In più compaiono due P.IVA diverse nel secondo schermo (04366210161 e 03204460137) — da chiarire: a un cliente diffidente sembrano un errore. I pagamenti accettati (contanti, bancomat, carte — y&nbsp;5.307–5.545) sono un buon segnale: meritano di salire.</p>
+<h3>Offerta</h3>
+<p>"Preventivi gratuiti", "Trasparenza totale con prezzi preventivati prima degli interventi" (y&nbsp;4873): è la cosa giusta da dire (<code>AF-041</code>), detta troppo in basso. Nessuna fascia di prezzo indicativa (il playbook locale suggerisce prezzi o fasce, <code>PR-063</code>).</p>
+<h3>Obiezioni</h3>
+<p>Gestite solo con domande retoriche ("Hai bisogno di un Fabbro a Monza onesto?"). Mancano le due risposte che un cliente in emergenza cerca: <em>in quanto arrivi?</em> e <em>quanto costa l'uscita?</em>. Nessuna FAQ, nessuna garanzia sul lavoro (<code>RR-034</code>).</p>
+<h3>CTA-telefono</h3>
+<p>Il numero appare 4 volte nel testo (y 826, 4.625, 5.225, più il fisso 039 5788156 a 5.184) ma mai come bottone evidente, mai fisso. Se i numeri sono dentro immagini anziché link <code>tel:</code> — da verificare a occhio — è l'errore classico di <code>MO-014</code>.</p>
+<h3>Mobile</h3>
+<p>Pagina da 8.765&nbsp;px contro i 5.013 del desktop; caricamento 3,6&nbsp;s (desktop: 1,3&nbsp;s). Su desktop il menu occupa due righe con 18 voci in maiuscolo (y&nbsp;375–426): da ridurre a 5–6.</p>
+
+<h2>Appendice: fatti misurati</h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Misura</th><th>Mobile 390×664</th><th>Desktop 1366×768</th></tr></thead>
+<tbody>
+<tr><td>Title</td><td>"Fabbro Monza - SOS 24h/365 giorni – chiama 3381689649"</td><td>idem</td></tr>
+<tr><td>Altezza pagina</td><td>8.765 px (~13 schermi)</td><td>5.013 px</td></tr>
+<tr><td>Load / LCP</td><td>3.643 ms / 3.492 ms</td><td>1.348 ms / 536 ms</td></tr>
+<tr><td>Heading totali</td><td>54 (1 H1, molti H3 usati come paragrafi)</td><td>analoghi</td></tr>
+<tr><td>Posizione H1</td><td>y 1.078 (sotto la piega)</td><td>y 824 (sotto la piega)</td></tr>
+<tr><td>Primo numero di telefono</td><td>testo a y 826</td><td>testo nel primo schermo</td></tr>
+<tr><td>CTA fisse</td><td>solo cookie ("Impostazioni", "Accetto", y 601)</td><td>solo cookie</td></tr>
+<tr><td>Bottone chiamata / WhatsApp</td><td>assente (WhatsApp = titolo testo a y 4.594)</td><td>assente (y 2.786)</td></tr>
+<tr><td>Campi form</td><td>0</td><td>0</td></tr>
+<tr><td>Recensioni / stelle / foto lavori</td><td>0</td><td>0</td></tr>
+<tr><td>Immagini primo schermo</td><td>banner logo 390×111 + 2 minori</td><td>banner 956×273 + 3 thumbnail servizi</td></tr>
+<tr><td>Link città in pagina</td><td>~20 ("Fabbro Barlassina"… y 5.715–6.526)</td><td>analoghi</td></tr>
+<tr><td>P.IVA mostrate</td><td>2 diverse (04366210161, 03204460137)</td><td>idem</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Limiti di questo audit</h2>
+<ul>
+<li>Giudico da dati strutturati, non da screenshot: colori, contrasto, leggibilità reale e se i numeri sono immagini o link <code>tel:</code> sono <strong>da verificare a occhio</strong>.</li>
+<li>Nessun dato di traffico o chiamate reali: le priorità vanno confermate osservando da dove arrivano i clienti (Google, mappe, passaparola).</li>
+<li>Analizzata solo la homepage; le pagine interne di servizio non sono state misurate.</li>
+<li>Le evidenze citate (voti A–D) provengono da studi su altri settori e mercati: indicano la direzione, non garantiscono percentuali su questo sito. Nessun numero di miglioramento è promesso.</li>
+</ul>
+
+<h2>Cosa è stato cambiato nella versione migliorata</h2>
+<ul class="changes">
+<li><code>data-jd="leva-1"</code> — Fascia hero nel primo schermo, nello stile della barra azzurra del sito: "Fabbro a Monza, pronto intervento 24h su 24", sottotitolo con i servizi e bottone rosso <code>tel:+393381689649</code> "Chiama ora · 338 1689649".</li>
+<li><code>data-jd="leva-1-sticky"</code> — Barra fissa in basso su mobile (≤900&nbsp;px) con etichetta "Attivi 24h/365", bottone pieno "Chiama ora · 338 1689649" e bottone WhatsApp. Il banner cookie è stato rialzato via CSS per non coprirla (<code>MO-015</code>).</li>
+<li><code>data-jd="leva-2"</code> — Riga stelle sotto la headline del nuovo hero con segnaposto onesto "[stelle Google con numero recensioni: da collegare alla scheda Google dell'attività]": in pagina non esistono recensioni, nessun numero inventato.</li>
+<li><code>data-jd="leva-2-foto"</code> — Blocco "I nostri lavori" al posto dell'autodichiarazione "Affidabilità e Onestà": riusa le 4 foto già presenti nel carosello fermo (tapparella, porte, garage, defender) + segnaposto "[3–4 foto di lavori reali… scattate dal sig. Pietro]".</li>
+<li><code>data-jd="leva-3"</code> — Blocco WhatsApp nel secondo schermo con le parole già in pagina ("Preventivi gratuiti. Mandate la foto della serratura via WhatsApp… in pochi minuti avrete il preventivo") e bottone verde <code>wa.me/393381689649</code> con messaggio precompilato; sotto, la riga pagamenti accettati (<code>data-jd="fix-pagamenti"</code>).</li>
+<li><code>data-jd="leva-3-footer"</code> — Lo stesso blocco WhatsApp ripetuto in fondo, dove prima la promessa era solo testo (y&nbsp;4.594), con anche il bottone di chiamata.</li>
+<li><code>data-jd="leva-3-indice"</code> — Indice servizi compatto su 2 colonne (12 voci) al posto dei ~20 titoli H2/H3 urlati, nascosti via CSS: il muro di testo è più che dimezzato (pagina mobile da 8.765 a ~5.400&nbsp;px).</li>
+<li><code>data-jd="leva-3-citta"</code> — I ~85 link-città raccolti in un <code>&lt;details&gt;</code> richiudibile "Tutti i comuni serviti…": i link restano in pagina (SEO) ma non occupano più ~800&nbsp;px di scroll.</li>
+<li><code>data-jd="fix-menu"</code> — Menu desktop ridotto via CSS da 18 a 6 voci (Home, Apertura porte, Riparazione serrature, Sostituzione serrature, Serrature e sicurezza, Dove lavoriamo): niente più doppia riga.</li>
+<li><code>data-jd="fix-piva"</code> — La seconda P.IVA è stata nascosta e sostituita da una nota onesta "[in pagina compaiono due P.IVA… da chiarire col titolare]".</li>
+</ul>
+
+<footer>Audit basato su research/conversion-study · rilevazione del 20/11/2026 · nessun numero di miglioramento promesso.</footer>
+</main>
+</body>
+</html>

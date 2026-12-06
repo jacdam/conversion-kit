@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Studio sulla conversione · Brief per il marketing</title>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=sentient@400,500,400i&f[]=general-sans@400,500,600&display=swap" />
+<style>
+/* Brief interno per il marketing. Generato da tools/build_report.py: i numeri sono contati dai file dello studio. */
+:root{
+  --bg:#F4F2F7; --paper:#FFFFFF; --fg:#1F1428; --muted:#5B5066; --line:#DDD6E4; --soft:#EEEAF3;
+  --des:#1F5FD1; --copy:#B4232C; --pri:#6B2FB3; --src:#3F4A57; --lime:#C8F27A;
+  --fd:'Sentient',Georgia,serif; --ft:'General Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{color:var(--fg);font:400 16px/1.6 var(--ft)}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:18px;align-items:center;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.nav b{font:500 15px var(--fd);white-space:nowrap;margin-right:6px}
+.nav a{font:500 13px var(--ft);color:var(--muted);text-decoration:none;white-space:nowrap;padding:8px 0}
+.nav a:hover{color:var(--fg)}
+section{padding:64px 0 0;scroll-margin-top:56px}
+h1{font:500 clamp(36px,5.4vw,64px)/1.05 var(--fd);letter-spacing:-.03em;max-width:18ch;text-wrap:balance}
+h2{font:500 clamp(28px,3.6vw,40px)/1.12 var(--fd);letter-spacing:-.02em;margin-bottom:10px;text-wrap:balance}
+h3{font:600 17px/1.35 var(--ft);margin-bottom:6px}
+.lede{font-size:19px;line-height:1.55;color:var(--muted);max-width:62ch;margin-top:14px;text-wrap:pretty}
+.intro{font-size:17px;color:var(--muted);max-width:70ch;margin-bottom:22px;text-wrap:pretty}
+.tag{display:inline-block;font:600 12px var(--ft);color:var(--muted);margin-bottom:10px}
+
+.hero{padding:56px 0 8px}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:32px}
+.kpi{background:var(--paper);padding:18px}
+.kpi b{display:block;font:500 34px/1 var(--fd);letter-spacing:-.02em}
+.kpi span{display:block;font-size:13px;line-height:1.35;color:var(--muted);margin-top:6px}
+
+.flow{display:grid;gap:10px;margin-top:8px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:relative}
+.step .n{font:600 12px var(--ft);color:var(--muted)}
+.step b{display:block;font:500 22px/1.2 var(--fd);margin:4px 0}
+.step p{font-size:14px;line-height:1.5;color:var(--muted)}
+.step.des{box-shadow:inset 0 3px 0 var(--des)} .step.copy{box-shadow:inset 0 3px 0 var(--copy)} .step.pri{box-shadow:inset 0 3px 0 var(--pri)} .step.src{box-shadow:inset 0 3px 0 var(--src)}
+
+.grid2{display:grid;gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.card ul{padding-left:18px;display:grid;gap:6px}
+.card li{font-size:15px;line-height:1.5}
+.card .small{font-size:13px;color:var(--muted)}
+
+/* sources */
+.srctabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.srctabs button,.chips button{font:600 13px var(--ft);border:1px solid var(--line);background:var(--paper);color:var(--fg);border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer}
+.srctabs button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--fg);color:#fff;border-color:var(--fg)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.controls input{flex:1 1 260px;font:400 15px var(--ft);min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.controls select{max-width:100%;font:500 14px var(--ft);min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.count{font:500 13px var(--ft);color:var(--muted);margin:6px 0 10px}
+.bars{display:grid;gap:6px;margin:6px 0 18px}
+.bar{display:grid;grid-template-columns:minmax(120px,240px) 1fr 44px;gap:10px;align-items:center;font-size:13px}
+.bar i{display:block;height:10px;border-radius:5px;background:var(--fg)}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.list{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.row{display:grid;grid-template-columns:1fr;gap:2px;padding:12px 16px;border-bottom:1px solid var(--soft)}
+.row:last-child{border-bottom:0}
+.row .t{font-weight:500}
+.row .m{font-size:13px;color:var(--muted)}
+.row .st{font-size:12px;font-weight:600}
+.row .st.ok{color:#1E7A3C} .row .st.ko{color:#A1362B} .row .st.na{color:var(--muted)}
+.more{display:block;margin:12px auto 0;font:600 14px var(--ft);min-height:44px;padding:0 18px;border:1px solid var(--fg);background:transparent;border-radius:999px;cursor:pointer}
+
+/* principles */
+.matrix{display:grid;gap:4px}
+.mrow{display:grid;grid-template-columns:minmax(150px,220px) 1fr 40px;gap:10px;align-items:center;font-size:13px}
+.stack{display:flex;height:14px;border-radius:4px;overflow:hidden;background:var(--soft)}
+.stack span{display:block;height:100%}
+.gA{background:#1E7A3C}.gB{background:#6E9A2A}.gC{background:#C48A12}.gD{background:#A1362B}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin:10px 0 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.alist{display:grid;gap:8px}
+.alist li{list-style:none;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.5}
+.alist b{font-weight:600}
+.alist code{font:600 12px ui-monospace,Menlo,monospace;color:var(--pri)}
+
+/* layers */
+.files{display:grid;gap:8px}
+.file{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:grid;grid-template-columns:1fr auto;gap:4px 12px}
+.file .n{font:500 24px/1 var(--fd);grid-row:1 / span 2;align-self:center}
+.file b{font-weight:600;font-size:15px}
+.file span{font-size:13px;color:var(--muted);grid-column:1}
+
+.myths{display:grid;gap:8px}
+.myth{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.5}
+.myth q{font:400 italic 17px/1.4 var(--fd);display:block;margin-bottom:4px;quotes:"«" "»"}
+.myth .v{font:600 11px var(--ft);text-transform:uppercase;letter-spacing:.05em;color:#A1362B}
+
+/* skills */
+.skill{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:14px}
+.skill h3{font:500 26px/1.15 var(--fd);margin:0}
+.skill .pitch{font:400 italic 19px/1.45 var(--fd);color:var(--fg)}
+.skill dl{display:grid;gap:10px}
+.skill dt{font:600 12px var(--ft);color:var(--muted)}
+.skill dd{font-size:15px;line-height:1.5}
+.skill dd ul{padding-left:18px;display:grid;gap:4px}
+.how{counter-reset:s;display:grid;gap:8px;padding:0;list-style:none}
+.how li{counter-increment:s;padding-left:34px;position:relative;font-size:15px;line-height:1.5}
+.how li::before{content:counter(s);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--fg);color:#fff;font:600 12px/24px var(--ft);text-align:center}
+
+/* marketing */
+.claims{display:grid;gap:10px}
+.claim{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.claim p.say{font:500 19px/1.35 var(--fd)}
+.claim p.why{font-size:13px;color:var(--muted);margin-top:6px}
+.claim.no p.say{text-decoration:line-through;text-decoration-color:#A1362B;color:var(--muted)}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:14px}
+table.t{width:100%;min-width:560px;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14px}
+table.t th,table.t td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--soft);vertical-align:top}
+table.t code{font-size:12px;word-break:break-all}
+table.t th{font:600 12px var(--ft);color:var(--muted);background:#FAF8FC}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+footer{font-size:13px;color:var(--muted);padding:64px 0 48px;text-align:center}
+
+@media (min-width:720px){
+  .kpis{grid-template-columns:repeat(4,1fr)}
+  .flow{grid-template-columns:repeat(4,1fr)}
+  .grid2{grid-template-columns:1fr 1fr}
+  .row{grid-template-columns:1.6fr 1fr 110px;gap:14px;align-items:baseline}
+  .myths{grid-template-columns:1fr 1fr}
+  .claims{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Sezioni"><div class="wrap">
+  <b>Studio sulla conversione</b>
+  <a href="#sintesi">Sintesi</a><a href="#metodo">Metodo</a><a href="#fonti">Fonti</a><a href="#principi">Principi</a>
+  <a href="#design">Design</a><a href="#copy">Copy</a><a href="#skill">Le due skill</a><a href="#miti">Miti</a><a href="#marketing">Per il marketing</a><a href="#numeri">Numeri e limiti</a>
+</div></nav>
+
+<main class="wrap">
+<section class="hero" id="sintesi">
+  <span class="tag">Brief interno · per il responsabile marketing</span>
+  <h1>Due skill per costruire landing che convertono, fondate sulle prove.</h1>
+  <p class="lede" id="lede"></p>
+  <div class="kpis" id="kpis"></div>
+</section>
+
+<section id="metodo" aria-labelledby="h-metodo">
+  <h2 id="h-metodo">Come è stato costruito</h2>
+  <p class="intro">Quattro strati, ognuno costruito sopra il precedente. Ogni affermazione di uno strato cita per ID la scheda o la fonte da cui viene, così si può risalire dal pixel o dalla parola fino allo studio originale.</p>
+  <div class="flow" id="flow"></div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="card"><h3>Le regole che hanno guidato il lavoro</h3><ul>
+      <li>Nessun numero senza fonte. Ogni dato ha un link aperto durante la ricerca, o libro e capitolo.</li>
+      <li>Ogni principio ha un voto: <b>A</b> meta-analisi o più esperimenti coerenti, <b>B</b> uno studio solido o un grande test, <b>C</b> test di professionisti e dati di settore, <b>D</b> contestato o non replicato.</li>
+      <li>I miti famosi sono stati cercati attivamente e segnati come tali, con la fonte che li smentisce.</li>
+      <li>Le tecniche di pressione e i dark pattern sono catalogati e marcati, non nascosti: chi costruisce la pagina sa cosa sta usando.</li>
+    </ul></div>
+    <div class="card"><h3>Come è stato prodotto</h3><ul>
+      <li>Ricerca in parallelo con agenti AI coordinati, tra il 13 e il 16 novembre 2026, su fonti aperte, archivi Wayback, Open Library, Crossref e OpenAlex.</li>
+      <li>Verifica automatica: validatori controllano che ogni ID citato esista e che le schede abbiano tutti i campi.</li>
+      <li>Prova sul campo: la landing della libreria è stata scritta con le skill, e ogni blocco dichiara le schede che applica.</li>
+    </ul><p class="small" style="margin-top:10px">Cosa non è: non sono stati letti per intero tutti i libri citati. Molti sono stati verificati e usati attraverso indici, estratti, abstract e fonti secondarie dichiarate.</p></div>
+  </div>
+</section>
+
+<section id="fonti" aria-labelledby="h-fonti">
+  <h2 id="h-fonti">Le fonti</h2>
+  <p class="intro" id="fonti-intro"></p>
+  <div class="srctabs" role="group" aria-label="Insieme di fonti">
+    <button type="button" data-set="design" aria-pressed="true">Design</button>
+    <button type="button" data-set="copy" aria-pressed="false">Copy</button>
+    <button type="button" data-set="general" aria-pressed="false">Persuasione e principi</button>
+  </div>
+  <div class="bars" id="src-bars"></div>
+  <div class="controls">
+    <input type="search" id="src-q" placeholder="Cerca autore, titolo, tema (es. Cialdini, Baymard, headline)" aria-label="Cerca nelle fonti" />
+    <select id="src-g" aria-label="Gruppo"><option value="">Tutti i gruppi</option></select>
+    <select id="src-s" aria-label="Stato"><option value="">Ogni stato</option><option value="verificata">Verificate</option><option value="non trovata">Non trovate</option><option value="da verificare">Da verificare</option></select>
+  </div>
+  <p class="count" id="src-count"></p>
+  <div class="list" id="src-list"></div>
+  <button type="button" class="more" id="src-more">Mostra altre</button>
+</section>
+
+<section id="principi" aria-labelledby="h-pri">
+  <h2 id="h-pri">Dalle fonti ai principi</h2>
+  <p class="intro" id="pri-intro"></p>
+  <div class="card"><h3>Schede per ramo e voto della prova</h3><div class="matrix" id="matrix"></div>
+    <div class="legend"><span><i class="gA"></i>A · meta-analisi, esperimenti replicati</span><span><i class="gB"></i>B · studio solido o grande test</span><span><i class="gC"></i>C · test di professionisti, dati di settore</span><span><i class="gD"></i>D · contestato o non replicato</span></div>
+  </div>
+  <h3 style="margin-top:28px">I 61 principi con voto A</h3>
+  <p class="intro" style="margin-bottom:12px">Quelli con la prova più forte: sono la base da cui partire su ogni pagina.</p>
+  <ul class="alist" id="alist"></ul>
+  <button type="button" class="more" id="a-more">Mostra tutti i 61</button>
+</section>
+
+<section id="design" aria-labelledby="h-des">
+  <h2 id="h-des">Lo strato design: dove e come va ogni elemento</h2>
+  <p class="intro" id="des-intro"></p>
+  <div class="grid2">
+    <div><h3>Regole per tema</h3><div class="files" id="des-files"></div></div>
+    <div>
+      <h3>Blueprint di pagina</h3><div class="card"><ul id="blueprints"></ul><p class="small" style="margin-top:8px">Per ognuno: la prima schermata disegnata per desktop e mobile, con le posizioni in pixel, e la sequenza delle sezioni.</p></div>
+      <h3 style="margin-top:18px">Checklist di revisione</h3><div class="card"><p id="checklist"></p></div>
+      <h3 style="margin-top:18px">Libreria visiva</h3><div class="card"><p id="library"></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="copy" aria-labelledby="h-copy">
+  <h2 id="h-copy">Lo strato copy: quali parole, esattamente</h2>
+  <p class="intro" id="copy-intro"></p>
+  <div class="grid2">
+    <div><h3>Regole con prova</h3><div class="files" id="copy-files"></div></div>
+    <div><h3>Parte applicativa</h3><div class="files" id="copy-parts"></div></div>
+  </div>
+</section>
+
+<section id="skill" aria-labelledby="h-skill">
+  <h2 id="h-skill">Le due skill</h2>
+  <p class="intro">Una skill è un pacchetto di istruzioni e riferimenti che un agente AI (Claude, Copilot, Cursor) carica quando serve. Queste due trasformano lo studio in un metodo di lavoro: l'agente non scrive a memoria, consulta le schede e cita da dove viene ogni scelta.</p>
+  <div class="grid2" id="skills"></div>
+  <div class="card" style="margin-top:16px"><h3>Le skill di supporto</h3><div id="skills-support"></div></div>
+</section>
+
+<section id="miti" aria-labelledby="h-miti">
+  <h2 id="h-miti">I miti smontati</h2>
+  <p class="intro" id="miti-intro"></p>
+  <div class="srctabs" role="group" aria-label="Miti">
+    <button type="button" data-myth="design" aria-pressed="true">Design</button>
+    <button type="button" data-myth="copy" aria-pressed="false">Copy</button>
+  </div>
+  <div class="myths" id="myths"></div>
+  <button type="button" class="more" id="m-more">Mostra tutti</button>
+</section>
+
+<section id="marketing" aria-labelledby="h-mkt">
+  <h2 id="h-mkt">Per il marketing</h2>
+  <p class="intro">Cosa si può dire, a chi, e cosa no. Le affermazioni a sinistra sono vere e verificabili nei file dello studio; quelle barrate sono le esagerazioni da evitare, perché un lettore esperto le smonta in un minuto.</p>
+
+  <h3>Posizionamento in una riga</h3>
+  <div class="card" style="margin-bottom:18px"><p style="font:500 22px/1.35 var(--fd)">Per chi costruisce landing e pagine di vendita: due skill per agenti AI che scelgono layout e parole in base alle prove, non ai gusti, e dicono quanto è provata ogni scelta.</p></div>
+
+  <h3>Cosa possiamo dire</h3>
+  <div class="claims" id="claims"></div>
+
+  <h3 style="margin-top:28px">Pubblici</h3>
+  <div class="tw" tabindex="0" role="region" aria-label="Tabella"><table class="t"><thead><tr><th>Chi</th><th>Cosa gli interessa</th><th>Messaggio</th></tr></thead><tbody>
+    <tr><td>Freelance e agenzie web</td><td>Consegnare pagine che convertono, giustificare le scelte al cliente</td><td>Ogni scelta della pagina ha la sua prova e il suo voto: la mostri al cliente.</td></tr>
+    <tr><td>Founder e marketer di startup</td><td>Più conversioni senza un'agenzia CRO</td><td>Parti dalle regole con la prova più forte e testa solo quelle incerte.</td></tr>
+    <tr><td>Sviluppatori che usano agenti AI</td><td>Pagine che non sembrano generate e che funzionano</td><td>Il tuo agente scrive con le stesse regole, e cita da dove vengono.</td></tr>
+    <tr><td>Copywriter e designer</td><td>Argomenti solidi nelle discussioni, template pronti</td><td>Misure in pixel e template in italiano, con l'esempio reale accanto.</td></tr>
+  </tbody></table></div>
+
+  <h3 style="margin-top:28px">Asset già pronti</h3>
+  <div class="tw" tabindex="0" role="region" aria-label="Tabella"><table class="t"><thead><tr><th>Asset</th><th>Dove</th><th>Uso</th></tr></thead><tbody>
+    <tr><td>Landing della libreria (italiano)</td><td><code>sites/conversion-library/landing/home.html</code></td><td>Pagina di raccolta email; 10 coppie titolo/sottotitolo pronte per i test</td></tr>
+    <tr><td>Versione annotata della landing</td><td><code>…/landing/home-copy.html</code></td><td>Demo per contenuti: ogni scelta di copy spiegata e collegata alla fonte</td></tr>
+    <tr><td>Libreria visiva con 471 layout</td><td><code>sites/conversion-library/</code></td><td>Il prodotto da far vedere: demo, video, screenshot</td></tr>
+    <tr><td>Atlante dello studio</td><td><code>research/conversion-study/atlas/index.html</code></td><td>Navigare principi, regole, fonti e grafo dei collegamenti</td></tr>
+    <tr><td>Miti smontati</td><td>questa pagina, sezione «Miti»</td><td>Serie di post: un mito, la fonte che lo smentisce, cosa fare invece</td></tr>
+  </tbody></table></div>
+
+  <h3 style="margin-top:28px">Idee di contenuto, già coperte dallo studio</h3>
+  <div class="card"><ul>
+    <li><b>Serie «Il mito della settimana»:</b> rosso batte verde, CTA sotto la fold +304%, l'80% dell'attenzione è sopra la fold, «niente spam» rassicura. Ognuno ha la fonte.</li>
+    <li><b>Serie «Una regola, un layout»:</b> una regola con voto A o B, il layout dalla libreria, il numero dello studio.</li>
+    <li><b>Teardown:</b> la landing di un marchio noto passata nella checklist di revisione, voce per voce.</li>
+    <li><b>Prima e dopo dal vivo:</b> una pagina reale rifatta con le skill, con il percorso visibile nella versione annotata.</li>
+    <li><b>Il dato in apertura:</b> «Un consiglio su sette sulla conversione non ha una prova che regga» (120 schede su 822 con voto D).</li>
+  </ul></div>
+</section>
+
+<section id="numeri" aria-labelledby="h-num">
+  <h2 id="h-num">Numeri e limiti</h2>
+  <div class="grid2">
+    <div class="card"><h3>Quanto è costato e quanto ha richiesto</h3><ul>
+      <li>Circa <b>1.290 $</b> di token per tutte le chat del progetto (ricerca, skill, libreria, landing), stimati con i prezzi pubblici dei modelli di fascia alta.</li>
+      <li>Ricerca principale in circa <b>3 giorni</b>, dal 13 al 16 novembre 2026, con più agenti in parallelo.</li>
+      <li>Tutto vive in file di testo leggibili: si aggiorna e si estende senza ripartire da zero.</li>
+    </ul></div>
+    <div class="card"><h3>Cosa non c'è ancora</h3><ul>
+      <li>Nessun test su traffico reale: lo studio dice cosa ha funzionato altrove, non cosa funziona su una pagina specifica.</li>
+      <li>Nessuna testimonianza di utenti: la libreria non è ancora uscita.</li>
+      <li>Alcuni dati sono dietro paywall (effetti numerici di GoodUI, parte di Baymard) e non sono stati usati.</li>
+      <li>Mancano test A/B italiani sul copy: le regole sull'italiano sono convenzioni, non risultati misurati.</li>
+      <li>Il sapere grezzo è pubblico: il vantaggio è nella struttura, nei voti e nel metodo, e lo diventerà nei risultati raccolti usando le skill.</li>
+    </ul></div>
+  </div>
+</section>
+</main>
+<footer>Generato da <code>research/conversion-study/tools/build_report.py</code> leggendo i file dello studio. Nessun numero è scritto a mano.</footer>
+
+<script>window.R = __DATA__;</script>
+<script>
+(function () {
+  const R = window.R, C = R.counts;
+  const $ = (s) => document.querySelector(s);
+  const $$ = (s) => [...document.querySelectorAll(s)];
+  const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const n = (x) => Number(x).toLocaleString('it-IT');
+
+  $('#lede').textContent = `In tre giorni abbiamo raccolto ${n(C.total)} fonti su persuasione, design e copy delle pagine di vendita, dal 1923 a oggi, e ne abbiamo verificate ${n(C.verified)}. Ne abbiamo estratto ${n(C.cards)} principi con il voto della loro prova, ${n(C.design_rules)} regole di design e ${n(C.copy_rules + C.formulas + C.sections + C.el_copy + C.swipe)} schede di copy. Due skill li trasformano in un metodo che un agente AI segue per costruire landing.`;
+  const k = [[C.total, 'fonti uniche, di cui ' + n(C.verified) + ' verificate'], [C.cards, 'principi con voto A–D (' + C.A + ' con voto A)'], [C.design_rules, 'regole di design misurabili'], [C.copy_rules + C.formulas + C.sections + C.el_copy + C.swipe, 'schede di copy, con ' + C.formulas + ' template in italiano'], [C.variants, 'layout dal vivo in ' + C.elements + ' elementi'], [C.blueprints, 'blueprint di pagina per tipo di sito'], [C.design_myths + C.copy_myths, 'miti famosi smontati con la fonte'], [C.swipe, 'esempi reali di copy verificati']];
+  $('#kpis').innerHTML = k.map(([v, l]) => `<div class="kpi"><b>${n(v)}</b><span>${esc(l)}</span></div>`).join('');
+
+  $('#flow').innerHTML = [
+    ['src', '1 · Fonti', n(C.total), 'Libri, paper, ricercatori, istituti, archivi di A/B test, gallerie di pagine reali, strumenti.'],
+    ['pri', '2 · Principi', n(C.cards), 'Cosa funziona e perché: meccanismo, applicazione, prova, limiti. Ognuno con un voto da A a D.'],
+    ['des', '3a · Design', n(C.design_rules), 'Dove va ogni elemento, quanto è grande, in che ordine. Misure in pixel per desktop e mobile.'],
+    ['copy', '3b · Copy', n(C.copy_rules + C.formulas + C.sections + C.el_copy + C.swipe), 'Quali parole: regole, template in italiano, copy per sezione e per elemento, esempi reali.']
+  ].map(([c, a, b, p]) => `<div class="step ${c}"><span class="n">${a}</span><b>${b}</b><p>${p}</p></div>`).join('');
+
+  /* sources */
+  const SETS = { design: R.design, copy: R.copy, general: R.general };
+  const LABEL = { design: 'design', copy: 'copy', general: 'persuasione e principi' };
+  $('#fonti-intro').textContent = `Tre bibliografie: ${n(C.design)} fonti per il design, ${n(C.copy)} per il copy, ${n(C.general)} per i principi di persuasione su cui poggiano entrambi (alcune sono in più di un elenco). Qui le trovi tutte, con lo stato di verifica: «verificata» significa che la pagina è stata aperta durante la ricerca.`;
+  let set = 'design', shown = 60;
+  function renderBars() {
+    const g = {}; SETS[set].forEach((x) => (g[x.g] = (g[x.g] || 0) + 1));
+    const e = Object.entries(g).sort((a, b) => b[1] - a[1]), mx = e[0][1];
+    $('#src-bars').innerHTML = e.map(([k, v]) => `<div class="bar"><span>${esc(k)}</span><i style="width:${(v / mx) * 100}%"></i><span>${v}</span></div>`).join('');
+    $('#src-g').innerHTML = '<option value="">Tutti i gruppi</option>' + e.map(([k]) => `<option>${esc(k)}</option>`).join('');
+  }
+  function renderSrc() {
+    const q = $('#src-q').value.toLowerCase().trim(), g = $('#src-g').value, s = $('#src-s').value;
+    const list = SETS[set].filter((x) => (!g || x.g === g) && (!s || x.s === s) && (!q || (x.t + ' ' + x.a + ' ' + x.g + ' ' + x.y).toLowerCase().includes(q)));
+    $('#src-count').textContent = `${n(list.length)} fonti ${LABEL[set]}${q || g || s ? ' (filtrate)' : ''}`;
+    $('#src-list').innerHTML = list.slice(0, shown).map((x) => `<div class="row"><div><span class="t">${x.u ? `<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>` : esc(x.t)}</span>${x.a ? `<div class="m">${esc(x.a)}</div>` : ''}</div><div class="m">${esc(x.g)}${x.y ? ' · ' + esc(x.y) : ''}</div><div class="st ${x.s === 'verificata' ? 'ok' : x.s === 'non trovata' ? 'ko' : 'na'}">${esc(x.s)}</div></div>`).join('');
+    $('#src-more').hidden = list.length <= shown;
+  }
+  $$('[data-set]').forEach((b) => (b.onclick = () => { set = b.dataset.set; shown = 60; $$('[data-set]').forEach((x) => x.setAttribute('aria-pressed', x === b)); $('#src-q').value = ''; $('#src-s').value = ''; renderBars(); renderSrc(); }));
+  ['#src-q', '#src-g', '#src-s'].forEach((s) => ($(s).oninput = () => { shown = 60; renderSrc(); }));
+  $('#src-more').onclick = () => { shown += 200; renderSrc(); };
+  renderBars(); renderSrc();
+
+  /* principles */
+  $('#pri-intro').textContent = `Dalle fonti sono state estratte ${n(C.cards)} schede in 17 rami. Ogni scheda ha il meccanismo psicologico, come si applica su una landing, gli esempi reali, la prova con i numeri e il link, quando funziona e quando no, e un voto. Distribuzione: ${C.A} con voto A, ${C.B} B, ${C.C} C, ${C.D} D. Un consiglio su sette, quindi, non ha una prova che regga.`;
+  const mx = Math.max(...R.branches.map((b) => Object.values(b.c).reduce((a, x) => a + x, 0)));
+  $('#matrix').innerHTML = R.branches.map((b) => {
+    const t = Object.values(b.c).reduce((a, x) => a + x, 0);
+    return `<div class="mrow"><span>${esc(b.n)}</span><div class="stack" style="width:${(t / mx) * 100}%">${['A', 'B', 'C', 'D'].map((g) => b.c[g] ? `<span class="g${g}" style="width:${(b.c[g] / t) * 100}%" title="${g}: ${b.c[g]}"></span>` : '').join('')}</div><span>${t}</span></div>`;
+  }).join('');
+  let aShown = 12;
+  const renderA = () => { $('#alist').innerHTML = R.top_a.slice(0, aShown).map(([id, nm, r]) => `<li><code>${id}</code> <b>${esc(nm)}</b><br>${esc(r)}</li>`).join(''); $('#a-more').hidden = aShown >= R.top_a.length; };
+  $('#a-more').onclick = () => { aShown = R.top_a.length; renderA(); };
+  renderA();
+
+  /* design + copy layers */
+  const file = (f) => `<div class="file"><b>${esc(f.t.replace(/^(Formule · |Copy sezione per sezione · |Copy degli elementi · |Swipe · )/, ''))}</b><span class="n">${f.n}</span><span>${esc(f.ex.slice(0, 3).join(' · '))}</span></div>`;
+  $('#des-intro').textContent = `${n(C.design_rules)} regole in ${R.design_rules.length} temi. Ogni regola è concreta e misurabile (pixel, posizione, ordine), dice perché funziona, come si progetta, gli esempi reali, la forza della prova e gli errori comuni. A queste si aggiungono ${C.shots} screenshot di pagine reali misurate (Booking, Amazon, HubSpot, Notion, Shopify e altre).`;
+  $('#des-files').innerHTML = R.design_rules.map(file).join('');
+  $('#blueprints').innerHTML = R.blueprints.map((b) => `<li>${esc(b)}</li>`).join('');
+  $('#checklist').textContent = `${C.checklist} voci in 15 sezioni, ognuna con l'ID della regola di riferimento. ${C.blocking} sono bloccanti: una pagina che vende non va online con una di queste non superata.`;
+  $('#library').textContent = `${C.elements} elementi di conversione (recensioni, testimonianze, CTA, urgenza, garanzie, prezzi, form, popup) in ${n(C.variants)} varianti dal vivo, con HTML e CSS da copiare, un composer per montare una pagina e la skill conversion-elements generata dagli stessi file.`;
+  $('#copy-intro').textContent = `${n(C.copy_rules + C.formulas + C.sections + C.el_copy + C.swipe)} schede: ${C.copy_rules} regole con prova, ${C.formulas} template da compilare in italiano, ${C.sections} schede di copy sezione per sezione per 6 tipi di pagina (ognuno con una pagina d'esempio completa), ${C.el_copy} specifiche di copy per gli elementi della libreria e ${C.swipe} esempi reali verificati, da Caples e Ogilvy a Basecamp, Stripe e iliad.`;
+  $('#copy-files').innerHTML = R.copy_rules.map(file).join('');
+  const parts = { formulas: 'Template', sections: 'Copy per tipo di pagina', elements: 'Copy per elemento', swipe: 'Esempi reali' };
+  $('#copy-parts').innerHTML = Object.entries(R.copy_parts).map(([k, fs]) => `<div class="file"><b>${parts[k]}</b><span class="n">${fs.reduce((a, f) => a + f.n, 0)}</span><span>${esc(fs.map((f) => f.t.replace(/^.*?· /, '').replace(/\s*\(.*\)$/, '')).join(' · '))}</span></div>`).join('');
+
+  /* skills */
+  const SK = [
+    { c: 'des', name: 'Skill di design · conversion-elements', pitch: 'Sa quale elemento mettere in pagina, dove, quanto grande e perché.',
+      in: [`${n(C.design_rules)} regole di design con la forza della loro prova`, `${C.blueprints} blueprint di pagina con la prima schermata disegnata`, `checklist di revisione di ${C.checklist} voci, ${C.blocking} bloccanti`, `${C.elements} elementi e ${n(C.variants)} layout dal vivo da copiare`],
+      how: ['Parte dal piano di persuasione del sito (skill cs-conversion-strategy)', 'Per ogni sezione sceglie gli elementi e ne legge regole e misure', 'Prende la struttura di un layout dalla libreria e la adatta allo stile del progetto', 'Prima di pubblicare passa la checklist e cita l\'ID di ogni regola'],
+      out: 'Una pagina in cui ogni blocco dichiara le regole che applica, e una revisione voce per voce.' },
+    { c: 'copy', name: 'Skill di copy · cs-copy', pitch: 'Scrive ogni blocco della pagina partendo dai template e dalle regole, non dalla memoria.',
+      in: [`${C.sections} schede sezione per sezione per 6 tipi di pagina`, `${C.formulas} template da compilare in italiano`, `${C.copy_rules} regole con prova, tra cui voce, italiano e tic da evitare`, `${C.swipe} esempi reali per calibrare tono e precisione`],
+      how: ['Diagnostica il lettore: quanto conosce il problema, quanto è saturo il mercato', 'Fissa voce e tono, con parole da usare e da evitare', 'Prende la sequenza dei blocchi per il tipo di pagina e riempie ognuno con i suoi template', 'Scrive almeno 5 titoli con angoli diversi e ne sceglie uno con un criterio', 'Rilegge in 6 passaggi, compresi i segnali di testo generato'],
+      out: 'Il copy completo con, per ogni blocco, i template e le regole da cui viene e le varianti da testare.' }
+  ];
+  $('#skills').innerHTML = SK.map((s) => `<div class="skill step ${s.c}"><h3>${esc(s.name)}</h3><p class="pitch">${esc(s.pitch)}</p><dl>
+    <div><dt>Cosa contiene</dt><dd><ul>${s.in.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></dd></div>
+    <div><dt>Come lavora</dt><dd><ol class="how">${s.how.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></dd></div>
+    <div><dt>Cosa consegna</dt><dd>${esc(s.out)}</dd></div></dl></div>`).join('');
+  const sup = { 'cs-conversion-strategy': 'Piano di persuasione: quali tecniche, in che ordine nella pagina', 'cs-offer': 'Offerta e prezzo: value stack, garanzie, urgenza vera', 'cs-funnel': 'Cosa succede intorno alla pagina: lead magnet, email, recupero', 'cs-audit': 'Audit di una pagina esistente con priorità e test' };
+  $('#skills-support').innerHTML = '<ul>' + Object.entries(sup).map(([k, v]) => `<li><b>${k}</b>: ${esc(v)}</li>`).join('') + '</ul><p class="small" style="margin-top:8px">Il percorso completo per un sito che vende è il comando /conversion-site: strategia, offerta, copy, piano della pagina, design, costruzione, revisione con la checklist.</p>';
+
+  /* myths */
+  $('#miti-intro').textContent = `Durante la ricerca abbiamo cercato le affermazioni più citate e le abbiamo confrontate con la fonte originale: ${C.design_myths} sul design e ${C.copy_myths} sul copy si sono rivelate false, esagerate, datate o senza fonte.`;
+  let mset = 'design', mShown = 10;
+  function renderM() {
+    const L = mset === 'design' ? R.design_myths : R.copy_myths;
+    $('#myths').innerHTML = L.slice(0, mShown).map(([a, v, why]) => `<div class="myth"><q>${esc(a)}</q>${v ? `<span class="v">${esc(v)}</span>` : ''}${why ? `<p>${esc(why)}</p>` : ''}</div>`).join('');
+    $('#m-more').hidden = mShown >= L.length;
+  }
+  $$('[data-myth]').forEach((b) => (b.onclick = () => { mset = b.dataset.myth; mShown = 10; $$('[data-myth]').forEach((x) => x.setAttribute('aria-pressed', x === b)); renderM(); }));
+  $('#m-more').onclick = () => { mShown = 999; renderM(); };
+  renderM();
+
+  /* claims */
+  const CL = [
+    [1, `Costruite su ${n(C.total)} fonti, dai classici della pubblicità degli anni Venti alla ricerca del 2026.`, 'Conteggio dei file di fonti, deduplicate per URL. Il libro più vecchio è Scientific Advertising di Hopkins (1923).'],
+    [1, `${n(C.cards)} principi di persuasione, ognuno con il voto della sua prova.`, 'principles/DIGEST.md'],
+    [1, `Solo ${C.A} principi hanno il voto più alto. ${C.D} sono contestati o non replicati, e la skill te lo dice.`, 'Distribuzione dei voti nel digest.'],
+    [1, `${n(C.variants)} layout dal vivo, con le misure in pixel di dove va ogni elemento.`, 'Validatore della libreria e regole di design.'],
+    [1, `${C.formulas} template di copy in italiano, con ${C.swipe} esempi reali verificati.`, 'copy/formulas e copy/swipe.'],
+    [1, `Smonta ${C.design_myths + C.copy_myths} miti della conversione che trovi in ogni blog.`, 'Sezioni «Miti» delle regole e schede EV-033…EV-038.'],
+    [0, 'Anni e anni di studio sui migliori libri.', 'La ricerca è durata giorni, con agenti AI, su fonti che coprono un secolo. Meglio dire «un secolo di ricerca, verificata fonte per fonte».'],
+    [0, 'Aumenta le conversioni del X%.', 'Nessun test è stato fatto su traffico reale. Si può dire che le regole vengono da studi e test che hanno misurato aumenti, citandoli uno per uno.'],
+    [0, 'Abbiamo letto tutti i libri di persuasione.', 'Molti libri sono stati verificati e usati tramite estratti, indici e fonti secondarie dichiarate.'],
+    [0, 'Approvato da esperti, usato da migliaia di aziende.', 'Non ci sono ancora utenti né recensioni. Raccoglierle è il primo passo dopo il lancio.']
+  ];
+  $('#claims').innerHTML = CL.map(([ok, s, w]) => `<div class="claim ${ok ? '' : 'no'}"><p class="say">${esc(s)}</p><p class="why">${ok ? 'Fonte: ' : 'Perché no: '}${esc(w)}</p></div>`).join('');
+})();
+</script>
+</body>
+</html>

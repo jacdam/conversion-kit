@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit · dentalpro.it</title>
+<style>
+:root{
+  --ink:#1c2430;
+  --ink-soft:#4a5565;
+  --accent:#215682;
+  --rule:#e3e7ec;
+  --bg:#ffffff;
+  --bg-soft:#f6f8fa;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:720px;margin:0 auto;padding:48px 20px 80px;}
+header.doc{border-bottom:1px solid var(--rule);padding-bottom:28px;margin-bottom:36px;}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 6px;}
+h1{font-size:30px;line-height:1.2;margin:0 0 18px;color:var(--accent);}
+.grade-box{display:flex;align-items:center;gap:16px;background:var(--bg-soft);border:1px solid var(--rule);border-radius:10px;padding:16px 20px;}
+.grade{flex:none;width:56px;height:56px;border-radius:10px;background:var(--accent);color:#fff;font-size:30px;font-weight:700;display:flex;align-items:center;justify-content:center;}
+.grade-note{margin:0;font-size:15px;color:var(--ink-soft);}
+h2{font-size:21px;margin:44px 0 12px;color:var(--accent);}
+h3{font-size:17px;margin:28px 0 8px;}
+p{margin:0 0 14px;}
+strong{font-weight:700;}
+code{
+  font:13px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background:var(--bg-soft);
+  border:1px solid var(--rule);
+  border-radius:4px;
+  padding:3px 8px;
+  white-space:nowrap;
+}
+.badge{
+  display:inline-block;
+  font-size:12px;font-weight:700;line-height:1;
+  padding:4px 9px;border-radius:4px;color:#fff;vertical-align:1px;
+}
+.badge-A{background:#14593a;}
+.badge-B{background:#37571b;}
+.badge-C{background:#6e4a04;}
+.badge-D{background:#8a2f23;}
+ul,ol{margin:0 0 16px;padding-left:22px;}
+li{margin-bottom:8px;}
+.lever{border:1px solid var(--rule);border-radius:10px;padding:18px 20px;margin-bottom:16px;}
+.lever h3{margin-top:0;}
+.table-scroll{overflow-x:auto;margin:0 0 16px;border:1px solid var(--rule);border-radius:8px;}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px;}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--rule);vertical-align:top;}
+th{background:var(--bg-soft);font-weight:700;white-space:nowrap;}
+tr:last-child td{border-bottom:none;}
+.changes li{margin-bottom:10px;}
+.changes code{white-space:nowrap;}
+footer.doc{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);font-size:13px;color:var(--ink-soft);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="doc">
+  <p class="kicker">Audit di conversione · caso pilota</p>
+  <h1>dentalpro.it — homepage</h1>
+  <div class="grade-box">
+    <div class="grade">D</div>
+    <p class="grade-note">La pagina contraddice regole di base con evidenza forte (niente carosello nel hero, una sola azione primaria per vista, prova sociale nel primo viewport), pur applicandone correttamente alcune di secondo livello. Non è E perché la struttura sotto il hero è sana e la prova esiste, anche se mal collocata.</p>
+  </div>
+</header>
+
+<p>Home di una catena di cliniche dentali (260+ centri). Tipo pagina: homepage vetrina multi-offerta. Obiettivo di conversione presunto: <strong>prenotare una visita</strong> (lead), confermato dalla meta description ("prenota direttamente dal sito una visita completa").</p>
+
+<h2>Verdetto</h2>
+<p>Il problema n.1: la prima schermata è un carosello di <strong>8 slide, ognuna con il proprio H1 e la propria CTA</strong> — Implant Days, prenotazione online, sbiancamento, igiene, ortodonzia, implantologia, app, Autumn Sale. L'azione che la pagina deve produrre (prenotare) è la slide 2 di un rotatore: i dati su caroselli hero dicono che l'1,07% dei visitatori clicca il carosello e l'89% dei clic va sulla prima slide (<code>ATF-010</code>, PRACTITIONER, Runyon 2013; NN/g sui caroselli auto-rotanti).</p>
+<p>La prova più forte del sito — 4,6 su Google e 4,7 su Trustpilot con 8.241 recensioni — è sepolta a y 1605 su mobile, due schermate e mezzo sotto la piega. Le CTA sono incoerenti: cinque "Scopri di più" con destinazioni diverse, più "Prenota", "Prenota ora", "Prenota visita". Non c'è nessun form in pagina (0 campi input su entrambi i viewport): la conversione richiede sempre un passaggio ulteriore. Elementi buoni esistono — barra sticky mobile con Prenota/Chiama/WhatsApp, numeri specifici (1.200 dentisti, 3 ISO), recensioni con città — ma sono fuori posto o sotto la piega.</p>
+
+<h2>Le 3 leve</h2>
+
+<div class="lever">
+  <h3>1 · Sostituire il carosello con un hero statico unico: prenotazione + prova</h3>
+  <p>Una sola headline orientata al risultato ("Prenota la tua visita in uno dei 260 centri"), sub, una CTA primaria "Prenota ora", riga di rating sotto. Le altre 7 offerte scendono in sezioni dedicate.</p>
+  <p><strong>Perché:</strong> <code>ATF-010</code> <span class="badge badge-B">PRACT.</span> — Runyon 2013, 3,76M visite: 1,07% di clic sul carosello; NN/g, caso Siemens UK: offerta in rotazione visibile solo il 20% del tempo e scambiata per pubblicità. <code>ATF-002</code> — blocco value proposition autosufficiente nella prima schermata (CXL, Unbounce; collegato a Liu, White &amp; Dumais 2010 sui primi 10 secondi).</p>
+  <p><strong>Dove:</strong> y 0–664 mobile, y 0–768 desktop, oggi occupati dalle 8 slide (H1 a y 375–417 mobile).</p>
+</div>
+
+<div class="lever">
+  <h3>2 · Portare la riga di rating nel primo viewport, accanto alla CTA</h3>
+  <p>"★ 4,6 Google · 4,7 Trustpilot · 8.241 recensioni", cliccabile verso la sezione recensioni.</p>
+  <p><strong>Perché:</strong> <code>SP-001</code> <span class="badge badge-A">FORTE</span> — Baymard: senza conteggio la media non è creduta; Spiegel Research Center: probabilità d'acquisto +270% da 0 a 5 recensioni. <code>SP-062</code>/<code>SP-046</code> <span class="badge badge-C">C</span> — GoodUI #6, 7 test, +3,1%; You et al. 2015 sulle recensioni di terze parti.</p>
+  <p><strong>Dove:</strong> il dato esiste già in pagina: oggi è a y 1605 mobile / y 1195 desktop, cioè fuori dal 57% del tempo di attenzione che cade nella prima schermata (NN/g 2018, citato in <code>ATF-001</code>). Costo quasi nullo, materiale già pronto.</p>
+</div>
+
+<div class="lever">
+  <h3>3 · Una gerarchia CTA unica: un solo label di prenotazione, mai "Scopri di più" per azioni diverse</h3>
+  <p>Unificare "Prenota" / "Prenota ora" / "Prenota visita" in un solo label ripetuto; rinominare i cinque "Scopri di più" con verbo + oggetto specifico ("Vedi lo sbiancamento", "Calcola il tuo allineamento").</p>
+  <p><strong>Perché:</strong> <code>CTA-006</code> — CONVENZIONE NN/g + PRACTITIONER Wroblewski/Etre: con bottoni equivalenti si clicca quello sbagliato. <code>CTA-007</code> <span class="badge badge-B">PRACT.</span> — MatchOffice +14,79%, Fitness World +213% CTR con label specifico; errore tipico citato: "Scopri di più ovunque con significati diversi".</p>
+  <p><strong>Dove:</strong> hero (5 "Scopri di più" a y 603–621 mobile), sticky bar, sezione trattamenti (y 3506).</p>
+</div>
+
+<h2>Lettura sezione per sezione</h2>
+
+<h3>Hero</h3>
+<p>8 slide con 8 H1 ("Implant Days", "Prenota il tuo appuntamento online", "Illumina il tuo sorriso"…), 8 immagini 379×330 <strong>tutte senza alt</strong>. Nessuna value proposition unica (<code>CP-015</code>), nessuna prova. Se la rotazione è automatica è l'esatto caso Siemens di <code>ATF-010</code> — da verificare a occhio.</p>
+
+<h3>Prova</h3>
+<p>"Perché sceglierci" (y 808 mobile) con numeri veri: "1.200 dentisti e igienisti", "3 certificazioni ISO" — specificità corretta (<code>CP-026</code>, <code>AU-013</code> <span class="badge badge-B">B</span>). "Dicono di noi" con rating verificati e recensioni con città e nomi di medici ("Dottor Martinez", TORINO) — buona somiglianza locale (<code>SP-039</code> <span class="badge badge-B">B</span>, <code>SP-004</code>) — ma tutto sotto la piega.</p>
+
+<h3>Offerta</h3>
+<p>Non esiste un'offerta sulla home: nessun prezzo, nessuna "prima visita" con condizioni chiare. "Listino" è solo una voce di nav desktop (<code>PR-079</code>: chi non trova il prezzo esce verso chi lo mostra — NN/g/Loranger 2013). L'unico sconto visibile (Autumn Sale −20%) riguarda lo shop, non le visite: distrazione dall'obiettivo.</p>
+
+<h3>Obiezioni</h3>
+<p>"Pagamenti flessibili: dilazioni, finanziamenti, fondi e convenzioni" c'è ed è pertinente (area <code>AF-041</code>). FAQ solo come link a y 4371. Nessuna garanzia o risk reversal visibile (ramo RR assente).</p>
+
+<h3>CTA</h3>
+<p>3 label di prenotazione diversi, 5 "Scopri di più", 10 "Mostra di più". Il primo "Prenota visita" nel flusso di pagina mobile è a y 3957 su 5249.</p>
+
+<h3>Form</h3>
+<p>Assente: 0 campi input su mobile e desktop. La prenotazione avviene fuori pagina; il funnel a valle non è valutabile da questi dati.</p>
+
+<h3>Mobile</h3>
+<p>Barra sticky in basso presente — pattern giusto (<code>MO-003</code>, GoodUI #41, 29 test). Ma i dati mostrano <strong>5 elementi fissi a y 594–596</strong> ("Chiamaci"+"Prenota" e "Prenota ora"+"Chiama il Centro"+"Apri WhatsApp"): se sono due barre sovrapposte o alternate va verificato a occhio (budget elementi fissi ≤25% del viewport, <code>MO-015</code>). Le CTA del hero cadono a y 596–639 su viewport 664: al limite della piega, sotto la barra sticky.</p>
+
+<h2>Appendice: fatti misurati</h2>
+<div class="table-scroll">
+<table>
+<thead><tr><th>Metrica</th><th>Mobile (390×664)</th><th>Desktop (1366×768)</th></tr></thead>
+<tbody>
+<tr><td>Load</td><td>3.190 ms</td><td>2.652 ms</td></tr>
+<tr><td>LCP</td><td>560 ms</td><td>412 ms</td></tr>
+<tr><td>Altezza pagina</td><td>5.249 px</td><td>4.603 px</td></tr>
+<tr><td>H1</td><td>8 (carosello)</td><td>8 (carosello)</td></tr>
+<tr><td>Campi form in pagina</td><td>0</td><td>0</td></tr>
+<tr><td>CTA fisse (sticky)</td><td>5 elementi a y 594–596</td><td>0</td></tr>
+<tr><td>"Scopri di più" nel hero</td><td>5</td><td>5</td></tr>
+<tr><td>"Mostra di più" (recensioni)</td><td>10</td><td>10+</td></tr>
+<tr><td>Label di prenotazione distinti</td><td>3 ("Prenota", "Prenota ora", "Prenota visita")</td><td>idem + "Prenota visita" header y 18</td></tr>
+<tr><td>Prima CTA "Prenota" nel flusso</td><td>y 639 (slide 2 del carosello)</td><td>y 546</td></tr>
+<tr><td>Rating (4,6/4,7 · 8.241 recensioni)</td><td>y 1605 (~2,4 schermate)</td><td>y 1195 (~1,6 schermate)</td></tr>
+<tr><td>Immagini hero senza alt</td><td>8 su 8 (379×330)</td><td>8+</td></tr>
+<tr><td>Sezione trattamenti</td><td>voci duplicate nel DOM (25 H3 per 11 trattamenti, clone da carosello)</td><td>idem</td></tr>
+<tr><td>Prezzi in homepage</td><td>assenti</td><td>assenti (solo link "Listino" in nav)</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Limiti di questo audit</h2>
+<ul>
+<li><strong>Grafica non vista</strong>: contrasto e isolamento della CTA (<code>CTA-002</code>), qualità delle foto (<code>AU-030</code>), rotazione automatica del carosello, eventuale cookie banner che copre il viewport e la sovrapposizione delle due barre sticky mobile sono tutti da verificare a occhio.</li>
+<li><strong>Nessun dato di traffico</strong>: senza conversion rate, sorgenti e drop-off, le priorità sono ipotesi ordinate per solidità dell'evidenza, non diagnosi misurate. Il traffico brand (probabile per una catena nota) attenua il peso del message match (<code>PE-001</code>) e può sostenere conversioni anche con questa struttura.</li>
+<li><strong>Funnel a valle non osservato</strong>: la pagina non ha form; tutto ciò che accade dopo il clic su "Prenota" (passi, campi, tempi di risposta — <code>RC-024</code>) è fuori dal perimetro di questi dati.</li>
+<li>L'LCP misurato (560/412 ms) e il load (~3 s) descrivono una sola rilevazione, non una distribuzione di campo (CrUX).</li>
+</ul>
+
+<h2>Cosa è stato cambiato nella versione migliorata</h2>
+<ul class="changes">
+<li><code>data-jd="leva-1"</code> — Hero statico al posto del carosello a 8 slide: via CSS restano visibili solo la slide immagine e la card testo della prenotazione (<code>.jd-hero-keep</code>); frecce, dots e nav del carosello nascosti. L'H1 della slide tenuta è riscritto in "Prenota la tua visita in uno degli oltre 260 centri" (il "260 centri" viene dalla meta description già in pagina); la CTA resta "Prenota ora" verso /prenota-visita/.</li>
+<li><code>data-jd="leva-2"</code> — Riga di rating "★ 4,6 Google · 4,7 Trustpilot · 8.241 recensioni" inserita nel hero subito dopo la CTA primaria, cliccabile verso la sezione recensioni (ancora <code>#jd-recensioni</code> aggiunta a "Dicono di noi"). I numeri sono gli stessi già presenti nella sezione recensioni della pagina.</li>
+<li><code>data-jd="leva-3"</code> — Gerarchia CTA unica: "Prenota visita" (header desktop, menu mobile, blocco digital check-up) e "Prenota" (barra sticky) unificati in "Prenota ora". I cinque "Scopri di più" del hero rinominati con verbo+oggetto in base alla destinazione: "Prenota un Implant Day", "Vedi lo sbiancamento", "Vedi l'igiene professionale", "Vedi le mascherine trasparenti", "Vedi l'implantologia".</li>
+<li><code>data-jd="sezioni-hero"</code> — Correzioni dalla lettura sezione per sezione: alt descrittivo aggiunto a tutte le 16 immagini del carosello hero (8 desktop + 8 mobile, prima tutte senza alt); gli altri 7 H1 delle slide demansionati a <code>&lt;p&gt;</code> con lo stesso stile, così la pagina ha un solo H1 (quello di prenotazione).</li>
+</ul>
+
+<footer class="doc">
+Fonte: report-dentalpro.md · snapshot statico del 2026 · modifiche verificate in improved.html a 1366×768 e 390×664.
+</footer>
+
+</div>
+</body>
+</html>

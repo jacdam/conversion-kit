@@ -1,0 +1,1630 @@
+{
+ "url": "https://www.dentalpro.it",
+ "slug": "dentalpro",
+ "collectedAt": "2026-11-20T18:58:36.558Z",
+ "viewports": {
+  "mobile": {
+   "title": "Dentisti e Cure Odontoiatriche all'Avanguardia - DentalPro",
+   "desc": "Scopri DentalPro e prenota direttamente dal sito una visita completa in uno degli oltre 260 centri dentistici: scopri i nostri trattamenti.",
+   "lang": "it-IT",
+   "vh": 664,
+   "pageH": 5249,
+   "sw": 390,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Implant Days",
+     "y": 417,
+     "h": 36,
+     "w": 178
+    },
+    {
+     "tag": "H1",
+     "text": "Prenota il tuo appuntamento online",
+     "y": 381,
+     "h": 108,
+     "w": 289
+    },
+    {
+     "tag": "H1",
+     "text": "Illumina il tuo sorriso",
+     "y": 411,
+     "h": 72,
+     "w": 289
+    },
+    {
+     "tag": "H1",
+     "text": "Igiene orale professionale",
+     "y": 411,
+     "h": 72,
+     "w": 289
+    },
+    {
+     "tag": "H1",
+     "text": "Sorriso allineato?",
+     "y": 417,
+     "h": 36,
+     "w": 244
+    },
+    {
+     "tag": "H1",
+     "text": "Uno o più denti mancanti?",
+     "y": 399,
+     "h": 72,
+     "w": 289
+    },
+    {
+     "tag": "H1",
+     "text": "MyDentalPro",
+     "y": 417,
+     "h": 36,
+     "w": 177
+    },
+    {
+     "tag": "H1",
+     "text": "Scopri l'Autumn Sale su DentalPro Shop",
+     "y": 375,
+     "h": 72,
+     "w": 289
+    },
+    {
+     "tag": "H2",
+     "text": "Perché sceglierci",
+     "y": 808,
+     "h": 36,
+     "w": 358
+    },
+    {
+     "tag": "H2",
+     "text": "Dicono di noi",
+     "y": 1605,
+     "h": 36,
+     "w": 358
+    },
+    {
+     "tag": "H2",
+     "text": "Il più grande Gruppo di dentisti al servizio della salute orale degli italiani",
+     "y": 2553,
+     "h": 124,
+     "w": 358
+    },
+    {
+     "tag": "H2",
+     "text": "Trattamenti",
+     "y": 3446,
+     "h": 36,
+     "w": 152
+    },
+    {
+     "tag": "H3",
+     "text": "Estetica dentale",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Medicina Estetica",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Parodontologia",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Odontoiatria conservativa",
+     "y": 3740,
+     "h": 64,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Odontoiatria pediatrica",
+     "y": 3740,
+     "h": 64,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Endodonzia",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Digital Check-Up",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Ortodonzia",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Igiene orale",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Implantologia dentale",
+     "y": 3740,
+     "h": 64,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Protesi dentali",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Estetica dentale",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Medicina Estetica",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Parodontologia",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Odontoiatria conservativa",
+     "y": 3740,
+     "h": 64,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Odontoiatria pediatrica",
+     "y": 3740,
+     "h": 64,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Endodonzia",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Digital Check-Up",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Ortodonzia",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Igiene orale",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Implantologia dentale",
+     "y": 3740,
+     "h": 64,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Protesi dentali",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    },
+    {
+     "tag": "H3",
+     "text": "Estetica dentale",
+     "y": 3740,
+     "h": 32,
+     "w": 218
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Menu",
+     "y": 8,
+     "h": 43,
+     "w": 34,
+     "fixed": false
+    },
+    {
+     "text": "Chiamaci",
+     "y": 596,
+     "h": 53,
+     "w": 120,
+     "fixed": true
+    },
+    {
+     "text": "Prenota",
+     "y": 596,
+     "h": 53,
+     "w": 120,
+     "fixed": true
+    },
+    {
+     "text": "Scopri di più",
+     "y": 603,
+     "h": 51,
+     "w": 160,
+     "fixed": false
+    },
+    {
+     "text": "Prenota ora",
+     "y": 639,
+     "h": 51,
+     "w": 153,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 608,
+     "h": 51,
+     "w": 160,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 608,
+     "h": 51,
+     "w": 160,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 603,
+     "h": 51,
+     "w": 160,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 621,
+     "h": 51,
+     "w": 160,
+     "fixed": false
+    },
+    {
+     "text": "Scarica l'applicazione",
+     "y": 603,
+     "h": 51,
+     "w": 237,
+     "fixed": false
+    },
+    {
+     "text": "Approfitta del 20% di sconto",
+     "y": 623,
+     "h": 72,
+     "w": 289,
+     "fixed": false
+    },
+    {
+     "text": "Google",
+     "y": 1842,
+     "h": 40,
+     "w": 164,
+     "fixed": false
+    },
+    {
+     "text": "Trustpilot",
+     "y": 1842,
+     "h": 40,
+     "w": 164,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 2358,
+     "h": 26,
+     "w": 314,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 2082,
+     "h": 26,
+     "w": 314,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 2358,
+     "h": 26,
+     "w": 314,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 2358,
+     "h": 26,
+     "w": 314,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 2082,
+     "h": 26,
+     "w": 314,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 2358,
+     "h": 26,
+     "w": 314,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 2082,
+     "h": 26,
+     "w": 314,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 2358,
+     "h": 26,
+     "w": 314,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 2358,
+     "h": 26,
+     "w": 314,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 2082,
+     "h": 26,
+     "w": 314,
+     "fixed": false
+    },
+    {
+     "text": "Chi siamo",
+     "y": 2851,
+     "h": 219,
+     "w": 167,
+     "fixed": false
+    },
+    {
+     "text": "Comitato Medico Scientifico e Organizzazione Clinica",
+     "y": 3086,
+     "h": 321,
+     "w": 167,
+     "fixed": false
+    },
+    {
+     "text": "Qualità e tecnologia",
+     "y": 2851,
+     "h": 246,
+     "w": 167,
+     "fixed": false
+    },
+    {
+     "text": "Lavora con noi",
+     "y": 3113,
+     "h": 235,
+     "w": 167,
+     "fixed": false
+    },
+    {
+     "text": "Estetica dentale Trattamenti finalizzati al miglioramento del sorriso,",
+     "y": 3506,
+     "h": 363,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Medicina Estetica La medicina estetica per il viso migliora l’aspetto ",
+     "y": 3506,
+     "h": 386,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Parodontologia Prevenzione, diagnosi e cura delle patologie che colpis",
+     "y": 3506,
+     "h": 363,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Odontoiatria conservativa Cura e ricostruzione dei denti danneggiati d",
+     "y": 3506,
+     "h": 373,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Odontoiatria pediatrica Trattamenti odontoiatrici specifici per bambin",
+     "y": 3506,
+     "h": 351,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Endodonzia Terapia dei tessuti interni del dente in presenza di patolo",
+     "y": 3506,
+     "h": 319,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Digital Check-Up La prima visita in DentalPro con visualizzazione 3D d",
+     "y": 3506,
+     "h": 341,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Ortodonzia Studio, diagnosi e terapia della posizione anomala di uno o",
+     "y": 3506,
+     "h": 341,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Igiene orale Pratica fondamentale per mantenere la bocca in salute e r",
+     "y": 3506,
+     "h": 363,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Implantologia dentale Riabilitazione funzionale ed estetica di denti m",
+     "y": 3506,
+     "h": 373,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Protesi dentali Protesi fisse o mobili per risolvere problemi di masti",
+     "y": 3506,
+     "h": 341,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Estetica dentale Trattamenti finalizzati al miglioramento del sorriso,",
+     "y": 3506,
+     "h": 363,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Medicina Estetica La medicina estetica per il viso migliora l’aspetto ",
+     "y": 3506,
+     "h": 386,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Parodontologia Prevenzione, diagnosi e cura delle patologie che colpis",
+     "y": 3506,
+     "h": 363,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Odontoiatria conservativa Cura e ricostruzione dei denti danneggiati d",
+     "y": 3506,
+     "h": 373,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Odontoiatria pediatrica Trattamenti odontoiatrici specifici per bambin",
+     "y": 3506,
+     "h": 351,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Endodonzia Terapia dei tessuti interni del dente in presenza di patolo",
+     "y": 3506,
+     "h": 319,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Digital Check-Up La prima visita in DentalPro con visualizzazione 3D d",
+     "y": 3506,
+     "h": 341,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Ortodonzia Studio, diagnosi e terapia della posizione anomala di uno o",
+     "y": 3506,
+     "h": 341,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Igiene orale Pratica fondamentale per mantenere la bocca in salute e r",
+     "y": 3506,
+     "h": 363,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Implantologia dentale Riabilitazione funzionale ed estetica di denti m",
+     "y": 3506,
+     "h": 373,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Protesi dentali Protesi fisse o mobili per risolvere problemi di masti",
+     "y": 3506,
+     "h": 341,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Estetica dentale Trattamenti finalizzati al miglioramento del sorriso,",
+     "y": 3506,
+     "h": 363,
+     "w": 218,
+     "fixed": false
+    },
+    {
+     "text": "Prenota visita",
+     "y": 3957,
+     "h": 49,
+     "w": 179,
+     "fixed": false
+    },
+    {
+     "text": "Scopri i centri DentalPro",
+     "y": 4249,
+     "h": 53,
+     "w": 220,
+     "fixed": false
+    },
+    {
+     "text": "FAQ",
+     "y": 4371,
+     "h": 55,
+     "w": 61,
+     "fixed": false
+    },
+    {
+     "text": "Termini e condizioni di funzionamento del servizio di messaggistica RC",
+     "y": 4986,
+     "h": 71,
+     "w": 344,
+     "fixed": false
+    },
+    {
+     "text": "Modello di Organizzazione, Gestione e Controllo",
+     "y": 5037,
+     "h": 46,
+     "w": 299,
+     "fixed": false
+    },
+    {
+     "text": "Le tue preferenze sulla privacy",
+     "y": 5088,
+     "h": 46,
+     "w": 311,
+     "fixed": false
+    },
+    {
+     "text": "Prenota ora",
+     "y": 594,
+     "h": 56,
+     "w": 154,
+     "fixed": true
+    },
+    {
+     "text": "Chiama il Centro",
+     "y": 594,
+     "h": 56,
+     "w": 56,
+     "fixed": true
+    },
+    {
+     "text": "Apri WhatsApp",
+     "y": 594,
+     "h": 56,
+     "w": 56,
+     "fixed": true
+    }
+   ],
+   "inputs": [],
+   "screen1": "Centri | Menu | Implant Days | A novembre scopri le giornate informative dedicate agli impianti e alle protesi dentali nel centro DentalPro più vicino a te. | Scopri di più | Prenota il tuo appuntamento online | Da oggi puoi prenotare il tuo appuntamento in modo semplice e veloce direttamente online: scegli il tipo di visita, il giorno e l'orario. | Prenota ora | Illumina il tuo sorriso | Migliora il colore dei tuoi denti naturali rendendoli più bianchi con lo sbiancamento dentale professionale. | Scopri di più | Igiene orale professionale | Rimuovi placca e tartaro in profondità e prenditi cura della salute della tua bocca. | Scopri di più | Sorriso allineato? | Con le mascherine trasparenti puoi allineare i denti in modo discreto e confortevole. Prenota ora il tuo check-up ortodontico. | Scopri di più | Uno o più denti mancanti? | Con l’implantologia dentale puoi ritrovare estetica, funzionalità e comfort, tornando a sorridere e masticare in modo naturale. | Scopri di più | MyDentalPro | Con l'Area Pazienti MyDentalPro accedi in autonomia al tuo piano di cura, gestisci gli appuntamenti e verifichi le fatture con un click! | Scarica l'applicazione | Scopri l'Autumn Sale su DentalPro Shop | Approfitta del 20% di sconto | Prenota ora",
+   "screen2": "Perché sceglierci | Qualità | Un gruppo di 1.200 dentisti e igienisti selezionati e 3 certificazioni ISO a garanzia dei pazienti. | Tecnologia | Strutture moderne e importanti investimenti in nuove strumentazioni e materiali per la diagnosi e la cura. | Accessibilità | Centri aperti anche nel week-end, orario continuato, parcheggi comodi e strutture prive di barriere architettoniche.",
+   "screen3": "Pagamenti flessibili | Dilazioni, finanziamenti, fondi e convenzioni: modalità di pagamento per ogni esigenza. | RECENSIONI VERIFICATE | Dicono di noi | 4,6 | My Business | 4,7 | 8.241 recensioni | Google | Trustpilot | TRIGGIANO | La mia esperienza è molto positiva presso DentalPro, personale gentile, professionale e sempre disponibile a chiarire ogni dubbio. | GAVIRATE | Dopo svariati posti che ho visitato attraverso mio fratello sono venuto a conoscenza di Dental Pro di Gavirate. Che dire, sono stato accolto sin da subito come a casa, tutti in gamba e cordiali. Alessandro è stata la prima persona con cui ho legato sin da subito, ognuno è specializzato nel proprio ambito e devo dire che sia per l’igiene che la devitalizzazione sono stati delicati, precisi e veloci. Consigliatissimi! | FROSINONE | Ottima clinica cortesi e professionali. Prezzi e consigli onesti! | TORINO | Dottor Martinez bravissimo! Nessun dentista mi ha mai spiegato cosi chiaramente le cure che avrei dovuto fare! Grazie mille | TRIGGIANO | COLLEGNO | Mi sono trovato molto bene con il dottore Matteo Parrone | TRIGGIANO | La mia esperienza è molto positiva presso DentalPro, personale gentile, professionale e sempre disponibile a chiarire ogni dubbio. | GAVIRATE | Dopo svariati posti che ho visitato attraverso mio fratello sono venuto a conoscenza di Dental Pro di Gavirate. Che dire, sono stato accolto sin da subito come a casa, tutti in gamba e cordiali. Alessandro è stata la prima persona con cui ho legato sin da subito, ognuno è specializzato nel proprio ambito e devo dire che sia per l’igiene che la devitalizzazione sono stati delicati, precisi e veloci. Consigliatissimi! | FROSINONE | Ottima clinica cortesi e professionali. Prezzi e consigli onesti! | TORINO | Dottor Martinez bravissimo! Nessun dentista mi ha mai spiegato cosi chiaramente le cure che avrei dovuto fare! Grazie mille | TRIGGIANO | COLLEGNO | Mi sono trovato molto bene con il dottore Matteo Parrone",
+   "imgsAbove": [
+    {
+     "alt": "Logo DentalPro",
+     "w": 167,
+     "h": 26
+    },
+    {
+     "alt": "",
+     "w": 379,
+     "h": 330
+    },
+    {
+     "alt": "",
+     "w": 379,
+     "h": 330
+    },
+    {
+     "alt": "",
+     "w": 379,
+     "h": 330
+    },
+    {
+     "alt": "",
+     "w": 379,
+     "h": 330
+    },
+    {
+     "alt": "",
+     "w": 379,
+     "h": 330
+    },
+    {
+     "alt": "",
+     "w": 379,
+     "h": 330
+    },
+    {
+     "alt": "",
+     "w": 379,
+     "h": 330
+    },
+    {
+     "alt": "",
+     "w": 379,
+     "h": 330
+    },
+    {
+     "alt": "",
+     "w": 20,
+     "h": 21
+    },
+    {
+     "alt": "",
+     "w": 20,
+     "h": 21
+    },
+    {
+     "alt": "",
+     "w": 26,
+     "h": 40
+    }
+   ],
+   "loadMs": 3190,
+   "lcp": 560
+  },
+  "desktop": {
+   "title": "Dentisti e Cure Odontoiatriche all'Avanguardia - DentalPro",
+   "desc": "Scopri DentalPro e prenota direttamente dal sito una visita completa in uno degli oltre 260 centri dentistici: scopri i nostri trattamenti.",
+   "lang": "it-IT",
+   "vh": 768,
+   "pageH": 4603,
+   "sw": 1366,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Implant Days",
+     "y": 358,
+     "h": 42,
+     "w": 207
+    },
+    {
+     "tag": "H1",
+     "text": "Prenota il tuo appuntamento online",
+     "y": 337,
+     "h": 84,
+     "w": 355
+    },
+    {
+     "tag": "H1",
+     "text": "Illumina il tuo sorriso",
+     "y": 358,
+     "h": 42,
+     "w": 340
+    },
+    {
+     "tag": "H1",
+     "text": "Igiene orale professionale",
+     "y": 350,
+     "h": 84,
+     "w": 355
+    },
+    {
+     "tag": "H1",
+     "text": "Sorriso allineato?",
+     "y": 358,
+     "h": 42,
+     "w": 285
+    },
+    {
+     "tag": "H1",
+     "text": "Uno o più denti mancanti?",
+     "y": 337,
+     "h": 84,
+     "w": 355
+    },
+    {
+     "tag": "H1",
+     "text": "MyDentalPro",
+     "y": 345,
+     "h": 42,
+     "w": 207
+    },
+    {
+     "tag": "H1",
+     "text": "Scopri l'Autumn Sale su DentalPro Shop",
+     "y": 324,
+     "h": 84,
+     "w": 355
+    },
+    {
+     "tag": "H2",
+     "text": "Perché sceglierci",
+     "y": 776,
+     "h": 39,
+     "w": 1116
+    },
+    {
+     "tag": "H2",
+     "text": "Dicono di noi",
+     "y": 1195,
+     "h": 39,
+     "w": 210
+    },
+    {
+     "tag": "H2",
+     "text": "Il più grande Gruppo di dentisti al servizio della salute orale degli italiani",
+     "y": 1962,
+     "h": 102,
+     "w": 356
+    },
+    {
+     "tag": "H2",
+     "text": "Trattamenti",
+     "y": 2969,
+     "h": 39,
+     "w": 152
+    },
+    {
+     "tag": "H3",
+     "text": "Estetica dentale",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Medicina Estetica",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Parodontologia",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Odontoiatria conservativa",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Odontoiatria pediatrica",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Endodonzia",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Digital Check-Up",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Ortodonzia",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Igiene orale",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Implantologia dentale",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Protesi dentali",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Estetica dentale",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Medicina Estetica",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Parodontologia",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Odontoiatria conservativa",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Odontoiatria pediatrica",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Endodonzia",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Digital Check-Up",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Ortodonzia",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Igiene orale",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Implantologia dentale",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Protesi dentali",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "Estetica dentale",
+     "y": 3320,
+     "h": 38,
+     "w": 264
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Prenota visita",
+     "y": 18,
+     "h": 37,
+     "w": 167,
+     "fixed": false
+    },
+    {
+     "text": "Prima Visita",
+     "y": 73,
+     "h": 56,
+     "w": 120,
+     "fixed": false
+    },
+    {
+     "text": "Listino",
+     "y": 73,
+     "h": 56,
+     "w": 78,
+     "fixed": false
+    },
+    {
+     "text": "Convenzioni",
+     "y": 73,
+     "h": 56,
+     "w": 124,
+     "fixed": false
+    },
+    {
+     "text": "Blog",
+     "y": 73,
+     "h": 56,
+     "w": 60,
+     "fixed": false
+    },
+    {
+     "text": "Urgenze",
+     "y": 73,
+     "h": 56,
+     "w": 92,
+     "fixed": false
+    },
+    {
+     "text": "Linea Oral Care",
+     "y": 73,
+     "h": 56,
+     "w": 147,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 525,
+     "h": 51,
+     "w": 160,
+     "fixed": false
+    },
+    {
+     "text": "Prenota ora",
+     "y": 546,
+     "h": 51,
+     "w": 153,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 525,
+     "h": 51,
+     "w": 160,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 533,
+     "h": 51,
+     "w": 160,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 525,
+     "h": 51,
+     "w": 160,
+     "fixed": false
+    },
+    {
+     "text": "Scopri di più",
+     "y": 546,
+     "h": 51,
+     "w": 160,
+     "fixed": false
+    },
+    {
+     "text": "Scarica l'applicazione",
+     "y": 538,
+     "h": 51,
+     "w": 237,
+     "fixed": false
+    },
+    {
+     "text": "Approfitta del 20% di sconto",
+     "y": 559,
+     "h": 51,
+     "w": 291,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1543,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1543,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Mostra di più",
+     "y": 1536,
+     "h": 26,
+     "w": 196,
+     "fixed": false
+    },
+    {
+     "text": "Chi siamo",
+     "y": 1866,
+     "h": 408,
+     "w": 356,
+     "fixed": false
+    },
+    {
+     "text": "Comitato Medico Scientifico e Organizzazione Clinica",
+     "y": 2322,
+     "h": 427,
+     "w": 356,
+     "fixed": false
+    },
+    {
+     "text": "Qualità e tecnologia",
+     "y": 1962,
+     "h": 408,
+     "w": 356,
+     "fixed": false
+    },
+    {
+     "text": "Lavora con noi",
+     "y": 2418,
+     "h": 424,
+     "w": 356,
+     "fixed": false
+    },
+    {
+     "text": "Estetica dentale Trattamenti finalizzati al miglioramento del sorriso,",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Medicina Estetica La medicina estetica per il viso migliora l’aspetto ",
+     "y": 3040,
+     "h": 415,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Parodontologia Prevenzione, diagnosi e cura delle patologie che colpis",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Odontoiatria conservativa Cura e ricostruzione dei denti danneggiati d",
+     "y": 3040,
+     "h": 371,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Odontoiatria pediatrica Trattamenti odontoiatrici specifici per bambin",
+     "y": 3040,
+     "h": 371,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Endodonzia Terapia dei tessuti interni del dente in presenza di patolo",
+     "y": 3040,
+     "h": 371,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Digital Check-Up La prima visita in DentalPro con visualizzazione 3D d",
+     "y": 3040,
+     "h": 371,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Ortodonzia Studio, diagnosi e terapia della posizione anomala di uno o",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Igiene orale Pratica fondamentale per mantenere la bocca in salute e r",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Implantologia dentale Riabilitazione funzionale ed estetica di denti m",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Protesi dentali Protesi fisse o mobili per risolvere problemi di masti",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Estetica dentale Trattamenti finalizzati al miglioramento del sorriso,",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Medicina Estetica La medicina estetica per il viso migliora l’aspetto ",
+     "y": 3040,
+     "h": 415,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Parodontologia Prevenzione, diagnosi e cura delle patologie che colpis",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Odontoiatria conservativa Cura e ricostruzione dei denti danneggiati d",
+     "y": 3040,
+     "h": 371,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Odontoiatria pediatrica Trattamenti odontoiatrici specifici per bambin",
+     "y": 3040,
+     "h": 371,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Endodonzia Terapia dei tessuti interni del dente in presenza di patolo",
+     "y": 3040,
+     "h": 371,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Digital Check-Up La prima visita in DentalPro con visualizzazione 3D d",
+     "y": 3040,
+     "h": 371,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Ortodonzia Studio, diagnosi e terapia della posizione anomala di uno o",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Igiene orale Pratica fondamentale per mantenere la bocca in salute e r",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Implantologia dentale Riabilitazione funzionale ed estetica di denti m",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Protesi dentali Protesi fisse o mobili per risolvere problemi di masti",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Estetica dentale Trattamenti finalizzati al miglioramento del sorriso,",
+     "y": 3040,
+     "h": 393,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "Prenota visita",
+     "y": 3522,
+     "h": 49,
+     "w": 179,
+     "fixed": false
+    },
+    {
+     "text": "Digital Check-Up",
+     "y": 3804,
+     "h": 27,
+     "w": 261,
+     "fixed": false
+    },
+    {
+     "text": "Igiene orale",
+     "y": 3845,
+     "h": 27,
+     "w": 261,
+     "fixed": false
+    },
+    {
+     "text": "Odontoiatria conservativa",
+     "y": 3886,
+     "h": 27,
+     "w": 261,
+     "fixed": false
+    },
+    {
+     "text": "Endodonzia o devitalizzazione",
+     "y": 3927,
+     "h": 27,
+     "w": 261,
+     "fixed": false
+    },
+    {
+     "text": "Parodontologia",
+     "y": 3968,
+     "h": 27,
+     "w": 261,
+     "fixed": false
+    },
+    {
+     "text": "Implantologia dentale",
+     "y": 4009,
+     "h": 27,
+     "w": 261,
+     "fixed": false
+    },
+    {
+     "text": "Protesi dentali",
+     "y": 4050,
+     "h": 27,
+     "w": 261,
+     "fixed": false
+    },
+    {
+     "text": "Ortodonzia",
+     "y": 4091,
+     "h": 27,
+     "w": 261,
+     "fixed": false
+    },
+    {
+     "text": "Estetica dentale",
+     "y": 4132,
+     "h": 27,
+     "w": 261,
+     "fixed": false
+    },
+    {
+     "text": "Odontoiatria pediatrica",
+     "y": 4173,
+     "h": 27,
+     "w": 261,
+     "fixed": false
+    },
+    {
+     "text": "Trattamenti",
+     "y": 4214,
+     "h": 27,
+     "w": 261,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "Prima Visita | Listino | Convenzioni | Blog | Urgenze | Linea Oral Care | Implant Days | A novembre scopri le giornate informative dedicate agli impianti e alle protesi dentali nel centro DentalPro più vicino a te. | Scopri di più | Prenota il tuo appuntamento online | Da oggi puoi prenotare il tuo appuntamento in modo semplice e veloce direttamente online: scegli il tipo di visita, il giorno e l'orario. | Prenota ora | Illumina il tuo sorriso | Migliora il colore dei tuoi denti naturali rendendoli più bianchi con lo sbiancamento dentale professionale. | Scopri di più | Igiene orale professionale | Rimuovi placca e tartaro in profondità e prenditi cura della salute della tua bocca. | Scopri di più | Sorriso allineato? | Con le mascherine trasparenti puoi allineare i denti in modo discreto e confortevole. Prenota ora il tuo check-up ortodontico. | Scopri di più | Uno o più denti mancanti? | Con l’implantologia dentale puoi ritrovare estetica, funzionalità e comfort, tornando a sorridere e masticare in modo naturale. | Scopri di più | MyDentalPro | Con l'Area Pazienti MyDentalPro accedi in autonomia al tuo piano di cura, gestisci gli appuntamenti e verifichi le fatture con un click! | Scarica l'applicazione | Scopri l'Autumn Sale su DentalPro Shop | Approfitta del 20% di sconto",
+   "screen2": "Perché sceglierci | Qualità | Un gruppo di 1.200 dentisti e igienisti selezionati e 3 certificazioni ISO a garanzia dei pazienti. | Tecnologia | Strutture moderne e importanti investimenti in nuove strumentazioni e materiali per la diagnosi e la cura. | Accessibilità | Centri aperti anche nel week-end, orario continuato, parcheggi comodi e strutture prive di barriere architettoniche. | Pagamenti flessibili | Dilazioni, finanziamenti, fondi e convenzioni: modalità di pagamento per ogni esigenza. | RECENSIONI VERIFICATE | Dicono di noi | ‹ | › | 4,6 | / | 5 | My Business | TRIGGIANO | La mia esperienza è molto positiva presso DentalPro, personale gentile, professionale e sempre disponibile a chiarire ogni dubbio. | Mostra di più | PADOVA | Finalmente uno studio dentistico dove ci si sente ascoltati e seguiti. Grande professionalità, disponibilità e attenzione a ogni dettaglio. Si percepisce la passione per il proprio lavoro. | Mostra di più | GAVIRATE | Dopo svariati posti che ho visitato attraverso mio fratello sono venuto a conoscenza di Dental Pro di Gavirate. Che dire, sono stato accolto sin da subito come a casa, tutti in gamba e cordiali. Alessandro è stata la prima persona con cui ho legato sin da subito, ognuno è specializzato nel proprio ambito e devo dire che sia per l’igiene che la devitalizzazione sono stati delicati, precisi e veloci. Consigliatissimi! | Mostra di più | BARLETTA | Mostra di più | FROSINONE | Ottima clinica cortesi e professionali. Prezzi e consigli onesti! | CAMPOBASSO | Bravissimi nel loro lavoro mano leggera, disponibili e gentili consiglio moltissimo | TORINO | Dottor Martinez bravissimo! Nessun dentista mi ha mai spiegato cosi chiaramente le cure che avrei dovuto fare! Grazie mille | Mostra di più | CARMAGNOLA | Sono stato in cura coi dottori Fuoglio,Ambrogio e Banda e mi sono trovato benissimo. GRAZIE A TUTTO LO STAFF in particolare a rebecca che mi ha seguito | Mostra di più | TRIGGIANO | Mostra di più | SANTO STEFANO DI MAGRA | Non ho parole per descrivere la felicità di tornare a sorridere grazie a tutto il team siete i migliori grazie | COLLEGNO | Mi sono trovato molto bene con il dottore Matteo Parrone | GENOVA | Cordialissi",
+   "screen3": "Federico Giuliani | katherine valdez vargas | Stefan Vrabie | Rosa Pedone | Tonino Coccia | Antonio morrone | Aurika Makarova | andrea grieco | Renato Piemontese (Griift-) | Mostra di più | Liliana Guse | Raffaele D.Aniello | Diandra Scardillo | Federico Giuliani | katherine valdez vargas | Stefan Vrabie | Rosa Pedone | Tonino Coccia | Antonio morrone | Aurika Makarova | andrea grieco | Renato Piemontese (Griift-) | Mostra di più | Liliana Guse | Raffaele D.Aniello | Diandra Scardillo | Mauro Medda | Vilma sancini | Angela Battista | maricla ussino | Consumer | Serena Giannessi | MESSINA ANTONINO | Elisabetta G. | roberta corradi | Andreana Rizzo | Adnan Waheed | Sergio Pappalardo | Mauro Medda | Vilma sancini | Angela Battista | maricla ussino | Consumer | Serena Giannessi | MESSINA ANTONINO | Elisabetta G. | roberta corradi | Andreana Rizzo | Adnan Waheed | Sergio Pappalardo | Chi siamo | Il più grande Gruppo di dentisti al servizio della salute orale degli italiani | Dal 2010 lavoriamo per rendere le cure dentali di qualità accessibili a tutti, investendo in tecnologia, in modernizzazione delle strutture e nella continua formazione dei nostri professionisti e del nostro staff.",
+   "imgsAbove": [
+    {
+     "alt": "Logo DentalPro",
+     "w": 261,
+     "h": 41
+    },
+    {
+     "alt": "",
+     "w": 1365,
+     "h": 400
+    },
+    {
+     "alt": "",
+     "w": 1365,
+     "h": 400
+    },
+    {
+     "alt": "",
+     "w": 1365,
+     "h": 400
+    },
+    {
+     "alt": "",
+     "w": 1365,
+     "h": 400
+    },
+    {
+     "alt": "",
+     "w": 1365,
+     "h": 400
+    },
+    {
+     "alt": "",
+     "w": 1365,
+     "h": 400
+    },
+    {
+     "alt": "",
+     "w": 1365,
+     "h": 400
+    },
+    {
+     "alt": "",
+     "w": 1365,
+     "h": 400
+    },
+    {
+     "alt": "",
+     "w": 20,
+     "h": 21
+    },
+    {
+     "alt": "",
+     "w": 20,
+     "h": 21
+    },
+    {
+     "alt": "",
+     "w": 26,
+     "h": 40
+    }
+   ],
+   "loadMs": 2652,
+   "lcp": 412
+  }
+ }
+}

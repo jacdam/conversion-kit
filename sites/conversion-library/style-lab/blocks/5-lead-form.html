@@ -1,0 +1,166 @@
+<section id="el-form" aria-labelledby="el-form-h" class="scroll-mt-16">
+  <div class="mx-auto grid max-w-[1320px] gap-4 px-5 pb-8 pt-24 md:grid-cols-12 md:px-10">
+    <h2 id="el-form-h" class="font-switzer text-[30px] font-semibold tracking-[-0.02em] md:col-span-5">5. Lead form beside “what happens next”</h2>
+    <p class="max-w-[62ch] text-[15px] leading-relaxed text-sw-mute md:col-span-7">From <code class="font-plexmono text-[13px]">capture/lead-form.js · lead-form-what-next</code>. Kept: labels above, required and optional marked, the reason for the phone, validation on blur, a button naming what you get. Added: the clinic photo, step icons, icons inside the fields. Try submitting empty.</p>
+  </div>
+
+  <div data-style="sw" data-variant>
+    <p class="mx-auto flex max-w-[1320px] items-baseline gap-3 px-5 py-3 font-plexmono text-[12px] text-sw-mute md:px-10"><span class="text-sw-ink">A</span> Swiss institutional</p>
+    <div data-reveal class="border-y border-sw-line bg-sw-paper font-switzer text-sw-ink">
+      <div class="relative mx-auto grid max-w-[1240px] items-start gap-x-14 gap-y-10 px-5 py-14 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:px-10 md:py-20">
+        <div>
+          <h3 class="max-w-[18ch] text-balance text-[clamp(30px,3.6vw,50px)] font-semibold leading-[1] tracking-[-0.035em]">Book a free 20-minute knee assessment</h3>
+          <div class="sw-wipe relative mt-8 aspect-[16/9] overflow-hidden bg-sw-panel"><x-img name="physio" w="1200" h="801" alt="A senior physio examining a patient's knee at the clinic" class="size-full object-cover" sizes="(min-width: 768px) 45vw, 100vw"></x-img><span class="absolute left-0 top-0 flex items-center gap-2 bg-white px-3 py-2 text-[13px] font-medium"><x-icon name="map-pin" w="light" class="size-4 text-sw-accent"></x-icon>Hackney · Islington</span></div>
+          <ol class="mt-6">
+          <li class="relative grid grid-cols-[44px_1fr] gap-y-0.5 py-4 text-[16px]"><span class="sw-rule absolute inset-x-0 top-0 h-px bg-sw-ink [transition-delay:0ms]"></span><x-icon name="phone-call" w="light" class="row-span-2 size-7 text-sw-accent"></x-icon><b class="font-semibold">We call you within 2 working hours</b><span class="text-sw-mute">to pick a time at our Hackney or Islington clinic.</span></li>
+          <li class="relative grid grid-cols-[44px_1fr] gap-y-0.5 py-4 text-[16px]"><span class="sw-rule absolute inset-x-0 top-0 h-px bg-sw-line [transition-delay:110ms]"></span><x-icon name="stethoscope" w="light" class="row-span-2 size-7 text-sw-accent"></x-icon><b class="font-semibold">20 minutes with a senior physio</b><span class="text-sw-mute">movement tests, no machines, no referral needed.</span></li>
+          <li class="relative grid grid-cols-[44px_1fr] gap-y-0.5 py-4 text-[16px]"><span class="sw-rule absolute inset-x-0 top-0 h-px bg-sw-line [transition-delay:220ms]"></span><x-icon name="file-text" w="light" class="row-span-2 size-7 text-sw-accent"></x-icon><b class="font-semibold">A written plan the same day</b><span class="text-sw-mute">with the number of sessions and the price, before you commit.</span></li>
+          </ol>
+          <p class="mt-4 flex flex-wrap items-center gap-2 text-[14px] text-sw-mute"><x-icon name="google-logo" w="bold" class="size-4 text-sw-ink"></x-icon><span class="stars text-[14px] [--on:var(--color-sw-ink)] [--off:var(--color-sw-line)]" role="img" aria-label="Rated 4.8 out of 5"></span><b class="font-semibold text-sw-ink">4.8</b> · 1,140 Google reviews</p>
+        </div>
+        <div class="fade-in md:sticky md:top-20">
+          <form data-lead novalidate aria-label="Request your assessment" class="grid gap-5 bg-white p-6 md:p-8 shadow-[0_1px_2px_oklch(17%_0.012_255/0.06),0_24px_60px_-32px_oklch(17%_0.012_255/0.3)]">
+            <p class="mb-1 flex items-center justify-between border-b border-sw-line pb-4 text-[13px] text-sw-mute"><span class="flex items-center gap-2"><x-icon name="stethoscope" w="light" class="size-5 text-sw-ink"></x-icon>Assessment request</span><span>3 fields</span></p>
+            <div class="fld grid gap-1.5">
+              <label for="swlf-name" class="text-[15px] font-medium">Full name <span class="text-bad" aria-hidden="true">*</span></label>
+              
+              <div class="relative"><input id="swlf-name" name="name" type="text" autocomplete="name" autocapitalize="words" spellcheck="false" aria-describedby="swlf-name-err" required data-req="Add your name for the booking." class="peer min-h-[52px] w-full border border-sw-line bg-sw-paper pl-11 pr-4 text-[16px] transition-[border-color,box-shadow] duration-200 hover:border-sw-mute focus:border-sw-accent focus:outline-none focus:ring-1 focus:ring-sw-accent" /><x-icon name="user" w="light" class="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 transition-colors text-sw-mute peer-focus:text-sw-accent"></x-icon></div>
+              <p class="fld-ok items-center gap-1.5 text-[13px] font-medium text-ok"><x-icon name="check-circle" w="fill" class="size-4"></x-icon>Looks good</p>
+              <p id="swlf-name-err" class="fld-err flex items-center gap-1.5 text-[14px] font-medium text-bad" aria-live="polite"></p>
+            </div>
+            <div class="fld grid gap-1.5">
+              <label for="swlf-tel" class="text-[15px] font-medium">Mobile <span class="text-bad" aria-hidden="true">*</span></label>
+              <p id="swlf-tel-why" class="text-[13px] text-sw-mute">Only to agree the appointment time with you.</p>
+              <div class="relative"><input id="swlf-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="swlf-tel-why swlf-tel-err" required data-req="Add a number so we can call you about the time." data-bad="That number looks short. Include the full mobile, like 07700 900123." class="peer min-h-[52px] w-full border border-sw-line bg-sw-paper pl-11 pr-4 text-[16px] transition-[border-color,box-shadow] duration-200 hover:border-sw-mute focus:border-sw-accent focus:outline-none focus:ring-1 focus:ring-sw-accent" /><x-icon name="phone" w="light" class="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 transition-colors text-sw-mute peer-focus:text-sw-accent"></x-icon></div>
+              <p class="fld-ok items-center gap-1.5 text-[13px] font-medium text-ok"><x-icon name="check-circle" w="fill" class="size-4"></x-icon>Looks good</p>
+              <p id="swlf-tel-err" class="fld-err flex items-center gap-1.5 text-[14px] font-medium text-bad" aria-live="polite"></p>
+            </div>
+            <div class="fld grid gap-1.5">
+              <label for="swlf-email" class="text-[15px] font-medium">Email <span class="font-normal text-sw-mute">(optional)</span></label>
+              
+              <div class="relative"><input id="swlf-email" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="off" aria-describedby="swlf-email-err" data-bad="Add the full email, like ana@mail.com." class="peer min-h-[52px] w-full border border-sw-line bg-sw-paper pl-11 pr-4 text-[16px] transition-[border-color,box-shadow] duration-200 hover:border-sw-mute focus:border-sw-accent focus:outline-none focus:ring-1 focus:ring-sw-accent" /><x-icon name="envelope-simple" w="light" class="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 transition-colors text-sw-mute peer-focus:text-sw-accent"></x-icon></div>
+              <p class="fld-ok items-center gap-1.5 text-[13px] font-medium text-ok"><x-icon name="check-circle" w="fill" class="size-4"></x-icon>Looks good</p>
+              <p id="swlf-email-err" class="fld-err flex items-center gap-1.5 text-[14px] font-medium text-bad" aria-live="polite"></p>
+            </div>
+            <div class="grid gap-2 pt-1">
+              <button type="submit" class="group flex min-h-[56px] w-full items-center justify-center gap-3 bg-sw-accent text-[16px] font-medium text-white transition-colors hover:bg-sw-accent-2 disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sw-accent"><span class="relative">Request my free assessment</span><x-icon name="arrow-right" w="regular" class="relative size-[18px] transition-transform duration-300 group-hover:translate-x-1"></x-icon></button>
+              <p class="flex items-center justify-center gap-2 text-center text-[13px] text-sw-mute"><x-icon name="credit-card" w="light" class="size-4"></x-icon>No payment details · cancel by text anytime</p>
+            </div>
+          </form>
+          <div data-done hidden tabindex="-1" role="status" class="grid justify-items-start gap-3 focus:outline-none bg-white p-6 md:p-8 shadow-[0_1px_2px_oklch(17%_0.012_255/0.06),0_24px_60px_-32px_oklch(17%_0.012_255/0.3)]">
+            <span class="grid size-12 place-items-center bg-sw-accent text-white"><x-icon name="check" w="bold" class="size-6"></x-icon></span>
+            <p class="text-[24px] font-semibold tracking-[-0.02em]">Request received</p>
+            <p class="text-sw-mute">Expect a call from <b class="font-semibold text-sw-ink">020 7946 0458</b> within 2 working hours.</p>
+            <button type="button" data-reset class="min-h-[44px] px-5 text-[15px] transition-colors border border-sw-line hover:border-sw-ink">Change details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div data-style="pb" data-variant>
+    <p class="mx-auto flex max-w-[1320px] items-baseline gap-3 px-5 py-3 font-plexmono text-[12px] text-sw-mute md:px-10"><span class="text-sw-ink">B</span> Private bank</p>
+    <div data-reveal class="bg-pb-paper font-general text-pb-ink">
+      <div class="relative mx-auto grid max-w-[1240px] items-start gap-x-14 gap-y-10 px-5 py-14 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:px-10 md:py-20">
+        <div>
+          <h3 class="font-boska text-[clamp(32px,3.8vw,52px)] font-medium leading-[1.05] tracking-[-0.01em]">Book a free 20-minute <i class="font-normal text-pb-bronze">knee assessment</i></h3>
+          <div class="pb-frame mt-8 p-[10px]"><div class="aspect-[16/9] overflow-hidden"><div class="pb-shutter size-full"><x-img name="physio" w="1200" h="801" alt="A senior physio examining a patient's knee at the clinic" class="size-full object-cover sepia-[.12]" sizes="(min-width: 768px) 45vw, 100vw"></x-img></div></div></div>
+          <ol class="mt-6">
+          <li class="grid grid-cols-[48px_1fr] gap-y-0.5 border-t border-pb-line py-4 text-[16px]"><x-icon name="phone-call" w="thin" class="row-span-2 size-7 text-pb-bronze"></x-icon><b class="font-semibold">We call you within 2 working hours</b><span class="text-pb-mute">to pick a time at our Hackney or Islington clinic.</span></li>
+          <li class="grid grid-cols-[48px_1fr] gap-y-0.5 border-t border-pb-line py-4 text-[16px]"><x-icon name="stethoscope" w="thin" class="row-span-2 size-7 text-pb-bronze"></x-icon><b class="font-semibold">20 minutes with a senior physio</b><span class="text-pb-mute">movement tests, no machines, no referral needed.</span></li>
+          <li class="grid grid-cols-[48px_1fr] gap-y-0.5 border-t border-pb-line py-4 text-[16px]"><x-icon name="file-text" w="thin" class="row-span-2 size-7 text-pb-bronze"></x-icon><b class="font-semibold">A written plan the same day</b><span class="text-pb-mute">with the number of sessions and the price, before you commit.</span></li>
+          </ol>
+          <p class="mt-4 flex flex-wrap items-center gap-2 text-[14px] text-pb-mute"><x-icon name="google-logo" w="regular" class="size-4 text-pb-ink"></x-icon><span class="stars text-[14px] [--on:var(--color-pb-bronze)] [--off:var(--color-pb-line)]" role="img" aria-label="Rated 4.8 out of 5"></span><b class="font-semibold text-pb-ink">4.8</b> · 1,140 Google reviews</p>
+        </div>
+        <div class="fade-in md:sticky md:top-20">
+          <form data-lead novalidate aria-label="Request your assessment" class="grid gap-5 pb-frame bg-[oklch(97.8%_0.01_85)] p-7 md:p-10">
+            <p class="mb-2 flex items-center justify-center gap-2 font-boska text-[17px] italic text-pb-mute"><x-icon name="lock-simple" w="thin" class="size-5 text-pb-bronze"></x-icon>Your details, for the booking only</p>
+            <div class="fld grid gap-1.5">
+              <label for="pblf-name" class="font-boska text-[18px] font-medium">Full name <span class="text-bad" aria-hidden="true">*</span></label>
+              
+              <div class="relative"><input id="pblf-name" name="name" type="text" autocomplete="name" autocapitalize="words" spellcheck="false" aria-describedby="pblf-name-err" required data-req="Add your name for the booking." class="peer min-h-[52px] w-full border-0 border-b border-pb-ink/40 bg-transparent pl-9 pr-0 text-[17px] transition-colors duration-300 hover:border-pb-ink focus:border-pb-bronze focus:outline-none focus:ring-0" /><x-icon name="user" w="thin" class="pointer-events-none absolute left-0 top-1/2 size-5 -translate-y-1/2 transition-colors text-pb-bronze"></x-icon></div>
+              <p class="fld-ok items-center gap-1.5 text-[13px] font-medium text-ok"><x-icon name="check-circle" w="fill" class="size-4"></x-icon>Looks good</p>
+              <p id="pblf-name-err" class="fld-err flex items-center gap-1.5 text-[14px] font-medium text-bad" aria-live="polite"></p>
+            </div>
+            <div class="fld grid gap-1.5">
+              <label for="pblf-tel" class="font-boska text-[18px] font-medium">Mobile <span class="text-bad" aria-hidden="true">*</span></label>
+              <p id="pblf-tel-why" class="text-[13px] text-pb-mute">Only to agree the appointment time with you.</p>
+              <div class="relative"><input id="pblf-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="pblf-tel-why pblf-tel-err" required data-req="Add a number so we can call you about the time." data-bad="That number looks short. Include the full mobile, like 07700 900123." class="peer min-h-[52px] w-full border-0 border-b border-pb-ink/40 bg-transparent pl-9 pr-0 text-[17px] transition-colors duration-300 hover:border-pb-ink focus:border-pb-bronze focus:outline-none focus:ring-0" /><x-icon name="phone" w="thin" class="pointer-events-none absolute left-0 top-1/2 size-5 -translate-y-1/2 transition-colors text-pb-bronze"></x-icon></div>
+              <p class="fld-ok items-center gap-1.5 text-[13px] font-medium text-ok"><x-icon name="check-circle" w="fill" class="size-4"></x-icon>Looks good</p>
+              <p id="pblf-tel-err" class="fld-err flex items-center gap-1.5 text-[14px] font-medium text-bad" aria-live="polite"></p>
+            </div>
+            <div class="fld grid gap-1.5">
+              <label for="pblf-email" class="font-boska text-[18px] font-medium">Email <span class="font-normal text-pb-mute">(optional)</span></label>
+              
+              <div class="relative"><input id="pblf-email" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="off" aria-describedby="pblf-email-err" data-bad="Add the full email, like ana@mail.com." class="peer min-h-[52px] w-full border-0 border-b border-pb-ink/40 bg-transparent pl-9 pr-0 text-[17px] transition-colors duration-300 hover:border-pb-ink focus:border-pb-bronze focus:outline-none focus:ring-0" /><x-icon name="envelope-simple" w="thin" class="pointer-events-none absolute left-0 top-1/2 size-5 -translate-y-1/2 transition-colors text-pb-bronze"></x-icon></div>
+              <p class="fld-ok items-center gap-1.5 text-[13px] font-medium text-ok"><x-icon name="check-circle" w="fill" class="size-4"></x-icon>Looks good</p>
+              <p id="pblf-email-err" class="fld-err flex items-center gap-1.5 text-[14px] font-medium text-bad" aria-live="polite"></p>
+            </div>
+            <div class="grid gap-2 pt-1">
+              <button type="submit" class="flex min-h-[56px] w-full items-center justify-center gap-3 rounded-full bg-pb-deep text-[15px] font-medium tracking-[0.01em] text-pb-paper shadow-[0_10px_24px_-12px_oklch(27%_0.045_165/0.7)] transition-[transform,background-color] duration-300 hover:-translate-y-px hover:bg-pb-deep-2 disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-pb-deep"><span class="relative">Request my free assessment</span><x-icon name="calendar-check" w="thin" class="size-5"></x-icon></button>
+              <p class="flex items-center justify-center gap-2 text-center text-[13px] text-pb-mute"><x-icon name="credit-card" w="thin" class="size-4"></x-icon>No payment details · cancel by text anytime</p>
+            </div>
+          </form>
+          <div data-done hidden tabindex="-1" role="status" class="grid justify-items-start gap-3 focus:outline-none pb-frame bg-[oklch(97.8%_0.01_85)] p-7 md:p-10">
+            <span class="grid size-14 place-items-center rounded-full border border-pb-bronze text-pb-bronze"><x-icon name="check" w="thin" class="size-6"></x-icon></span>
+            <p class="font-boska text-[30px] font-medium">Request received</p>
+            <p class="text-pb-mute">Expect a call from <b class="font-semibold text-pb-ink">020 7946 0458</b> within 2 working hours.</p>
+            <button type="button" data-reset class="min-h-[44px] px-5 text-[15px] transition-colors rounded-full border border-pb-ink/40 hover:border-pb-ink">Change details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div data-style="mn" data-variant>
+    <p class="mx-auto flex max-w-[1320px] items-baseline gap-3 px-5 py-3 font-plexmono text-[12px] text-sw-mute md:px-10"><span class="text-sw-ink">C</span> Midnight advisory</p>
+    <div data-reveal class="relative overflow-hidden bg-mn-night font-satoshi text-mn-text"><div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-[radial-gradient(50%_60%_at_85%_20%,oklch(85%_0.085_85/0.10),transparent_70%)]"></div>
+      <div class="relative mx-auto grid max-w-[1240px] items-start gap-x-14 gap-y-10 px-5 py-14 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:px-10 md:py-20">
+        <div>
+          <h3 class="max-w-[18ch] text-balance text-[clamp(30px,3.6vw,48px)] font-bold leading-[1.02] tracking-[-0.035em]">Book a free 20-minute knee assessment</h3>
+          <div class="mn-spot relative mt-8 overflow-hidden rounded-[22px] bg-mn-panel p-2"><div class="relative aspect-[16/9] overflow-hidden rounded-[16px]"><div class="mn-focus size-full"><x-img name="physio" w="1200" h="801" alt="A senior physio examining a patient's knee at the clinic" class="size-full object-cover brightness-[.85]" sizes="(min-width: 768px) 45vw, 100vw"></x-img></div><div class="absolute bottom-3 left-3 flex items-center gap-2 rounded-full border border-white/10 bg-mn-night/55 px-3 py-1.5 text-[13px] backdrop-blur-xl"><x-icon name="map-pin" w="duotone" class="size-4 text-mn-gold"></x-icon>Hackney · Islington</div></div></div>
+          <ol class="mt-6">
+          <li class="grid grid-cols-[56px_1fr] gap-y-0.5 py-3 text-[16px]"><span class="grid size-11 place-items-center rounded-[12px] bg-mn-gold/12 text-mn-gold row-span-2"><x-icon name="phone-call" w="duotone" class="size-6"></x-icon></span><b class="font-semibold">We call you within 2 working hours</b><span class="text-mn-mute">to pick a time at our Hackney or Islington clinic.</span></li>
+          <li class="grid grid-cols-[56px_1fr] gap-y-0.5 py-3 text-[16px]"><span class="grid size-11 place-items-center rounded-[12px] bg-mn-gold/12 text-mn-gold row-span-2"><x-icon name="stethoscope" w="duotone" class="size-6"></x-icon></span><b class="font-semibold">20 minutes with a senior physio</b><span class="text-mn-mute">movement tests, no machines, no referral needed.</span></li>
+          <li class="grid grid-cols-[56px_1fr] gap-y-0.5 py-3 text-[16px]"><span class="grid size-11 place-items-center rounded-[12px] bg-mn-gold/12 text-mn-gold row-span-2"><x-icon name="file-text" w="duotone" class="size-6"></x-icon></span><b class="font-semibold">A written plan the same day</b><span class="text-mn-mute">with the number of sessions and the price, before you commit.</span></li>
+          </ol>
+          <p class="mt-4 flex flex-wrap items-center gap-2 text-[14px] text-mn-mute"><x-icon name="google-logo" w="bold" class="size-4 text-mn-text"></x-icon><span class="stars text-[14px] [--on:var(--color-mn-gold)] [--off:var(--color-mn-line)]" role="img" aria-label="Rated 4.8 out of 5"></span><b class="font-semibold text-mn-text">4.8</b> · 1,140 Google reviews</p>
+        </div>
+        <div class="fade-in md:sticky md:top-20">
+          <form data-lead novalidate aria-label="Request your assessment" class="grid gap-5 mn-spot rounded-[26px] bg-mn-panel p-7 md:p-9 shadow-[0_40px_80px_-30px_oklch(5%_0.02_258/0.9)]">
+            <p class="mb-1 flex items-center gap-2 text-[13px] text-mn-mute"><x-icon name="lock-simple" w="duotone" class="size-4 text-mn-gold"></x-icon>Used only for this booking</p>
+            <div class="fld grid gap-1.5">
+              <label for="mnlf-name" class="text-[15px] font-medium">Full name <span class="text-[oklch(76%_0.15_27)]" aria-hidden="true">*</span></label>
+              
+              <div class="relative"><input id="mnlf-name" name="name" type="text" autocomplete="name" autocapitalize="words" spellcheck="false" aria-describedby="mnlf-name-err" required data-req="Add your name for the booking." class="peer min-h-[52px] w-full rounded-[14px] border border-mn-line bg-mn-night/60 pl-11 pr-4 text-[16px] text-mn-text transition-[border-color,box-shadow] duration-200 hover:border-mn-mute focus:border-mn-gold focus:outline-none focus:ring-4 focus:ring-mn-gold/15" /><x-icon name="user" w="duotone" class="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 transition-colors text-mn-mute peer-focus:text-mn-gold"></x-icon></div>
+              <p class="fld-ok items-center gap-1.5 text-[13px] font-medium text-[oklch(78%_0.13_155)]"><x-icon name="check-circle" w="fill" class="size-4"></x-icon>Looks good</p>
+              <p id="mnlf-name-err" class="fld-err flex items-center gap-1.5 text-[14px] font-medium text-[oklch(76%_0.15_27)]" aria-live="polite"></p>
+            </div>
+            <div class="fld grid gap-1.5">
+              <label for="mnlf-tel" class="text-[15px] font-medium">Mobile <span class="text-[oklch(76%_0.15_27)]" aria-hidden="true">*</span></label>
+              <p id="mnlf-tel-why" class="text-[13px] text-mn-mute">Only to agree the appointment time with you.</p>
+              <div class="relative"><input id="mnlf-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="mnlf-tel-why mnlf-tel-err" required data-req="Add a number so we can call you about the time." data-bad="That number looks short. Include the full mobile, like 07700 900123." class="peer min-h-[52px] w-full rounded-[14px] border border-mn-line bg-mn-night/60 pl-11 pr-4 text-[16px] text-mn-text transition-[border-color,box-shadow] duration-200 hover:border-mn-mute focus:border-mn-gold focus:outline-none focus:ring-4 focus:ring-mn-gold/15" /><x-icon name="phone" w="duotone" class="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 transition-colors text-mn-mute peer-focus:text-mn-gold"></x-icon></div>
+              <p class="fld-ok items-center gap-1.5 text-[13px] font-medium text-[oklch(78%_0.13_155)]"><x-icon name="check-circle" w="fill" class="size-4"></x-icon>Looks good</p>
+              <p id="mnlf-tel-err" class="fld-err flex items-center gap-1.5 text-[14px] font-medium text-[oklch(76%_0.15_27)]" aria-live="polite"></p>
+            </div>
+            <div class="fld grid gap-1.5">
+              <label for="mnlf-email" class="text-[15px] font-medium">Email <span class="font-normal text-mn-mute">(optional)</span></label>
+              
+              <div class="relative"><input id="mnlf-email" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="off" aria-describedby="mnlf-email-err" data-bad="Add the full email, like ana@mail.com." class="peer min-h-[52px] w-full rounded-[14px] border border-mn-line bg-mn-night/60 pl-11 pr-4 text-[16px] text-mn-text transition-[border-color,box-shadow] duration-200 hover:border-mn-mute focus:border-mn-gold focus:outline-none focus:ring-4 focus:ring-mn-gold/15" /><x-icon name="envelope-simple" w="duotone" class="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 transition-colors text-mn-mute peer-focus:text-mn-gold"></x-icon></div>
+              <p class="fld-ok items-center gap-1.5 text-[13px] font-medium text-[oklch(78%_0.13_155)]"><x-icon name="check-circle" w="fill" class="size-4"></x-icon>Looks good</p>
+              <p id="mnlf-email-err" class="fld-err flex items-center gap-1.5 text-[14px] font-medium text-[oklch(76%_0.15_27)]" aria-live="polite"></p>
+            </div>
+            <div class="grid gap-2 pt-1">
+              <button type="submit" class="group relative flex min-h-[56px] w-full items-center justify-center gap-3 overflow-hidden rounded-full bg-mn-gold text-[16px] font-bold text-mn-night transition-colors hover:bg-mn-gold-2 disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-mn-gold"><span aria-hidden="true" class="absolute inset-y-0 -left-1/2 w-1/3 -skew-x-12 bg-white/50 opacity-0 blur-md transition-[left,opacity] duration-700 ease-out-expo group-hover:left-[120%] group-hover:opacity-100"></span><span class="relative">Request my free assessment</span><x-icon name="arrow-right" w="bold" class="relative size-[18px] transition-transform duration-300 group-hover:translate-x-1"></x-icon></button>
+              <p class="flex items-center justify-center gap-2 text-center text-[13px] text-mn-mute"><x-icon name="credit-card" w="duotone" class="size-4"></x-icon>No payment details · cancel by text anytime</p>
+            </div>
+          </form>
+          <div data-done hidden tabindex="-1" role="status" class="grid justify-items-start gap-3 focus:outline-none mn-spot rounded-[26px] bg-mn-panel p-7 md:p-9 shadow-[0_40px_80px_-30px_oklch(5%_0.02_258/0.9)]">
+            <span class="grid size-12 place-items-center rounded-[14px] bg-mn-gold text-mn-night"><x-icon name="check" w="bold" class="size-6"></x-icon></span>
+            <p class="text-[24px] font-semibold tracking-[-0.02em]">Request received</p>
+            <p class="text-mn-mute">Expect a call from <b class="font-semibold text-mn-text">020 7946 0458</b> within 2 working hours.</p>
+            <button type="button" data-reset class="min-h-[44px] px-5 text-[15px] transition-colors rounded-full border border-mn-line hover:border-mn-mute">Change details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

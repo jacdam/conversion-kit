@@ -1,0 +1,593 @@
+{
+ "url": "https://wpcare.me",
+ "slug": "wpcare",
+ "collectedAt": "2026-11-20T23:49:50.099Z",
+ "viewports": {
+  "mobile": {
+   "title": "Assistenza WordPress - WPCare",
+   "desc": "Assistenza WordPress professionale e disponibile h24 - Risoluzione problemi post aggiornamento - Errori critici - Ottimizzazione velocità - Sicurezza",
+   "lang": "it-IT",
+   "vh": 664,
+   "pageH": 664,
+   "sw": 390,
+   "heads": [
+    {
+     "tag": "H2",
+     "text": "Servizi",
+     "y": 90835,
+     "h": 32,
+     "w": 112
+    },
+    {
+     "tag": "H2",
+     "text": "Affiliazione",
+     "y": 91002,
+     "h": 32,
+     "w": 121
+    },
+    {
+     "tag": "H2",
+     "text": "Links Utili",
+     "y": 91272,
+     "h": 32,
+     "w": 108
+    },
+    {
+     "tag": "H2",
+     "text": "Contattaci",
+     "y": 91739,
+     "h": 32,
+     "w": 117
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Come rimuovere un malware da sito WordPress",
+     "y": 64597,
+     "h": 997,
+     "w": 19,
+     "fixed": false
+    },
+    {
+     "text": "Leggi Tutto »",
+     "y": 67308,
+     "h": 281,
+     "w": 8,
+     "fixed": false
+    },
+    {
+     "text": "Come bloccare lo spam su WordPress e WooCommerce",
+     "y": 67650,
+     "h": 1105,
+     "w": 19,
+     "fixed": false
+    },
+    {
+     "text": "Leggi Tutto »",
+     "y": 70579,
+     "h": 281,
+     "w": 8,
+     "fixed": false
+    },
+    {
+     "text": "Come Risolvere un Errore Critico WordPress: Guida Passo-Passo per Prin",
+     "y": 70921,
+     "h": 1861,
+     "w": 19,
+     "fixed": false
+    },
+    {
+     "text": "Leggi Tutto »",
+     "y": 75299,
+     "h": 281,
+     "w": 8,
+     "fixed": false
+    },
+    {
+     "text": "Come Creare una Newsletter efficace con WordPress",
+     "y": 75641,
+     "h": 1159,
+     "w": 19,
+     "fixed": false
+    },
+    {
+     "text": "Leggi Tutto »",
+     "y": 80089,
+     "h": 281,
+     "w": 8,
+     "fixed": false
+    },
+    {
+     "text": "Come Configurare LiteSpeed Cache per Velocizzare WordPress in Modo Str",
+     "y": 80431,
+     "h": 1915,
+     "w": 19,
+     "fixed": false
+    },
+    {
+     "text": "Leggi Tutto »",
+     "y": 83682,
+     "h": 281,
+     "w": 8,
+     "fixed": false
+    },
+    {
+     "text": "Come Risolvere Rapidamente l’Errore Briefly Unavailable for Scheduled ",
+     "y": 84024,
+     "h": 2266,
+     "w": 19,
+     "fixed": false
+    },
+    {
+     "text": "Leggi Tutto »",
+     "y": 88031,
+     "h": 281,
+     "w": 8,
+     "fixed": false
+    },
+    {
+     "text": "Facebook",
+     "y": 88406,
+     "h": 28,
+     "w": 28,
+     "fixed": false
+    },
+    {
+     "text": "YouTube",
+     "y": 88458,
+     "h": 28,
+     "w": 28,
+     "fixed": false
+    },
+    {
+     "text": "Email",
+     "y": 88510,
+     "h": 28,
+     "w": 28,
+     "fixed": false
+    },
+    {
+     "text": "Trasferimento sito WordPress",
+     "y": 90884,
+     "h": 76,
+     "w": 112,
+     "fixed": false
+    },
+    {
+     "text": "Termini e Condizioni",
+     "y": 91104,
+     "h": 49,
+     "w": 83,
+     "fixed": false
+    },
+    {
+     "text": "Termini e Condizioni",
+     "y": 91374,
+     "h": 49,
+     "w": 83,
+     "fixed": false
+    },
+    {
+     "text": "Cookie Policy (UE)",
+     "y": 91479,
+     "h": 49,
+     "w": 105,
+     "fixed": false
+    },
+    {
+     "text": "Dichiarazione sulla Privacy (UE)",
+     "y": 91532,
+     "h": 76,
+     "w": 108,
+     "fixed": false
+    },
+    {
+     "text": "WordPress wp-config File",
+     "y": 91611,
+     "h": 76,
+     "w": 85,
+     "fixed": false
+    },
+    {
+     "text": "Termini e condizioni",
+     "y": 94448,
+     "h": 36,
+     "w": 65,
+     "fixed": false
+    }
+   ],
+   "inputs": [
+    {
+     "name": "message",
+     "type": "textarea",
+     "label": "",
+     "placeholder": "Scrivi qui...",
+     "autocomplete": "off",
+     "y": 560
+    }
+   ],
+   "screen1": "Conversazione | Giustina | da WPCARE | Sabato, 21 Novembre | Giustina | Scrivi qui... | Funzioniamo con | crisp",
+   "screen2": "",
+   "screen3": "",
+   "imgsAbove": [
+    {
+     "alt": "WPCare.me - Assistenza Profesisonali e Corsi per WordPress",
+     "w": 301,
+     "h": 85
+    }
+   ],
+   "loadMs": 4501,
+   "lcp": 1464
+  },
+  "desktop": {
+   "title": "Assistenza WordPress - WPCare",
+   "desc": "Assistenza WordPress professionale e disponibile h24 - Risoluzione problemi post aggiornamento - Errori critici - Ottimizzazione velocità - Sicurezza",
+   "lang": "it-IT",
+   "vh": 768,
+   "pageH": 4803,
+   "sw": 1366,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Assistenza Tecnica WordPress",
+     "y": 202,
+     "h": 39,
+     "w": 1140
+    },
+    {
+     "tag": "H2",
+     "text": "Rapida e Professionale per siti bloccati, lenti o compromessi",
+     "y": 246,
+     "h": 25,
+     "w": 1140
+    },
+    {
+     "tag": "H3",
+     "text": "Un Partner tecnico sempre presente",
+     "y": 1559,
+     "h": 42,
+     "w": 1120
+    },
+    {
+     "tag": "H3",
+     "text": "Cosa pensano le persone della nostra Assistenza WordPress",
+     "y": 2282,
+     "h": 42,
+     "w": 1140
+    },
+    {
+     "tag": "H3",
+     "text": "Hai bisogno di Assistenza WordPress spot per il tuo sito?",
+     "y": 2454,
+     "h": 84,
+     "w": 545
+    },
+    {
+     "tag": "H3",
+     "text": "Le ultime novità dal nostro Blog",
+     "y": 3015,
+     "h": 42,
+     "w": 1140
+    },
+    {
+     "tag": "H3",
+     "text": "Come rimuovere un malware da sito WordPress",
+     "y": 3370,
+     "h": 54,
+     "w": 363
+    },
+    {
+     "tag": "H3",
+     "text": "Come bloccare lo spam su WordPress e WooCommerce",
+     "y": 3370,
+     "h": 54,
+     "w": 363
+    },
+    {
+     "tag": "H3",
+     "text": "Come Risolvere un Errore Critico WordPress: Guida Passo-Passo per Principianti",
+     "y": 3370,
+     "h": 81,
+     "w": 363
+    },
+    {
+     "tag": "H3",
+     "text": "Come Creare una Newsletter efficace con WordPress",
+     "y": 3865,
+     "h": 54,
+     "w": 363
+    },
+    {
+     "tag": "H3",
+     "text": "Come Configurare LiteSpeed Cache per Velocizzare WordPress in Modo Straordinario",
+     "y": 3865,
+     "h": 81,
+     "w": 363
+    },
+    {
+     "tag": "H3",
+     "text": "Come Risolvere Rapidamente l’Errore Briefly Unavailable for Scheduled Maintenance in WordPress",
+     "y": 3865,
+     "h": 81,
+     "w": 363
+    },
+    {
+     "tag": "H2",
+     "text": "Servizi",
+     "y": 4298,
+     "h": 32,
+     "w": 198
+    },
+    {
+     "tag": "H2",
+     "text": "Affiliazione",
+     "y": 4438,
+     "h": 32,
+     "w": 161
+    },
+    {
+     "tag": "H2",
+     "text": "Links Utili",
+     "y": 4298,
+     "h": 32,
+     "w": 198
+    },
+    {
+     "tag": "H2",
+     "text": "Contattaci",
+     "y": 4298,
+     "h": 32,
+     "w": 198
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Newsletter",
+     "y": 29,
+     "h": 42,
+     "w": 142,
+     "fixed": false
+    },
+    {
+     "text": "Home",
+     "y": 101,
+     "h": 60,
+     "w": 70,
+     "fixed": false
+    },
+    {
+     "text": "Risorse",
+     "y": 101,
+     "h": 60,
+     "w": 80,
+     "fixed": false
+    },
+    {
+     "text": "Servizi",
+     "y": 101,
+     "h": 60,
+     "w": 93,
+     "fixed": false
+    },
+    {
+     "text": "Apri il menu a discesa",
+     "y": 119,
+     "h": 24,
+     "w": 24,
+     "fixed": false
+    },
+    {
+     "text": "Checklist Per Il Tuo Sito",
+     "y": 101,
+     "h": 60,
+     "w": 200,
+     "fixed": false
+    },
+    {
+     "text": "Blog",
+     "y": 101,
+     "h": 60,
+     "w": 59,
+     "fixed": false
+    },
+    {
+     "text": "Contattaci",
+     "y": 101,
+     "h": 60,
+     "w": 107,
+     "fixed": false
+    },
+    {
+     "text": "Scarica l'eBook",
+     "y": 1379,
+     "h": 40,
+     "w": 154,
+     "fixed": false
+    },
+    {
+     "text": "Come rimuovere un malware da sito WordPress",
+     "y": 3371,
+     "h": 52,
+     "w": 337,
+     "fixed": false
+    },
+    {
+     "text": "Come bloccare lo spam su WordPress e WooCommerce",
+     "y": 3371,
+     "h": 52,
+     "w": 349,
+     "fixed": false
+    },
+    {
+     "text": "Come Risolvere un Errore Critico WordPress: Guida Passo-Passo per Prin",
+     "y": 3371,
+     "h": 79,
+     "w": 324,
+     "fixed": false
+    },
+    {
+     "text": "Come Creare una Newsletter efficace con WordPress",
+     "y": 3866,
+     "h": 52,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "Come Configurare LiteSpeed Cache per Velocizzare WordPress in Modo Str",
+     "y": 3866,
+     "h": 79,
+     "w": 329,
+     "fixed": false
+    },
+    {
+     "text": "Come Risolvere Rapidamente l’Errore Briefly Unavailable for Scheduled ",
+     "y": 3866,
+     "h": 79,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "Facebook",
+     "y": 4170,
+     "h": 28,
+     "w": 28,
+     "fixed": false
+    },
+    {
+     "text": "YouTube",
+     "y": 4170,
+     "h": 28,
+     "w": 28,
+     "fixed": false
+    },
+    {
+     "text": "Email",
+     "y": 4170,
+     "h": 28,
+     "w": 28,
+     "fixed": false
+    },
+    {
+     "text": "Trasferimento sito WordPress",
+     "y": 4347,
+     "h": 49,
+     "w": 144,
+     "fixed": false
+    },
+    {
+     "text": "Dichiarazione sulla Privacy (UE)",
+     "y": 4505,
+     "h": 49,
+     "w": 150,
+     "fixed": false
+    },
+    {
+     "text": "WordPress wp-config File",
+     "y": 4558,
+     "h": 49,
+     "w": 172,
+     "fixed": false
+    }
+   ],
+   "inputs": [
+    {
+     "name": "checkbox[]",
+     "type": "checkbox",
+     "label": "Aspirante blogger / imprenditore digitale",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 949
+    },
+    {
+     "name": "checkbox[]",
+     "type": "checkbox",
+     "label": "Sono un Freelance / Sviluppatore",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 981
+    },
+    {
+     "name": "checkbox[]",
+     "type": "checkbox",
+     "label": "Agenzia di marketing / Web Design",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 1012
+    },
+    {
+     "name": "checkbox[]",
+     "type": "checkbox",
+     "label": "Altro",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 1043
+    },
+    {
+     "name": "names_1[first_name]",
+     "type": "text",
+     "label": "Nome",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 1121
+    },
+    {
+     "name": "names_1[last_name]",
+     "type": "text",
+     "label": "Cognome",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 1121
+    },
+    {
+     "name": "email",
+     "type": "email",
+     "label": "Email",
+     "placeholder": "Email Address",
+     "autocomplete": null,
+     "y": 1212
+    },
+    {
+     "name": "terms-n-condition",
+     "type": "checkbox",
+     "label": "Acconsento al trattamento dei miei dati personali ai sensi d",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 1285
+    },
+    {
+     "name": "alt_s",
+     "type": "text",
+     "label": "Alternative:",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 1756
+    },
+    {
+     "name": "message",
+     "type": "textarea",
+     "label": "",
+     "placeholder": "Scrivi qui...",
+     "autocomplete": "off",
+     "y": 574
+    }
+   ],
+   "screen1": "Home | Risorse | Apri il menu a discesa | Checklist Per Il Tuo Sito | Blog | Contattaci | € | Assistenza Tecnica WordPress | Rapida e Professionale per siti bloccati, lenti o compromessi | Risoluzione Problemi WordPress | Affidati ai nostri tecnici WordPress specializzati per risolvere errori critici, problemi WooCommerce e infezioni malware. | Contattaci in Chat | Parla direttamente in chat con un tecnico WordPress esperto, pronto ad ascoltare le tue esigenze e offrirti assistenza personalizzata, senza bot né risposte automatiche. | Ripristino del funzionamento | Soluzioni professionali per garantire stabilità, sicurezza e prestazioni ottimali. | Conversazione | Giustina | da WPCARE | Sabato, 21 Novembre | Giustina | Scrivi qui... | Funzioniamo con | crisp",
+   "screen2": "stampare | Scarica la guida completa per avere un sito WordPress efficace sotto ogni aspetto. | Di cosa ti occupi ? | Aspirante blogger / imprenditore digitale | Aspirante blogger / imprenditore digitale | Sono un Freelance / Sviluppatore | Sono un Freelance / Sviluppatore | Agenzia di marketing / Web Design | Agenzia di marketing / Web Design | Altro | Altro | Nome | Cognome | Email | on | Informativa sulla Privacy | Scarica l'eBook | Alternative:",
+   "screen3": "Un Partner tecnico sempre presente | Assistenza WordPress Professionale e mirata per risolvere qualunque tipologia di problematica in tempi celeri. | Risposta Immediata | I nostri esperti WordPress sono sempre a disposizione del tuo sito, siamo in chat h24 | Esperienza Decennale | Da molti anni lavoriamo online per offrire Assistenza WordPress professionale ai nostri clienti | Continuità nell'Assistenza | Verrai seguito sempre dallo stesso esperto per tutta la durata dell’intervento in modo da evitare disguidi e garantire una continuità nell’assistenza. | Salviamo il tuo Business Online | Ripristiniamo il corretto funzionamento del sito in tempi rapidissimi garantendoti un ripristino della funzionalità | Assistenza WordPress a 360° | Assistenza WordPress sempre disponibile, I nostri esperti sapranno affrontare qualsiasi tipologia di problematica dandoti sempre una soluzione tempestiva ed efficace | Garanzia Soddisfatti al 100% | Siamo sicuri delle nostre capacità proprio per questo garantiamo un rimborso del 100% in caso la problematica non venisse risolta | Cosa pensano le persone della nostra Assistenza WordPress",
+   "imgsAbove": [
+    {
+     "alt": "WPCare.me - Assistenza Profesisonali e Corsi per WordPress",
+     "w": 301,
+     "h": 85
+    },
+    {
+     "alt": "assistenza wordpress",
+     "w": 545,
+     "h": 307
+    }
+   ],
+   "loadMs": 3793,
+   "lcp": 1268
+  }
+ }
+}

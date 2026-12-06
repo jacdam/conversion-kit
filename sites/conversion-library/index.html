@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Conversion Element Library</title>
+    <meta name="description" content="High-conversion page elements with the rules, principles and evidence behind each, in many layouts and three skins: light, dark and elegant." />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" />
+    <link rel="stylesheet" href="assets/app.css?v=10" />
+  </head>
+  <body>
+    <a class="skip" href="#app">Skip to content</a>
+    <header class="app-bar">
+      <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true"></span>Conversion Library<span class="brand-ver">tool</span></a>
+      <nav class="app-nav" aria-label="Main">
+        <a href="#/" data-nav="catalog"><span data-nav-icon="squares-four"></span>Catalog</a>
+        <a href="#/checklist" data-nav="checklist"><span data-nav-icon="list-checks"></span>Checklist</a>
+        <a href="#/compose" data-nav="compose"><span data-nav-icon="stack"></span>Composer <span class="count" id="compose-count">0</span></a>
+      </nav>
+      <label class="theme-pick">
+        <span>Default skin</span>
+        <select id="theme">
+          <option value="light">Light · Swiss</option>
+          <option value="dark">Dark · Midnight</option>
+          <option value="elegant">Elegant · Private bank</option>
+        </select>
+      </label>
+    </header>
+    <main id="app" tabindex="-1"></main>
+
+    <script src="assets/icons.js?v=10"></script>
+    <script src="assets/registry.js"></script>
+    <script src="assets/render.js?v=10"></script>
+    <script src="elements/manifest.js"></script>
+    <script src="assets/app.js?v=10"></script>
+  </body>
+</html>

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Conversion Library: 471 landing page layouts, backed by 822 graded studies</title>
+<meta name="description" content="47 conversion elements, 471 live layouts with copyable HTML and CSS, placement rules in pixels and the evidence grade behind each. Get 3 elements free." />
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600&f[]=satoshi@400,500,700,900&f[]=gambetta@600&f[]=zodiak@700&f[]=general-sans@700&f[]=cabinet-grotesk@800&display=swap" />
+<link rel="stylesheet" href="kit.css" />
+<style>
+/* L1 Aurora: dark glass, bento, one glowing horizon. */
+:root{
+  --k-bg:#07090D; --k-fg:#F1F4F8; --k-muted:#9BA6B5; --k-line:rgba(255,255,255,.1); --k-surface:#10141B;
+  --k-accent:#5EF0B4; --k-accent-fg:#03140D; --k-star:#FFC94D; --k-r:18px;
+  --k-fd:'Clash Display',sans-serif; --k-ft:'Satoshi',sans-serif;
+  --glow:#2AD6FF;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;background:var(--k-bg)}
+body{color:var(--k-fg);font:400 17px/1.6 var(--k-ft);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--k-accent);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding:0 28px}
+h2{font:600 clamp(36px,4.6vw,64px)/1.02 var(--k-fd);letter-spacing:-.03em;max-width:18ch}
+.lead{color:var(--k-muted);font-size:19px;max-width:52ch;margin-top:18px}
+section{padding:120px 0}
+/* nav island */
+.nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:25;display:flex;align-items:center;gap:28px;padding:8px 8px 8px 22px;border-radius:999px;background:rgba(16,20,27,.7);backdrop-filter:blur(16px);border:1px solid var(--k-line);font-size:15px;white-space:nowrap}
+.nav b{font:600 16px var(--k-fd)} .nav a{text-decoration:none;color:var(--k-muted)} .nav a:hover{color:var(--k-fg)}
+.nav .pill{background:var(--k-fg);color:var(--k-bg);padding:10px 18px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font:700 14px var(--k-ft)}
+/* hero */
+.hero{position:relative;padding:170px 0 80px;text-align:center;isolation:isolate;overflow:clip}
+.hero::before{content:"";position:absolute;inset:auto -20% -30% -20%;height:70%;background:radial-gradient(60% 60% at 50% 100%,rgba(42,214,255,.35),transparent 70%),radial-gradient(40% 50% at 50% 100%,rgba(94,240,180,.4),transparent 70%);z-index:-1;pointer-events:none}
+.pre{display:inline-flex;gap:10px;align-items:center;padding:6px 14px 6px 6px;border-radius:999px;border:1px solid var(--k-line);background:rgba(255,255,255,.04);font-size:14px;color:var(--k-muted)}
+.pre b{background:var(--k-accent);color:var(--k-accent-fg);border-radius:999px;padding:3px 10px;font-size:13px}
+.hero h1{font:600 clamp(48px,7.6vw,112px)/.94 var(--k-fd);letter-spacing:-.045em;margin:28px auto 0;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--k-accent)}
+.hero .lead{margin:24px auto 0;text-align:center}
+.hero .k-capture{margin:36px auto 0;text-align:left}
+.hero .k-capture button{border-radius:999px} .hero .k-capture input{border-radius:999px;background:rgba(255,255,255,.06)}
+.proofrow{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.alt{margin-top:14px;font-size:15px;color:var(--k-muted)} .alt button{all:unset;cursor:pointer;color:var(--k-fg);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.alt button:focus-visible{outline:2px solid var(--k-accent)}
+/* product shot */
+.shot{margin:72px auto 0;max-width:1080px;padding:8px;border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.02))}
+.shot-in{border-radius:22px;overflow:hidden;background:#fff;display:grid;grid-template-columns:220px 1fr;min-height:420px;text-align:left}
+.shot-side{background:#F4F6F9;color:#3A4352;padding:18px;font-size:13px;display:grid;align-content:start;gap:4px}
+.shot-side span{padding:8px 10px;border-radius:8px} .shot-side .on{background:#fff;color:#07090D;font-weight:700;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.shot-main{position:relative;min-width:0}
+.logos{padding:24px 0 0}.logos p{text-align:center;color:var(--k-muted);font-size:14px;margin-bottom:22px}
+.logos .k-logos{justify-content:center;opacity:.75}
+/* problem */
+.prob{display:grid;grid-template-columns:5fr 6fr;gap:64px;align-items:start}
+.prob .k-problems li{font-size:21px;color:var(--k-fg);border-color:var(--k-line)}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(180px,auto);gap:16px;margin-top:56px}
+.cell{grid-column:span 4;padding:6px;border-radius:26px;background:rgba(255,255,255,.04);border:1px solid var(--k-line)}
+.cell > div{height:100%;border-radius:20px;background:var(--k-surface);padding:28px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);position:relative;overflow:hidden}
+.cell h3{font:600 24px/1.1 var(--k-fd);letter-spacing:-.02em;margin-bottom:8px}
+.cell p{color:var(--k-muted)}
+.c8{grid-column:span 8}.r2{grid-row:span 2}
+.big{font:600 96px/1 var(--k-fd);letter-spacing:-.05em;color:var(--k-accent)}
+.grades{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin-top:22px}.grades span{flex:1;padding:14px 10px;border-radius:12px;background:rgba(255,255,255,.05);text-align:center;font-size:13px;color:var(--k-muted)}
+.grades b{display:block;font:600 28px/1 var(--k-fd);color:var(--k-fg);margin-bottom:4px}
+.dp{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.dp span{font-size:13px;padding:6px 10px;border-radius:999px;border:1px solid rgba(255,110,110,.4);color:#FFB3B3}
+.preview{margin-top:20px;border-radius:12px;overflow:hidden;background:#fff}
+.inside{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.inside .k-inside li{border-bottom:1px solid var(--k-line);font-size:18px}
+.stats{border-block:1px solid var(--k-line);padding:64px 0}
+.stats .k-stats dt{color:var(--k-fg)}
+.rev-h{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:48px}
+.k-quote{background:var(--k-surface);border:1px solid var(--k-line)}
+.k-compare{color:var(--k-fg)} .k-compare .k-us{background:rgba(94,240,180,.08)}
+/* offer */
+.offer{display:grid;grid-template-columns:7fr 5fr;gap:24px;margin-top:56px;align-items:start}
+.panel{padding:6px;border-radius:30px;background:rgba(255,255,255,.05);border:1px solid var(--k-line)}
+.panel > div{border-radius:24px;background:var(--k-surface);padding:36px;box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
+.panel.hot{background:linear-gradient(160deg,rgba(94,240,180,.5),rgba(42,214,255,.25));border:0}
+.panel.hot > div{display:grid;gap:22px;background:#0B1016}
+.panel h3{font:600 22px var(--k-fd);margin-bottom:12px}
+.k-buy{border-radius:999px}
+.k-guarantee{margin-top:24px;color:var(--k-fg)} .k-seal{color:var(--k-accent)}
+.close{text-align:center;position:relative;isolation:isolate;overflow:hidden}
+.close::before{content:"";position:absolute;inset:40% -20% -40%;background:radial-gradient(50% 60% at 50% 100%,rgba(94,240,180,.3),transparent 70%);z-index:-1}
+.close h2{margin:0 auto}.close .k-capture{margin:36px auto 0;text-align:left}
+.ps{max-width:620px;margin:40px auto 0;color:var(--k-muted);font-size:16px;text-align:left}
+footer{padding:40px 0 120px;color:var(--k-muted);font-size:14px;border-top:1px solid var(--k-line)}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.k-dialog{background:#10141B;border:1px solid var(--k-line)}
+.k-toast,.k-sticky{background:#141A22;border:1px solid var(--k-line)}
+@media (max-width:900px){.prob,.inside,.offer{grid-template-columns:1fr;gap:40px}.cell,.c8{grid-column:span 12}.r2{grid-row:auto}.shot-in{grid-template-columns:1fr}.shot-side{display:none}.nav a{display:none}section{padding:88px 0}}
+@media (max-width:520px){.w{padding:0 18px}.nav{gap:12px}.hero{padding-top:130px}.panel > div{padding:22px}.panel{min-width:0}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Main"><b>Conversion Library</b><a href="#inside">What is inside</a><a href="#reviews">Reviews</a><a href="#pricing">Pricing</a><button class="pill" data-checkout>Get access</button></nav>
+
+<main>
+<section class="hero" data-hero>
+  <div class="w">
+    <span class="pre" data-tech="CP-078 pre-headline · C;SC-023 cohort · B"><b>Founding cohort</b>For founders, marketers and designers who ship landing pages</span>
+    <h1 data-tech="CP-016 headline · C;CP-013 mechanism · C;AU-013 precise numbers · B">Build pages that sell from <em>471 tested layouts</em></h1>
+    <p class="lead">Every conversion element with its placement in pixels, the rules, the mistakes and the evidence grade from 822 studies. Copy the layout, ship the page today.</p>
+    <div data-render="capture" data-id="h-em" data-tech="IP-002 foot-in-the-door · A;FD-076 because · B;CTA microcopy"></div>
+    <p class="alt">Ready now? <button data-checkout>Get full access</button>, 60-day guarantee.</p>
+    <div class="proofrow" data-tech="SP-017 rating + count · A;SP-039 people like you · B"><span data-render="rating"></span><span data-render="avatars"></span></div>
+    <div class="shot" data-tech="AT-020 picture superiority · B;RR-014 try before you buy · B">
+      <div class="shot-in">
+        <div class="shot-side" aria-hidden="true"><span>Reviews &amp; ratings</span><span class="on">Rating line</span><span>Review card</span><span>Rating summary</span><span>Photo reviews</span><span>Third-party widget</span><span>Calls to action</span><span>Urgency &amp; scarcity</span><span>Trust &amp; risk reversal</span><span>Price &amp; offer</span></div>
+        <div class="shot-main" id="demo" aria-label="Live preview of a real layout from the library"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="logos" data-tech="SP-001 social proof · B"><div class="w"><p>Used by growth teams, agencies and indie makers</p><div data-render="logos"></div></div></div>
+
+<section>
+  <div class="w prob">
+    <div data-tech="EM-009 before-after-bridge · C;AU-019 two-sided · A"><h2>Most conversion advice is a guess with confidence.</h2><p class="lead">You end up testing opinions for months, or shipping widgets that look persuasive and get you fined.</p></div>
+    <div data-render="problems"></div>
+  </div>
+</section>
+
+<section id="inside">
+  <div class="w">
+    <h2 data-tech="CP-013 unique mechanism · C">Three layers on every element. That is the method.</h2>
+    <p class="lead">The layout you copy, the rule that decides where it goes, and how strong the evidence behind it really is.</p>
+    <div class="bento">
+      <div class="cell c8 r2"><div><h3>The layout, live</h3><p>Ten genuinely different layouts per element, rendered live at desktop, tablet and mobile widths, with the HTML and CSS one click away.</p><div class="preview" id="demo2"></div></div></div>
+      <div class="cell"><div><span class="big" data-fill="product.layouts"></span><p>layouts across <span data-fill="product.elements"></span> elements and 8 families</p></div></div>
+      <div class="cell"><div><h3>Rules in pixels</h3><p>"Within 16–32 px of the headline." "Stars 16–20 px." Rules you can check, not argue about.</p></div></div>
+      <div class="cell c8"><div data-tech="AU-021 transparency · A"><h3>Evidence graded A to D</h3><p>Every element links to the principle cards behind it. Build on A and B, test C, treat D as unproven.</p><div class="grades"><span><b data-fill="product.gradeA"></b>A, meta-analyses</span><span><b data-fill="product.gradeB"></b>B, solid studies</span><span><b>381</b>C, practitioner data</span><span><b>120</b>D, unproven</span></div></div></div>
+      <div class="cell"><div><h3>The dark-pattern line</h3><p>Where each element turns manipulative, and the EU, UK and US rules it would break.</p><div class="dp"><span>Fake timers</span><span>Confirmshaming</span><span>Fake activity</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w inside">
+    <div><h2 data-tech="CP-049 fascination bullets · C">Some of what you will know by tonight</h2></div>
+    <div data-render="inside"></div>
+  </div>
+</section>
+
+<div class="stats" data-tech="AU-013 specific numbers · B;SP-007 dynamic norm · B"><div class="w"><div data-render="stats"></div></div></div>
+
+<section id="reviews">
+  <div class="w">
+    <div class="rev-h"><h2 data-tech="SP-035 objection → result · C;SP-059 authenticity · B;AU-018 one flaw · B">People shipped faster. Here is what changed.</h2><div data-render="summary" data-tech="SP-016 below 5.0 · B"></div></div>
+    <div data-render="testimonials"></div>
+  </div>
+</section>
+
+<section>
+  <div class="w"><div data-render="founder" data-tech="AU-001 authority · B;SP-043 real face · B;EM-008 origin story · D"></div></div>
+</section>
+
+<section>
+  <div class="w"><h2 data-tech="AF-011 comparison · B;PR-001 anchor · B">What else you could do, and what it costs</h2><div style="margin-top:48px" data-render="compare"></div></div>
+</section>
+
+<section id="pricing">
+  <div class="w">
+    <h2 data-tech="PR-080 price after value · B">Everything, once, for life</h2>
+    <div class="offer">
+      <div class="panel"><div data-tech="PR-069 value stack · C;PR-071 bonus · C;IP-005 that's not all · B"><h3>What you get</h3><div data-render="stack"></div><div data-render="guarantee" data-tech="RR-010 long guarantee · A;RR-016 named guarantee · C"></div></div></div>
+      <div class="panel hot"><div>
+        <div data-render="price" data-tech="PR-001 anchor · B;PR-013 charm price · A;PR-025 per day · B"></div>
+        <div data-render="countdown" data-tech="SC-050 credible urgency · B;SC-012 short deadline · B;FD-076 reason · B"></div>
+        <div data-render="seats" data-tech="SC-023 limited seats · B;SC-031 fast-action bonus · C"></div>
+        <div data-render="buy" data-tech="AT-001 isolation · B;CTA cluster"></div>
+        <button class="k-plain" data-checkout data-plan="team">Buying for a team of up to 5? €449</button>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section><div class="w"><h2 data-tech="CP-079 for / not for · C">Is it for you?</h2><div style="margin-top:40px" data-render="fit"></div></div></section>
+
+<section><div class="w" style="max-width:860px"><h2 data-tech="CP-075 objection FAQ · D">Questions before you decide</h2><div style="margin-top:32px" data-render="faq"></div></div></section>
+
+<section class="close">
+  <div class="w">
+    <h2>Start with 3 elements. Free, in your inbox in a minute.</h2>
+    <div data-render="capture" data-id="c-em" data-tech="IP-002 small first step · A"></div>
+    <p class="alt">Or <button data-checkout>get the full library for <span data-founding>€149</span><span data-after hidden>€299</span></button>.</p>
+    <p class="ps" data-tech="CP-069 P.S. · C"><strong>P.S.</strong> The founding price ends in <span data-days-left></span>, when the library leaves beta. After that it is €299, and the founder teardowns stop at 50.</p>
+  </div>
+</section>
+</main>
+<footer><div class="w"><span>Conversion Library by Jacopo Damiani</span><span>Built with the elements it sells. Toggle “Show the techniques” to see each one.</span></div></footer>
+
+<script src="data.js"></script>
+<script src="kit.js"></script>
+<script src="../explore/live.js"></script>
+<script>
+CLLive.ready.then(()=>{CLLive.mount(document.getElementById('demo'),'pricing-tiers',{width:860});CLLive.mount(document.getElementById('demo2'),'review-card',{width:760});});
+</script>
+</body>
+</html>

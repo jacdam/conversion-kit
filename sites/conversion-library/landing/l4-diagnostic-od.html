@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[OD] What is your landing page missing? 3 questions · Conversion Library</title>
+<meta name="description" content="Answer 3 questions about your page and get the 5 conversion elements it is missing, with live layouts and the evidence behind them." />
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=panchang@500,700,800&f[]=supreme@400,500,700&f[]=gambetta@600&f[]=zodiak@700&f[]=general-sans@700&f[]=satoshi@900&f[]=clash-display@600&f[]=cabinet-grotesk@800&display=swap" />
+<link rel="stylesheet" href="kit.css" />
+<style>
+/* L4 Diagnostic: the hero is a 3-question quiz. Electric blue slab, wide display type, square-ish geometry. */
+:root{
+  --k-bg:#F5F6FA; --k-fg:#0B0F2E; --k-muted:#4D5375; --k-line:#D6D9E8; --k-surface:#fff;
+  --k-accent:#1E2BFF; --k-accent-fg:#fff; --k-star:#FFB800; --k-r:12px;
+  --k-fd:'Panchang',sans-serif; --k-ft:'Supreme',sans-serif;
+  --lime:#D4FF3A;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;background:var(--k-bg)}
+body{color:var(--k-fg);font:400 17px/1.6 var(--k-ft);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.w{max-width:1240px;margin:0 auto;padding:0 28px}
+h2{font:700 clamp(30px,3.8vw,52px)/1.02 var(--k-fd);letter-spacing:-.03em;max-width:20ch}
+.lead{color:var(--k-muted);font-size:19px;max-width:52ch;margin-top:16px}
+section{padding:112px 0}
+.slab{background:#1E2BFF;color:#fff;--k-fg:#fff;--k-muted:#C9CDFF;--k-line:rgba(255,255,255,.2);--k-surface:rgba(255,255,255,.08)}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.top b{font:800 15px var(--k-fd);letter-spacing:.02em}
+.top button{font:700 15px var(--k-ft);background:#fff;color:var(--k-accent);border:0;border-radius:999px;padding:12px 20px;cursor:pointer;min-height:44px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:48px 0 104px;align-items:center}
+.hero h1{font:800 clamp(40px,5.4vw,84px)/.95 var(--k-fd);letter-spacing:-.04em}
+.hero .lead{color:#E0E3FF}
+.mini{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;align-items:center}
+.mini .k-av{border-color:var(--k-accent)}
+/* quiz */
+.quiz{background:#fff;color:var(--k-fg);border-radius:24px;padding:32px;box-shadow:0 30px 60px -30px rgba(0,0,0,.35);--k-fg:#0B0F2E;--k-muted:#4D5375;--k-line:#D6D9E8;--k-surface:#F5F6FA;min-height:500px;display:flex;flex-direction:column}
+.qbar{display:flex;gap:6px;margin-bottom:24px}
+.qbar i{flex:1;height:6px;border-radius:9px;background:var(--k-line);transition:background .4s var(--k-ease)}
+.qbar i.on{background:var(--k-accent)}
+.qstep{font:600 14px var(--k-ft);color:var(--k-muted)}
+.quiz h3{font:700 26px/1.15 var(--k-fd);letter-spacing:-.02em;margin:6px 0 20px}
+.opts{display:grid;gap:10px}
+.opts button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;border:1.5px solid var(--k-line);font-weight:500;transition:border-color .2s,background .2s,transform .3s var(--k-ease)}
+.opts button:hover{border-color:var(--k-accent);background:#F0F1FF}
+.opts button:active{transform:scale(.99)}
+.opts button:focus-visible{outline:3px solid var(--k-accent)}
+.opts button::after{content:"→";color:var(--k-accent);font-weight:700}
+.back{all:unset;cursor:pointer;margin-top:auto;padding-top:18px;font-size:14px;color:var(--k-muted);text-decoration:underline;min-height:44px;display:inline-flex;align-items:center}
+.back:focus-visible{outline:3px solid var(--k-accent)}
+.res ol{padding-left:22px;display:grid;gap:8px;margin:0 0 20px}
+.res li b{font-weight:700}
+.res .why{font-size:14px;color:var(--k-muted)}
+.pane{animation:in .45s var(--k-ease)}
+@keyframes in{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
+.logos{padding:36px 0;border-bottom:1px solid var(--k-line)}
+.logos .w{display:flex;align-items:center;gap:48px;flex-wrap:wrap}
+.logos p{font-size:14px;color:var(--k-muted)}
+/* tabs showcase */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px}
+.tabs button{all:unset;cursor:pointer;padding:10px 16px;border-radius:999px;border:1.5px solid var(--k-line);font-weight:600;font-size:15px;min-height:24px}
+.tabs button[aria-selected=true]{background:var(--k-fg);color:#fff;border-color:var(--k-fg)}
+.tabs button:focus-visible{outline:3px solid var(--k-accent)}
+.show{display:grid;grid-template-columns:1fr 340px;gap:20px;margin-top:20px}
+.stage{background:#fff;border-radius:20px;padding:20px;border:1px solid var(--k-line);min-height:380px}
+.stage > div{border-radius:12px;overflow:hidden}
+.meta{background:var(--k-fg);color:#fff;border-radius:20px;padding:28px;display:grid;gap:14px;align-content:start;--k-muted:#B5BAD8}
+.meta h3{font:700 20px/1.2 var(--k-fd)}
+.meta p{color:var(--k-muted);font-size:15px}
+.meta .g{display:inline-flex;gap:8px;align-items:center;font-weight:700}
+.meta .g b{background:var(--lime);color:var(--k-fg);border-radius:6px;padding:2px 8px}
+.meta a{color:var(--lime);font-weight:600}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.k-inside li{border-bottom:1px solid var(--k-line)}
+.k-inside li::before{border-color:var(--k-accent)}
+.k-quote{background:#fff;border:1px solid var(--k-line)}
+.k-stats dt{color:var(--k-accent)}
+.slab .k-stats dt{color:var(--lime)}
+.offer{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;margin-top:48px}.offer > div{min-width:0}
+.offer > div{border-radius:24px;padding:36px;display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-content:start}
+.offer .l{background:#fff;border:1px solid var(--k-line)}
+.offer .r{background:var(--k-accent);color:#fff;--k-fg:#fff;--k-muted:#D3D6FF;--k-line:rgba(255,255,255,.25)}
+.offer .r .k-buy{background:var(--lime);color:#0B0F2E}
+.offer .r .k-bar i{background:var(--lime)}
+.k-seal{color:var(--k-accent)}
+footer{padding:32px 0 120px;font-size:14px;color:var(--k-muted)}
+@media (max-width:960px){.hero,.split,.offer,.show{grid-template-columns:minmax(0,1fr)}section{padding:80px 0}.quiz{min-height:0}}
+@media (max-width:520px){.w{padding:0 16px}.quiz,.offer > div{padding:22px}}
+@media (prefers-reduced-motion:reduce){.pane{animation:none}}
+
+/* Overdrive: morphing quiz. Chosen answer morphs into a trail chip; the result flies 5 elements into a page sketch. */
+.trail{display:flex;gap:6px;flex-wrap:wrap;min-height:34px;margin-bottom:14px}
+.chip{font:600 13px/1 var(--k-ft);padding:9px 12px;border-radius:999px;background:var(--k-accent);color:#fff}
+.opts button.picked{background:var(--k-accent);color:#fff;border-color:var(--k-accent)}
+.qhead{view-transition-name:qhead}
+.sketch{position:relative;border-radius:14px;background:#F0F1FF;padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:4px 0 16px}
+.sk{border:1.5px dashed #B9BEF0;border-radius:8px;min-height:30px;display:flex;align-items:center;padding:6px 10px;font:600 13px/1.2 var(--k-ft);color:var(--k-accent)}
+.sk.wide{grid-column:span 2;min-height:44px}
+.sk.filled{border-style:solid;border-color:var(--k-accent);background:#fff}
+::view-transition-old(*),::view-transition-new(*){animation-duration:.55s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+::view-transition-group(*){animation-duration:.6s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+::view-transition-old(root),::view-transition-new(root){animation:none}
+</style>
+</head>
+<body>
+<div class="slab" data-hero>
+  <div class="w top"><b>CONVERSION LIBRARY</b><button data-checkout>Get access</button></div>
+  <div class="w hero">
+    <div>
+      <h1 data-tech="CP-016 headline · C;CP-047 curiosity · C">What is your landing page missing?</h1>
+      <p class="lead" data-tech="PE-016 self-segmentation · C">Answer 3 questions. Get the 5 elements your kind of page needs most, with live layouts and the evidence behind each.</p>
+      <div class="mini" data-tech="SP-017 rating + count · A;SP-039 similarity · B"><span data-render="rating"></span><span data-render="avatars"></span></div>
+    </div>
+    <div class="quiz" id="quiz" aria-live="polite" data-tech="IP-016 quiz funnel · C;IP-002 foot-in-the-door · A;PE-018 personalisation · C"></div>
+  </div>
+</div>
+
+<div class="logos" data-tech="SP-001 logos · B"><div class="w"><p>Used by teams at</p><div data-render="logos"></div></div></div>
+
+<main>
+<section>
+  <div class="w">
+    <h2 data-tech="AT-020 picture · B;RR-014 try first · B">Every element, about 10 layouts, all live</h2>
+    <p class="lead" data-tech="CP-013 mechanism · C">Pick one. You see the real layout, the rule behind it and how strong the evidence is.</p>
+    <div class="tabs" role="tablist" aria-label="Element examples" id="tabs"></div>
+    <div class="show"><div class="stage" role="tabpanel" id="stage"><div id="live"></div></div><div class="meta" id="meta"></div></div>
+  </div>
+</section>
+
+<section style="padding-top:0"><div class="w split"><h2 data-tech="EM-009 before-after · C;AU-019 two-sided · A">Why your last redesign did not move the number</h2><div data-render="problems"></div></div></section>
+<section style="padding-top:0"><div class="w split"><h2 data-tech="CP-049 fascinations · C">Inside, among 471 layouts</h2><div data-render="inside"></div></div></section>
+
+<div class="slab"><section><div class="w"><div data-render="stats" data-tech="AU-013 numbers · B;SP-007 dynamic norm · B"></div></div></section></div>
+
+<section id="reviews"><div class="w"><h2 style="margin-bottom:24px" data-tech="SP-035 results · C;SP-059 verified · B">Pages people rebuilt, and what changed</h2><div data-render="summary" style="margin-bottom:48px" data-tech="SP-016 below 5.0 · B;AU-018 one flaw · B"></div><div data-render="testimonials"></div></div></section>
+<section style="padding-top:0"><div class="w" data-render="founder" data-tech="AU-001 authority · B;SP-043 face · B"></div></section>
+<section style="padding-top:0"><div class="w"><h2 data-tech="AF-011 comparison · B;PR-001 anchor · B">Your options, side by side</h2><div style="margin-top:40px" data-render="compare"></div></div></section>
+
+<section id="pricing" style="padding-top:0">
+  <div class="w">
+    <h2 data-tech="PR-080 price after value · B">Get every element, once</h2>
+    <div class="offer">
+      <div class="l"><div data-render="stack" data-tech="PR-069 value stack · C;PR-071 bonus · C"></div><div data-render="guarantee" data-tech="RR-010 60 days · A;RR-016 named · C"></div></div>
+      <div class="r">
+        <div data-render="price" data-tech="PR-001 anchor · B;PR-013 charm · A;PR-025 per day · B"></div>
+        <div data-render="countdown" data-tech="SC-050 credible urgency · B"></div>
+        <div data-render="seats" data-tech="SC-023 seats · B;SC-031 bonus deadline · C"></div>
+        <div data-render="buy"></div>
+        <button class="k-plain" data-checkout data-plan="team" style="color:#D3D6FF">Team of up to 5: €449</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="padding-top:0"><div class="w"><h2 data-tech="CP-079 for / not for · C">Is it for you?</h2><div style="margin-top:32px" data-render="fit"></div></div></section>
+<section style="padding-top:0"><div class="w split"><h2 data-tech="CP-075 FAQ · D">Questions</h2><div data-render="faq"></div></div></section>
+<div class="slab"><section><div class="w split"><h2>Not sure yet? Take the quiz, then decide.</h2><div><a href="#quiz" class="k-buy" style="display:grid;place-items:center;text-decoration:none;background:var(--lime);color:#0B0F2E;border-radius:999px">Take the 3-question quiz</a><p class="k-micro" style="margin-top:14px" data-tech="CP-069 P.S. · C">Founding price €149 for <span data-days-left></span> more, then €299.</p></div></div></section></div>
+</main>
+<footer><div class="w">Conversion Library by Jacopo Damiani. The page you just read uses the elements it sells.</div></footer>
+<script src="data.js"></script>
+<script src="kit.js"></script>
+<script src="../explore/live.js"></script>
+<script>
+/* quiz */
+const Q=[
+ {q:'What does your page sell?',k:'type',o:[['A product, online','ecom'],['Software or an app','saas'],['A service or consultation','serv'],['A course, coaching or membership','info']]},
+ {q:'What should a visitor do on it?',k:'act',o:[['Buy straight away','buy'],['Start a trial or sign up','trial'],['Book a call or request a quote','lead'],['Leave an email','email']]},
+ {q:'What proof do you have today?',k:'proof',o:[['Lots of reviews','rev'],['A few strong clients or cases','case'],['Numbers, but few reviews','num'],['Almost none yet','none']]}];
+const REC={
+ ecom:['rating-line','review-card','stock-indicator','guarantee','cta-cluster'],
+ saas:['hero','logo-bar','pricing-tiers','comparison','objection-faq'],
+ serv:['testimonial-card','case-study','lead-form','guarantee','objection-faq'],
+ info:['value-stack','countdown','guarantee','testimonial-card','objection-faq']};
+const NAME=Object.fromEntries(CL_DEMO_NAMES());
+function CL_DEMO_NAMES(){return [['rating-line','Rating line'],['review-card','Review card'],['stock-indicator','Stock indicator'],['guarantee','Guarantee'],['cta-cluster','CTA cluster'],['hero','Hero'],['logo-bar','Logo bar'],['pricing-tiers','Pricing tiers'],['comparison','Comparison'],['objection-faq','Objection FAQ'],['testimonial-card','Testimonial card'],['case-study','Case study'],['lead-form','Lead form'],['multi-step-form','Multi-step form'],['value-stack','Value stack'],['countdown','Countdown'],['stat-counter','Stat counter'],['inline-capture','Inline email capture']]}
+const quiz=document.getElementById('quiz');let step=0,ans={};
+const VT=(fn)=>document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches?document.startViewTransition(fn):fn();
+const LABEL={};Q.forEach(q=>q.o.forEach(([l,v])=>LABEL[v]=l));
+function trail(){return `<div class="trail">${Object.values(ans).map((v,i)=>`<span class="chip" style="view-transition-name:chip-${i}">${LABEL[v]}</span>`).join('')}</div>`}
+function draw(){
+  const bar=`<div class="qbar" aria-hidden="true">${[0,1,2,3].map(i=>`<i class="${i<=step?'on':''}"></i>`).join('')}</div>`;
+  if(step<3){const s=Q[step];
+    quiz.innerHTML=`${bar}${trail()}<div class="pane"><p class="qstep">Question ${step+1} of 3</p><h3 class="qhead">${s.q}</h3><div class="opts">${s.o.map(([l,v])=>`<button data-v="${v}">${l}</button>`).join('')}</div></div>${step?'<button class="back">Back</button>':''}`;
+    quiz.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{
+      b.classList.add('picked');b.style.viewTransitionName='chip-'+step;
+      VT(()=>{ans[s.k]=b.dataset.v;step++;draw()});
+      setTimeout(()=>quiz.querySelector('.opts button,.k-capture input')?.focus({preventScroll:true}),620);
+    });
+    quiz.querySelector('.back')&&(quiz.querySelector('.back').onclick=()=>VT(()=>{step--;delete ans[Q[step].k];draw()}));
+  }else{
+    let r=[...REC[ans.type]];
+    if(ans.act==='lead')r[r.length-2]='multi-step-form';
+    if(ans.act==='email')r[r.length-2]='inline-capture';
+    if(ans.proof==='none'||ans.proof==='num')r[0]=ans.proof==='num'?'stat-counter':'guarantee',r=[...new Set(r.concat(['objection-faq']))].slice(0,5);
+    quiz.innerHTML=`${bar}${trail()}<div class="pane res"><h3 class="qhead">Your page needs these 5 first</h3><ol class="res-list">${r.map((id,i)=>`<li style="view-transition-name:el-${i}"><b>${NAME[id]||id}</b></li>`).join('')}</ol><div class="sketch" aria-hidden="true">${[0,1,2,3,4].map(i=>`<div class="sk${i<2?' wide':''}" data-i="${i}"></div>`).join('')}</div><p class="why">Ranked by evidence grade for your page type and the proof you have.</p><div data-render="capture" data-id="q-em" data-label="Send me these 5, free"></div></div><button class="back">Start again</button>`;
+    const c=quiz.querySelector('[data-render]');c.innerHTML=LPK.R.capture(c);
+    c.querySelector('.k-micro').textContent='We email the 5 elements with all their layouts and rules, because the library sits behind a login. No spam, unsubscribe in one click.';
+    bindQuiz(c.querySelector('form'));
+    quiz.querySelector('.back').onclick=()=>VT(()=>{step=0;ans={};draw()});
+    (window.dataLayer=window.dataLayer||[]).push({event:'quiz_done',...ans});
+    /* the 5 recommendations fly from the list into the page sketch, one by one */
+    const items=[...quiz.querySelectorAll('.res-list li')],sk=[...quiz.querySelectorAll('.sk')];
+    items.forEach((li,i)=>setTimeout(()=>VT(()=>{li.style.viewTransitionName='';const t=sk[i];t.textContent=li.textContent;t.classList.add('filled');t.style.viewTransitionName='el-'+i;li.style.opacity='.45'}),900+i*260));
+  }
+}
+function bindQuiz(f){f.addEventListener('submit',e=>{e.preventDefault();const v=f.querySelector('input').value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){f.querySelector('.k-micro').innerHTML='<span class="k-err">Check the email, like name@company.com.</span>';f.querySelector('input').setAttribute('aria-invalid','true');return}sessionStorage.setItem('lp-email',v);f.outerHTML=`<div class="k-thanks" role="status"><strong>Sent to ${v.replace(/</g,'&lt;')}.</strong> Your 5 elements are in your inbox. <button type="button" class="k-link" data-checkout>See the full library</button></div>`})}
+draw();
+/* showcase tabs */
+const T=['rating-line','pricing-tiers','guarantee','countdown','lead-form','comparison'];
+const tabs=document.getElementById('tabs'),meta=document.getElementById('meta'),live=document.getElementById('live');
+tabs.innerHTML=T.map((id,i)=>`<button role="tab" aria-selected="${!i}" data-id="${id}" tabindex="${i?-1:0}">${NAME[id]}</button>`).join('');
+function show(id){
+  tabs.querySelectorAll('button').forEach(b=>{const on=b.dataset.id===id;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
+  live.innerHTML='';
+  CLLive.ready.then(()=>{const v=CLLive.mount(live,id,{width:820});const e=CL.byId[id];const p=e.principles.slice().sort((a,b)=>a.grade<b.grade?-1:1)[0];
+    meta.innerHTML=`<h3>${e.name.replace(/ \(.*\)/,'')}</h3><p>${e.summary}</p><p><strong style="color:#fff">Placement.</strong> ${e.placement.replace(/\*\*/g,'')}</p><span class="g"><b>${p.grade}</b>${p.id} ${p.name}</span><p>${e.variants.length} layouts in the library. This is “${v.name}”.</p>`;});
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');b&&show(b.dataset.id)});
+tabs.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key))return;const bs=[...tabs.children],i=bs.findIndex(b=>b.getAttribute('aria-selected')==='true'),n=bs[(i+(e.key==='ArrowRight'?1:-1)+bs.length)%bs.length];show(n.dataset.id);n.focus()});
+show(T[0]);
+</script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casi studio · Audit di conversione su 5 siti reali</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#101014;--card:#18181e;--line:#2a2a33;--fg:#f2f2f4;--fg2:#a8a8b3;--acc:#f77e35;--ok:#3fa272;--mono:ui-monospace,Menlo,monospace;
+--gA:#2F6D50;--gB:#4a7d52;--gC:#8a7a3a;--gD:#9a5240;--gE:#8a3a3a}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 ui-sans-serif,system-ui,sans-serif;padding:0 20px 80px}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto}
+header{padding:56px 0 8px}
+h1{font-size:clamp(28px,4.5vw,44px);line-height:1.1;letter-spacing:-.02em;max-width:22ch}
+.lede{color:var(--fg2);max-width:62ch;margin-top:14px}
+.lede b{color:var(--fg)}
+.how{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px;font:12.5px var(--mono)}
+.how span{border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--fg2)}
+.grid{display:grid;gap:16px;margin-top:36px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:14px}
+.case .top{display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap}
+.case h2{font-size:22px;letter-spacing:-.01em}
+.case .kind{font:12px var(--mono);color:var(--fg2);text-transform:uppercase;letter-spacing:.06em}
+.grade{font:700 15px/1 var(--mono);padding:8px 12px;border-radius:8px;color:#fff}
+.gA{background:var(--gA)}.gB{background:var(--gB)}.gC{background:var(--gC)}.gD{background:var(--gD)}.gE{background:var(--gE)}
+.finding{color:var(--fg2);font-size:15px;max-width:72ch}
+.finding b{color:var(--fg)}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links a{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-size:14.5px;font-weight:600;transition:border-color .15s,background .15s}
+.links a:hover{border-color:var(--fg2)}
+.links a.rep{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.links a.rep:hover{background:#dcdce2}
+.links a small{font-weight:400;color:inherit;opacity:.65}
+.note{margin-top:36px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;color:var(--fg2);font-size:14.5px}
+.note b{color:var(--fg)}
+.note ul{padding-left:18px;margin-top:8px}
+footer{margin-top:40px;color:var(--fg2);font:13px var(--mono)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Dieci siti reali, auditati e rifatti</h1>
+  <p class="lede">Cinque brand noti e cinque PMI. Ogni caso parte da uno <b>snapshot della pagina vera</b>, passa per un <b>audit</b> fondato sullo studio (1.935 fonti, 822 tecniche con voto di prova) e arriva a una <b>versione migliorata</b> che applica le leve del report, con le stesse immagini e lo stile del brand. Dove serviva un dato che il sito non ha, c'è un segnaposto onesto, mai un numero inventato.</p>
+  <div class="how"><span>1 · snapshot della pagina</span><span>2 · fatti misurati (JSON)</span><span>3 · audit con fonti</span><span>4 · versione migliorata</span></div>
+</header>
+
+<div class="grid">
+  <article class="case">
+    <div class="top"><div><span class="kind">Servizi locali · sanità</span><h2>DentalPro</h2></div><span class="grade gD">Voto D</span></div>
+    <p class="finding"><b>Il problema n.1:</b> l'hero è un carosello di 8 slide con 8 H1 e 8 CTA diverse; il rating vero del brand (4,6 Google · 8.241 recensioni) è sepolto a due schermate e mezzo. Tre etichette diverse per la stessa azione di prenotazione.</p>
+    <div class="links">
+      <a class="rep" href="dentalpro/report.html">Leggi l'audit</a>
+      <a href="dentalpro/original.html">Originale <small>snapshot</small></a>
+      <a href="dentalpro/improved.html">Migliorata</a>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="top"><div><span class="kind">Servizio · lead generation</span><h2>Fiscozen</h2></div><span class="grade gB">Voto B</span></div>
+    <p class="finding"><b>Pagina costruita da chi fa CRO</b>, e l'audit lo riconosce. Ma l'unico form sta all'83% di 6.014&nbsp;px di pagina, su mobile nessuna CTA resta visibile, e la stessa azione ha quattro nomi diversi.</p>
+    <div class="links">
+      <a class="rep" href="fiscozen/report.html">Leggi l'audit</a>
+      <a href="fiscozen/original.html">Originale <small>snapshot</small></a>
+      <a href="fiscozen/improved.html">Migliorata</a>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="top"><div><span class="kind">Corsi · info-product</span><h2>start2impact</h2></div><span class="grade gB">Voto B</span></div>
+    <p class="finding"><b>La CTA dell'hero cade a 692&nbsp;px su 664 visibili</b> — appena sotto la piega — e poi per ~4.400&nbsp;px non c'è nessuna richiesta. La garanzia money-back esiste ma è ridotta a un asterisco.</p>
+    <div class="links">
+      <a class="rep" href="start2impact/report.html">Leggi l'audit</a>
+      <a href="start2impact/original.html">Originale <small>snapshot</small></a>
+      <a href="start2impact/improved.html">Migliorata</a>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="top"><div><span class="kind">E-commerce · brand premium</span><h2>Velasca</h2></div><span class="grade gC">Voto C</span></div>
+    <p class="finding"><b>Zero prove in tutta la home</b> — nessun rating, numero, menzione stampa — e la value proposition arriva alla sesta schermata, con un refuso nell'unico claim di qualità: "CRAFTMANSHIP".</p>
+    <div class="links">
+      <a class="rep" href="velasca/report.html">Leggi l'audit</a>
+      <a href="velasca/original.html">Originale <small>snapshot</small></a>
+      <a href="velasca/improved.html">Migliorata</a>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="top"><div><span class="kind">SaaS · leader di categoria</span><h2>Fatture in Cloud</h2></div><span class="grade gB">Voto B</span></div>
+    <p class="finding"><b>Value proposition e gestione delle obiezioni da riferimento di settore</b>, ma su mobile passano ~18 schermate senza una richiesta di conversione, e "Registrati gratis*" porta un asterisco mai sciolto.</p>
+    <div class="links">
+      <a class="rep" href="fattureincloud/report.html">Leggi l'audit</a>
+      <a href="fattureincloud/original.html">Originale <small>snapshot</small></a>
+      <a href="fattureincloud/improved.html">Migliorata</a>
+    </div>
+  </article>
+</div>
+
+<h2 style="margin-top:52px;font-size:clamp(22px,3.5vw,32px);letter-spacing:-.02em">E sui siti veri delle PMI?</h2>
+<p class="lede" style="margin-top:10px">I cinque casi sopra sono brand con team e designer. Questi cinque sono il <b>target reale</b>: artigiani, studi medici, agriturismi, officine, piccoli e-commerce, con siti fai-da-te. Qui l'audit non lima: ricostruisce le fondamenta.</p>
+
+<div class="grid">
+  <article class="case">
+    <div class="top"><div><span class="kind">Artigiano · pronto intervento</span><h2>Fabbro Monza</h2></div><span class="grade gD">Voto D</span></div>
+    <p class="finding"><b>Il numero di telefono non è un link</b> e il primo contatto utile sta sotto la piega; la promessa migliore (preventivo gratis su WhatsApp con la foto della serratura) è sepolta a 4.600&nbsp;px dentro un muro di testo scritto per Google. Zero recensioni, zero foto di lavori.</p>
+    <div class="links">
+      <a class="rep" href="fabbromonza/report.html">Leggi l'audit</a>
+      <a href="fabbromonza/original.html">Originale <small>snapshot</small></a>
+      <a href="fabbromonza/improved.html">Migliorata</a>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="top"><div><span class="kind">Studio dentistico · Pavia</span><h2>Dott. Bertoni</h2></div><span class="grade gD">Voto D</span></div>
+    <p class="finding"><b>Il sito presenta il dottore, non aiuta il paziente:</b> curriculum e "150+ corsi frequentati" in primo piano, telefono solo nel footer, nessun form, e un "Lorem ipsum" di template mai rimosso accanto ai social.</p>
+    <div class="links">
+      <a class="rep" href="bertoni/report.html">Leggi l'audit</a>
+      <a href="bertoni/original.html">Originale <small>snapshot</small></a>
+      <a href="bertoni/improved.html">Migliorata</a>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="top"><div><span class="kind">Agriturismo · Umbria</span><h2>F.lli Angelucci</h2></div><span class="grade gD">Voto D</span></div>
+    <p class="finding"><b>La home si apre con un avviso difensivo in maiuscolo</b> ("SE SI PENSA AD UN ALBERGO… NON SIAMO LA STRUTTURA ADATTA A VOI") al posto della proposta di valore. Il posizionamento "fattoria vera" è un asset: va detto come qualificazione, non come liberatoria. Niente prezzi, niente recensioni, niente prenotazione.</p>
+    <div class="links">
+      <a class="rep" href="angelucci/report.html">Leggi l'audit</a>
+      <a href="angelucci/original.html">Originale <small>snapshot</small></a>
+      <a href="angelucci/improved.html">Migliorata</a>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="top"><div><span class="kind">Officina GPL/metano · Treviso</span><h2>Autofficina Carniel</h2></div><span class="grade gD">Voto D</span></div>
+    <p class="finding"><b>Le credenziali vere (Landirenzo, ISO 9001) sono sprecate:</b> il telefono compare all'84% della pagina, le card dei servizi sono duplicate e la CTA finale dice "HAI BISOGONO DI MAGGIORI INFORMAZIONI?".</p>
+    <div class="links">
+      <a class="rep" href="carniel/report.html">Leggi l'audit</a>
+      <a href="carniel/original.html">Originale <small>snapshot</small></a>
+      <a href="carniel/improved.html">Migliorata</a>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="top"><div><span class="kind">E-commerce artigianale · Norcia</span><h2>Salvatori Norcia</h2></div><span class="grade gD">Voto D</span></div>
+    <p class="finding"><b>Salumificio dal 1980 con WooCommerce installato e mai ottimizzato:</b> logo e CTA duplicati nella prima schermata, categorie ripetute, nessuna recensione attiva, e la spedizione gratuita sopra 89&nbsp;€ — l'argomento più forte — quasi invisibile.</p>
+    <div class="links">
+      <a class="rep" href="salvatori/report.html">Leggi l'audit</a>
+      <a href="salvatori/original.html">Originale <small>snapshot</small></a>
+      <a href="salvatori/improved.html">Migliorata</a>
+    </div>
+  </article>
+</div>
+
+<div class="note">
+  <b>Cosa stai guardando, onestamente.</b>
+  <ul>
+    <li>Gli <b>snapshot</b> sono copie statiche delle pagine vere (DOM + CSS scaricati, immagini dai server originali, script rimossi): caroselli e menu sono congelati. Servono al confronto, non sono repliche funzionanti.</li>
+    <li>Le <b>versioni migliorate</b> applicano le leve dell'audit usando solo contenuti già presenti nella pagina. I dati mancanti sono segnaposto tra parentesi quadre, mai inventati.</li>
+    <li>Gli <b>audit</b> sono prodotti dal sistema (raccolta fatti via browser + giudizio fondato sulle schede dello studio) senza vedere la grafica: i punti che richiedono l'occhio sono dichiarati.</li>
+    <li>Nessun sito coinvolto ha commissionato o approvato questi audit: sono esercizi dimostrativi su pagine pubbliche.</li>
+  </ul>
+</div>
+
+<footer>Conversion study · casi pilota · generato il 20 nov 2026</footer>
+</div>
+</body>
+</html>

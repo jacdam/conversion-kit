@@ -1,0 +1,636 @@
+{
+ "url": "https://www.agricolaangelucci.it/",
+ "slug": "angelucci",
+ "collectedAt": "2026-11-20T20:47:48.175Z",
+ "viewports": {
+  "mobile": {
+   "title": "Società Agricola F.lli Angelucci Srl | Società Agricola a Cannara | Agriturismo",
+   "desc": "Società Agricola F.lli Angelucci Srl è un agriturismo a Cannara, con una splendida vista su Assisi. Produzione agricola incentrata sull'olio extravergine.",
+   "lang": "it-IT",
+   "vh": 664,
+   "pageH": 8547,
+   "sw": 390,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Società Agricola f.lli Angelucci",
+     "y": 549,
+     "h": 159,
+     "w": 237
+    },
+    {
+     "tag": "H3",
+     "text": "SI COMUNICA AI NOSTRI OSPITI CHE NOI SIAMO UN’AZIENDA AGRICOLA REGOLARMENENTE FUNZIONANTE PERTANTO DA NOI POTETE TROVARE MEZZI MECCANICI IN MOVIMENTO ED ANIMALI",
+     "y": 1017,
+     "h": 504,
+     "w": 300
+    },
+    {
+     "tag": "H3",
+     "text": "SE SI PENSA AD UNA VACANZA IN UN ALBERGO DI CAMPAGNA NON SIAMO LA STRUTTURA ADATTA A VOI",
+     "y": 1546,
+     "h": 216,
+     "w": 300
+    },
+    {
+     "tag": "H2",
+     "text": "Il Nostro Agriturismo",
+     "y": 2044,
+     "h": 96,
+     "w": 218
+    },
+    {
+     "tag": "H2",
+     "text": "La Fattoria Didattica",
+     "y": 2844,
+     "h": 96,
+     "w": 218
+    },
+    {
+     "tag": "H2",
+     "text": "La Nostra Terra",
+     "y": 3644,
+     "h": 48,
+     "w": 218
+    },
+    {
+     "tag": "H2",
+     "text": "La Nostra Fattoria",
+     "y": 2044,
+     "h": 48,
+     "w": 218
+    },
+    {
+     "tag": "H2",
+     "text": "Truffle Hunt & Cooking Class",
+     "y": 2871,
+     "h": 96,
+     "w": 218
+    },
+    {
+     "tag": "H2",
+     "text": "La Nostra Osteria",
+     "y": 3721,
+     "h": 48,
+     "w": 218
+    },
+    {
+     "tag": "H2",
+     "text": "Il Nostro Agriturismo",
+     "y": 2044,
+     "h": 96,
+     "w": 218
+    },
+    {
+     "tag": "H2",
+     "text": "La Fattoria Didattica",
+     "y": 2844,
+     "h": 96,
+     "w": 218
+    },
+    {
+     "tag": "H2",
+     "text": "La Nostra Terra",
+     "y": 3644,
+     "h": 48,
+     "w": 218
+    },
+    {
+     "tag": "H2",
+     "text": "La Nostra Fattoria",
+     "y": 2044,
+     "h": 48,
+     "w": 218
+    },
+    {
+     "tag": "H2",
+     "text": "Truffle Hunt & Cooking Class",
+     "y": 2871,
+     "h": 96,
+     "w": 218
+    },
+    {
+     "tag": "H2",
+     "text": "La Nostra Osteria",
+     "y": 3721,
+     "h": 48,
+     "w": 218
+    },
+    {
+     "tag": "H1",
+     "text": "La Nostra Storia",
+     "y": 4416,
+     "h": 45,
+     "w": 300
+    },
+    {
+     "tag": "H1",
+     "text": "Le Nostre Qualifiche e Certificazioni",
+     "y": 5161,
+     "h": 135,
+     "w": 214
+    },
+    {
+     "tag": "H3",
+     "text": "Società Agricola Fratelli Angelucci S.r.l.",
+     "y": 7978,
+     "h": 25,
+     "w": 360
+    },
+    {
+     "tag": "H3",
+     "text": "Acquisti online a partire da un minimo d’ordine di € 50,00",
+     "y": 8455,
+     "h": 72,
+     "w": 390
+    }
+   ],
+   "ctas": [
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2475,
+     "h": 85,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 3275,
+     "h": 85,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 4002,
+     "h": 85,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2502,
+     "h": 85,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 3352,
+     "h": 85,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 4179,
+     "h": 85,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2475,
+     "h": 85,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 3275,
+     "h": 85,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 4002,
+     "h": 85,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2502,
+     "h": 85,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 3352,
+     "h": 85,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 4179,
+     "h": 85,
+     "w": 298,
+     "fixed": false
+    },
+    {
+     "text": "LEGGI TUTTA LA STORIA",
+     "y": 4763,
+     "h": 38,
+     "w": 274,
+     "fixed": false
+    },
+    {
+     "text": "SOCIETÀ AGRICOLA F.LLI ANGELUCCI AGRITURISMO-RISTORANTE-FATTORIA DIDAT",
+     "y": 5695,
+     "h": 49,
+     "w": 141,
+     "fixed": false
+    },
+    {
+     "text": "Certificato di conformità biologica dal CCPB Bologna operatore nr. ah7",
+     "y": 6327,
+     "h": 45,
+     "w": 308,
+     "fixed": false
+    },
+    {
+     "text": "Certificato DOP UMBRIA Colli Martani dal 3APTA operatore nr. 1067",
+     "y": 7033,
+     "h": 45,
+     "w": 292,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "0742 72426 | +393939449407 | info@agricolaangelucci.it | Società Agricola f.lli Angelucci | Rivedi il consenso",
+   "screen2": "“Nulla è più raro della genuina bontà” | Francois de La Rochefoucauld | SI COMUNICA AI NOSTRI OSPITI CHE NOI SIAMO UN’AZIENDA AGRICOLA REGOLARMENENTE FUNZIONANTE PERTANTO DA NOI POTETE TROVARE MEZZI MECCANICI IN MOVIMENTO ED ANIMALI COME SUINI, CAPRE, PECORE, BUFALI , VITELLI, GALLINE, ASINI ECC. CON TUTTO QUELLO CHE NE DERIVA.",
+   "screen3": "SE SI PENSA AD UNA VACANZA IN UN ALBERGO DI CAMPAGNA NON SIAMO LA STRUTTURA ADATTA A VOI",
+   "imgsAbove": [
+    {
+     "alt": "Logo",
+     "w": 196,
+     "h": 80
+    }
+   ],
+   "loadMs": 2497,
+   "lcp": 2272
+  },
+  "desktop": {
+   "title": "Società Agricola F.lli Angelucci Srl | Società Agricola a Cannara | Agriturismo",
+   "desc": "Società Agricola F.lli Angelucci Srl è un agriturismo a Cannara, con una splendida vista su Assisi. Produzione agricola incentrata sull'olio extravergine.",
+   "lang": "it-IT",
+   "vh": 768,
+   "pageH": 4329,
+   "sw": 1366,
+   "heads": [
+    {
+     "tag": "H1",
+     "text": "Società Agricola f.lli Angelucci",
+     "y": 801,
+     "h": 106,
+     "w": 514
+    },
+    {
+     "tag": "H3",
+     "text": "SI COMUNICA AI NOSTRI OSPITI CHE NOI SIAMO UN’AZIENDA AGRICOLA REGOLARMENENTE FUNZIONANTE PERTANTO DA NOI POTETE TROVARE MEZZI MECCANICI IN MOVIMENTO ED ANIMALI",
+     "y": 1181,
+     "h": 144,
+     "w": 1100
+    },
+    {
+     "tag": "H3",
+     "text": "SE SI PENSA AD UNA VACANZA IN UN ALBERGO DI CAMPAGNA NON SIAMO LA STRUTTURA ADATTA A VOI",
+     "y": 1350,
+     "h": 72,
+     "w": 1100
+    },
+    {
+     "tag": "H2",
+     "text": "Il Nostro Agriturismo",
+     "y": 1736,
+     "h": 48,
+     "w": 265
+    },
+    {
+     "tag": "H2",
+     "text": "La Fattoria Didattica",
+     "y": 1736,
+     "h": 48,
+     "w": 265
+    },
+    {
+     "tag": "H2",
+     "text": "La Nostra Terra",
+     "y": 1736,
+     "h": 48,
+     "w": 265
+    },
+    {
+     "tag": "H2",
+     "text": "La Nostra Fattoria",
+     "y": 1736,
+     "h": 48,
+     "w": 265
+    },
+    {
+     "tag": "H2",
+     "text": "Truffle Hunt & Cooking Class",
+     "y": 1736,
+     "h": 96,
+     "w": 265
+    },
+    {
+     "tag": "H2",
+     "text": "La Nostra Osteria",
+     "y": 1736,
+     "h": 48,
+     "w": 265
+    },
+    {
+     "tag": "H2",
+     "text": "Il Nostro Agriturismo",
+     "y": 1736,
+     "h": 48,
+     "w": 265
+    },
+    {
+     "tag": "H2",
+     "text": "La Fattoria Didattica",
+     "y": 1736,
+     "h": 48,
+     "w": 265
+    },
+    {
+     "tag": "H2",
+     "text": "La Nostra Terra",
+     "y": 1736,
+     "h": 48,
+     "w": 265
+    },
+    {
+     "tag": "H2",
+     "text": "La Nostra Fattoria",
+     "y": 1736,
+     "h": 48,
+     "w": 265
+    },
+    {
+     "tag": "H2",
+     "text": "Truffle Hunt & Cooking Class",
+     "y": 1736,
+     "h": 96,
+     "w": 265
+    },
+    {
+     "tag": "H2",
+     "text": "La Nostra Osteria",
+     "y": 1736,
+     "h": 48,
+     "w": 265
+    },
+    {
+     "tag": "H1",
+     "text": "La Nostra Storia",
+     "y": 2442,
+     "h": 78,
+     "w": 512
+    },
+    {
+     "tag": "H1",
+     "text": "Le Nostre Qualifiche e Certificazioni",
+     "y": 3201,
+     "h": 234,
+     "w": 507
+    },
+    {
+     "tag": "H3",
+     "text": "Società Agricola Fratelli Angelucci S.r.l.",
+     "y": 4050,
+     "h": 25,
+     "w": 352
+    },
+    {
+     "tag": "H3",
+     "text": "Acquisti online a partire da un minimo d’ordine di € 50,00",
+     "y": 4265,
+     "h": 36,
+     "w": 1366
+    }
+   ],
+   "ctas": [
+    {
+     "text": "HOME",
+     "y": 204,
+     "h": 82,
+     "w": 51,
+     "fixed": false
+    },
+    {
+     "text": "CHI SIAMO",
+     "y": 204,
+     "h": 82,
+     "w": 80,
+     "fixed": false
+    },
+    {
+     "text": "L’AGRITURISMO",
+     "y": 204,
+     "h": 82,
+     "w": 110,
+     "fixed": false
+    },
+    {
+     "text": "LA FATTORIA",
+     "y": 204,
+     "h": 82,
+     "w": 93,
+     "fixed": false
+    },
+    {
+     "text": "LA TERRA",
+     "y": 204,
+     "h": 82,
+     "w": 72,
+     "fixed": false
+    },
+    {
+     "text": "L’OSTERIA",
+     "y": 204,
+     "h": 82,
+     "w": 76,
+     "fixed": false
+    },
+    {
+     "text": "TRUFFLE HUNT & COOKING CLASS",
+     "y": 204,
+     "h": 82,
+     "w": 222,
+     "fixed": false
+    },
+    {
+     "text": "AGRICARNE",
+     "y": 204,
+     "h": 82,
+     "w": 85,
+     "fixed": false
+    },
+    {
+     "text": "SHOP ONLINE",
+     "y": 204,
+     "h": 82,
+     "w": 99,
+     "fixed": false
+    },
+    {
+     "text": "EVENTI",
+     "y": 204,
+     "h": 82,
+     "w": 57,
+     "fixed": false
+    },
+    {
+     "text": "CONTATTI",
+     "y": 204,
+     "h": 82,
+     "w": 76,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2069,
+     "h": 85,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2069,
+     "h": 85,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2044,
+     "h": 85,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2119,
+     "h": 85,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2167,
+     "h": 85,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2119,
+     "h": 85,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2069,
+     "h": 85,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2069,
+     "h": 85,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2044,
+     "h": 85,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2119,
+     "h": 85,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2167,
+     "h": 85,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "SCOPRI DI PIÙ",
+     "y": 2119,
+     "h": 85,
+     "w": 345,
+     "fixed": false
+    },
+    {
+     "text": "LEGGI TUTTA LA STORIA",
+     "y": 2720,
+     "h": 82,
+     "w": 368,
+     "fixed": false
+    },
+    {
+     "text": "SOCIETÀ AGRICOLA F.LLI ANGELUCCI AGRITURISMO-RISTORANTE-FATTORIA DIDAT",
+     "y": 3700,
+     "h": 49,
+     "w": 141,
+     "fixed": false
+    },
+    {
+     "text": "Certificato di conformità biologica dal CCPB Bologna operatore nr. ah7",
+     "y": 3856,
+     "h": 123,
+     "w": 131,
+     "fixed": false
+    },
+    {
+     "text": "Associati a piazzabio.it",
+     "y": 3895,
+     "h": 45,
+     "w": 80,
+     "fixed": false
+    },
+    {
+     "text": "Certificato DOP UMBRIA Colli Martani dal 3APTA operatore nr. 1067",
+     "y": 3869,
+     "h": 97,
+     "w": 129,
+     "fixed": false
+    }
+   ],
+   "inputs": [],
+   "screen1": "0742 72426 | +393939449407 | info@agricolaangelucci.it | HOME | CHI SIAMO | L’AGRITURISMO | LA FATTORIA | LA TERRA | L’OSTERIA | TRUFFLE HUNT & COOKING CLASS | AGRICARNE | SHOP ONLINE | EVENTI | CONTATTI | 0 | Rivedi il consenso",
+   "screen2": "Società Agricola f.lli Angelucci | “Nulla è più raro della genuina bontà” | Francois de La Rochefoucauld | SI COMUNICA AI NOSTRI OSPITI CHE NOI SIAMO UN’AZIENDA AGRICOLA REGOLARMENENTE FUNZIONANTE PERTANTO DA NOI POTETE TROVARE MEZZI MECCANICI IN MOVIMENTO ED ANIMALI COME SUINI, CAPRE, PECORE, BUFALI , VITELLI, GALLINE, ASINI ECC. CON TUTTO QUELLO CHE NE DERIVA. | SE SI PENSA AD UNA VACANZA IN UN ALBERGO DI CAMPAGNA NON SIAMO LA STRUTTURA ADATTA A VOI",
+   "screen3": "Il Nostro Agriturismo | L'agriturismo Terrantica con splendida vista su Assisi e sulla Valle Umbra è circondato da ulivi secolari, da boschi e tanta pace. E' il luogo ideale per chi cerca una vacanza lontano dal clamore, in mezzo alla natura, in un vero contesto agreste. | SCOPRI DI PIÙ | La Fattoria Didattica | La Fattoria COLLE SAN NICOLA svolge attività didattica, percorsi educativi e giornate da trascorrere con i bambini, insegnando loro il rispetto e l'amore per la terra e gli animali. Investiamo nei bambini perché i nostri figli sono il nostro futuro. | SCOPRI DI PIÙ | La Nostra Terra | La nostra produzione agricola è incentrata sull'olio extravergine d'oliva, ma coltiviamo ortaggi e ad alcune varietà di frutta, raccogliamo tartufo e produciamo frumento e foraggi per l'alimentazione dei nostri animali. | SCOPRI DI PIÙ | La Nostra Fattoria | Agricoltura biologica ed allevamento non specializzato e non intensivo. I nostri animali crescono come prevedono i disciplinari che tutelano il loro benessere. La nostra azienda rispetta e custodisce la natura ed i nostri ospiti possono verificare le nostre affermazioni e sperimentare la qualità dei nostri ingredienti. | SCOPRI DI PIÙ | Truffle Hunt & Cooking Class | Nella nostra fattoria è possibile fare esperienze che riportano al mondo dei nostri nonni. Gli ospiti possono provare a fare la pasta fresca, a fare il formaggio e la ricotta, a cuocere il pane, a preparare le marmellate o cimentarsi nelle più avventurose ricerche del tartufo o degli asparagi. | SCOPRI DI PIÙ | La Nostra Osteria | Nella nostra osteria offriamo i prodotti della nostra azienda: pasta fatta a mano, pane cotto a legna, salumi, formaggi, carni, uova provenienti dalla nostra fattoria, verdure di stagione del nostro orto, tartufo, asparagi, olio. Quello che non riusciamo ancora a fare lo acquistiamo da aziende selezionate del nostro territorio. | SCOPRI DI PIÙ | Il Nostro Agriturismo | L'agriturismo Terrantica con splendida vista su Assisi e sulla Valle Umbra è circondato da ulivi secolari, da boschi e tanta pace. E' il luogo ideale per chi cerca una vacanza lontano dal clamore, in mezzo alla natura, in un vero contesto agreste. | SCOPRI DI PIÙ | ",
+   "imgsAbove": [
+    {
+     "alt": "Logo",
+     "w": 307,
+     "h": 125
+    },
+    {
+     "alt": "Inglese",
+     "w": 18,
+     "h": 12
+    }
+   ],
+   "loadMs": 2513,
+   "lcp": 2248
+  }
+ }
+}

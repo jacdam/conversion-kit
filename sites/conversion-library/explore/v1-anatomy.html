@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>V1 Anatomy · Conversion Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" />
+<style>
+:root{
+  --paper:#EEF1F6; --ink:#0A1230; --ink-2:#4A5372; --line:#C9CFDD;
+  --cobalt:#2340FF; --cobalt-soft:#DCE2FF; --white:#fff;
+  --f:'Archivo',sans-serif; --e:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.5 var(--f);font-variation-settings:'wdth' 100}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.wrap{max-width:1360px;margin:0 auto;padding:0 32px}
+header{display:flex;align-items:center;justify-content:space-between;padding:24px 0}
+.brand{font-weight:800;font-variation-settings:'wdth' 125;text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;gap:28px}
+nav a{text-decoration:none;color:var(--ink-2)} nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:6fr 7fr;gap:56px;padding:40px 0 96px;align-items:start}
+h1{font-weight:850;font-variation-settings:'wdth' 125;font-size:clamp(44px,5.4vw,80px);line-height:.92;letter-spacing:-.035em}
+.lede{margin-top:28px;max-width:36ch;font-size:20px;color:var(--ink-2)}
+.cta{display:inline-flex;align-items:center;gap:12px;margin-top:36px;background:var(--cobalt);color:var(--white);text-decoration:none;padding:18px 28px;font-weight:700;border-radius:4px;transition:background .2s}
+.cta:hover{background:var(--ink)}
+.facts{margin-top:40px;display:flex;gap:40px;font-variation-settings:'wdth' 75;color:var(--ink-2)}
+.facts b{display:block;font-size:40px;line-height:1;color:var(--ink);font-variation-settings:'wdth' 125;font-weight:800}
+/* signature: annotated landing page */
+.specimen{position:relative;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:20px;box-shadow:0 30px 60px -30px rgba(10,18,48,.35)}
+.page{display:grid;gap:10px;font-size:12px;color:var(--ink-2)}
+.blk{position:relative;border:1.5px dashed var(--line);border-radius:3px;padding:10px;transition:border-color .25s var(--e),background .25s var(--e)}
+.blk.on{border-color:var(--cobalt);border-style:solid;background:var(--cobalt-soft)}
+.blk .tag{position:absolute;top:-10px;left:8px;background:var(--cobalt);color:var(--white);font-size:12px;font-weight:700;padding:1px 7px;border-radius:2px;opacity:0;transform:translateY(4px);transition:.25s var(--e);white-space:nowrap}
+.blk.on .tag{opacity:1;transform:none}
+.bar{height:22px;padding:4px 10px;text-align:center}
+.row{display:grid;gap:10px}
+.r2{grid-template-columns:1.3fr 1fr}.r3{grid-template-columns:repeat(3,1fr)}.r4{grid-template-columns:repeat(4,1fr)}
+.ln{height:7px;background:var(--line);border-radius:2px;margin:5px 0}
+.ln.b{height:16px;background:var(--ink);width:85%}
+.ln.s{width:60%}
+.btn{display:inline-block;height:20px;width:110px;background:var(--cobalt);border-radius:2px;margin-top:6px}
+.stars{color:#F4B400;letter-spacing:1px;font-size:12px}
+.img{height:92px;background:#E7EAF2;border-radius:2px}
+.hint{margin-top:14px;font-size:14px;color:var(--ink-2)}
+/* index */
+.idx{border-top:2px solid var(--ink);padding:40px 0 120px;display:grid;grid-template-columns:5fr 7fr;gap:56px}
+h2{font-weight:800;font-variation-settings:'wdth' 110;font-size:36px;line-height:1;letter-spacing:-.02em}
+.idx p{margin-top:16px;color:var(--ink-2);max-width:38ch}
+ol{list-style:none;padding:0;columns:2;column-gap:40px}
+ol li{break-inside:avoid}
+ol a{display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;align-items:baseline}
+ol a span{font-weight:600}
+ol a small{font-variation-settings:'wdth' 70;color:var(--ink-2);font-size:14px}
+ol a:hover span,ol a.on span{color:var(--cobalt)}
+footer{padding:32px 0;color:var(--ink-2);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:960px){.hero,.idx{grid-template-columns:1fr}ol{columns:1}nav{display:none}}
+@media (max-width:520px){.wrap{padding:0 18px}.r4{grid-template-columns:repeat(2,1fr)}.facts{gap:24px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#">Conversion Library</a>
+    <nav aria-label="Main"><a href="../index.html#/">Catalog</a><a href="../index.html#/checklist">Checklist</a><a href="../index.html#/compose">Composer</a></nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Every part of a page that sells, taken apart.</h1>
+      <p class="lede">The elements that move people to buy, with the rule, the measure and the evidence behind each one. Copy the layout that fits your site.</p>
+      <a class="cta" href="../index.html#/">Open the catalog</a>
+      <div class="facts" id="facts"></div>
+    </div>
+    <figure class="specimen" aria-label="A landing page with its conversion elements labelled">
+      <div class="page" id="page">
+        <div class="blk bar" data-el="announcement-bar"><span class="tag">Announcement bar</span>Free returns until 30 November</div>
+        <div class="row r2">
+          <div class="blk" data-el="hero"><span class="tag">Hero</span>
+            <div class="ln b"></div><div class="ln b s"></div><div class="ln"></div><div class="ln s"></div>
+            <div class="blk" data-el="rating-line" style="margin-top:8px;padding:4px 6px"><span class="tag">Rating line</span><span class="stars">★★★★★</span> 4.6 (1,284)</div>
+            <div class="blk" data-el="cta-cluster" style="margin-top:10px;padding:6px"><span class="tag">CTA cluster</span><span class="btn"></span><div class="ln s"></div></div>
+          </div>
+          <div class="blk" data-el="lead-form"><span class="tag">Lead form</span><div class="img" style="height:60px"></div><div class="ln"></div><div class="ln"></div><span class="btn" style="width:100%"></span></div>
+        </div>
+        <div class="blk" data-el="logo-bar"><span class="tag">Logo bar</span><div class="row r4"><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div></div>
+        <div class="row r3">
+          <div class="blk" data-el="testimonial-card"><span class="tag">Testimonial card</span><div class="ln"></div><div class="ln"></div><div class="ln s"></div></div>
+          <div class="blk" data-el="stat-counter"><span class="tag">Stat counter</span><b style="font-size:20px;color:var(--ink)">12,400</b><div class="ln s"></div></div>
+          <div class="blk" data-el="case-study"><span class="tag">Case study</span><div class="img" style="height:34px"></div><div class="ln s"></div></div>
+        </div>
+        <div class="blk" data-el="pricing-tiers"><span class="tag">Pricing tiers</span>
+          <div class="row r3"><div class="ln" style="height:46px"></div><div class="ln" style="height:56px;background:var(--cobalt);opacity:.5"></div><div class="ln" style="height:46px"></div></div>
+          <div class="blk" data-el="guarantee" style="margin-top:8px;padding:4px 6px"><span class="tag">Guarantee</span>30-day money back, no questions</div>
+        </div>
+        <div class="row r2">
+          <div class="blk" data-el="objection-faq"><span class="tag">Objection FAQ</span><div class="ln"></div><div class="ln"></div><div class="ln"></div></div>
+          <div class="blk" data-el="countdown"><span class="tag">Countdown</span><b style="font-size:18px;color:var(--ink)" id="cd">02:14:09</b></div>
+        </div>
+      </div>
+      <figcaption class="hint">Point at an element in the list or on the page.</figcaption>
+    </figure>
+  </section>
+
+  <section class="idx" aria-labelledby="idx-h">
+    <div>
+      <h2 id="idx-h">Twenty to start with</h2>
+      <p>Each one opens with what it is for, where it goes in pixels, the rules, the mistakes, the evidence grade and about ten live layouts.</p>
+    </div>
+    <ol id="list"></ol>
+  </section>
+
+  <footer>Built on the conversion study: 822 sourced principle cards, graded A to D.</footer>
+</div>
+<script src="data.js"></script>
+<script>
+const D=window.CL_HOME;
+document.getElementById('facts').innerHTML=`<span><b>${D.total}</b>elements</span><span><b>${D.variants}</b>live layouts</span><span><b>8</b>families</span>`;
+const list=document.getElementById('list');
+list.innerHTML=D.items.map(e=>`<li><a href="../index.html#/el/${e.id}" data-el="${e.id}"><span>${e.name.replace(/ \(.*\)/,'')}</span><small>${e.variants} layouts</small></a></li>`).join('');
+const blocks=[...document.querySelectorAll('.blk')];
+function light(id){blocks.forEach(b=>b.classList.toggle('on',b.dataset.el===id));list.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.el===id))}
+list.addEventListener('pointerover',e=>{const a=e.target.closest('a');if(a)light(a.dataset.el)});
+list.addEventListener('focusin',e=>{const a=e.target.closest('a');if(a)light(a.dataset.el)});
+document.getElementById('page').addEventListener('pointerover',e=>{const b=e.target.closest('.blk');if(b)light(b.dataset.el)});
+// one orchestrated moment: the page labels itself once on load
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const seq=['hero','rating-line','cta-cluster','logo-bar','pricing-tiers','guarantee'];let i=0;
+  const t=setInterval(()=>{if(i===seq.length){clearInterval(t);light(null);return}light(seq[i++])},650);
+  addEventListener('pointerdown',()=>clearInterval(t),{once:true});
+}
+let s=2*3600+14*60+9;setInterval(()=>{s--;const p=n=>String(n).padStart(2,'0');document.getElementById('cd').textContent=`${p(s/3600|0)}:${p(s/60%60|0)}:${p(s%60)}`},1000);
+</script>
+</body>
+</html>

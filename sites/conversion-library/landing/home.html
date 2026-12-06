@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ho valutato 822 studi sulla conversione. Solo 61 reggono a ogni prova · Conversion Library</title>
+<meta name="description" content="Solo 61 reggono a ogni prova. Una libreria gratuita di 471 layout da copiare, ognuno con la sua regola e il voto della prova che lo regge." />
+<meta name="robots" content="noindex" />
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=sentient@400,500,400i&f[]=general-sans@400,500,600&display=swap" />
+<style>
+/* Home. Mondo L3 (carta lilla, inchiostro melanzana, un solo accento lime), senza elementi disegnati.
+   Copy: strategy/MESSAGING.md. Ogni sezione dichiara in data-rules le schede da cui viene. */
+:root{
+  --bg:#F1EFF5; --fg:#24152E; --muted:#5B4E66; --line:#D9D3E0; --paper:#FAF9FC; --lime:#C8F27A; --ink2:#3A2348;
+  --fd:'Sentient',Georgia,serif; --ft:'General Sans',system-ui,sans-serif; --gut:20px; --ease:cubic-bezier(.3,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{color:var(--fg);font:400 18px/1.62 var(--fd);overflow-x:clip}
+::selection{background:var(--lime)}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+img{max-width:100%;height:auto;display:block}
+.col{max-width:700px;margin:0 auto;padding:0 var(--gut)}
+.wide{max-width:1080px;margin:0 auto;padding:0 var(--gut)}
+section{scroll-margin-top:70px}
+
+header{position:sticky;top:0;z-index:30;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.scrolled{border-color:var(--line)}
+header .in{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1080px;margin:0 auto;padding:10px var(--gut)}
+.brand{font:500 17px var(--fd);text-decoration:none}
+.hlink{font:600 14px var(--ft);border:1.5px solid var(--fg);border-radius:999px;padding:0 16px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap}
+.hlink:hover{background:var(--fg);color:var(--bg)}
+
+/* hero */
+.hero{padding:20px 0 0}
+h1{font:500 clamp(36px,8.6vw,70px)/1.04 var(--fd);letter-spacing:-.03em;text-wrap:balance}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--lime) 62%,var(--lime) 92%,transparent 92%)}
+.sub{font-size:19px;line-height:1.5;color:var(--muted);margin-top:16px;max-width:34em;text-wrap:pretty}
+.cap{margin-top:20px;padding:16px;background:var(--paper);border:1px solid var(--line);border-radius:18px;font-family:var(--ft)}
+.cap label{display:block;font:600 14px var(--ft);margin-bottom:8px}
+.cap .row{display:flex;flex-direction:column;gap:10px}
+.cap input{font:400 17px var(--ft);min-height:56px;padding:0 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--fg);width:100%}
+.cap input:focus{outline:none;border-color:var(--fg);box-shadow:0 0 0 3px var(--lime)}
+.cap input[aria-invalid=true]{border-color:#B42318}
+.cap .row button{font:600 17px var(--ft);min-height:58px;padding:0 24px;border:0;border-radius:12px;background:var(--fg);color:var(--bg);cursor:pointer;white-space:nowrap;transition:background .15s}
+.cap .row button:hover{background:var(--ink2)}
+.cap .row button:active{transform:translateY(1px)}
+.cap .row button:disabled{opacity:.7;cursor:progress}
+.micro{font-size:13px;line-height:1.45;color:var(--muted);margin-top:10px}
+.micro .err{color:#B42318;font-weight:600}
+.done{font:500 16px/1.5 var(--ft)}
+.done strong{display:block;font-size:18px;margin-bottom:4px}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:14px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-family:var(--ft)}
+.proof div{background:var(--bg);padding:10px 8px}
+.proof b{display:block;font:500 21px/1.1 var(--fd);letter-spacing:-.02em}
+.proof span{display:block;font-size:12px;line-height:1.3;color:var(--muted)}
+@media (min-width:600px){.proof div{padding:12px 14px}.proof b{font-size:26px}.proof span{font-size:13px}}
+.byline{display:flex;gap:12px;align-items:center;margin-top:18px;font:500 14px/1.4 var(--ft);color:var(--muted)}
+.byline img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none}
+.shot{display:none;margin-top:6px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;min-height:300px}
+.shotcap{font:500 13px/1.4 var(--ft);color:var(--muted);padding:10px 14px;border-top:1px solid var(--line);background:var(--paper)}
+.byline strong{display:block;color:var(--fg)}
+
+/* body */
+.block{padding:56px 0 0}
+h2{font:500 clamp(28px,6.4vw,42px)/1.12 var(--fd);letter-spacing:-.02em;margin-bottom:.55em;text-wrap:balance}
+.lead p{margin:0 0 1em;text-wrap:pretty}
+.lead p:first-child{font:500 clamp(24px,5.4vw,30px)/1.25 var(--fd)}
+.ba{display:grid;gap:0;font-size:inherit;list-style:none;padding:0;border-top:1px solid var(--line)}
+.ba li{display:grid;grid-template-columns:1fr;gap:4px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ba b{font-weight:500}
+.ba .before{color:var(--muted)}
+.ba .after{color:var(--fg)}
+.three{display:grid;gap:12px;list-style:none;padding:0;counter-reset:n;font-family:var(--ft)}
+.three li{counter-increment:n;border-top:2px solid var(--fg);padding-top:12px}
+.three li::before{content:counter(n);font:500 34px/1 var(--fd);display:block;margin-bottom:6px}
+.three b{display:block;font:600 17px var(--ft);margin-bottom:2px}
+.three span{font-size:16px;line-height:1.45;color:var(--muted)}
+.fig{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;min-height:180px}
+.figcap{font:500 13px/1.45 var(--ft);color:var(--muted);margin-top:10px}
+.inside{display:grid;gap:0;list-style:none;padding:0;font-family:var(--ft);font-size:16px;line-height:1.45;border-top:1px solid var(--line)}
+.inside li{display:grid;grid-template-columns:4.6em 1fr;gap:14px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.inside b{font:500 26px/1 var(--fd);letter-spacing:-.02em}
+.facts{list-style:none;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.facts li{padding:16px 0 16px 18px;border-bottom:1px solid var(--line);position:relative}
+.facts li::before{content:"";position:absolute;left:0;top:26px;width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 1.5px var(--fg)}
+.facts li b{font-weight:500;background:linear-gradient(transparent 60%,var(--lime) 60%)}
+.fit{display:grid;gap:12px;font-family:var(--ft);font-size:16px;line-height:1.45}
+.fit div{border-top:2px solid var(--fg);padding:14px 0 0}
+.fit h3{font:600 15px var(--ft);margin-bottom:8px}
+.fit ul{padding-left:18px;display:grid;gap:6px}
+.admit{font:400 italic clamp(22px,5vw,28px)/1.35 var(--fd);border-left:3px solid var(--lime);padding:2px 0 2px 18px;margin:0}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{font:600 17px/1.4 var(--ft);padding:16px 40px 16px 0;cursor:pointer;list-style:none;position:relative;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:8px;top:24px;width:10px;height:10px;border:solid var(--fg);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s var(--ease)}
+.faq details[open] summary::after{transform:rotate(-135deg);top:28px}
+.faq details p{font:400 16px/1.55 var(--ft);color:var(--muted);padding:0 0 16px}
+.faq details p strong{color:var(--fg)}
+.close{padding:64px 0 0}
+.close .cap{margin-top:18px}
+.recap{font:500 20px/1.4 var(--fd);margin:0 0 4px}
+.recap2{font:400 17px/1.5 var(--ft);color:var(--muted)}
+.founder{display:grid;grid-template-columns:72px 1fr;gap:16px;margin-top:48px;padding-top:24px;border-top:1px solid var(--line)}
+.founder img{width:72px;height:72px;border-radius:50%;object-fit:cover}
+.founder p{margin:0 0 .8em}
+.founder .who{font:500 14px/1.4 var(--ft);color:var(--muted);margin:0}
+.founder .who strong{display:block;font:500 19px var(--fd);color:var(--fg)}
+.sign{margin-top:8px}
+.ps{padding-top:16px;border-top:1px solid var(--line)}
+.how{margin-top:56px;font-family:var(--ft)}
+.how summary{font:600 15px var(--ft);cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;color:var(--muted)}
+.how ol{margin-top:10px;padding-left:20px;display:grid;gap:10px;font-size:14px;line-height:1.5;color:var(--muted)}
+.how ol b{color:var(--fg);font-weight:600}
+.how button{all:unset;cursor:pointer;font:600 12px ui-monospace,Menlo,monospace;color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;margin:4px 4px 0 0;display:inline-block}
+.how button:hover{border-color:var(--fg)}
+.how button:focus-visible{outline:2px solid var(--fg)}
+footer{font:500 13px/1.5 var(--ft);color:var(--muted);text-align:center;padding:48px var(--gut) 110px}
+
+/* sticky mobile (MO-003) + sheet */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom));background:var(--fg);color:var(--bg);font:500 14px var(--ft);transform:translateY(110%);transition:transform .3s var(--ease)}
+.sticky.on{transform:none}
+.sticky button{font:600 15px var(--ft);min-height:48px;padding:0 18px;border:0;border-radius:12px;background:var(--lime);color:var(--fg);cursor:pointer;white-space:nowrap}
+dialog{border:0;color:var(--fg)}
+dialog::backdrop{background:rgba(36,21,46,.45)}
+dialog.sheet{width:100%;max-width:520px;margin:auto auto 0;border-radius:20px 20px 0 0;padding:22px var(--gut) calc(22px + env(safe-area-inset-bottom));background:var(--bg)}
+dialog.sheet h2{font-size:26px;margin-bottom:14px}
+.sheet-form{font-family:var(--ft)}
+.sheet-form label{display:block;font:600 14px var(--ft);margin-bottom:8px}
+.sheet-form .row{display:flex;flex-direction:column;gap:10px}
+.sheet-form input{font:400 17px var(--ft);min-height:56px;padding:0 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--fg);width:100%}
+.sheet-form input:focus{outline:none;border-color:var(--fg);box-shadow:0 0 0 3px var(--lime)}
+.sheet-form .row button{font:600 17px var(--ft);min-height:58px;border:0;border-radius:12px;background:var(--fg);color:var(--bg);cursor:pointer}
+.x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:none;cursor:pointer;color:var(--fg);display:grid;place-items:center}
+.x::before,.x::after{content:"";position:absolute;width:16px;height:2px;background:currentColor;border-radius:2px}
+.x::before{transform:rotate(45deg)}.x::after{transform:rotate(-45deg)}
+dialog.rule{width:min(560px,calc(100% - 24px));border-radius:16px;padding:22px 22px 24px;background:var(--paper)}
+.rule .meta{font:600 12px/1.4 var(--ft);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);padding-right:40px}
+.rule h3{font:500 22px/1.25 var(--fd);margin:6px 40px 10px 0}
+.rule p{font:400 15px/1.6 var(--ft)}
+.rule h4{font:600 12px var(--ft);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:14px 0 4px}
+.rule code{font:12px ui-monospace,Menlo,monospace;color:var(--muted);word-break:break-all}
+@media (min-width:760px){.sticky{display:none}}
+
+@media (min-width:600px){
+  :root{--gut:32px}
+  .cap{padding:22px}
+  .cap .row{flex-direction:row}
+  .ba li{grid-template-columns:1fr 1fr;gap:24px}
+  .founder{grid-template-columns:88px 1fr;gap:22px}
+  .founder img{width:88px;height:88px}
+  .three{grid-template-columns:repeat(3,1fr);gap:20px}
+  .fit{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1000px){
+  body{font-size:20px}
+  .hero{padding-top:28px}
+  .hero .cap{margin-top:18px;padding:18px}
+  .hero .proof{margin-top:12px}
+  .hero h1{font-size:clamp(44px,4.4vw,60px)}
+  .hero .sub{font-size:20px;margin-top:14px}
+  .hero .col{max-width:1080px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:56px;align-items:start}
+  .hero h1,.hero .sub,.hero .cap,.hero .proof,.hero .byline{grid-column:1}
+  .hero .shot{grid-column:2;grid-row:1 / span 5;display:block}
+  .block{padding-top:80px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in"><a class="brand" href="#">Conversion Library</a><a class="hlink" href="#accesso">La libreria gratis</a></div></header>
+
+<main>
+<section class="hero" aria-labelledby="h1" data-block="Hero" data-rules="SX-024 FX-016 FX-025 FX-053 FX-058 HL-004 HL-010 HL-035 CT-004 CT-011 IT-021 CP-013 CP-023 IP-002 ATF-009">
+  <div class="col">
+    <h1 id="h1">Ho valutato 822 studi sulla conversione. <em>Solo 61 reggono a ogni prova.</em></h1>
+    <p class="sub">Una libreria gratuita di 471 layout da copiare, ognuno con la regola che dice dove va e il voto della prova che lo regge.</p>
+    <div class="cap" id="accesso">
+      <form data-capture novalidate>
+        <label for="em">La tua email</label>
+        <div class="row">
+          <input id="em" type="email" name="email" autocomplete="email" inputmode="email" placeholder="nome@azienda.it" required aria-describedby="em-m" />
+          <button type="submit">Mandami la libreria gratis</button>
+        </div>
+        <p class="micro" id="em-m">Arriva subito · Ti scrivo solo quando aggiungo elementi</p>
+      </form>
+    </div>
+    <div class="proof" data-block="Barra di prova" data-rules="SX-025 FX-027 PF-018 PF-019 ATF-008 AU-013">
+      <div><b>47</b><span>elementi</span></div>
+      <div><b>471</b><span>layout</span></div>
+      <div><b>822</b><span>studi con voto</span></div>
+      <div><b>1.044</b><span>schede di design e copy</span></div>
+    </div>
+    <figure class="shot" aria-label="Un elemento della libreria, dal vivo" data-block="Visual del hero" data-rules="ATF-009 AT-020"><div id="shot"></div><figcaption class="shotcap">Uno dei 471 layout, dal vivo: la card recensione con il voto.</figcaption></figure>
+    <div class="byline" data-block="Firma nel hero" data-rules="PF-024">
+      <img src="assets/jacopo.jpg" alt="" width="46" height="46" />
+      <span><strong>Jacopo Damiani</strong>fondatore della Conversion Library</span>
+    </div>
+  </div>
+</section>
+
+<section class="block" data-block="Lead" data-rules="FX-038 FX-036 LD-001 LD-010 LD-011 LD-014 LD-015 CP-034">
+  <div class="col lead">
+    <p>Una landing è fatta di scelte.</p>
+    <p>Dove va il bottone, quante recensioni mostrare, cosa scrivere sotto il campo email, se la pagina deve essere lunga o corta. Su ognuna trovi dieci articoli che dicono dieci cose diverse.</p>
+    <p>Per ognuno ho raccolto le fonti, tra libri, paper e archivi di A/B test, e gli ho dato un voto da A a D. Adesso sai da quale regola partire e quanto è provata.</p>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="h-ba" data-block="Prima e dopo" data-rules="SX-026 FX-015 FX-035 BN-001 BN-003">
+  <div class="col">
+    <h2 id="h-ba">Cosa cambia quando rifai una pagina</h2>
+    <ul class="ba">
+      <li><p class="before"><b>Prima.</b> Scegli il layout perché ti piace.</p><p class="after"><b>Dopo.</b> Lo scegli guardando il voto della sua prova, da A a D.</p></li>
+      <li><p class="before"><b>Prima.</b> Discuti con il designer su dove va il bottone.</p><p class="after"><b>Dopo.</b> Apri la regola e trovi la misura, in pixel.</p></li>
+      <li><p class="before"><b>Prima.</b> Scrivi la headline da zero.</p><p class="after"><b>Dopo.</b> Parti da uno dei 150 template in italiano, con l’esempio reale accanto.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="h-how" data-block="Come funziona" data-rules="SX-027 FX-049 FX-047 BN-001 BN-003 LD-020 AT-020 CP-013 design:SP-002">
+  <div class="col">
+    <h2 id="h-how">Ogni elemento ti dice cosa mettere, dove e perché</h2>
+    <ol class="three">
+      <li><b>Copi una delle 10 varianti</b><span>HTML e CSS pronti, da vedere a desktop e mobile.</span></li>
+      <li><b>Sai dove va e quanto è grande</b><span>La regola dà posizione, misure e cosa scriverci dentro.</span></li>
+      <li><b>Vedi quanto è provata</b><span>Lo studio che la regge, con il suo voto da A a D.</span></li>
+    </ol>
+    <div class="fig" id="demo"></div>
+    <p class="figcap">La recensione critica con la risposta del titolare: mostrare un voto basso, e come lo gestisci, rende credibile tutto il resto. Dal vivo, dalla libreria.</p>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="h-in" data-block="Cosa c'è dentro" data-rules="FX-039 FX-047 BN-003 RE-005">
+  <div class="col">
+    <h2 id="h-in">Dentro la libreria</h2>
+    <ul class="inside">
+      <li><b>47</b><span>elementi in 8 famiglie: recensioni, prove, CTA, urgenza, fiducia, offerta, hero, form.</span></li>
+      <li><b>471</b><span>layout dal vivo, da vedere a desktop, tablet e mobile.</span></li>
+      <li><b>243</b><span>regole di design: posizione, misure, gerarchia.</span></li>
+      <li><b>801</b><span>schede di copy: template in italiano ed esempi reali con la fonte.</span></li>
+      <li><b>822</b><span>studi sulla persuasione, ognuno con il voto della sua prova.</span></li>
+      <li><b>Un</b><span>composer per montare una pagina ed esportarla in HTML, e una skill per far seguire le stesse regole al tuo agente AI.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="h-facts" data-block="Esempi da dentro" data-rules="FX-010 FX-047 CP-049 SP-002 CTA-008">
+  <div class="col">
+    <h2 id="h-facts">Qualche esempio di quello che c’è dentro</h2>
+    <ul class="facts">
+      <li>Con 5 recensioni la probabilità d’acquisto sale del <b>270%</b> rispetto a zero. Dopo la quinta, il guadagno cala in fretta.</li>
+      <li>Con un voto tra <b>4,0 e 4,7</b> la probabilità d’acquisto è più alta che con un 5,0 pieno.</li>
+      <li>«Inizia la <b>mia</b> prova» contro «la tua»: <b>+90%</b> di clic in un test.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="h-fit" data-block="Per chi è" data-rules="SX-046 FX-117 OB-010 OB-011">
+  <div class="col">
+    <h2 id="h-fit">Per chi è</h2>
+    <div class="fit">
+      <div><h3>Fa per te se</h3><ul>
+        <li>Costruisci o curi landing, pagine prodotto o pagine prezzi.</li>
+        <li>Vuoi scegliere ogni blocco in base alla prova più forte.</li>
+        <li>Lavori in HTML e CSS, o con qualcuno che lo fa.</li>
+        <li>Vuoi che il tuo agente AI scriva pagine con le stesse regole.</li>
+      </ul></div>
+      <div><h3>Non fa per te se</h3><ul>
+        <li>Cerchi una pagina già finita da pubblicare così com’è.</li>
+        <li>Vuoi uno stile pronto: i layout sono struttura, lo stile lo decidi tu.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" data-block="Ammissione" data-rules="FX-118 OB-012 AU-019">
+  <div class="col">
+    <p class="admit">Una regola che ha vinto altrove non vince per forza sulla tua pagina. Il voto ti dice da quale partire, e quale test fare per primo.</p>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="h-faq" data-block="FAQ" data-rules="SX-034 FX-109 FX-110 OB-006 OB-007 OB-018">
+  <div class="col">
+    <h2 id="h-faq">Domande frequenti</h2>
+    <div class="faq">
+      <details><summary>È davvero gratis?</summary><p><strong>Sì.</strong> Lasci l’email, ricevi il link ed entri. Nessuna carta e nessun piano a pagamento: la libreria intera è gratuita.</p></details>
+      <details><summary>Cosa fai con la mia email?</summary><p><strong>Ti mando il link di accesso.</strong> Poi una mail quando aggiungo elementi nuovi. Ti cancelli con un clic, dal fondo di ogni mail.</p></details>
+      <details><summary>Leggo già i blog di CRO. Cosa cambia?</summary><p><strong>Le fonti.</strong> Qui ogni regola porta lo studio da cui viene e un voto da A a D, così sai quanto è provata prima di usarla sulla tua pagina.</p></details>
+      <details><summary>Funziona per il mio tipo di sito?</summary><p><strong>Sì, se vendi o raccogli contatti online.</strong> Ogni layout è etichettato per tipo di sito: e-commerce, SaaS, servizi, info product, attività locale, personal brand. Filtri e vedi i tuoi.</p></details>
+      <details><summary>Devo saper programmare?</summary><p><strong>No.</strong> Se scrivi codice copi HTML e CSS. Se usi Webflow o Framer, usi il layout come specifica: misure e regole valgono uguale.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="close" aria-labelledby="h-close" data-block="CTA finale" data-rules="SX-035 FX-129 FX-053 FX-058 CT-009 CT-010 LD-024">
+  <div class="col">
+    <h2 id="h-close">Parti dai 61 che reggono a ogni prova</h2>
+    <p class="recap">47 elementi, 471 layout, 822 studi con voto. Gratis.</p>
+    <p class="recap2">Lasci l’email, apri il primo elemento, guardi il voto della sua regola.</p>
+    <div class="cap" id="accesso-2">
+      <form data-capture novalidate>
+        <label for="em2">La tua email</label>
+        <div class="row">
+          <input id="em2" type="email" name="email" autocomplete="email" inputmode="email" placeholder="nome@azienda.it" required aria-describedby="em2-m" />
+          <button type="submit">Mandami la libreria gratis</button>
+        </div>
+        <p class="micro" id="em2-m">Arriva subito · Ti scrivo solo quando aggiungo elementi</p>
+      </form>
+    </div>
+    <div class="founder" data-block="Fondatore" data-rules="PF-024 PF-021 FX-128">
+      <img src="assets/jacopo.jpg" alt="Jacopo Damiani" width="88" height="88" loading="lazy" />
+      <div>
+        <p>Per ogni landing che costruivo trovavo dieci consigli diversi, e nessuno mi diceva quanto fosse provato. Scrivo codice in produzione dal 2009 e ho guidato il team frontend di Oakley: ho fatto quello che faccio con il codice, ho controllato le fonti. Questa libreria è il risultato.</p>
+        <p>Rispondo io a ogni mail che arriva dalla libreria.</p>
+        <p class="who"><strong>Jacopo Damiani</strong>fondatore della Conversion Library</p>
+      </div>
+    </div>
+    <div class="sign" data-block="P.S." data-rules="FX-121 LD-025 CP-069">
+      <p class="ps"><b>P.S.</b> Quando ricevi la mail, rispondimi con il link della tua landing. Ti dico i primi tre elementi che cambierei.</p>
+    </div>
+
+    <details class="how">
+      <summary>Come è costruita questa pagina</summary>
+      <ol id="how"></ol>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer>Conversion Library, di Jacopo Damiani.</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true" data-rules="FX-150 MO-003"><span>47 elementi · 471 layout</span><button type="button" tabindex="-1" data-sheet>Mandami la libreria gratis</button></div>
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-h">
+  <button class="x" type="button" aria-label="Chiudi" data-close></button>
+  <h2 id="sheet-h">La libreria, gratis</h2>
+  <div class="sheet-form">
+    <form data-capture novalidate>
+      <label for="em3">La tua email</label>
+      <div class="row">
+        <input id="em3" type="email" name="email" autocomplete="email" inputmode="email" placeholder="nome@azienda.it" required aria-describedby="em3-m" />
+        <button type="submit">Mandami la libreria gratis</button>
+      </div>
+      <p class="micro" id="em3-m">Arriva subito · Ti scrivo solo quando aggiungo elementi</p>
+    </form>
+  </div>
+</dialog>
+<dialog class="rule" id="rule" aria-labelledby="rule-h">
+  <button class="x" type="button" aria-label="Chiudi la scheda" data-close></button>
+  <p class="meta" id="rule-meta"></p><h3 id="rule-h"></h3><div id="rule-bd"></div>
+</dialog>
+
+<script>window.RULES = {"AT-020":{"n":"Superiorità delle immagini","r":"Associa ogni beneficio chiave a un'immagine concreta e specifica (prodotto in uso, risultato, cliente reale), evitando foto stock e icone astratte.","g":"voto B","l":"principio","e":"Shepard (1967), Recognition memory for words, sentences, and pictures, JVLVB. link80067-7) (verificato titolo). Standing (1973), Learning 10000 pictures, QJEP — la memoria di riconoscimento per immagini è quasi illimitata; superiorità…","f":"research/conversion-study/principles/AT-attention.md"},"ATF-008":{"n":"La prova sociale entra nella prima schermata","r":"Almeno un segnale di prova quantitativo ATF: rating con numero di recensioni, contatore clienti, 4–6 loghi, \"bestseller con N copie\", contatori di risultato.","g":"prassi","e":"CONVENZIONE + osservazione di esempi; per l'effetto delle recensioni vedi social-proof-ui.md.","l":"design","f":"research/conversion-study/design/rules/above-the-fold.md"},"ATF-009":{"n":"Il visual mostra la cosa, il risultato o la persona vera","r":"L'immagine ATF deve mostrare il prodotto, il risultato o la persona reale (fondatore, cliente), mai un'atmosfera generica.","g":"prova forte","e":"PRACTITIONER (test singoli) + FORTE (NN/g eyetracking su foto decorative).","l":"design","f":"research/conversion-study/design/rules/above-the-fold.md"},"AU-013":{"n":"Specificità e precisione dei numeri","r":"Usa numeri precisi e reali (\"1.287 aziende\", \"-23,4%\") invece di cifre tonde.","g":"voto B","l":"principio","e":"Schindler & Yalch (2006), It Seems Factual, But Is It? Effects of Using Sharp Versus Round Numbers in Advertising Claims, Advances in Consumer Research 33 — i consumatori presumono che i numeri \"sharp\" siano meno spesso stime, e questo li…","f":"research/conversion-study/principles/AU-authority-trust.md"},"AU-019":{"n":"Messaggi two-sided (ammettere i limiti)","r":"Ammetti i limiti e confutali subito (\"Costiamo di più. Ecco perché\"), su attributi secondari e mai sul cuore della promessa.","g":"voto A","l":"principio","e":"O'Keefe (1999), How to Handle Opposing Arguments in Persuasive Messages, Communication Yearbook 22 — meta-analisi: fuori dalla pubblicità, i messaggi two-sided refutational sono più credibili e più persuasivi dei one-sided, mentre i…","f":"research/conversion-study/principles/AU-authority-trust.md"},"BN-001":{"n":"La riga FAB: una feature, una conseguenza, una scena del cliente","r":"Per ogni feature scrivi una riga in tre colonne prima di scrivere il copy: feature (cosa è) → quindi (cosa fa) → quindi tu (cosa cambia nella giornata del cliente, con un numero o una scena). In pagina va la terza colonna come titolo o bullet; la prima colonna resta come prova in corpo minore (≤ 12 parole). Una feature senza terza colonna esce dalla pagina o finisce nelle specifiche.","g":"prassi","e":"CONVENZIONE: dottrina di mestiere (Sugarman, Dunford, Marketing Examples; vedi CP-028). Nessun A/B pubblico che isoli la sola conversione feature→beneficio.","l":"copy","f":"research/conversion-study/copy/rules/benefits-bullets.md"},"BN-003":{"n":"Ordine dentro la riga: il beneficio nelle prime due parole","r":"In bullet, label di feature list e benefit strip le prime 2 parole (circa 11 caratteri) devono portare il beneficio o il numero, non l'articolo, il nome della feature o il soggetto \"Il nostro…\". Struttura: `[beneficio/numero] + [come] + [prova facoltativa]`.","g":"da testare","e":"PRACTITIONER: NN/g, studio su 80 persone con 20 link troncati a 11 caratteri (NN/g); F-pattern (NN/g).","l":"copy","f":"research/conversion-study/copy/rules/benefits-bullets.md"},"CP-013":{"n":"Unique mechanism (meccanismo del problema e della soluzione)","r":"Inserisci una sezione \"perché le altre soluzioni non hanno funzionato\" con la causa nascosta e il metodo nominato che la risolve; evita pseudo-scienza con pubblici esperti.","g":"voto C","l":"principio","e":"fondamento teorico in Schwartz (1966) cap. 3 (verificato). Nessun test pubblico con numeri trovato. Le formulazioni RMBC/E5 sono materiale di corsi commerciali; siti non consultabili (thermbcmethod.com 522).","f":"research/conversion-study/principles/CP-copywriting.md"},"CP-023":{"n":"Curiosity gap (Loewenstein)","r":"Crea un gap di curiosità specifico in headline e sottotitoli, combinato con un beneficio, e chiudilo con una risposta non banale nella pagina.","g":"voto B","l":"principio","e":"Loewenstein (1994), The psychology of curiosity: A review and reinterpretation, Psychological Bulletin 116(1):75-98 — la curiosità come \"cognitively induced deprivation that arises from the perception of a gap in knowledge or…","f":"research/conversion-study/principles/CP-copywriting.md"},"CP-034":{"n":"PAS (Problem–Agitate–Solve)","r":"Per pubblici consapevoli del problema scrivi problema, conseguenze del non risolverlo e soluzione; con temi ansiogeni o sanitari dai presto speranza.","g":"voto C","l":"principio","e":"formula di mestiere; l'origine viene attribuita in letteratura di settore a Dan Kennedy, ma non ho trovato una fonte primaria. Nessuno studio diretto sulla formula; è coerente con la forza \"push\" del JTBD (CP-032) e con la letteratura su…","f":"research/conversion-study/principles/CP-copywriting.md"},"CP-049":{"n":"Fascination bullets","r":"Scrivi bullet con fatto specifico o cieco più beneficio, riusando le headline scartate; per e-commerce e SaaS preferisci bullet di beneficio chiari.","g":"voto C","l":"principio","e":"Halbert, The Boron Letters: \"When you write bullets... the basic pattern should be specific/blind fact, benefit… You will also find your second choice headlines make good bullets\". archive.org (verificato). Bencivenga è considerato il…","f":"research/conversion-study/principles/CP-copywriting.md"},"CP-069":{"n":"Il P.S.","r":"Chiudi email di vendita e landing in formato lettera con un P.S. che riassume l'offerta o la scadenza vicino all'ultima CTA; testalo sul web.","g":"voto C","l":"principio","e":"Siegfried Vögele, Dialogmethode (anni '70-'80), basata su eye-tracking di mailing: \"Nach Adresse und Anrede wird noch vor dem Brieftext das P.S. … gelesen\"; i critici dubitano oggi dell'importanza del P.S. — riportato da Wikipedia DE,…","f":"research/conversion-study/principles/CP-copywriting.md"},"CT-004":{"n":"Lunghezza del label: parole, caratteri, espansione italiana","r":"Label primaria 2–5 parole e ≤ 25 caratteri per stare su una riga in un bottone mobile a tutta larghezza con testo 16–18 px; massimo 35 caratteri con qualificatore. Se il testo inglese di riferimento ha N caratteri, pianifica lo spazio per l'italiano a N × 1,3. Mai andare a capo dentro un bottone primario (eccezione: il bottone a due righe di CTA-019, con una riga principale e una secondaria più piccola).","g":"prassi","e":"CONVENZIONE. Il fattore 1,3 è un margine di progetto nostro, non un dato misurato: verifica sempre con il testo reale.","l":"copy","f":"research/conversion-study/copy/rules/cta-microcopy.md"},"CT-009":{"n":"CTA ripetute: stessa azione, parole diverse","r":"In una landing con un obiettivo, ogni ripetizione della CTA porta alla stessa azione e usa lo stesso verbo e lo stesso oggetto del bottone principale; cambia la riga sopra o sotto il bottone, che riprende la sezione appena letta. Il label può variare solo nel qualificatore (\"Prenota la call\" → \"Prenota la call gratuita\" → \"Prenota la call · 3 posti questa settimana\" se vero).","g":"prassi","e":"CONVENZIONE. Nessun test pubblico isola \"stesso label\" contro \"label diversi\".","l":"copy","f":"research/conversion-study/copy/rules/cta-microcopy.md"},"CT-010":{"n":"CTA di chiusura: riepilogo, rischio, azione","r":"Il blocco finale ha 4 parti in quest'ordine: titolo di 4–10 parole che riprende la promessa della headline (non \"Pronto a iniziare?\"); riepilogo di 1–3 righe o 3 bullet con cosa si riceve; bottone identico al principale; riga di rischio sotto (garanzia, disdetta, tempi). Opzionale: P.S. o seconda via per chi non è pronto (CT-008).","g":"prassi","e":"CONVENZIONE (struttura direct response) + PRACTITIONER per la micro-copy di rischio (CTA-010).","l":"copy","f":"research/conversion-study/copy/rules/cta-microcopy.md"},"CT-011":{"n":"Micro-copy sotto il bottone: liste pronte per ansia","r":"Sotto ogni CTA primaria una riga di ≤ 10 parole che risponde all'ansia di quel passo (le regole di formato e i test sono in CTA-010 e CTA-011). Scegli una ansia, o al massimo 3 elementi separati da \"·\". Scrivi in positivo, con un fatto verificabile (numero, tempo, condizione).","g":"da testare","e":"PRACTITIONER (test Aagaard in CTA-010/011; CRE +116% con più modifiche in CP-073, conversion-rate-experts.com).","l":"copy","f":"research/conversion-study/copy/rules/cta-microcopy.md"},"CTA-008":{"n":"Prima persona come ipotesi da testare","r":"Prova la formulazione in prima persona (\"Inizia la mia prova gratuita\") contro la seconda (\"Inizia la tua…\"). Usala come prima ipotesi, non come legge.","g":"da testare","e":"PRACTITIONER (metrica intermedia, n non dichiarato; Aagaard riporta altri lift su più siti senza dati pubblici). La generalizzazione \"la prima persona dà sempre +90%\" è sbagliata.","l":"design","f":"research/conversion-study/design/rules/cta-buttons.md"},"FX-010":{"n":"Numero e lista","r":"Numero in cifre all'inizio + oggetto della lista + beneficio, 6–12 parole. Numeri dispari o precisi se veri; il numero corrisponde alle voci reali nel body.","g":"da testare","e":"PRACTITIONER debole (sondaggio di preferenza Conductor) + CONVENZIONE (Caples, Ogilvy).","l":"copy","f":"research/conversion-study/copy/formulas/headlines.md"},"FX-015":{"n":"Prima e dopo","r":"Contrasto tra stato attuale e stato desiderato nella stessa riga, 6–12 parole, con dettagli concreti di entrambi.","g":"prassi","e":"CONVENZIONE.","l":"copy","f":"research/conversion-study/copy/formulas/headlines.md"},"FX-016":{"n":"Segreto e rivelazione","r":"Promette un'informazione poco nota con beneficio esplicito, 7–14 parole. Il segreto deve essere rivelato nella pagina o con il prodotto.","g":"prassi","e":"CONVENZIONE (Masterson & Forde; Caples con avvertimento sulla curiosità).","l":"copy","f":"research/conversion-study/copy/formulas/headlines.md"},"FX-025":{"n":"Sub \"per chi + come\"","r":"Il sub dice per chi è e come funziona (o cosa è, categoria), in 12–25 parole. Insieme all'H1 risponde a \"cos'è, per chi, perché me ne importa\" (ATF-002).","g":"prassi","e":"CONVENZIONE (CXL/Laja e Unbounce, vedi ATF-002).","l":"copy","f":"research/conversion-study/copy/formulas/subheads-leads.md"},"FX-027":{"n":"Sub con prova numerica","r":"Il sub porta un numero verificabile (clienti, anni, risultati medi, recensioni, volumi) legato alla promessa dell'H1, 10–20 parole. Una cifra sola, la più forte.","g":"prassi","e":"CONVENZIONE (Hopkins, Ogilvy, Caples sulla specificità).","l":"copy","f":"research/conversion-study/copy/formulas/subheads-leads.md"},"FX-035":{"n":"Apertura BAB","r":"Before → After → Bridge in 3–5 frasi: com'è oggi, come potrebbe essere, cosa collega i due stati.","g":"prassi","e":"CONVENZIONE.","l":"copy","f":"research/conversion-study/copy/formulas/subheads-leads.md"},"FX-036":{"n":"Frasi ponte e transizioni","r":"Tra un blocco e l'altro, frasi di 3–10 parole che creano attesa e fanno proseguire (slippery slide). Massimo una ogni 2–3 paragrafi.","g":"prassi","e":"CONVENZIONE (Sugarman, CP-046).","l":"copy","f":"research/conversion-study/copy/formulas/subheads-leads.md"},"FX-038":{"n":"Lead breve in 3 frasi","r":"Per landing corte e pagine prodotto: 3 frasi, 35–70 parole. 1) chi/problema; 2) cosa cambia con il prodotto; 3) prova o prossimo passo.","g":"da testare","e":"PRACTITIONER (Unbounce 2020, correlazione) + CONVENZIONE.","l":"copy","f":"research/conversion-study/copy/formulas/subheads-leads.md"},"FX-039":{"n":"Feature → beneficio → significato","r":"Ogni voce porta tre livelli: cosa è (feature), cosa fa per te (beneficio), cosa significa nella tua giornata (significato). In pagina ne compaiono 1–2 livelli, ma si scrivono tutti e tre.","g":"prassi","e":"CONVENZIONE (nessun test pubblico numerico, CP-028).","l":"copy","f":"research/conversion-study/copy/formulas/bullets-benefits.md"},"FX-047":{"n":"Bullet beneficio + prova","r":"Beneficio + prova nella stessa voce (dato, cliente, certificazione, test), 10–20 parole. La prova sta tra parentesi, dopo un trattino o in una seconda riga in corpo minore.","g":"prassi","e":"CONVENZIONE.","l":"copy","f":"research/conversion-study/copy/formulas/bullets-benefits.md"},"FX-049":{"n":"Blocco feature SaaS: titolo + riga","r":"Ogni blocco ha un titolo di 3–8 parole (beneficio o job) e una riga di 12–25 parole che dice come. Eyebrow opzionale con il nome della funzione (1–3 parole). 3–6 blocchi per pagina.","g":"prassi","e":"CONVENZIONE.","l":"copy","f":"research/conversion-study/copy/formulas/bullets-benefits.md"},"FX-053":{"n":"CTA verbo di ricevere + oggetto","r":"Verbo di ciò che si ottiene + oggetto specifico, 2–5 parole. L'oggetto riprende la promessa dell'H1 (CTA-007: il bottone è \"la coda della headline\").","g":"da testare","e":"PRACTITIONER (test singoli, CTA-007).","l":"copy","f":"research/conversion-study/copy/formulas/cta-microcopy.md"},"FX-058":{"n":"Micro-copy anti-ansia sotto la CTA","r":"Una riga di ≤ 8–10 parole sotto il bottone che risponde al dubbio del momento, scritta in positivo (cosa succede, cosa è garantito), senza nominare la paura (CTA-010, CTA-011).","g":"da testare","e":"PRACTITIONER (~300 conversioni per test, 96% conf., CTA-010); il segno dipende dalla formulazione.","l":"copy","f":"research/conversion-study/copy/formulas/cta-microcopy.md"},"FX-109":{"n":"Risposta FAQ: sì/no + perché + prova","r":"La prima parola della risposta risponde alla domanda (sì, no, dipende da [una cosa]); la seconda frase dà il motivo; la terza la prova o il dettaglio operativo; l'ultima, se serve, il prossimo passo. 25–70 parole.","g":"prassi","e":"CONVENZIONE (CP-075: nessun test isolato; RR-030 si appoggia sulle cause di abbandono Baymard).","l":"copy","f":"research/conversion-study/copy/formulas/faq-objections.md"},"FX-110":{"n":"Domanda FAQ nelle parole del cliente","r":"La domanda è scritta come la farebbe il cliente (in prima persona, con il suo lessico, anche colloquiale), presa da email, call, recensioni, chat. 5–14 parole. Ordine delle FAQ: dalla domanda che blocca di più a quella che blocca di meno.","g":"prassi","e":"CONVENZIONE (CP-030, CP-075; Sheridan, They Ask, You Answer, in AU-029).","l":"copy","f":"research/conversion-study/copy/formulas/faq-objections.md"},"FX-117":{"n":"Per chi è / per chi non è","r":"Due elenchi paralleli di 3–5 righe ciascuno, ogni riga una situazione concreta riconoscibile. Il \"non è per te\" esclude casi reali (non battute) e, quando possibile, indica dove andare.","g":"prassi","e":"CONVENZIONE (CP-079, RR-031: nessun A/B verificato); supporto teorico FORTE dai two-sided (O'Keefe 1999, in AU-019).","l":"copy","f":"research/conversion-study/copy/formulas/faq-objections.md"},"FX-118":{"n":"Damaging admission","r":"Ammetti un difetto vero, piccolo rispetto al beneficio principale, e collegalo a un vantaggio (\"lo facciamo apposta perché…\"). Una o due frasi, in un punto visibile (vicino al prezzo o in testa alle FAQ).","g":"prova forte","e":"FORTE sul meccanismo (O'Keefe 1999 meta-analisi, AU-019; Ein-Gar et al. 2012, AU-018); CONVENZIONE sulla formulazione (Sugarman, CP-077).","l":"copy","f":"research/conversion-study/copy/formulas/faq-objections.md"},"FX-121":{"n":"P.S. riepilogo dell'offerta","r":"25–50 parole che ripetono, nell'ordine: cosa ricevi, il beneficio principale, il prezzo o la condizione, l'azione. Deve reggere da solo per chi salta direttamente in fondo.","g":"prassi","e":"CONVENZIONE (CP-069: nessun numero verificabile; Vögele riportato da Wikipedia DE).","l":"copy","f":"research/conversion-study/copy/formulas/ps-closing.md"},"FX-128":{"n":"Firma e chiusura personale","r":"Saluto, nome e cognome di una persona vera, ruolo, (foto o firma), e un modo diretto per scriverle. 1–3 righe. Nelle email e nelle lettere di vendita, sempre; in pagina, nelle pagine founder-led.","g":"prova forte","e":"CONVENZIONE (AU-006, AU-007); FORTE sul calore/competenza come dimensioni del giudizio (AU-031).","l":"copy","f":"research/conversion-study/copy/formulas/ps-closing.md"},"FX-129":{"n":"Sezione CTA finale","r":"Blocco finale con: headline che riprende la promessa (6–12 parole), una riga che toglie l'ultimo rischio (garanzia, tempo, costo zero), CTA uguale a quella dell'hero, micro-copy anti-ansia. Nessun link alternativo che porti fuori, salvo la CTA secondaria a bassa soglia.","g":"prassi","e":"CONVENZIONE (PS-004, CP-073; CTA-008…CTA-011 per testo e micro-copy).","l":"copy","f":"research/conversion-study/copy/formulas/ps-closing.md"},"FX-150":{"n":"Sticky bar mobile","r":"Barra fissa in basso su mobile con la CTA principale (2–4 parole) e, a sinistra, un'informazione che serve a decidere: prezzo, rating, disponibilità o tempo. Appare dopo che la CTA dell'hero esce dallo schermo.","g":"da testare","e":"CONVENZIONE/PRACTITIONER (GoodUI #41, effetti non pubblici; CTA-008…CTA-011 per il testo).","l":"copy","f":"research/conversion-study/copy/formulas/popups-forms-email.md"},"HL-004":{"n":"Nomina la cosa: categoria nella headline o nell'eyebrow","r":"Entro headline o eyebrow deve comparire il nome comune della categoria (\"integratore\", \"software di fatturazione\", \"corso\", \"dentista a Bergamo\"). Se il nome del prodotto è inventato, la categoria va accanto.","g":"da testare","e":"PRACTITIONER (due test singoli, VWO e MECLABS) + CONVENZIONE (Dunford).","l":"copy","f":"research/conversion-study/copy/rules/headlines.md"},"HL-010":{"n":"La sub-headline: come, per chi, perché crederci","r":"Sotto ogni headline di hero c'è una sub di 12–30 parole (1–2 frasi, 60–180 caratteri) che aggiunge ciò che la headline non dice: il come (meccanismo o funzionamento), il per chi, la prova o l'obiezione principale. Non ripete la promessa con altre parole.","g":"da testare","e":"PRACTITIONER (MECLABS +88%, singolo test; Highrise +30%, combinazione headline+sub, 4.000 page view, senza test di significatività dichiarato).","l":"copy","f":"research/conversion-study/copy/rules/headlines.md"},"HL-035":{"n":"Curiosità: un vuoto preciso, con un beneficio dentro","r":"Una headline di curiosità deve essere abbastanza concreta da far capire di cosa parla e lasciare aperto un solo punto (il come, il quale, il perché), con un beneficio leggibile. Sulla landing il vuoto si chiude nelle prime 2–3 righe. Curiosità pura (niente beneficio, niente argomento) solo per traffico unaware e con test.","g":"prova forte","e":"FORTE (Aubin Le Quéré & Matias 2025; Qiu & Golman 2024; Kuiken et al. 2017) per i clic su news; CONVENZIONE (Caples) per la vendita.","l":"copy","f":"research/conversion-study/copy/rules/headlines.md"},"IP-002":{"n":"Foot-in-the-door (piede nella porta)","r":"Fai precedere la richiesta grande da una piccolissima sullo stesso tema da eseguire davvero (una domanda, checklist, calcolo), né banale né ricompensata.","g":"voto A","l":"principio","e":"Freedman & Fraser (1966), Compliance without pressure: The foot-in-the-door technique, JPSP — chi aveva accettato prima una richiesta piccola era più disposto a quella grande, anche con richiedenti diversi; nel noto esperimento del…","f":"research/conversion-study/principles/IP-progressive-commitment.md"},"IT-021":{"n":"«Gratis» nei bottoni e nei badge, «gratuito» nel testo; la condizione subito accanto","r":"Usa gratis (avverbio e aggettivo invariabile, breve) in bottoni, badge e headline: «Prova gratis», «Spedizione gratis». Usa gratuito/gratuita nel testo e con i sostantivi formali: «la consulenza gratuita», «servizio gratuito». Metti la condizione nella stessa riga («gratis sopra 49 €», «gratis i primi 3 mesi»).","g":"prova forte","e":"FORTE per l'effetto zero (FD-058, Shampanier, Mazar & Ariely 2007, già nello studio); CONVENZIONE per la scelta lessicale.","l":"copy","f":"research/conversion-study/copy/rules/italian.md"},"LD-001":{"n":"Lunghezza del lead in base alla consapevolezza","r":"Il lead è tutto ciò che sta prima del primo argomento razionale o della prima menzione del prodotto: in una sales letter 100–600 parole. Su una landing: traffico most aware (CP-002) 0–60 parole dopo la headline, si va subito all'offerta; product/solution aware (CP-003, CP-004) 60–150 parole; problem aware (CP-005) 150–350; unaware (CP-006) 300–600, quasi sempre storia o proclamazione. Il prodotto non compare nel lead dei livelli 4–5.","g":"prassi","e":"CONVENZIONE. Fascia 100–600 parole: Masterson & Forde, Great Leads (2011), cap. 1 (\"you have just 100 to 600 words to incite an emotional response. Those 100 to 600 words constitute the lead\") e cap. 7. Nessun test controllato sulla…","l":"copy","f":"research/conversion-study/copy/rules/leads-body.md"},"LD-010":{"n":"La prima frase: 3–8 parole, nessuna parola lunga","r":"La prima frase del body ha 3–8 parole, nessuna parola oltre le 3 sillabe se evitabile, e non contiene ancora il beneficio: il suo unico compito è farti leggere la seconda. Il primo paragrafo non supera 11 parole (Ogilvy) o 2 righe su mobile.","g":"prassi","e":"CONVENZIONE. Sugarman (2006), cap. 5, Axiom 3, archive.org; Ogilvy (1983), cap. 7 (\"Wanted: a renaissance in print advertising\"). Ogilvy cita anche un aumento di lettura con il capolettera (\"increase readership by an average of 13 per…","l":"copy","f":"research/conversion-study/copy/rules/leads-body.md"},"LD-011":{"n":"Lo scivolo (slippery slide): niente attrito nelle prime 5 frasi","r":"Le prime 5 frasi sono brevi (media ≤ 12 parole), ognuna lascia una domanda a cui risponde la successiva, nessuna contiene cifre complesse, gergo, condizioni o parentesi. Tutto ciò che è difficile (specifiche, prezzi, eccezioni) va dopo il primo sottotitolo.","g":"prassi","e":"CONVENZIONE. Sugarman (2006), cap. 8 \"The Slippery Slide\", Axiom 6. Nessun test controllato.","l":"copy","f":"research/conversion-study/copy/rules/leads-body.md"},"LD-014":{"n":"Lunghezza delle frasi: media 12–18 parole, varianza alta","r":"Nel body di una landing media 12–18 parole per frase, con almeno una frase sotto le 6 parole ogni paragrafo lungo e nessuna frase oltre 25–30 parole. Il ritmo nasce dalla varianza: corta, media, corta, lunga.","g":"prassi","e":"CONVENZIONE (GOV.UK, Ogilvy, Halbert); le formule di leggibilità includono la lunghezza della frase per costruzione (Kincaid et al. 1975, DOI). Nessun A/B test isolato sulla lunghezza media delle frasi in una landing.","l":"copy","f":"research/conversion-study/copy/rules/leads-body.md"},"LD-015":{"n":"Paragrafi: una idea, 1–3 frasi, ≤ 4 righe su mobile","r":"Ogni paragrafo porta una sola idea, annunciata dalle prime 2 parole; 1–3 frasi; massimo 4 righe a 390 px di larghezza (circa 40–50 parole). Ogni 3–4 paragrafi, un elemento che rompe: sottotitolo, lista, citazione, immagine con didascalia.","g":"da testare","e":"PRACTITIONER. NN/g 1997 (79% scansiona) e studio 2008 sul 20–28% di parole lette, nngroup.com; F-pattern su 232 utenti, nngroup.com.","l":"copy","f":"research/conversion-study/copy/rules/leads-body.md"},"LD-020":{"n":"Didascalie e testo vicino alle immagini","r":"Ogni immagine che non è decorativa ha una didascalia di 8–20 parole che contiene il beneficio o la prova (e il nome del prodotto se è un annuncio). Mai una didascalia che descrive solo ciò che si vede.","g":"prassi","e":"CONVENZIONE. Dati di lettura delle didascalie solo dalla stampa (Ogilvy, Caples), non verificati sul web; nessun test web pubblico trovato.","l":"copy","f":"research/conversion-study/copy/rules/leads-body.md"},"LD-024":{"n":"La chiusura: riepilogo, scelta, azione","r":"L'ultima sezione prima della CTA finale ha 60–150 parole e contiene, in quest'ordine: 1) riepilogo della promessa in una frase; 2) cosa ricevi (offerta in 1–3 righe, con prezzo); 3) rischio rimosso (garanzia in una riga); 4) la scelta, con il costo di non agire detto senza drammi; 5) istruzione d'azione con il verbo del bottone; 6) eventuale BYAF (\"sei libero di…\", CP-056).","g":"prova forte","e":"CONVENZIONE per la struttura; FORTE per BYAF in generale (CP-056, meta-analisi) e per la ripetizione (CP-080, Dechêne et al. 2010, DOI).","l":"copy","f":"research/conversion-study/copy/rules/leads-body.md"},"LD-025":{"n":"Il P.S.: quando e come","r":"Usa il P.S. nelle email di vendita, nelle sales letter e nelle landing in formato lettera (personal brand, info product), non nelle pagine prodotto o nelle homepage SaaS. Un P.S. di 20–60 parole, al massimo due (P.S. e P.P.S.). Contiene una sola di queste cose: l'offerta in sintesi, la scadenza reale, la garanzia, il beneficio più forte riformulato, un link alla CTA.","g":"prassi","e":"CONVENZIONE. Sugarman (2006), cap. 36; Vögele riportato da Wikipedia DE, Dialogmethode (CP-069). Nessun numero verificabile sull'effetto del P.S. in pagina web.","l":"copy","f":"research/conversion-study/copy/rules/leads-body.md"},"MO-003":{"n":"Barra CTA sticky in basso che apre l'azione sul posto","r":"Su PDP e landing mobile, una barra fissa in basso a tutta larghezza con prezzo + CTA primaria, che compare quando la CTA nella pagina esce dalla vista. Al tap apre l'azione sul posto (drawer/bottom sheet con varianti e conferma), non uno scroll verso il bottone originale.","g":"da testare","e":"PRACTITIONER (test singoli ben dimensionati + meta-pattern GoodUI con effetto non pubblico).","l":"design","f":"research/conversion-study/design/rules/mobile.md"},"OB-006":{"n":"Risposta FAQ: la prima frase risponde, sì o no, in 15 parole","r":"Ogni risposta FAQ si apre con una frase di ≤ 15 parole che risponde direttamente (\"Sì.\", \"No, ma…\", \"In 48 ore.\", \"Da 290 €.\"). Poi 1–3 frasi di dettaglio o condizione, poi (facoltativa) una prova o un link. Totale 25–80 parole; oltre le 100 parole rimanda a una pagina dedicata.","g":"prova forte","e":"CONVENZIONE con base FORTE descrittiva sulla lettura a scansione (NN/g, studio sul comportamento di lettura).","l":"copy","f":"research/conversion-study/copy/rules/objections-faq.md"},"OB-007":{"n":"Quante domande e in che ordine: 6–12, per frequenza, raggruppate se sono di più","r":"Sulla landing 6–12 domande. Ordine: per frequenza dell'obiezione nella mappa (OB-002), con le due più pesanti sul prezzo e sul rischio nelle prime tre posizioni; logistica (pagamento, fattura, consegna) in fondo. Oltre 12 domande: gruppi con titolo (Prezzo · Come funziona · Dopo l'acquisto) o pagina FAQ separata con link.","g":"prassi","e":"CONVENZIONE (NN/g; CP-075).","l":"copy","f":"research/conversion-study/copy/rules/objections-faq.md"},"OB-010":{"n":"\"È per te se / non è per te se\": 3–5 righe contro 2–3, situazioni concrete","r":"Sezione con 3–5 righe \"È per te se…\" e 2–3 righe \"Non è per te se…\", ogni riga di 8–20 parole che descrive una situazione o un comportamento del lettore (non un aggettivo d'identità). Le righe \"non è per te\" nominano limiti veri del prodotto o del metodo e, dove serve, indicano l'alternativa.","g":"prova forte","e":"FORTE per il meccanismo two-sided (meta-analisi Allen 1991, O'Keefe 1999) e per l'ordine positivo→negativo (Ein-Gar et al. 2012, 4 studi); CONVENZIONE per il formato.","l":"copy","f":"research/conversion-study/copy/rules/objections-faq.md"},"OB-011":{"n":"Il \"non è per te\" vero vs finto: il test della persona reale","r":"Ogni riga \"non è per te\" deve escludere una persona che esiste davvero tra i visitatori e che sarebbe un cliente scontento. Se nessuno si riconosce, la riga è decorativa: toglila. Formulazioni che escludono solo chi \"non vuole migliorare\" sono `DP` (confirmshaming in forma di qualifica).","g":"prova forte","e":"FORTE (Allen 1991; Eisend 2007); FORTE descrittiva su prevalenza confirmshaming (Mathur 2019).","l":"copy","f":"research/conversion-study/copy/rules/objections-faq.md"},"OB-012":{"n":"Damaging admission: un difetto secondario, dopo i pregi, subito confutato","r":"L'ammissione è una frase di 6–15 parole su un attributo secondario (prezzo, estetica, tempi, dimensione, assenza di una funzione), seguita entro 1–2 frasi da perché conta poco o cosa ottieni in cambio. Posizione: dopo che i benefici principali sono stati detti (sotto la promessa, nel blocco prezzo, o in FAQ). Mai sull'attributo che il cliente compra.","g":"prova forte","e":"FORTE (meta-analisi Allen 1991, O'Keefe 1999; Ein-Gar et al. 2012; Crowley & Hoyer 1994).","l":"copy","f":"research/conversion-study/copy/rules/objections-faq.md"},"OB-018":{"n":"Obiezione \"c'è una fregatura?\": nomina il vincolo che temono e dichiaralo assente","r":"Per offerte molto vantaggiose (prova a 1 €, primo mese gratis, prezzo molto basso), rispondi esplicitamente al sospetto di vincolo nascosto in una riga di 12–30 parole: cosa non succede (nessun rinnovo automatico / puoi disdire l'ultimo giorno / nessun costo di attivazione) e come esci. Scrivila vicino alla CTA e ripetila nella FAQ.","g":"da testare","e":"PRACTITIONER (CRE Moz; Aagaard per il backfire) + FORTE (Vonasch et al. 2024).","l":"copy","f":"research/conversion-study/copy/rules/objections-faq.md"},"PF-018":{"n":"Contatori: \"oltre\" più un numero arrotondato per difetto, con chi e quando","r":"Un contatore di clienti o utenti ha la forma `[oltre/più di] [numero arrotondato per difetto] [chi] [contesto]`: \"Oltre 1.200 studi di architettura in Italia\", \"Più di 30.000 ordini spediti dal 2019\". Il numero va arrotondato per difetto a una cifra significativa leggibile, oppure dato preciso con la data (BN-023). Nomina chi (simili al lettore) e quando o dove. Mostralo solo sopra una soglia che impressiona il target (PF-019).","g":"prova forte","e":"CONVENZIONE (Caples) + FORTE sul meccanismo delle norme dinamiche (Sparkman & Walton 2017). GoodUI \"Social Counts\": 18 test, risultati riservati ai membri (in SP-032).","l":"copy","f":"research/conversion-study/copy/rules/proof-copy.md"},"PF-019":{"n":"Sotto soglia: cosa scrivere quando i numeri sono piccoli","r":"Se il numero di clienti, recensioni o iscritti è sotto la soglia che impressiona il target (indicativo: < 5 recensioni per prodotto, < 20 per un servizio locale, < 1.000 iscritti per una newsletter B2C), non mostrarlo. Sostituiscilo con, in ordine: (1) 1-3 testimonial specifici con nome e foto, (2) un caso studio, (3) la traiettoria (\"cresciuti del 40% questo trimestre\", se vero), (4) l'aggregato di livello superiore (\"4,7 su 2.300 recensioni del negozio\"), (5) credenziali del fondatore (PF-024), (6) garanzia.","g":"da testare","e":"PRACTITIONER (VWO case study; BrightLocal sondaggio; NN/g qualitativo, in SP-031).","l":"copy","f":"research/conversion-study/copy/rules/proof-copy.md"},"PF-021":{"n":"Credenziali in parole: il titolo serve solo se spiega perché fidarsi","r":"Scrivi le credenziali in una riga che collega titolo e problema del cliente: `[Titolo/anni/numero] + [in cosa] + [quindi per te]`. Esempio: \"Commercialista dal 2004, seguo 140 partite IVA nel turismo: conosco le scadenze della stagione\". Massimo 2-3 credenziali per blocco, in ordine di rilevanza per il lettore, con dati verificabili (albo, numero d'iscrizione, link).","g":"prassi","e":"CONVENZIONE (Stanford Guidelines; AU-002, AU-008).","l":"copy","f":"research/conversion-study/copy/rules/proof-copy.md"},"PF-024":{"n":"Il fondatore come prova quando mancano i numeri","r":"Nelle aziende piccole o nuove, il blocco fondatore è una prova: foto reale, nome, 2-4 frasi con (a) perché ha creato il prodotto (problema vissuto), (b) 1-2 credenziali specifiche (PF-021), (c) un impegno personale verificabile (\"rispondo io alle email entro sera\"). 50-120 parole. Firma o nome scritto per esteso.","g":"prassi","e":"CONVENZIONE (AU-006 di livello C; nessun test pubblico verificato).","l":"copy","f":"research/conversion-study/copy/rules/proof-copy.md"},"RE-005":{"n":"Lead magnet come dono","r":"Crea un lead magnet che dia un risultato rapido (<15 minuti) su un problema specifico dell'ICP e riveli il passo successivo verso il prodotto.","g":"voto C","l":"principio","e":"Nessun test controllato specifico; fondamento in RE-001/RE-003.","f":"research/conversion-study/principles/RE-reciprocity.md"},"SP-002":{"n":"Conformità di Asch e meta-analisi Bond & Smith","r":"Mostra che la maggioranza dei clienti sceglie X con 3-5 voci concordi; non lasciare in evidenza un dissenso senza risposta.","g":"voto B","l":"principio","e":"Asch (1951, 1956): in media circa un terzo (32%) delle risposte sui trial critici si conformava alla maggioranza sbagliata. Circa il 75% dei partecipanti si è conformato almeno una volta. Con 1 complice la conformità era del 3%, con 2 del…","f":"research/conversion-study/principles/SP-social-proof.md"},"SX-024":{"n":"Hero SaaS: categoria, risultato, prova, signup","r":"Eyebrow di prova (rating G2/Capterra con numero recensioni, ≤ 8 parole) o di segmento. Headline 6–12 parole con il job e un risultato misurabile (tempo, soldi, errori). Sub 15–25 parole: per chi + come + categoria. Form inline (email di lavoro) + bottone 2–4 parole; SSO come alternativa. Micro-copy 6–12 parole: durata del trial, carta, tempo di setup. Screenshot reale con un callout di 2–4 parole sulla metrica promessa.","g":"da testare","e":"PRACTITIONER (Unbounce, dataset ampio ma correlazionale); CONVENZIONE (CP-015, CP-090).","l":"copy","f":"research/conversion-study/copy/sections/saas.md"},"SX-025":{"n":"Logo bar + numero clienti","r":"Etichetta con numero vero e segmento (\"Usato da [N] team finanziari\", ≤ 8 parole) + 6–8 loghi del segmento del visitatore.","g":"da testare","e":"CONVENZIONE (SP-037); PRACTITIONER sul formato.","l":"copy","f":"research/conversion-study/copy/sections/saas.md"},"SX-026":{"n":"Problema → risultato (3 card prima/dopo)","r":"H2 6–12 parole + 3 card. Ogni card: \"Prima\" (≤ 12 parole, l'abitudine attuale) → \"Dopo\" (≤ 12 parole, con numero o tempo). Le tre card coprono tre job diversi o tre forze del cambiamento (push, pull, ansia).","g":"prassi","e":"CONVENZIONE (CP-035, CP-032); FD-011 sullo status quo.","l":"copy","f":"research/conversion-study/copy/sections/saas.md"},"SX-027":{"n":"Funzionalità come benefici (zigzag)","r":"3–5 blocchi. Ogni blocco: H3-beneficio 4–9 parole che regge da solo (layer-cake), riga 15–30 parole con la feature e il perché, 2–3 bullet ≤ 8 parole, screenshot reale ritagliato sulla parte che dimostra.","g":"prassi","e":"CONVENZIONE (CP-028, CP-068).","l":"copy","f":"research/conversion-study/copy/sections/saas.md"},"SX-034":{"n":"FAQ SaaS (6–8)","r":"6–8 domande ≤ 12 parole; risposte 20–60 parole, prima parola = risposta. Temi: cosa succede a fine trial, carta, disdetta, migrazione dati, sicurezza, assistenza, cambio piano, fatturazione elettronica.","g":"prassi","e":"CONVENZIONE (CP-075).","l":"copy","f":"research/conversion-study/copy/sections/saas.md"},"SX-035":{"n":"CTA finale con un motivo","r":"H2 5–10 parole che ripete il risultato del hero in forma d'azione; sub ≤ 15 parole; stesso form inline del hero; stessa micro-copy.","g":"prassi","e":"CONVENZIONE.","l":"copy","f":"research/conversion-study/copy/sections/saas.md"},"SX-046":{"n":"Per chi è / per chi non è","r":"Due colonne, 4–6 righe ciascuna, 6–16 parole. ✓ situazioni concrete e tempo disponibile; ✕ chi non otterrà il risultato (aspettative, tempo, livello). Prima ✕ = l'esclusione che toglie i rimborsi.","g":"prassi","e":"CONVENZIONE (CP-079).","l":"copy","f":"research/conversion-study/copy/sections/info-product-sales-page.md"},"design:SP-002":{"n":"La zona 4,0–4,7 e le recensioni negative visibili","r":"Non filtrare né nascondere le recensioni basse. Un rating tra 4,0 e 4,7 con negative leggibili converte meglio di un 5,0 perfetto. Esponi un ordinamento \"voto più basso\" e rispondi pubblicamente alle negative.","g":"prova forte","e":"FORTE (Spiegel + Maslowska, Malthouse & Bernritter 2017, Int. J. of Advertising); PRACTITIONER per le percentuali Baymard e BrightLocal.","l":"design","f":"research/conversion-study/design/rules/social-proof-ui.md"}};</script>
+<script src="../explore/live.js"></script>
+<script>
+(function () {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const LABEL = 'Mandami la libreria gratis';
+
+  addEventListener('scroll', () => $('header').classList.toggle('scrolled', scrollY > 8), { passive: true });
+  CLLive.ready.then(() => { if (innerWidth >= 1000) CLLive.mount($('#shot'), 'review-card-google', { width: 460 }); });
+  CLLive.ready.then(() => CLLive.mount($('#demo'), 'review-card-owner-reply', { width: innerWidth < 600 ? 420 : 720 }));
+
+  /* email capture (FX-063, FX-064, FX-066) */
+  const okEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  $$('[data-capture]').forEach((form) => {
+    const input = $('input', form), micro = $('.micro', form), base = micro.innerHTML, btn = $('button', form);
+    const err = (m) => { input.setAttribute('aria-invalid', m ? 'true' : 'false'); micro.innerHTML = m ? `<span class="err">${m}</span>` : base; };
+    input.addEventListener('blur', () => input.value && err(okEmail(input.value.trim()) ? '' : 'Controlla l’email: manca la @ o il dominio.'));
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const v = input.value.trim();
+      if (!okEmail(v)) { err(v ? 'Controlla l’email: manca la @ o il dominio.' : 'Scrivi la tua email per ricevere il link.'); input.focus(); return; }
+      const done = () => {
+        sessionStorage.setItem('cl-lead', v);
+        $$('[data-capture]').forEach((f) => (f.outerHTML = `<div class="done" role="status"><strong>Fatto: il link sta arrivando a ${esc(v)}.</strong>Se non lo vedi tra 5 minuti, controlla in Promozioni.</div>`));
+        sync();
+        $('#sheet').open && $('#sheet').close();
+        (window.dataLayer = window.dataLayer || []).push({ event: 'lead' });
+      };
+      const ep = document.body.dataset.endpoint;
+      if (!ep) return done(); // demo: set data-endpoint on <body> to the email provider
+      btn.disabled = true; btn.textContent = 'Invio in corso…';
+      fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: v }) })
+        .then((r) => { if (!r.ok) throw new Error(r.status); done(); })
+        .catch(() => { btn.disabled = false; btn.textContent = LABEL; err('Non è partita. Controlla la connessione e riprova.'); });
+    });
+  });
+
+  /* sticky bar: after the hero form, hidden while another form is on screen or after the lead */
+  const sticky = $('#sticky'), seen = new Set();
+  let past = false;
+  function sync() {
+    const on = past && !seen.size && !sessionStorage.getItem('cl-lead');
+    sticky.classList.toggle('on', on);
+    sticky.setAttribute('aria-hidden', !on);
+    $('button', sticky).tabIndex = on ? 0 : -1;
+  }
+  new IntersectionObserver(([e]) => { past = !e.isIntersecting && e.boundingClientRect.top < 0; sync(); }).observe($('#accesso'));
+  new IntersectionObserver((es) => { es.forEach((e) => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target))); sync(); }).observe($('#accesso-2'));
+  $('[data-sheet]').onclick = () => { $('#sheet').showModal(); const i = $('#sheet input'); i && i.focus(); };
+  $$('[data-close]').forEach((b) => (b.onclick = () => b.closest('dialog').close()));
+  $$('dialog').forEach((d) => d.addEventListener('click', (e) => e.target === d && d.close()));
+
+  /* "Come è costruita questa pagina": every block with the cards it comes from */
+  const R = window.RULES;
+  const KIND = { SX: 'sezione', FX: 'template', principio: 'principio', copy: 'regola di copy', design: 'regola di design' };
+  $('#how').innerHTML = $$('[data-block]').map((el) => `<li><b>${esc(el.dataset.block)}</b><br>${el.dataset.rules.split(' ').map((id) => `<button type="button" data-rule="${id}">${id.replace('design:', '')}</button>`).join('')}</li>`).join('');
+  $$('#how [data-rule]').forEach((b) => (b.onclick = () => {
+    const id = b.dataset.rule, r = R[id];
+    const kind = /^(SX|FX)-/.test(id) ? KIND[id.slice(0, 2)] : KIND[r.l];
+    $('#rule-meta').textContent = `${id.replace('design:', '')} · ${kind}${r.g ? ' · ' + r.g : ''}`;
+    $('#rule-h').textContent = r.n;
+    $('#rule-bd').innerHTML = `<p>${esc(r.r)}</p>${r.e ? `<h4>La prova</h4><p>${esc(r.e)}</p>` : ''}<h4>Nello studio</h4><p><code>${esc(r.f)}</code></p>`;
+    $('#rule').showModal();
+  }));
+})();
+</script>
+</body>
+</html>

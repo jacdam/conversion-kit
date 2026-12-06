@@ -1,0 +1,145 @@
+
+
+input.wpcf7-form-control.wpcf7-submit {
+margin-top: 20px;
+}
+
+.footer_top h5{
+margin-bottom: 14px; 
+}
+
+.header_bottom, .header_bottom_right_widget_holder{
+    padding-right: 0;
+}
+@media only screen and (min-width: 1401px){
+footer .qode-instagram-feed{
+padding-right: 25%;
+}
+}
+
+.footer_top ul.qode_twitter_widget a{
+text-transform: none;
+}
+
+.q_logo a {
+    height: 90px !important;}
+
+input.wpcf7-form-control.wpcf7-text {
+border:1px solid #ccc;}
+
+textarea.wpcf7-form-control.wpcf7-textarea {
+border:1px solid #ccc;}
+
+.qode-info-card .qode-qbutton-main-color:before {
+    background-color: #b7957d !important;
+}
+
+.q_logo a {
+    height: 125px !important;
+}
+
+.header_bottom {
+    padding: 15px 45px;
+    }
+
+    .q_logo {
+    top: 70%;
+    left: 0;
+}
+
+@media only screen and (max-width: 1000px) {	
+ .q_logo {
+    top: 0 !important;
+}
+}
+
+@media only screen and (max-width: 1000px) {
+.q_logo a {
+    height: 80px !important;
+}
+}
+
+@media only screen and (max-width: 1140px) {
+.q_logo a {
+    height: 80px !important;
+}
+}
+
+.qode-info-card-title {font-size:24px;}
+
+nav.main_menu ul li {
+    background: #cdac9461;
+    border-top: 1px solid #cdac94;
+    border-bottom: 1px solid #cdac93;
+}
+
+.blog_holder article .post_info {
+    display: none;
+}
+
+.footer_top {
+    padding: 35px 0 25px;
+}
+
+.woocommerce .button {
+    line-height: 56px !important;
+    height: 55px !important;
+    padding-left: 30px !important;
+    padding-right: 30px !important;
+    font-size: 14px  !important;
+}
+
+.woocommerce div.product .summary p.price span.amount {
+    font-size: 24px !important;
+    color: #8a4558 !important;
+    line-height: 50px !important;
+}
+
+.woocommerce .product h1.product_title {
+    font-size: 22px !important;
+    line-height: 33px !important;
+    margin-bottom: 0px !important;
+}
+
+.q_accordion_holder.accordion.boxed .ui-accordion-header {
+
+    display: none !important;
+}
+
+.woocommerce .content .container .container_inner, .woocommerce-page .content .container .container_inner {
+    padding: 0px 0 30px !important;
+}
+
+.title title_size_small.position_center {height:465px !important;}
+
+.shopping_cart_dropdown ul li a {color:#fff !important;}
+
+.woocommerce-Price-amount.amount{
+    font-size: 20px !important;
+    color: #8a4558 !important;
+    font-weight: 700 !important;
+}
+
+.woocommerce-variation-price{margin-bottom:20px !important;}
+
+.woocommerce.woocommerce-message {color: #dc0000 !important;line-height: 25px !important;font-size:13px !important;}
+
+@media only screen and (max-width: 1413px) {
+	nav.main_menu > ul > li > a {
+    font-size: 11px;
+}
+}
+
+@media only screen and (max-width: 1209px) {
+nav.main_menu > ul > li > a {
+    font-size: 10px;
+    padding: 0 3px !important;
+}
+}
+
+@media only screen and (max-width: 1035px) {
+nav.main_menu > ul > li > a {
+    font-size: 8px;
+    padding: 0 3px !important;
+}
+}

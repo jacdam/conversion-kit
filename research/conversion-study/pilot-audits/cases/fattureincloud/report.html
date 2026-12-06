@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit · fattureincloud.it</title>
+<style>
+:root{--ink:#1c2630;--muted:#55616d;--accent:#0a4d7a;--line:#dfe4e9;--bg:#fafbfc;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:28px;line-height:1.25;margin:0 0 8px}
+h2{font-size:21px;margin:48px 0 12px;color:var(--accent)}
+h3{font-size:17px;margin:28px 0 8px}
+p{margin:0 0 14px}
+a{color:var(--accent)}
+code{background:#eef2f5;border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-size:13.5px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;white-space:nowrap}
+.meta{font-size:14.5px;color:var(--muted);margin-bottom:28px}
+.grade-box{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:24px 0 8px}
+.grade{flex:0 0 auto;width:64px;height:64px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700}
+.grade-box p{margin:0;font-size:15px}
+.badge{display:inline-block;font-size:11.5px;font-weight:700;line-height:1;padding:3px 7px;border-radius:4px;vertical-align:1px;color:#fff}
+.badge.a{background:#1e7a46}.badge.b{background:#0a4d7a}.badge.c{background:#9a6b12}.badge.d{background:#8a3b3b}
+ol.levers{padding-left:0;list-style:none;counter-reset:lv}
+ol.levers>li{counter-increment:lv;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px 16px;margin:0 0 16px;position:relative}
+ol.levers>li::before{content:counter(lv);position:absolute;top:18px;left:-14px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+ol.levers h3{margin:0 0 8px;padding-left:18px}
+ol.levers p{padding-left:18px}
+.where{font-size:13.5px;color:var(--muted)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f0f3f6;font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+ul.changes{padding-left:0;list-style:none}
+ul.changes li{border:1px solid var(--line);border-radius:8px;background:var(--card);padding:14px 18px;margin-bottom:10px;font-size:15px}
+ul.changes code{margin-right:6px}
+ul.limits{padding-left:20px}
+ul.limits li{margin-bottom:8px}
+footer{margin-top:56px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+<h1>Audit di conversione · fattureincloud.it</h1>
+<p class="meta"><strong>Prodotto:</strong> SaaS di fatturazione elettronica, leader di categoria in Italia · <strong>Obiettivo:</strong> avvio della prova gratuita · <strong>Base dati:</strong> rilevazione automatica del 20/11/2026, viewport 390×664 e 1366×768 (title, meta, heading, CTA, testi dei primi 3 schermi, immagini ATF, altezza pagina, tempi di caricamento). Nessuno screenshot: i giudizi visivi sono segnalati come «da verificare a occhio». Metodo: cs-audit, schede dello studio di conversione (ID citati), regole design/rules.</p>
+
+<div class="grade-box">
+<div class="grade">B</div>
+<p>La pagina fa bene le cose difficili — value proposition, obiezioni, FAQ, velocità — ma su mobile lascia ~18 schermate senza una sola richiesta di conversione.</p>
+</div>
+
+<h2>Verdetto</h2>
+<p>La value proposition è chiara al primo schermo: categoria + risultato + evoluzione («semplice ora, potente quando cresci», <code>CP-015</code> <span class="badge b">B</span>). L'obiezione di migrazione è gestita già nell'hero («Arrivi da un altro gestionale? Trasferisci fatture e anagrafiche, senza stress», <code>FD-011</code> <span class="badge b">B</span>), la FAQ finale è vero copy di vendita (<code>CP-075</code>) e la velocità è dentro le soglie (LCP mobile 1,9&nbsp;s &lt; 2,5&nbsp;s, soglia Core Web Vitals).</p>
+<p><strong>Il problema n.&nbsp;1 è la distribuzione della CTA su mobile.</strong> La pagina mobile è alta 16.182&nbsp;px (~24 schermate) ma le CTA di prova sono solo due: «PROVALO GRATIS» a y&nbsp;516 e «PROVA GRATIS» a y&nbsp;12.847. In mezzo ci sono ~12.300&nbsp;px — circa 18 schermate — senza una sola richiesta di conversione, e nessun elemento è fisso. Le CTA intermedie sono navigazionali («Scopri tutte le funzionalità», «Guarda le testimonianze»): portano via dalla pagina invece di chiudere. La regola <code>CTA-013</code> chiede la CTA primaria ripetuta dopo ogni blocco persuasivo: qui chi si convince a metà pagina non ha dove cliccare.</p>
+
+<h2>Le 3 leve</h2>
+<ol class="levers">
+<li>
+<h3>Barra CTA sticky su mobile + ripetizione della CTA primaria</h3>
+<p>Barra fissa in basso («Prova gratis») quando la CTA dell'hero esce dalla vista, 64–72&nbsp;px, bottone ≥&nbsp;48&nbsp;px (<code>MO-003</code> PRACTITIONER: drawer sticky +5,2% ordini, GrowthRock &gt;3.000 ordini/variante; GoodUI&nbsp;#41, 29 test). In più, ripetere «Prova gratis» dopo i blocchi persuasivi forti — dopo i numeri (y&nbsp;4.255) e dopo le testimonianze (y&nbsp;9.673) — invece dei soli link «Scopri» (<code>CTA-013</code>). Vale anche su desktop: 9.073&nbsp;px con ~6.600&nbsp;px tra le due CTA di prova.</p>
+<p class="where"><strong>Dove:</strong> tutta la pagina, mobile prima.</p>
+</li>
+<li>
+<h3>Microcopy anti-ansia accanto alla CTA e asterisco da sciogliere</h3>
+<p>Il primo schermo chiude con «Registrati gratis*»: l'asterisco introduce una condizione non spiegata nel punto di massima esitazione — ambiguità esattamente dove non deve esserci (<code>FD-030</code> <span class="badge b">B</span>, Ellsberg/Fox &amp; Tversky; <code>CP-073</code>, caso Conversion Rate Experts). Le risposte esistono già nella FAQ a y&nbsp;13.109 («Cosa succede dopo la prova gratuita?», «Cosa è incluso nel piano da 4&nbsp;€/mese?»): vanno portate in una riga sotto il bottone, p.es. «Senza carta di credito» o «Dopo la prova decidi tu» (<code>RR-029</code>, con la cautela ContentVerve: formulazioni che nominano il rischio possono peggiorare, testare).</p>
+<p class="where"><strong>Dove:</strong> sotto ogni CTA di prova, a partire dall'hero.</p>
+</li>
+<li>
+<h3>Prova sociale compatta vicino all'hero</h3>
+<p>I numeri (Partite IVA, valutazione clienti, commercialisti) stanno a y&nbsp;4.255 su mobile, ~7 schermate sotto; le testimonianze a y&nbsp;9.673. Per traffico freddo i segnali periferici vanno sopra, gli argomenti in profondità (<code>FD-002</code> ELM, <span class="badge b">B</span>). Una riga compatta sotto la CTA dell'hero — rating + numero di Partite IVA — sfrutta <code>SP-062</code> (rating di terze parti vicino alla CTA; Google Ads: +2% CTR medio con store ratings) e <code>SP-037</code> (CXL: segnali ad alto richiamo e basso carico cognitivo). Il link «sondaggio di qualità» suggerisce che il rating sia interno: se esiste un rating terzo pubblico (store, Trustpilot), usare quello.</p>
+<p class="where"><strong>Dove:</strong> hero, sotto la CTA.</p>
+</li>
+</ol>
+
+<h2>Lettura sezione per sezione</h2>
+<h3>Hero</h3>
+<p>Forte. H1 di categoria con promessa evolutiva (<code>CP-015</code>), sub con i tre job (fattura, preventivi, scadenze/pagamenti), obiezione di migrazione in evidenza (<code>FD-011</code>). CTA mobile a y&nbsp;516: dentro la fold di 664&nbsp;px, entro il budget di 600&nbsp;px di <code>ATF-001</code>. Su desktop la CTA a y&nbsp;585 sfora di poco il budget di 550&nbsp;px per 1366×768 (<code>ATF-001</code>), ma resta visibile. Manca la prova sociale ATF (leva 3) e il microcopy (leva 2). Gerarchia visiva e immagine prodotto (screenshot 555×555 su desktop): da verificare a occhio.</p>
+<h3>Prova</h3>
+<p>Numeri a metà pagina («Dati concreti»: Partite IVA, valutazione, commercialisti — <code>FD-020</code>) e testimonianze a y&nbsp;9.673 con CTA «Guarda le testimonianze». Struttura giusta, posizione tardiva (leva 3). I valori effettivi non sono nel rilevamento: da verificare.</p>
+<h3>Offerta</h3>
+<p>La prova gratuita è il perno; il prezzo d'ingresso compare come «da 4&nbsp;€/mese» nella card Forfettari (buona anticipazione, <code>PR-079</code> nel playbook SaaS). Cosa include la prova e cosa succede dopo è relegato alla FAQ: va anticipato vicino alla CTA.</p>
+<h3>Obiezioni</h3>
+<p>Il punto più maturo della pagina: migrazione nell'hero, commercialista connesso ripetuto tre volte, FAQ con le obiezioni vere (import dati, dopo la prova, conservazione, costo per il commercialista, assistenza, multi-dispositivo) — <code>CP-075</code> da manuale, copre più rischi della matrice <code>RR-037</code>.</p>
+<h3>CTA</h3>
+<p>Label «Provalo gratis» corretta (valore + gratis, <code>CP-070</code>), ma frequenza insufficiente (leva 1) e nessun microcopy (leva 2).</p>
+<h3>Form</h3>
+<p>Nessun form in pagina su mobile; su desktop solo la ricerca interna. La conversione è demandata alla pagina di registrazione: scelta pulita (pagina leggera), ma il form di signup andrebbe auditato a parte — è fuori da questo rilevamento.</p>
+<h3>Mobile</h3>
+<p>Veloce (load 1,5&nbsp;s, LCP 1,9&nbsp;s). Pagina molto lunga (16.182&nbsp;px vs 9.073 desktop): legittima per un prodotto complesso, ma senza CTA sticky né ripetizioni diventa un corridoio senza porte (leva 1). Touch target: bottoni rilevati ≥&nbsp;58&nbsp;px di altezza, sopra le soglie (<code>CTA-001</code>).</p>
+
+<h2>Appendice: fatti misurati</h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Dato</th><th>Mobile 390×664</th><th>Desktop 1366×768</th></tr></thead>
+<tbody>
+<tr><td>Title</td><td>Fattura elettronica e fatturazione online | Fatture in Cloud</td><td>idem</td></tr>
+<tr><td>Meta description</td><td>«Prova Gratis Fatture in Cloud: il software di fatturazione elettronica online e su APP…»</td><td>idem</td></tr>
+<tr><td>H1</td><td>«Il software di fatturazione elettronica semplice ora, potente quando cresci» (y 126)</td><td>idem (y 248)</td></tr>
+<tr><td>Altezza pagina</td><td>16.182 px (~24 schermate)</td><td>9.073 px (~12 schermate)</td></tr>
+<tr><td>CTA di prova</td><td>«PROVALO GRATIS» y 516 · «PROVA GRATIS» y 12.847</td><td>«PROVALO GRATIS» y 585 · «PROVA GRATIS» y 7.161</td></tr>
+<tr><td>Gap tra CTA di prova</td><td>~12.331 px</td><td>~6.576 px</td></tr>
+<tr><td>Elementi fissi/sticky</td><td>nessuno (<code>fixed: false</code> su tutte le CTA)</td><td>nessuno</td></tr>
+<tr><td>CTA intermedie</td><td>Scopri tutte le funzionalità (y 9.544), Guarda le testimonianze (y 11.201), Tutte le integrazioni (y 12.174)</td><td>analoghe + 8 link «Scopri/Vai a…»</td></tr>
+<tr><td>Campi form in pagina</td><td>0</td><td>1 (ricerca sito)</td></tr>
+<tr><td>Testo hero (screen 1)</td><td>H1 + «Fattura elettronica, preventivi, scadenze e pagamenti. Tutto in un unico programma» + «Connesso con il tuo commercialista in tempo reale» + «Arrivi da un altro gestionale? Trasferisci fatture e anagrafiche, senza stress» + «Registrati gratis*»</td><td>idem</td></tr>
+<tr><td>Immagini ATF</td><td>logo 120×40</td><td>logo 109×36 + screenshot prodotto 555×555</td></tr>
+<tr><td>Sezione numeri</td><td>y 4.255 (Partite IVA, Valutazione dei clienti, Commercialisti)</td><td>y ~2.900</td></tr>
+<tr><td>Testimonianze</td><td>y 9.673</td><td>y ~5.900</td></tr>
+<tr><td>FAQ</td><td>y 13.109, 8+ domande (import, dopo la prova, piano 4 €, conservazione, commercialista, assistenza, dispositivi)</td><td>presente</td></tr>
+<tr><td>Load / LCP</td><td>1.518 ms / 1.916 ms</td><td>1.240 ms / 812 ms</td></tr>
+<tr><td>Lang / slug</td><td>it / fattureincloud</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Limiti di questo audit</h2>
+<ul class="limits">
+<li><strong>Nessuno screenshot:</strong> gerarchia visiva, contrasto, qualità dell'immagine prodotto, resa dei numeri e delle testimonianze sono da verificare a occhio.</li>
+<li><strong>Solo la home:</strong> pagina prezzi, pagina di registrazione e form di signup (dove avviene la conversione vera) non sono stati rilevati.</li>
+<li><strong>Nessun dato di traffico o conversione reale:</strong> le priorità sono basate su evidenza esterna (schede citate con grado A–D / FORTE–PRACTITIONER), non su analytics del sito; ogni leva va validata con A/B test.</li>
+<li><strong>Rilevazione puntuale</strong> (20/11/2026): la pagina potrebbe variare per test in corso o personalizzazioni.</li>
+<li>I valori numerici della sezione «Dati concreti» (quante Partite IVA, quale rating) non erano nel rilevamento automatico; sono stati letti direttamente dallo snapshot statico della pagina (600.000+ Partite IVA, 8,2/10 su 58.397 voti, 40.000+ commercialisti).</li>
+</ul>
+
+<h2>Cosa è stato cambiato nella versione migliorata</h2>
+<ul class="changes">
+<li><code>data-jd="leva-1"</code> Barra CTA sticky in basso, solo mobile (≤700&nbsp;px): appare dopo ~1 schermata di scroll, bottone «Prova gratis» alto ≥&nbsp;48&nbsp;px, testo «30 giorni gratis, senza carta di credito». Poche righe di JS inline per mostrarla dopo lo scroll.</li>
+<li><code>data-jd="leva-1"</code> Due blocchi CTA «Registrati gratis» ripetuti lungo la pagina: dopo la sezione «Dati concreti» (i numeri) e dopo le testimonianze, ciascuno con badge «30 giorni di prova gratuita» e microcopy anti-ansia.</li>
+<li><code>data-jd="leva-2"</code> Nell'hero, il link ambiguo «Registrati gratis*» è sostituito da una riga chiara sotto la CTA: «30 giorni gratis, senza carta di credito. Al termine nessun addebito: decidi tu se acquistare», con link «Condizioni della prova» che porta alla sezione <code>#info</code> già esistente (le condizioni dell'asterisco erano già in fondo alla pagina).</li>
+<li><code>data-jd="leva-2"</code> Stesso scioglimento dell'asterisco nel blocco finale «Prova Fatture in Cloud gratis»: microcopy «Senza carta di credito · al termine nessun addebito automatico» + link alle condizioni.</li>
+<li><code>data-jd="leva-3"</code> Riga di prova sociale compatta sotto la CTA dell'hero: «8,2/10 su 58.397 voti del sondaggio di qualità · 600.000+ Partite IVA · 40.000+ commercialisti». Solo dati già presenti nella sezione «Dati concreti» e nell'hero; sostituisce la sola riga «Utilizzato da 600.000+ Partite IVA».</li>
+</ul>
+
+<footer>Audit basato su cs-audit e sullo studio di conversione (schede citate per ID con grado di evidenza). Versione migliorata: <code>improved.html</code> nella stessa cartella.</footer>
+</main>
+</body>
+</html>

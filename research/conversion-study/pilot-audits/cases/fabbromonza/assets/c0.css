@@ -1,0 +1,137 @@
+@charset "utf-8";
+/* CSS Document */
+
+/*
+Theme Name: interface_child
+Theme URI: vale
+Description: tema child!
+Author: vale
+Author URI: vale
+Template: interface
+Version: 1.0
+General comments/License
+*/
+@import url("https://www.fabbromonza.eu/cms/wp-content/themes/interface/style.css");
+
+
+a {
+	color: #08319A;
+}
+
+/*--- menu in alto --*/
+#access a {
+	color: #fff !important;
+}
+
+	#access a:hover {
+		color: #63c6ae !important;
+	}
+	
+#access ul li ul {
+	background: #1a1a1a;
+}
+
+
+.container {
+	max-width: 70%;
+}
+
+.wrapper {
+	background-color: #fff;
+	
+}
+
+
+.info-bar {
+	background: #2c2c2c;
+}
+
+.hgroup-wrap {
+	background: #2c2c2c ;
+	border-top: solid 1px #fff;
+	border-bottom: solid 1px #fff;
+	
+}
+
+@media screen and (min-width: 900px) {
+.header-image {
+	width: 70%;
+	margin-left: 15%;
+}
+}
+
+.slogan-wrap {
+	background-color: #cde7f4;
+	border-top: none;
+	border-bottom: solid 1px #fff;
+}
+
+.slogan-wrap .slogan {
+	color: #08319A;
+}
+
+#site-title a {
+	color: #ff0000;
+	font-size: 11px;
+}
+
+#main {
+	background: #fff;
+	padding: 30px 0 10px 0;
+}
+
+.sidebar-home {
+	border-right: solid 2px #cde7f4;
+	padding: 0 10px 0 0;
+}
+
+#content {
+	border-left: solid 2px #cde7f4;
+	border-right: solid 2px #cde7f4;
+	padding: 0 10px 0 10px;
+}
+
+
+.su-box {
+	width: 50%;
+	margin: 0 0 0 25% !important;
+}
+
+.page-title-wrap {
+	background-color: #cde7f4;
+}
+
+.page-title {
+	color: #2c2c2c;
+}
+
+/* ---------footer-------------- */
+
+#colophon .info-bar {
+	background: #262626;
+}
+
+.one-third {
+	width: 100%;
+	text-align: center;
+}
+
+/* codice aggiunto da isola di comunicazione */
+
+.su-posts-default-loop .su-post-comments-link {
+    display: none;
+}
+
+.su-posts-default-loop .su-post-meta {
+   display: none;
+}
+
+.entry-meta, .entry-meta a {
+    display: none;
+}
+
+#content .entry-title {
+    padding-top: 5px;
+}
+
+/* fine */

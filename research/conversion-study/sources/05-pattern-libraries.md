@@ -1,0 +1,74 @@
+# Cataloghi di pattern, mazzi di carte, glossari
+
+La categoria più vicina alla "libreria" che cerchiamo. Da estrarre per prima.
+
+| Nome | Autore | Cosa contiene | URL | Rami | P | Stato | Note |
+|---|---|---|---|---|---|---|---|
+| GoodUI | Jakub Linowski | Pattern UI con esiti di A/B test (vittorie, sconfitte, effetto medio). A novembre 2026 il sito dichiara 141 pattern basati su 650 test (169 vincenti, 43 perdenti, il resto non significativo); accesso anche via server MCP | https://goodui.org/patterns/ | tutti | A | estratta | numeri aggiornati dal sito; gran parte dei dettagli dietro abbonamento |
+| GoodUI Datastories / Leaks | Jakub Linowski | Datastories: 26 casi studio approfonditi di progetti CRO reali. Leaks: test "trapelati" di grandi aziende (Amazon, Netflix, Airbnb, Booking...) analizzati | https://goodui.org/datastories/ ; https://goodui.org/leaks/ | tutti | A | verificata | corretto: URL specifici |
+| UI-Patterns: Persuasive Patterns | Anders Toxboe | Pattern persuasivi organizzati per categoria (cognizione, game mechanics, percezione e memoria, ecc.), dentro una libreria di 170 pattern UI e persuasivi in totale | https://ui-patterns.com/patterns | tutti | A | estratta | corretto: l'URL /patterns/persuasive non esiste più (404); i pattern persuasivi sono una sezione di /patterns |
+| Persuasive Patterns Card Deck | Anders Toxboe (Learning Loop) | Mazzo di carte fisico e digitale, venduto anche nel bundle con UI Patterns e Validation Patterns | https://ui-patterns.com/shop | tutti | A | verificata | corretto: URL della pagina shop |
+| Growth.Design: Psychology cards | Growth.Design | 106 bias cognitivi e principi con esempi nel prodotto e checklist | https://growth.design/psychology | FD | A | verificata | corretto: 106 voci (non "circa 100") |
+| Growth.Design: Case studies | Growth.Design | Teardown a fumetti di onboarding, pricing, checkout (52 casi a novembre 2026) | https://growth.design/case-studies | tutti | A | estratta | — |
+| Laws of UX | Jon Yablonski | Leggi della percezione e della decisione applicate; disponibili anche libro, carte e poster | https://lawsofux.com/ | AT AF | A | estratta | — |
+| Mental Notes | Stephen Anderson | 50 carte di psicologia per il design. Fuori stampa da anni; annunciata una "15 Year Anniversary Edition" via Kickstarter (primavera 2026) | https://getmentalnotes.com/ | tutti | A | verificata | corretto: il sito poetpainter.com è in errore (PHP); la pagina ufficiale ora è getmentalnotes.com |
+| Design with Intent toolkit | Dan Lockton | 101 pattern in 8 "lenti" (architettonica, errorproofing, interazione, ludica, percettiva, cognitiva, machiavellica, sicurezza) | https://danlockton.com/design-with-intent/ | AF IP DP | A | verificata | corretto: nomi delle lenti ("persuasiva" e "visiva" → "interazione" e "percettiva", verificati sul PDF delle carte); designwithintent.co.uk ora rimanda a un PDF delle carte su imaginari.es; pagina ufficiale su danlockton.com |
+| Deceptive Design (ex Dark Patterns) | Harry Brignull | Tipi di deceptive pattern mappati a leggi e azioni di enforcement, hall of shame, reading list | https://www.deceptive.design/ | DP | A | estratta | sezioni /types/ e /hall-of-shame/ attive |
+| Dark Patterns typology (Mathur et al.) | Princeton (Web Transparency & Accountability Project) | 15 tipi in 7 categorie (sneaking, urgency, misdirection, social proof, scarcity, obstruction, forced action), con dataset del crawl di 11K siti | https://webtransparency.cs.princeton.edu/dark-patterns/ | DP SC SP | A | estratta | corretto: URL (webtap → webtransparency.cs.princeton.edu) |
+| Dark Patterns Hall of Shame | Hall of Shame (progetto indipendente) | Galleria di esempi recenti classificati per tipo (nagging, roach motel, trick questions...) | https://hallofshame.design/ | DP | B | verificata | — |
+| Cognitive Bias Codex | Buster Benson (categorie), John Manoogian III (grafica) | Circa 180 bias in 4 gruppi (troppa informazione, poco significato, bisogno di agire in fretta, cosa ricordare) | https://commons.wikimedia.org/wiki/File:Cognitive_bias_codex_en.svg | FD | A | verificata | corretto: URL su Wikimedia Commons; il numero varia tra versioni (circa 180–188) |
+| Wikipedia: List of cognitive biases | — | Lista più completa disponibile | https://en.wikipedia.org/wiki/List_of_cognitive_biases | FD | A | verificata | — |
+| The Decision Lab: Biases | The Decision Lab | Glossario con spiegazioni ed esempi; più un "Compendium" di concetti | https://thedecisionlab.com/biases | FD | A | verificata | — |
+| BehavioralEconomics.com: Mini-encyclopedia | BehavioralEconomics.com (The BE Hub), curata da Alain Samson | Voci di economia comportamentale | https://www.behavioraleconomics.com/resources/mini-encyclopedia-of-be/ | FD | B | verificata | — |
+| Coglode | Coglode | Bias in formato schede ("Nuggets") con studio di riferimento, casi "in the wild", cheat sheet e plugin Figma | https://www.coglode.com/ | FD | A | verificata | corretto: nome "Coglode" (non "Cognitive Lode") |
+| Persuasive Systems Design (28 principi) | Oinas-Kukkonen, Harjumaa | Primary task, dialogue, credibility, social support | https://doi.org/10.17705/1CAIS.02428 | tutti | A | estratta | paper CAIS 2009, vedi 08-papers.md |
+| Cialdini's 7 principles | Robert Cialdini | Reciprocità, impegno e coerenza, social proof, autorità, simpatia, scarsità, unità | https://www.influenceatwork.com/7-principles-of-persuasion/ | tutti | A | estratta | — |
+| 23 ways to nudge | Caraban et al. | Tassonomia dei meccanismi di nudge in HCI; derivato il mazzo "The Nudge Deck" (DIS 2020) | https://doi.org/10.1145/3290605.3300733 | AF | A | estratta | paper CHI 2019, vedi 08-papers.md |
+| Octalysis | Yu-kai Chou | 8 core drives del gamification (urgenza, scarsità, perdita, social) | https://yukaichou.com/gamification-examples/octalysis-gamification-framework/ | IP SC SP | A | verificata | corretto: URL aggiornato |
+| Hooked model | Nir Eyal | Trigger, action, variable reward, investment | https://www.nirandfar.com/how-to-manufacture-desire/ | IP | B | estratta | URL dell'articolo di sintesi del modello |
+| Fogg Behavior Model / Behavior Grid | B.J. Fogg | Motivazione × abilità × prompt | https://www.behaviormodel.org/ | FD | A | estratta | — |
+| LIFT Model | Chris Goward (WiderFunnel, ora Conversion) | Value proposition, relevance, clarity, anxiety, distraction, urgency | https://www.conversion.com/ | AF | A | estratta | corretto: WiderFunnel si è fuso con Conversion.com; widerfunnel.com/lift-model rimanda a un'immagine del modello sul sito Conversion |
+| MECLABS Conversion Sequence Heuristic | Flint McGlaughlin | C = 4m + 3v + 2(i−f) − 2a | https://meclabs.com/ | AF | A | estratta | Sito verificato; la pagina del corso carica una shell JS vuota, quindi la formula non è verificata su pagina aperta (nota design/, nov 2026) |
+| ResearchXL / PXL prioritization | CXL (Peep Laja) | Framework di ricerca e priorità dei test | https://cxl.com/ | (metodo) | B | da verificare | cxl.com dietro protezione anti-bot (403); /blog/pxl/ ora reindirizza a una pagina diversa ("PXL framework AI workflows"). Tentati: curl e web_fetch |
+| Conversion.com Levers Framework | Conversion.com | Tassonomia delle "leve" di conversione usata per meta-analisi dei risultati dei test e priorità con machine learning; whitepaper scaricabile | https://www.conversion.com/ebook-whitepaper/levers-framework/ | tutti | A | estratta | corretto: URL del whitepaper |
+| Value Proposition Canvas | Strategyzer | Jobs, pains, gains | https://www.strategyzer.com/library/the-value-proposition-canvas | CP | C | estratta | — |
+| Hormozi Value Equation | Alex Hormozi | (Dream outcome × probabilità percepita) / (tempo × sforzo) | https://www.acquisition.com/ | PR | A | estratta | fonte primaria: libro *$100M Offers* (2021) |
+| Schwartz: livelli di consapevolezza e di sofisticazione | Eugene Schwartz | 5 livelli di consapevolezza, 5 stadi di sofisticazione del mercato | Breakthrough Advertising (libro, 1966) | CP | A | verificata | libro, vedi bibliografia libri |
+| Copywriting formulas (AIDA, PAS, BAB, 4U, FAB, QUEST, ACCA, 4P) | Vari | Formule di struttura del copy | vari | CP | A | verificata | categoria generica, nessun URL unico |
+| Copyhackers: Conversion copywriting frameworks | Joanna Wiebe | Message mining, VOC, PAS esteso | https://copyhackers.com/ | CP | A | estratta | — |
+| Marketing Examples | Harry Dry | Esempi concreti di copy e landing | https://marketingexamples.com/ | CP | A | estratta | — |
+| Baymard: UX guidelines | Baymard Institute | Oltre 700 linee guida di e-commerce da oltre 200.000 ore di ricerca, 18.000+ esempi di design | https://baymard.com/research | AF AU | A | estratta | — |
+| NN/g: Persuasive design articles | NN/g | Articoli su principi persuasivi applicati | https://www.nngroup.com/topic/persuasive-design/ | tutti | B | verificata | — |
+| Smashing Magazine: Pattern libraries | Smashing | Articoli e pattern UX | https://www.smashingmagazine.com/category/ux/ | AF | C | verificata | — |
+| Checklist di landing page | Unbounce, CXL, Baymard | Checklist di landing page (Unbounce, CXL, Baymard) | vari | tutti | B | verificata | categoria generica |
+| Cognitive Biases in UX (Bias Cheat Sheet) | Buster Benson | Raggruppamento per problema che il bias risolve; base del Cognitive Bias Codex | https://betterhumans.pub/cognitive-bias-cheat-sheet-55a472476b18 | FD | B | verificata | pagina dietro protezione anti-bot (403); esistenza confermata tramite il Codex su Wikimedia che la cita |
+| Liste di tattiche di conversione | CXL, Shopify, Neil Patel | Raccolte lunghe di tattiche, da usare come checklist | vari | tutti | C | verificata | categoria generica |
+| Behavioral Evidence Hub (B-Hub) | ideas42 e partner | Progetti di scienza comportamentale testati sul campo (RCT) con sintesi riutilizzabile e checklist di behavioral design | https://www.bhub.org/ | AF SP | A | verificata | nuova |
+| UXP2 Dark Patterns corpus | Colin M. Gray (UXP2 Lab, Indiana University) | Corpus di esempi segnalati dai practitioner, organizzato nelle 5 strategie (nagging, obstruction, sneaking, interface interference, forced action) | https://darkpatterns.uxp2.com/ | DP | A | verificata | nuova |
+| Dark Patterns Tip Line | progetto collaborativo (ricercatori, legali, advocacy) | Piattaforma di segnalazione crowdsourcing di dark pattern, con "sightings" e analisi dei danni | https://darkpatternstipline.org/ | DP | B | verificata | nuova |
+| OECD: Dark commercial patterns | OECD (Digital Economy Papers n. 336) | Rapporto 2022 con definizione operativa, tassonomia e prove sull'efficacia dei dark pattern | https://doi.org/10.1787/44f5e846-en | DP | A | estratta | nuova; sito OECD dietro anti-bot, DOI verificato via Crossref |
+| EDPB Guidelines 03/2022 on deceptive design patterns | European Data Protection Board | Linee guida UE con tassonomia (overloading, skipping, stirring, obstructing, fickle, left in the dark) ed esempi concreti | https://www.edpb.europa.eu/documents/guideline/guidelines-032022-on-deceptive-design-patterns-in-social-media-platform_en | DP | B | verificata | nuova |
+| Commissione UE: Behavioural study on unfair commercial practices in the digital environment | Commissione europea (2022) | Studio comportamentale con esperimenti su dark pattern e personalizzazione | https://op.europa.eu/en/publication-detail/-/publication/606365bc-d58b-11ec-a95f-01aa75ed71a1/language-en | DP PE | B | estratta | nuova |
+| CNIL LINC: Données & Design | CNIL (Laboratoire d'innovation numérique) | Pattern e contro-pattern di design per il consenso e la privacy | https://design.cnil.fr/ | DP AF | C | verificata | nuova |
+| Speero XOS Blueprints | Speero (ex CXL agency) | Blueprint di programmi di sperimentazione, ricerca e priorità; più calcolatore A/B e hub di "research recipes" | https://speero.com/blueprints | (metodo) | B | verificata | nuova |
+| Baymard Premium | Baymard Institute | Accesso completo alle linee guida con dati, esempi e benchmark (a pagamento) | https://baymard.com/premium | AF AU | B | verificata | nuova; area riservata |
+| Behaviour Change Technique Taxonomy (BCTTv1) | Michie et al. (UCL) | 93 tecniche di cambiamento del comportamento in 16 gruppi, standard della ricerca sanitaria | https://www.bct-taxonomy.com/ | FD IP | B | verificata | nuova |
+| Swipefile | Swipefile.com | Swipe file gratuito e curato: pricing, sales page, annunci classici, email | https://swipefile.com/ | CP | B | verificata | nuova |
+| Swiped.co (Swipe-Worthy) | Swipe-Worthy | Archivio di esempi di marketing e copy analizzati | https://swiped.co/ | CP | C | verificata | nuova |
+| Really Good Emails | Really Good Emails | Oltre 19.000 email curate per tipo (onboarding, abbandono carrello, win-back) | https://reallygoodemails.com/ | RC CP | B | verificata | nuova |
+| Built for Mars | Peter Ramsey | Oltre 90 casi studio UX e 1.500 esempi, con la psicologia dietro le scelte | https://builtformars.com/ | AF | B | verificata | nuova; compare anche in 07 come fonte di analisi |
+| Page Flows | Page Flows | Oltre 100.000 flussi registrati di app reali (onboarding, checkout, cancellazione) | https://pageflows.com/ | AF | C | verificata | nuova |
+| Mobbin | Mobbin | Oltre 600.000 screenshot ricercabili di app mobile e web | https://mobbin.com/ | AF | C | verificata | nuova |
+| SaaSFrame / SaaS Pages / Landingfolio | vari | Gallerie di landing page e schermate SaaS reali, utili come materiale di confronto | https://www.saasframe.io/ ; https://saaspages.xyz/ ; https://www.landingfolio.com/ | AT CP | C | verificata | nuova |
+| Irrational Labs | Kristen Berman e team | Casi e report di behavioral design applicato al prodotto (fintech, salute) | https://irrationallabs.com/ | FD IP | B | verificata | nuova |
+| Choice Hacking | Jennifer Clinehens | Casi studio di psicologia del marketing applicata | https://www.choicehacking.com/ | FD CP | C | verificata | nuova |
+
+## Rimosse
+
+| Voce | Motivo |
+|---|---|
+| Really Good UX (reallygoodux.io) | Suggerita come possibile aggiunta: dominio restituisce 404, non aggiunta |
+| uxdatabase.io | Suggerita come possibile aggiunta: sito non raggiungibile (ultimo archivio 2026 su web.archive.org), ed è una raccolta di risorse di formazione UX, non di pattern persuasivi: non aggiunta |
+| "Nudge database" (nudges.org / nudgedatabase.org) | Suggerita come possibile aggiunta: nudges.org è un dominio parcheggiato, nudgedatabase.org non risponde (522) e l'archivio mostra solo una pagina di hosting: non aggiunta |
+| Mindworx | Suggerita come possibile aggiunta: mindworx.com è un dominio parcheggiato, mindworx.ai non risponde: non aggiunta |
+| "Behavioural Design Academy" come libreria | Il sito esiste (https://www.behavioraldesign.academy/) ma è un'offerta di formazione e certificazione, non una libreria di pattern: non aggiunta |

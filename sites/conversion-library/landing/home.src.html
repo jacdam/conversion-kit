@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ho valutato 822 studi sulla conversione. Solo 61 reggono a ogni prova · Conversion Library</title>
+<meta name="description" content="Solo 61 reggono a ogni prova. Una libreria gratuita di 471 layout da copiare, ognuno con la sua regola e il voto della prova che lo regge." />
+<meta name="robots" content="noindex" />
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=sentient@400,500,400i&f[]=general-sans@400,500,600&display=swap" />
+<style>
+/* Home. Mondo L3 (carta lilla, inchiostro melanzana, un solo accento lime), senza elementi disegnati.
+   Copy: strategy/MESSAGING.md. Ogni sezione dichiara in data-rules le schede da cui viene. */
+:root{
+  --bg:#F1EFF5; --fg:#24152E; --muted:#5B4E66; --line:#D9D3E0; --paper:#FAF9FC; --lime:#C8F27A; --ink2:#3A2348;
+  --fd:'Sentient',Georgia,serif; --ft:'General Sans',system-ui,sans-serif; --gut:20px; --ease:cubic-bezier(.3,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{color:var(--fg);font:400 18px/1.62 var(--fd);overflow-x:clip}
+::selection{background:var(--lime)}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+img{max-width:100%;height:auto;display:block}
+.col{max-width:700px;margin:0 auto;padding:0 var(--gut)}
+.wide{max-width:1080px;margin:0 auto;padding:0 var(--gut)}
+section{scroll-margin-top:70px}
+
+header{position:sticky;top:0;z-index:30;background:color-mix(in oklab,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.scrolled{border-color:var(--line)}
+header .in{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1080px;margin:0 auto;padding:10px var(--gut)}
+.brand{font:500 17px var(--fd);text-decoration:none}
+.hlink{font:600 14px var(--ft);border:1.5px solid var(--fg);border-radius:999px;padding:0 16px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap}
+.hlink:hover{background:var(--fg);color:var(--bg)}
+
+/* hero */
+.hero{padding:20px 0 0}
+h1{font:500 clamp(36px,8.6vw,70px)/1.04 var(--fd);letter-spacing:-.03em;text-wrap:balance}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--lime) 62%,var(--lime) 92%,transparent 92%)}
+.sub{font-size:19px;line-height:1.5;color:var(--muted);margin-top:16px;max-width:34em;text-wrap:pretty}
+.cap{margin-top:20px;padding:16px;background:var(--paper);border:1px solid var(--line);border-radius:18px;font-family:var(--ft)}
+.cap label{display:block;font:600 14px var(--ft);margin-bottom:8px}
+.cap .row{display:flex;flex-direction:column;gap:10px}
+.cap input{font:400 17px var(--ft);min-height:56px;padding:0 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--fg);width:100%}
+.cap input:focus{outline:none;border-color:var(--fg);box-shadow:0 0 0 3px var(--lime)}
+.cap input[aria-invalid=true]{border-color:#B42318}
+.cap .row button{font:600 17px var(--ft);min-height:58px;padding:0 24px;border:0;border-radius:12px;background:var(--fg);color:var(--bg);cursor:pointer;white-space:nowrap;transition:background .15s}
+.cap .row button:hover{background:var(--ink2)}
+.cap .row button:active{transform:translateY(1px)}
+.cap .row button:disabled{opacity:.7;cursor:progress}
+.micro{font-size:13px;line-height:1.45;color:var(--muted);margin-top:10px}
+.micro .err{color:#B42318;font-weight:600}
+.done{font:500 16px/1.5 var(--ft)}
+.done strong{display:block;font-size:18px;margin-bottom:4px}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:14px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-family:var(--ft)}
+.proof div{background:var(--bg);padding:10px 8px}
+.proof b{display:block;font:500 21px/1.1 var(--fd);letter-spacing:-.02em}
+.proof span{display:block;font-size:12px;line-height:1.3;color:var(--muted)}
+@media (min-width:600px){.proof div{padding:12px 14px}.proof b{font-size:26px}.proof span{font-size:13px}}
+.byline{display:flex;gap:12px;align-items:center;margin-top:18px;font:500 14px/1.4 var(--ft);color:var(--muted)}
+.byline img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none}
+.shot{display:none;margin-top:6px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;min-height:300px}
+.shotcap{font:500 13px/1.4 var(--ft);color:var(--muted);padding:10px 14px;border-top:1px solid var(--line);background:var(--paper)}
+.byline strong{display:block;color:var(--fg)}
+
+/* body */
+.block{padding:56px 0 0}
+h2{font:500 clamp(28px,6.4vw,42px)/1.12 var(--fd);letter-spacing:-.02em;margin-bottom:.55em;text-wrap:balance}
+.lead p{margin:0 0 1em;text-wrap:pretty}
+.lead p:first-child{font:500 clamp(24px,5.4vw,30px)/1.25 var(--fd)}
+.ba{display:grid;gap:0;font-size:inherit;list-style:none;padding:0;border-top:1px solid var(--line)}
+.ba li{display:grid;grid-template-columns:1fr;gap:4px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ba b{font-weight:500}
+.ba .before{color:var(--muted)}
+.ba .after{color:var(--fg)}
+.three{display:grid;gap:12px;list-style:none;padding:0;counter-reset:n;font-family:var(--ft)}
+.three li{counter-increment:n;border-top:2px solid var(--fg);padding-top:12px}
+.three li::before{content:counter(n);font:500 34px/1 var(--fd);display:block;margin-bottom:6px}
+.three b{display:block;font:600 17px var(--ft);margin-bottom:2px}
+.three span{font-size:16px;line-height:1.45;color:var(--muted)}
+.fig{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;min-height:180px}
+.figcap{font:500 13px/1.45 var(--ft);color:var(--muted);margin-top:10px}
+.inside{display:grid;gap:0;list-style:none;padding:0;font-family:var(--ft);font-size:16px;line-height:1.45;border-top:1px solid var(--line)}
+.inside li{display:grid;grid-template-columns:4.6em 1fr;gap:14px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.inside b{font:500 26px/1 var(--fd);letter-spacing:-.02em}
+.facts{list-style:none;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.facts li{padding:16px 0 16px 18px;border-bottom:1px solid var(--line);position:relative}
+.facts li::before{content:"";position:absolute;left:0;top:26px;width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 1.5px var(--fg)}
+.facts li b{font-weight:500;background:linear-gradient(transparent 60%,var(--lime) 60%)}
+.fit{display:grid;gap:12px;font-family:var(--ft);font-size:16px;line-height:1.45}
+.fit div{border-top:2px solid var(--fg);padding:14px 0 0}
+.fit h3{font:600 15px var(--ft);margin-bottom:8px}
+.fit ul{padding-left:18px;display:grid;gap:6px}
+.admit{font:400 italic clamp(22px,5vw,28px)/1.35 var(--fd);border-left:3px solid var(--lime);padding:2px 0 2px 18px;margin:0}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{font:600 17px/1.4 var(--ft);padding:16px 40px 16px 0;cursor:pointer;list-style:none;position:relative;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:8px;top:24px;width:10px;height:10px;border:solid var(--fg);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s var(--ease)}
+.faq details[open] summary::after{transform:rotate(-135deg);top:28px}
+.faq details p{font:400 16px/1.55 var(--ft);color:var(--muted);padding:0 0 16px}
+.faq details p strong{color:var(--fg)}
+.close{padding:64px 0 0}
+.close .cap{margin-top:18px}
+.recap{font:500 20px/1.4 var(--fd);margin:0 0 4px}
+.recap2{font:400 17px/1.5 var(--ft);color:var(--muted)}
+.founder{display:grid;grid-template-columns:72px 1fr;gap:16px;margin-top:48px;padding-top:24px;border-top:1px solid var(--line)}
+.founder img{width:72px;height:72px;border-radius:50%;object-fit:cover}
+.founder p{margin:0 0 .8em}
+.founder .who{font:500 14px/1.4 var(--ft);color:var(--muted);margin:0}
+.founder .who strong{display:block;font:500 19px var(--fd);color:var(--fg)}
+.sign{margin-top:8px}
+.ps{padding-top:16px;border-top:1px solid var(--line)}
+.how{margin-top:56px;font-family:var(--ft)}
+.how summary{font:600 15px var(--ft);cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;color:var(--muted)}
+.how ol{margin-top:10px;padding-left:20px;display:grid;gap:10px;font-size:14px;line-height:1.5;color:var(--muted)}
+.how ol b{color:var(--fg);font-weight:600}
+.how button{all:unset;cursor:pointer;font:600 12px ui-monospace,Menlo,monospace;color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;margin:4px 4px 0 0;display:inline-block}
+.how button:hover{border-color:var(--fg)}
+.how button:focus-visible{outline:2px solid var(--fg)}
+footer{font:500 13px/1.5 var(--ft);color:var(--muted);text-align:center;padding:48px var(--gut) 110px}
+
+/* sticky mobile (MO-003) + sheet */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom));background:var(--fg);color:var(--bg);font:500 14px var(--ft);transform:translateY(110%);transition:transform .3s var(--ease)}
+.sticky.on{transform:none}
+.sticky button{font:600 15px var(--ft);min-height:48px;padding:0 18px;border:0;border-radius:12px;background:var(--lime);color:var(--fg);cursor:pointer;white-space:nowrap}
+dialog{border:0;color:var(--fg)}
+dialog::backdrop{background:rgba(36,21,46,.45)}
+dialog.sheet{width:100%;max-width:520px;margin:auto auto 0;border-radius:20px 20px 0 0;padding:22px var(--gut) calc(22px + env(safe-area-inset-bottom));background:var(--bg)}
+dialog.sheet h2{font-size:26px;margin-bottom:14px}
+.sheet-form{font-family:var(--ft)}
+.sheet-form label{display:block;font:600 14px var(--ft);margin-bottom:8px}
+.sheet-form .row{display:flex;flex-direction:column;gap:10px}
+.sheet-form input{font:400 17px var(--ft);min-height:56px;padding:0 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--fg);width:100%}
+.sheet-form input:focus{outline:none;border-color:var(--fg);box-shadow:0 0 0 3px var(--lime)}
+.sheet-form .row button{font:600 17px var(--ft);min-height:58px;border:0;border-radius:12px;background:var(--fg);color:var(--bg);cursor:pointer}
+.x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:none;cursor:pointer;color:var(--fg);display:grid;place-items:center}
+.x::before,.x::after{content:"";position:absolute;width:16px;height:2px;background:currentColor;border-radius:2px}
+.x::before{transform:rotate(45deg)}.x::after{transform:rotate(-45deg)}
+dialog.rule{width:min(560px,calc(100% - 24px));border-radius:16px;padding:22px 22px 24px;background:var(--paper)}
+.rule .meta{font:600 12px/1.4 var(--ft);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);padding-right:40px}
+.rule h3{font:500 22px/1.25 var(--fd);margin:6px 40px 10px 0}
+.rule p{font:400 15px/1.6 var(--ft)}
+.rule h4{font:600 12px var(--ft);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:14px 0 4px}
+.rule code{font:12px ui-monospace,Menlo,monospace;color:var(--muted);word-break:break-all}
+@media (min-width:760px){.sticky{display:none}}
+
+@media (min-width:600px){
+  :root{--gut:32px}
+  .cap{padding:22px}
+  .cap .row{flex-direction:row}
+  .ba li{grid-template-columns:1fr 1fr;gap:24px}
+  .founder{grid-template-columns:88px 1fr;gap:22px}
+  .founder img{width:88px;height:88px}
+  .three{grid-template-columns:repeat(3,1fr);gap:20px}
+  .fit{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1000px){
+  body{font-size:20px}
+  .hero{padding-top:28px}
+  .hero .cap{margin-top:18px;padding:18px}
+  .hero .proof{margin-top:12px}
+  .hero h1{font-size:clamp(44px,4.4vw,60px)}
+  .hero .sub{font-size:20px;margin-top:14px}
+  .hero .col{max-width:1080px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:56px;align-items:start}
+  .hero h1,.hero .sub,.hero .cap,.hero .proof,.hero .byline{grid-column:1}
+  .hero .shot{grid-column:2;grid-row:1 / span 5;display:block}
+  .block{padding-top:80px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in"><a class="brand" href="#">Conversion Library</a><a class="hlink" href="#accesso">La libreria gratis</a></div></header>
+
+<main>
+<section class="hero" aria-labelledby="h1" data-block="Hero" data-rules="SX-024 FX-016 FX-025 FX-053 FX-058 HL-004 HL-010 HL-035 CT-004 CT-011 IT-021 CP-013 CP-023 IP-002 ATF-009">
+  <div class="col">
+    <h1 id="h1">Ho valutato 822 studi sulla conversione. <em>Solo 61 reggono a ogni prova.</em></h1>
+    <p class="sub">Una libreria gratuita di 471 layout da copiare, ognuno con la regola che dice dove va e il voto della prova che lo regge.</p>
+    <div class="cap" id="accesso">
+      <form data-capture novalidate>
+        <label for="em">La tua email</label>
+        <div class="row">
+          <input id="em" type="email" name="email" autocomplete="email" inputmode="email" placeholder="nome@azienda.it" required aria-describedby="em-m" />
+          <button type="submit">Mandami la libreria gratis</button>
+        </div>
+        <p class="micro" id="em-m">Arriva subito · Ti scrivo solo quando aggiungo elementi</p>
+      </form>
+    </div>
+    <div class="proof" data-block="Barra di prova" data-rules="SX-025 FX-027 PF-018 PF-019 ATF-008 AU-013">
+      <div><b>47</b><span>elementi</span></div>
+      <div><b>471</b><span>layout</span></div>
+      <div><b>822</b><span>studi con voto</span></div>
+      <div><b>1.044</b><span>schede di design e copy</span></div>
+    </div>
+    <figure class="shot" aria-label="Un elemento della libreria, dal vivo" data-block="Visual del hero" data-rules="ATF-009 AT-020"><div id="shot"></div><figcaption class="shotcap">Uno dei 471 layout, dal vivo: la card recensione con il voto.</figcaption></figure>
+    <div class="byline" data-block="Firma nel hero" data-rules="PF-024">
+      <img src="assets/jacopo.jpg" alt="" width="46" height="46" />
+      <span><strong>Jacopo Damiani</strong>fondatore della Conversion Library</span>
+    </div>
+  </div>
+</section>
+
+<section class="block" data-block="Lead" data-rules="FX-038 FX-036 LD-001 LD-010 LD-011 LD-014 LD-015 CP-034">
+  <div class="col lead">
+    <p>Una landing è fatta di scelte.</p>
+    <p>Dove va il bottone, quante recensioni mostrare, cosa scrivere sotto il campo email, se la pagina deve essere lunga o corta. Su ognuna trovi dieci articoli che dicono dieci cose diverse.</p>
+    <p>Per ognuno ho raccolto le fonti, tra libri, paper e archivi di A/B test, e gli ho dato un voto da A a D. Adesso sai da quale regola partire e quanto è provata.</p>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="h-ba" data-block="Prima e dopo" data-rules="SX-026 FX-015 FX-035 BN-001 BN-003">
+  <div class="col">
+    <h2 id="h-ba">Cosa cambia quando rifai una pagina</h2>
+    <ul class="ba">
+      <li><p class="before"><b>Prima.</b> Scegli il layout perché ti piace.</p><p class="after"><b>Dopo.</b> Lo scegli guardando il voto della sua prova, da A a D.</p></li>
+      <li><p class="before"><b>Prima.</b> Discuti con il designer su dove va il bottone.</p><p class="after"><b>Dopo.</b> Apri la regola e trovi la misura, in pixel.</p></li>
+      <li><p class="before"><b>Prima.</b> Scrivi la headline da zero.</p><p class="after"><b>Dopo.</b> Parti da uno dei 150 template in italiano, con l’esempio reale accanto.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="h-how" data-block="Come funziona" data-rules="SX-027 FX-049 FX-047 BN-001 BN-003 LD-020 AT-020 CP-013 design:SP-002">
+  <div class="col">
+    <h2 id="h-how">Ogni elemento ti dice cosa mettere, dove e perché</h2>
+    <ol class="three">
+      <li><b>Copi una delle 10 varianti</b><span>HTML e CSS pronti, da vedere a desktop e mobile.</span></li>
+      <li><b>Sai dove va e quanto è grande</b><span>La regola dà posizione, misure e cosa scriverci dentro.</span></li>
+      <li><b>Vedi quanto è provata</b><span>Lo studio che la regge, con il suo voto da A a D.</span></li>
+    </ol>
+    <div class="fig" id="demo"></div>
+    <p class="figcap">La recensione critica con la risposta del titolare: mostrare un voto basso, e come lo gestisci, rende credibile tutto il resto. Dal vivo, dalla libreria.</p>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="h-in" data-block="Cosa c'è dentro" data-rules="FX-039 FX-047 BN-003 RE-005">
+  <div class="col">
+    <h2 id="h-in">Dentro la libreria</h2>
+    <ul class="inside">
+      <li><b>47</b><span>elementi in 8 famiglie: recensioni, prove, CTA, urgenza, fiducia, offerta, hero, form.</span></li>
+      <li><b>471</b><span>layout dal vivo, da vedere a desktop, tablet e mobile.</span></li>
+      <li><b>243</b><span>regole di design: posizione, misure, gerarchia.</span></li>
+      <li><b>801</b><span>schede di copy: template in italiano ed esempi reali con la fonte.</span></li>
+      <li><b>822</b><span>studi sulla persuasione, ognuno con il voto della sua prova.</span></li>
+      <li><b>Un</b><span>composer per montare una pagina ed esportarla in HTML, e una skill per far seguire le stesse regole al tuo agente AI.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="h-facts" data-block="Esempi da dentro" data-rules="FX-010 FX-047 CP-049 SP-002 CTA-008">
+  <div class="col">
+    <h2 id="h-facts">Qualche esempio di quello che c’è dentro</h2>
+    <ul class="facts">
+      <li>Con 5 recensioni la probabilità d’acquisto sale del <b>270%</b> rispetto a zero. Dopo la quinta, il guadagno cala in fretta.</li>
+      <li>Con un voto tra <b>4,0 e 4,7</b> la probabilità d’acquisto è più alta che con un 5,0 pieno.</li>
+      <li>«Inizia la <b>mia</b> prova» contro «la tua»: <b>+90%</b> di clic in un test.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="h-fit" data-block="Per chi è" data-rules="SX-046 FX-117 OB-010 OB-011">
+  <div class="col">
+    <h2 id="h-fit">Per chi è</h2>
+    <div class="fit">
+      <div><h3>Fa per te se</h3><ul>
+        <li>Costruisci o curi landing, pagine prodotto o pagine prezzi.</li>
+        <li>Vuoi scegliere ogni blocco in base alla prova più forte.</li>
+        <li>Lavori in HTML e CSS, o con qualcuno che lo fa.</li>
+        <li>Vuoi che il tuo agente AI scriva pagine con le stesse regole.</li>
+      </ul></div>
+      <div><h3>Non fa per te se</h3><ul>
+        <li>Cerchi una pagina già finita da pubblicare così com’è.</li>
+        <li>Vuoi uno stile pronto: i layout sono struttura, lo stile lo decidi tu.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" data-block="Ammissione" data-rules="FX-118 OB-012 AU-019">
+  <div class="col">
+    <p class="admit">Una regola che ha vinto altrove non vince per forza sulla tua pagina. Il voto ti dice da quale partire, e quale test fare per primo.</p>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="h-faq" data-block="FAQ" data-rules="SX-034 FX-109 FX-110 OB-006 OB-007 OB-018">
+  <div class="col">
+    <h2 id="h-faq">Domande frequenti</h2>
+    <div class="faq">
+      <details><summary>È davvero gratis?</summary><p><strong>Sì.</strong> Lasci l’email, ricevi il link ed entri. Nessuna carta e nessun piano a pagamento: la libreria intera è gratuita.</p></details>
+      <details><summary>Cosa fai con la mia email?</summary><p><strong>Ti mando il link di accesso.</strong> Poi una mail quando aggiungo elementi nuovi. Ti cancelli con un clic, dal fondo di ogni mail.</p></details>
+      <details><summary>Leggo già i blog di CRO. Cosa cambia?</summary><p><strong>Le fonti.</strong> Qui ogni regola porta lo studio da cui viene e un voto da A a D, così sai quanto è provata prima di usarla sulla tua pagina.</p></details>
+      <details><summary>Funziona per il mio tipo di sito?</summary><p><strong>Sì, se vendi o raccogli contatti online.</strong> Ogni layout è etichettato per tipo di sito: e-commerce, SaaS, servizi, info product, attività locale, personal brand. Filtri e vedi i tuoi.</p></details>
+      <details><summary>Devo saper programmare?</summary><p><strong>No.</strong> Se scrivi codice copi HTML e CSS. Se usi Webflow o Framer, usi il layout come specifica: misure e regole valgono uguale.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="close" aria-labelledby="h-close" data-block="CTA finale" data-rules="SX-035 FX-129 FX-053 FX-058 CT-009 CT-010 LD-024">
+  <div class="col">
+    <h2 id="h-close">Parti dai 61 che reggono a ogni prova</h2>
+    <p class="recap">47 elementi, 471 layout, 822 studi con voto. Gratis.</p>
+    <p class="recap2">Lasci l’email, apri il primo elemento, guardi il voto della sua regola.</p>
+    <div class="cap" id="accesso-2">
+      <form data-capture novalidate>
+        <label for="em2">La tua email</label>
+        <div class="row">
+          <input id="em2" type="email" name="email" autocomplete="email" inputmode="email" placeholder="nome@azienda.it" required aria-describedby="em2-m" />
+          <button type="submit">Mandami la libreria gratis</button>
+        </div>
+        <p class="micro" id="em2-m">Arriva subito · Ti scrivo solo quando aggiungo elementi</p>
+      </form>
+    </div>
+    <div class="founder" data-block="Fondatore" data-rules="PF-024 PF-021 FX-128">
+      <img src="assets/jacopo.jpg" alt="Jacopo Damiani" width="88" height="88" loading="lazy" />
+      <div>
+        <p>Per ogni landing che costruivo trovavo dieci consigli diversi, e nessuno mi diceva quanto fosse provato. Scrivo codice in produzione dal 2009 e ho guidato il team frontend di Oakley: ho fatto quello che faccio con il codice, ho controllato le fonti. Questa libreria è il risultato.</p>
+        <p>Rispondo io a ogni mail che arriva dalla libreria.</p>
+        <p class="who"><strong>Jacopo Damiani</strong>fondatore della Conversion Library</p>
+      </div>
+    </div>
+    <div class="sign" data-block="P.S." data-rules="FX-121 LD-025 CP-069">
+      <p class="ps"><b>P.S.</b> Quando ricevi la mail, rispondimi con il link della tua landing. Ti dico i primi tre elementi che cambierei.</p>
+    </div>
+
+    <details class="how">
+      <summary>Come è costruita questa pagina</summary>
+      <ol id="how"></ol>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer>Conversion Library, di Jacopo Damiani.</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true" data-rules="FX-150 MO-003"><span>47 elementi · 471 layout</span><button type="button" tabindex="-1" data-sheet>Mandami la libreria gratis</button></div>
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-h">
+  <button class="x" type="button" aria-label="Chiudi" data-close></button>
+  <h2 id="sheet-h">La libreria, gratis</h2>
+  <div class="sheet-form">
+    <form data-capture novalidate>
+      <label for="em3">La tua email</label>
+      <div class="row">
+        <input id="em3" type="email" name="email" autocomplete="email" inputmode="email" placeholder="nome@azienda.it" required aria-describedby="em3-m" />
+        <button type="submit">Mandami la libreria gratis</button>
+      </div>
+      <p class="micro" id="em3-m">Arriva subito · Ti scrivo solo quando aggiungo elementi</p>
+    </form>
+  </div>
+</dialog>
+<dialog class="rule" id="rule" aria-labelledby="rule-h">
+  <button class="x" type="button" aria-label="Chiudi la scheda" data-close></button>
+  <p class="meta" id="rule-meta"></p><h3 id="rule-h"></h3><div id="rule-bd"></div>
+</dialog>
+
+<script>window.RULES = __RULES__;</script>
+<script src="../explore/live.js"></script>
+<script>
+(function () {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const LABEL = 'Mandami la libreria gratis';
+
+  addEventListener('scroll', () => $('header').classList.toggle('scrolled', scrollY > 8), { passive: true });
+  CLLive.ready.then(() => { if (innerWidth >= 1000) CLLive.mount($('#shot'), 'review-card-google', { width: 460 }); });
+  CLLive.ready.then(() => CLLive.mount($('#demo'), 'review-card-owner-reply', { width: innerWidth < 600 ? 420 : 720 }));
+
+  /* email capture (FX-063, FX-064, FX-066) */
+  const okEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  $$('[data-capture]').forEach((form) => {
+    const input = $('input', form), micro = $('.micro', form), base = micro.innerHTML, btn = $('button', form);
+    const err = (m) => { input.setAttribute('aria-invalid', m ? 'true' : 'false'); micro.innerHTML = m ? `<span class="err">${m}</span>` : base; };
+    input.addEventListener('blur', () => input.value && err(okEmail(input.value.trim()) ? '' : 'Controlla l’email: manca la @ o il dominio.'));
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const v = input.value.trim();
+      if (!okEmail(v)) { err(v ? 'Controlla l’email: manca la @ o il dominio.' : 'Scrivi la tua email per ricevere il link.'); input.focus(); return; }
+      const done = () => {
+        sessionStorage.setItem('cl-lead', v);
+        $$('[data-capture]').forEach((f) => (f.outerHTML = `<div class="done" role="status"><strong>Fatto: il link sta arrivando a ${esc(v)}.</strong>Se non lo vedi tra 5 minuti, controlla in Promozioni.</div>`));
+        sync();
+        $('#sheet').open && $('#sheet').close();
+        (window.dataLayer = window.dataLayer || []).push({ event: 'lead' });
+      };
+      const ep = document.body.dataset.endpoint;
+      if (!ep) return done(); // demo: set data-endpoint on <body> to the email provider
+      btn.disabled = true; btn.textContent = 'Invio in corso…';
+      fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: v }) })
+        .then((r) => { if (!r.ok) throw new Error(r.status); done(); })
+        .catch(() => { btn.disabled = false; btn.textContent = LABEL; err('Non è partita. Controlla la connessione e riprova.'); });
+    });
+  });
+
+  /* sticky bar: after the hero form, hidden while another form is on screen or after the lead */
+  const sticky = $('#sticky'), seen = new Set();
+  let past = false;
+  function sync() {
+    const on = past && !seen.size && !sessionStorage.getItem('cl-lead');
+    sticky.classList.toggle('on', on);
+    sticky.setAttribute('aria-hidden', !on);
+    $('button', sticky).tabIndex = on ? 0 : -1;
+  }
+  new IntersectionObserver(([e]) => { past = !e.isIntersecting && e.boundingClientRect.top < 0; sync(); }).observe($('#accesso'));
+  new IntersectionObserver((es) => { es.forEach((e) => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target))); sync(); }).observe($('#accesso-2'));
+  $('[data-sheet]').onclick = () => { $('#sheet').showModal(); const i = $('#sheet input'); i && i.focus(); };
+  $$('[data-close]').forEach((b) => (b.onclick = () => b.closest('dialog').close()));
+  $$('dialog').forEach((d) => d.addEventListener('click', (e) => e.target === d && d.close()));
+
+  /* "Come è costruita questa pagina": every block with the cards it comes from */
+  const R = window.RULES;
+  const KIND = { SX: 'sezione', FX: 'template', principio: 'principio', copy: 'regola di copy', design: 'regola di design' };
+  $('#how').innerHTML = $$('[data-block]').map((el) => `<li><b>${esc(el.dataset.block)}</b><br>${el.dataset.rules.split(' ').map((id) => `<button type="button" data-rule="${id}">${id.replace('design:', '')}</button>`).join('')}</li>`).join('');
+  $$('#how [data-rule]').forEach((b) => (b.onclick = () => {
+    const id = b.dataset.rule, r = R[id];
+    const kind = /^(SX|FX)-/.test(id) ? KIND[id.slice(0, 2)] : KIND[r.l];
+    $('#rule-meta').textContent = `${id.replace('design:', '')} · ${kind}${r.g ? ' · ' + r.g : ''}`;
+    $('#rule-h').textContent = r.n;
+    $('#rule-bd').innerHTML = `<p>${esc(r.r)}</p>${r.e ? `<h4>La prova</h4><p>${esc(r.e)}</p>` : ''}<h4>Nello studio</h4><p><code>${esc(r.f)}</code></p>`;
+    $('#rule').showModal();
+  }));
+})();
+</script>
+</body>
+</html>

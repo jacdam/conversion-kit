@@ -1,0 +1,703 @@
+{
+ "url": "https://www.velasca.com",
+ "slug": "velasca",
+ "collectedAt": "2026-11-20T19:00:02.428Z",
+ "viewports": {
+  "mobile": {
+   "title": "Velasca | Italian style, made to last",
+   "desc": "Men's shoes and clothing, artisanal quality and timeless style. Online and in store.",
+   "lang": "en-US",
+   "vh": 664,
+   "pageH": 6672,
+   "sw": 390,
+   "heads": [
+    {
+     "tag": "H3",
+     "text": "SHOES",
+     "y": 1101,
+     "h": 18,
+     "w": 56
+    },
+    {
+     "tag": "H3",
+     "text": "CLOTHING",
+     "y": 1617,
+     "h": 18,
+     "w": 86
+    },
+    {
+     "tag": "H3",
+     "text": "ACCESSORIES",
+     "y": 2134,
+     "h": 18,
+     "w": 114
+    },
+    {
+     "tag": "H2",
+     "text": "Get inspired",
+     "y": 2742,
+     "h": 38,
+     "w": 141
+    },
+    {
+     "tag": "H3",
+     "text": "LACE-UPS",
+     "y": 3053,
+     "h": 18,
+     "w": 78
+    },
+    {
+     "tag": "H3",
+     "text": "BLAZERS",
+     "y": 3053,
+     "h": 18,
+     "w": 72
+    },
+    {
+     "tag": "H3",
+     "text": "LOAFERS AND MOCCASINS",
+     "y": 3335,
+     "h": 35,
+     "w": 154
+    },
+    {
+     "tag": "H3",
+     "text": "PANTS",
+     "y": 3338,
+     "h": 18,
+     "w": 53
+    },
+    {
+     "tag": "H3",
+     "text": "SNEAKERS AND CASUAL",
+     "y": 3630,
+     "h": 35,
+     "w": 152
+    },
+    {
+     "tag": "H3",
+     "text": "KNITWEAR",
+     "y": 3634,
+     "h": 18,
+     "w": 87
+    },
+    {
+     "tag": "H1",
+     "text": "ARTISANAL CRAFTMANSHIP Made in Italy",
+     "y": 3962,
+     "h": 78,
+     "w": 165
+    },
+    {
+     "tag": "H3",
+     "text": "COME VISIT US",
+     "y": 4552,
+     "h": 20,
+     "w": 139
+    },
+    {
+     "tag": "H2",
+     "text": "In store",
+     "y": 4572,
+     "h": 38,
+     "w": 139
+    },
+    {
+     "tag": "H3",
+     "text": "VELASCA",
+     "y": 5112,
+     "h": 20,
+     "w": 85
+    },
+    {
+     "tag": "H2",
+     "text": "For her",
+     "y": 5132,
+     "h": 38,
+     "w": 85
+    },
+    {
+     "tag": "H2",
+     "text": "Let’s keep in touch",
+     "y": 5488,
+     "h": 45,
+     "w": 360
+    },
+    {
+     "tag": "H3",
+     "text": "WE'RE HERE FOR YOU",
+     "y": 5829,
+     "h": 20,
+     "w": 240
+    },
+    {
+     "tag": "H3",
+     "text": "HELP",
+     "y": 6003,
+     "h": 20,
+     "w": 240
+    },
+    {
+     "tag": "H3",
+     "text": "ABOUT",
+     "y": 6257,
+     "h": 20,
+     "w": 240
+    }
+   ],
+   "ctas": [
+    {
+     "text": "DISCOVER ALL PRODUCTS",
+     "y": 457,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "SHOES",
+     "y": 620,
+     "h": 502,
+     "w": 366,
+     "fixed": false
+    },
+    {
+     "text": "CLOTHING",
+     "y": 1137,
+     "h": 502,
+     "w": 366,
+     "fixed": false
+    },
+    {
+     "text": "ACCESSORIES",
+     "y": 1653,
+     "h": 502,
+     "w": 366,
+     "fixed": false
+    },
+    {
+     "text": "FALL/WINTER '25",
+     "y": 2434,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "F/W '26 IN TUSCANY",
+     "y": 2434,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "FALL/WINTER '26",
+     "y": 2434,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "SPRING/SUMMER '26",
+     "y": 2434,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "S/S '26 IN SICILY",
+     "y": 2434,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "WINTER IN THE DOLOMITES",
+     "y": 2434,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "F/W ’25 IN CORTINA",
+     "y": 2434,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "FALL/WINTER '25",
+     "y": 2434,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "F/W '26 IN TUSCANY",
+     "y": 2434,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "LACE-UPS",
+     "y": 2805,
+     "h": 270,
+     "w": 181,
+     "fixed": false
+    },
+    {
+     "text": "BLAZERS",
+     "y": 2805,
+     "h": 270,
+     "w": 181,
+     "fixed": false
+    },
+    {
+     "text": "LOAFERS AND MOCCASINS",
+     "y": 3089,
+     "h": 281,
+     "w": 181,
+     "fixed": false
+    },
+    {
+     "text": "PANTS",
+     "y": 3089,
+     "h": 281,
+     "w": 181,
+     "fixed": false
+    },
+    {
+     "text": "SNEAKERS AND CASUAL",
+     "y": 3385,
+     "h": 281,
+     "w": 181,
+     "fixed": false
+    },
+    {
+     "text": "KNITWEAR",
+     "y": 3385,
+     "h": 281,
+     "w": 181,
+     "fixed": false
+    },
+    {
+     "text": "ARTISANAL CRAFTMANSHIP Made in Italy",
+     "y": 3928,
+     "h": 146,
+     "w": 290,
+     "fixed": false
+    },
+    {
+     "text": "COME VISIT US In store",
+     "y": 4518,
+     "h": 126,
+     "w": 264,
+     "fixed": false
+    },
+    {
+     "text": "VELASCA For her",
+     "y": 5078,
+     "h": 126,
+     "w": 209,
+     "fixed": false
+    }
+   ],
+   "inputs": [
+    {
+     "name": "email",
+     "type": "email",
+     "label": "",
+     "placeholder": "Enter your email",
+     "autocomplete": null,
+     "y": 5621
+    }
+   ],
+   "screen1": "Skip to content | Skip to menu | Skip to footer | Open Accessibility Widget | Duties are on us! No extra charges at delivery | shoes | clothing | Duties are on us! No extra charges at delivery | shoes | clothing | DISCOVER ALL PRODUCTS",
+   "screen2": "SHOES",
+   "screen3": "CLOTHING",
+   "imgsAbove": [
+    {
+     "alt": "",
+     "w": 390,
+     "h": 570
+    },
+    {
+     "alt": "Close-up of a pair of dark brown suede and leather penny loafers, still-life det",
+     "w": 366,
+     "h": 458
+    }
+   ],
+   "loadMs": 2717,
+   "lcp": 1908
+  },
+  "desktop": {
+   "title": "Velasca | Italian style, made to last",
+   "desc": "Men's shoes and clothing, artisanal quality and timeless style. Online and in store.",
+   "lang": "en-US",
+   "vh": 768,
+   "pageH": 6590,
+   "sw": 1366,
+   "heads": [
+    {
+     "tag": "H3",
+     "text": "SHOES",
+     "y": 1388,
+     "h": 25,
+     "w": 76
+    },
+    {
+     "tag": "H3",
+     "text": "CLOTHING",
+     "y": 1388,
+     "h": 25,
+     "w": 116
+    },
+    {
+     "tag": "H3",
+     "text": "ACCESSORIES",
+     "y": 1388,
+     "h": 25,
+     "w": 154
+    },
+    {
+     "tag": "H2",
+     "text": "Get inspired",
+     "y": 2154,
+     "h": 63,
+     "w": 239
+    },
+    {
+     "tag": "H3",
+     "text": "LACE-UPS",
+     "y": 2832,
+     "h": 25,
+     "w": 105
+    },
+    {
+     "tag": "H3",
+     "text": "BLAZERS",
+     "y": 2832,
+     "h": 25,
+     "w": 96
+    },
+    {
+     "tag": "H3",
+     "text": "LOAFERS AND MOCCASINS",
+     "y": 2832,
+     "h": 25,
+     "w": 299
+    },
+    {
+     "tag": "H3",
+     "text": "PANTS",
+     "y": 3458,
+     "h": 25,
+     "w": 71
+    },
+    {
+     "tag": "H3",
+     "text": "SNEAKERS AND CASUAL",
+     "y": 3458,
+     "h": 25,
+     "w": 269
+    },
+    {
+     "tag": "H3",
+     "text": "KNITWEAR",
+     "y": 3458,
+     "h": 25,
+     "w": 118
+    },
+    {
+     "tag": "H1",
+     "text": "ARTISANAL CRAFTMANSHIP Made in Italy",
+     "y": 3884,
+     "h": 88,
+     "w": 305
+    },
+    {
+     "tag": "H3",
+     "text": "COME VISIT US",
+     "y": 4604,
+     "h": 25,
+     "w": 167
+    },
+    {
+     "tag": "H2",
+     "text": "In store",
+     "y": 4629,
+     "h": 63,
+     "w": 167
+    },
+    {
+     "tag": "H3",
+     "text": "VELASCA",
+     "y": 5304,
+     "h": 25,
+     "w": 142
+    },
+    {
+     "tag": "H2",
+     "text": "For her",
+     "y": 5329,
+     "h": 63,
+     "w": 142
+    },
+    {
+     "tag": "H2",
+     "text": "Let’s keep in touch",
+     "y": 5825,
+     "h": 45,
+     "w": 360
+    },
+    {
+     "tag": "H3",
+     "text": "WE'RE HERE FOR YOU",
+     "y": 6195,
+     "h": 20,
+     "w": 240
+    },
+    {
+     "tag": "H3",
+     "text": "HELP",
+     "y": 6195,
+     "h": 20,
+     "w": 240
+    },
+    {
+     "tag": "H3",
+     "text": "ABOUT",
+     "y": 6195,
+     "h": 20,
+     "w": 240
+    }
+   ],
+   "ctas": [
+    {
+     "text": "ALL PRODUCTS",
+     "y": 142,
+     "h": 37,
+     "w": 127,
+     "fixed": true
+    },
+    {
+     "text": "SHOES",
+     "y": 142,
+     "h": 37,
+     "w": 75,
+     "fixed": true
+    },
+    {
+     "text": "CLOTHING",
+     "y": 142,
+     "h": 37,
+     "w": 100,
+     "fixed": true
+    },
+    {
+     "text": "ACCESSORIES",
+     "y": 142,
+     "h": 37,
+     "w": 123,
+     "fixed": true
+    },
+    {
+     "text": "STORES",
+     "y": 142,
+     "h": 37,
+     "w": 80,
+     "fixed": true
+    },
+    {
+     "text": "ARCHIVE",
+     "y": 142,
+     "h": 37,
+     "w": 89,
+     "fixed": true
+    },
+    {
+     "text": "WOMAN",
+     "y": 142,
+     "h": 37,
+     "w": 85,
+     "fixed": true
+    },
+    {
+     "text": "DISCOVER ALL PRODUCTS",
+     "y": 625,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "SHOES",
+     "y": 833,
+     "h": 581,
+     "w": 429,
+     "fixed": false
+    },
+    {
+     "text": "CLOTHING",
+     "y": 833,
+     "h": 581,
+     "w": 429,
+     "fixed": false
+    },
+    {
+     "text": "ACCESSORIES",
+     "y": 833,
+     "h": 581,
+     "w": 429,
+     "fixed": false
+    },
+    {
+     "text": "FALL/WINTER '25",
+     "y": 1782,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "F/W '26 IN TUSCANY",
+     "y": 1782,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "FALL/WINTER '26",
+     "y": 1782,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "SPRING/SUMMER '26",
+     "y": 1782,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "S/S '26 IN SICILY",
+     "y": 1782,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "WINTER IN THE DOLOMITES",
+     "y": 1782,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "F/W ’25 IN CORTINA",
+     "y": 1782,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "FALL/WINTER '25",
+     "y": 1782,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "F/W '26 IN TUSCANY",
+     "y": 1782,
+     "h": 38,
+     "w": 300,
+     "fixed": false
+    },
+    {
+     "text": "LACE-UPS",
+     "y": 2276,
+     "h": 581,
+     "w": 429,
+     "fixed": false
+    },
+    {
+     "text": "BLAZERS",
+     "y": 2276,
+     "h": 581,
+     "w": 429,
+     "fixed": false
+    },
+    {
+     "text": "LOAFERS AND MOCCASINS",
+     "y": 2276,
+     "h": 581,
+     "w": 429,
+     "fixed": false
+    },
+    {
+     "text": "PANTS",
+     "y": 2902,
+     "h": 581,
+     "w": 429,
+     "fixed": false
+    },
+    {
+     "text": "SNEAKERS AND CASUAL",
+     "y": 2902,
+     "h": 581,
+     "w": 429,
+     "fixed": false
+    },
+    {
+     "text": "KNITWEAR",
+     "y": 2902,
+     "h": 581,
+     "w": 429,
+     "fixed": false
+    },
+    {
+     "text": "ARTISANAL CRAFTMANSHIP Made in Italy",
+     "y": 3836,
+     "h": 184,
+     "w": 473,
+     "fixed": false
+    },
+    {
+     "text": "COME VISIT US In store",
+     "y": 4556,
+     "h": 184,
+     "w": 335,
+     "fixed": false
+    },
+    {
+     "text": "VELASCA For her",
+     "y": 5256,
+     "h": 184,
+     "w": 310,
+     "fixed": false
+    }
+   ],
+   "inputs": [
+    {
+     "name": "email",
+     "type": "email",
+     "label": "",
+     "placeholder": "Enter your email",
+     "autocomplete": null,
+     "y": 5958
+    }
+   ],
+   "screen1": "Skip to content | Skip to menu | Skip to footer | Open Accessibility Widget | Duties are on us! No extra charges at delivery | shoes | clothing | Duties are on us! No extra charges at delivery | shoes | clothing | United States | Join the community | Orders by: +1 929 384 6040 | WhatsApp | ALL PRODUCTS | SHOES | CLOTHING | ACCESSORIES | COLLECTIONS | STORES | ARCHIVE | WOMAN | DISCOVER ALL PRODUCTS",
+   "screen2": "SHOES | CLOTHING | ACCESSORIES",
+   "screen3": "FALL/WINTER '25 | F/W '26 IN TUSCANY | FALL/WINTER '26 | SPRING/SUMMER '26 | S/S '26 IN SICILY | WINTER IN THE DOLOMITES | F/W ’25 IN CORTINA | FALL/WINTER '25 | F/W '26 IN TUSCANY | Get inspired",
+   "imgsAbove": [
+    {
+     "alt": "",
+     "w": 1366,
+     "h": 753
+    }
+   ],
+   "loadMs": 2699,
+   "lcp": 1772
+  }
+ }
+}

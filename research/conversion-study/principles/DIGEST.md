@@ -1,0 +1,881 @@
+# Digest dello studio sulla conversione
+
+Una riga per scheda: **ID · nome · regola operativa · evidenza**. È la mappa compatta che gli agenti leggono per prima; la scheda completa (meccanismo, varianti, numeri, fonti) si apre solo per le tecniche scelte, nel file di ramo in `research/conversion-study/principles/`.
+
+**Evidenza:** `A` meta-analisi o più esperimenti sul campo coerenti · `B` almeno uno studio solido o un grande test reale · `C` test di professionisti, dati vendor, casi, consenso degli esperti · `D` contestata, non replicata, ritrattata o senza prove.
+Distribuzione: A 61 · B 260 · C 381 · D 120.
+
+Regola d'uso: costruisci la pagina prima sulle tecniche A e B; usa le C come ipotesi da testare; le D solo come prassi esplicitamente non provata. Le voci DP sono catalogate come tecniche con il loro effetto e backfire misurati.
+
+## FD · Fondamenti e bias — `principles/FD-foundations-biases.md`
+
+- `FD-001` **Doppio processo (Sistema 1 / Sistema 2)** — Rendi giusta la risposta intuitiva: promessa leggibile a colpo d'occhio, un'azione ovvia, prove senza calcoli; sposta specifiche, FAQ e confronti sotto o dietro un clic. `C`
+- `FD-002` **Elaboration Likelihood Model (ELM)** — Calibra sul coinvolgimento: con traffico freddo e acquisti piccoli usa segnali periferici forti; con acquisti costosi o B2B argomenti specifici e verificabili; metti i segnali sopra, gli argomenti in profondità. `B`
+- `FD-003` **Heuristic-Systematic Model (HSM)** — Per visitatori poco coinvolti rendi evidente la scorciatoia (fonte credibile, consenso); per i coinvolti usa argomenti che reggono al controllo, soprattutto con cicli di vendita lunghi. `B`
+- `FD-004` **Prospect theory** — Fissa il punto di riferimento prima di mostrare il prezzo, presenta il beneficio come uscita da una perdita sentita, rendi certi i benefici e spezza i costi. `A`
+- `FD-005` **Loss aversion (avversione alla perdita)** — Fai sentire il possesso (prova, configurazione salvata) e quantifica il costo del non agire solo se il visitatore riconosce già il problema; non presentare il prezzo come perdita. `B`
+- `FD-006` **Dipendenza dal punto di riferimento** — Fissa tu il riferimento (prezzo concorrente, costo del problema, prezzo pieno barrato) prima del visitatore; evita riferimenti artificiali se il visitatore ha già confrontato prezzi. `B`
+- `FD-007` **Ancoraggio** — Mostra prima l'opzione o il numero alto, poi il prezzo; usa cifre precise e limiti di quantità, solo con ancore credibili e informative, mai percepite come casuali. `B`
+- `FD-008` **Framing (effetto cornice)** — Scegli la cornice positiva degli attributi ("95% soddisfatti") e il formato di costo con cui il visitatore ragiona ("1,30 € al giorno"); non fidarti del framing di rischio. `A`
+- `FD-009` **Messaggi di guadagno vs di perdita (gain/loss framing persuasivo)** — Parti da messaggi di guadagno e testa la cornice di perdita solo come variante A/B; usa la perdita per far notare un problema non riconosciuto, non per chiudere. `A`
+- `FD-010` **Effetto dotazione (endowment effect)** — Dai proprietà prima del pagamento: prova con i dati dell'utente, configurazione salvata come "tua", anteprime personalizzate; nelle cancellazioni mostra ciò che la persona già ha. `B`
+- `FD-011` **Bias dello status quo** — Per far cambiare fornitore abbassa il costo del cambio (migrazione inclusa, import) e mostra il costo del restare; per trattenere rendi il tuo prodotto lo status quo. `B`
+- `FD-012` **Effetto default (principio)** — Preseleziona piano, durata o add-on che vuoi vendere e presentalo come raccomandazione; evita default che sembrino un trucco a vantaggio del venditore. `A`
+- `FD-013` **Euristica della disponibilità** — Usa casi cliente vividi con nome e luogo per rendere frequenti i risultati; chiedi al visitatore al massimo uno o due motivi per comprare, mai molti. `B`
+- `FD-014` **Euristica della rappresentatività** — Fai somigliare sito e offerta al prototipo della categoria e mostra clienti "come me", ma bilancia la tipicità con un elemento distintivo per non diventare intercambiabile. `B`
+- `FD-015` **Effetto mera esposizione** — Ripeti in modo coerente logo, colore, nome e frase chiave su sito, annunci ed email, variando l'esecuzione per evitare la saturazione da ripetizioni identiche. `A`
+- `FD-016` **Fluidità di elaborazione (processing fluency)** — Scrivi frasi brevi con parole comuni, contrasto alto, nomi pronunciabili e passi descritti in modo semplice; ripeti le affermazioni chiave per aumentarne la credibilità. `A`
+- `FD-017` **Rima come ragione (rhyme-as-reason)** — Usa rima, allitterazione e ritmo in tagline e headline di sintesi della promessa, non nelle prove tecniche; evitali se suonano da jingle su un marchio premium. `C`
+- `FD-018` **Euristica dell'affetto** — Crea prima una reazione emotiva positiva con immagine, storia o tono, poi presenta l'offerta; rafforza i benefici invece di rispondere a ogni obiezione sul rischio. `B`
+- `FD-019` **Effetto alone (halo effect)** — Cura il primo elemento visto (hero, foto, qualità visiva) e metti un segnale eccellente e verificabile; elimina refusi e immagini scadenti che abbassano tutto il giudizio. `B`
+- `FD-020` **Effetto carrozzone (bandwagon)** — Mostra numero di clienti, "più venduti" e popolarità dei piani; per lusso o nicchia preferisci segnali di esclusività, perché la popolarità può ridurre il valore. `C`
+- `FD-021` **Bias di conferma** — Collega l'offerta a ciò che il visitatore crede già e allinea landing e annunci all'intento di ricerca; dopo l'acquisto fornisci prove che confermino la scelta. `B`
+- `FD-022` **Bias a favore della scelta fatta (choice-supportive bias)** — Subito dopo l'acquisto ricorda cosa ha ottenuto il cliente e i vantaggi sulle alternative, e chiedi una recensione mentre l'umore è alto. `C`
+- `FD-023` **Costo irrecuperabile (sunk cost)** — Fai investire presto il visitatore (dati, progressi salvati, acconto) e mostra quanto ha già fatto, solo se l'investimento non è percepito come forzato o ingannevole. `C`
+- `FD-024` **Effetto IKEA** — Fai personalizzare o costruire il prodotto con configuratori o quiz brevi e dal successo garantito; evita compiti lunghi o che possono fallire. `B`
+- `FD-025` **Contabilità mentale (mental accounting)** — Colloca il prezzo nel conto mentale più capiente ("investimento"), elenca i benefici separati e integra i costi in un prezzo unico tutto incluso. `B`
+- `FD-026` **Dolore del pagare (pain of paying)** — Riduci il dolore del pagare con prezzo flat, pagamento anticipato o salvato, pacchetto unico o rate, ricordando i benefici al pagamento; attenzione a resi e cancellazioni. `B`
+- `FD-027` **Sconto iperbolico e present bias** — Metti un beneficio immediato nell'offerta (accesso istantaneo, primo risultato subito) e sposta i costi nel futuro; per benefici lontani chiedi un impegno oggi per un'azione futura. `B`
+- `FD-028` **Distanza psicologica e livello di costrutto (CLT)** — A chi è lontano dall'acquisto vendi il perché (visione, risultato); su pagina prezzi e checkout vendi il come (passi, tempi, facilità). `B`
+- `FD-029` **Avversione al rimpianto (regret aversion)** — Dai motivi per non rimpiangere (rimborso, garanzia miglior prezzo) e evoca con misura il rimpianto dell'inazione, evitando toni espliciti che sembrano manipolatori. `B`
+- `FD-030` **Avversione all'ambiguità** — Elimina l'ambiguità su prezzo, tempi, processo e risultati: prezzi o fasce visibili, cosa succede dopo il clic, tempi di consegna; evita di sembrare vago accanto a concorrenti chiari. `B`
+- `FD-031` **Effetto incertezza (uncertainty effect)** — Offri un valore certo invece di premi a sorpresa o sconti "fino al"; se usi premi casuali garantisci un minimo esplicito, e preferisci prezzi fissi alle forbici. `B`
+- `FD-032` **Bias di omissione** — Rendi "non agire" una scelta attiva con conseguenze esplicite, usa garanzie per togliere il rischio di sbagliare agendo e, se vendi prevenzione, concretizza il costo dell'inazione. `B`
+- `FD-033` **Bias del rischio zero** — Formula garanzie come eliminazione totale di un rischio specifico ("rimborso al 100%"), sostenuta da un meccanismo concreto, invece di promettere riduzioni parziali di molti rischi. `C`
+- `FD-034` **Effetto certezza** — Trasforma i benefici probabili in certi ("incluso", "garantito") ed evita "fino a" e "di solito"; per risultati incerti affianca deliverable certi e precisi. `B`
+- `FD-035` **Pseudo-certezza** — Garantisci la fase che controlli ("se idoneo, risultato garantito") rendendo la condizione chiara e visibile, mai nascosta. `C`
+- `FD-036` **Regola picco-fine (peak-end)** — Progetta un picco positivo nel percorso e una fine curata (ringraziamento, regalo); sposta l'attrito peggiore prima, non in chiusura. `B`
+- `FD-037` **Effetto posizione seriale (primacy e recency)** — Metti il beneficio più forte all'inizio e il secondo alla fine di ogni elenco; nelle sequenze mostra per prima l'opzione da vendere e chiudi la pagina richiamando la promessa. `B`
+- `FD-038` **Effetto Zeigarnik ed effetto Ovsiankina** — Non contare sul ricordo dei processi incompiuti: salva i progressi, offri "riprendi da dove eri rimasto" e manda promemoria con il punto esatto di interruzione. `A`
+- `FD-039` **Curiosità e information gap** — Apri un vuoto informativo preciso su qualcosa che interessa già al visitatore e chiudilo presto nella pagina; non usare la curiosità al posto della promessa. `B`
+- `FD-040` **Effetto teasing ed effetto Pandora** — Inserisci in annunci o hero un'incertezza breve e risolvila nella stessa pagina con reveal progressivi; non rimandare troppo la risoluzione. `B`
+- `FD-041` **Dissonanza cognitiva** — Fai compiere piccole azioni coerenti con la scelta finale (quiz, obiettivo dichiarato) senza grandi incentivi esterni, e dopo l'acquisto conferma con prove che la scelta è giusta. `B`
+- `FD-042` **Impegno e coerenza** — Chiedi un piccolo impegno esplicito e volontario prima della richiesta grande e riprendi le parole del visitatore nella richiesta finale; non estorcere impegni. `C`
+- `FD-043` **Piede nella porta (principio)** — Fai precedere la richiesta grande da una richiesta piccola, reale, legata al tema e da eseguire davvero (guida, quiz, prenotazione), senza ricompensarla. `A`
+- `FD-044` **Effetto Ben Franklin** — Chiedi direttamente, in prima persona, piccoli favori a visitatori e clienti (feedback, voto, consiglio, recensione), senza esagerare con le richieste. `C`
+- `FD-045` **Reattanza psicologica** — Evita linguaggio imperativo e controllante, popup aggressivi e countdown falsi con pubblici scettici; offri alternative e ricorda la libertà di scelta. `B`
+- `FD-046` **"Ma sei libero di…" (But You Are Free)** — Accanto ai CTA impegnativi aggiungi una frase che restituisce controllo ("Decidi tu", "Puoi annullare quando vuoi"), testandone l'effetto online. `B`
+- `FD-047` **Simpatia e somiglianza (liking)** — Mostra fondatori, team e testimonial simili al pubblico, usa il linguaggio del cliente e fai emergere coincidenze vere, mai costruite. `A`
+- `FD-048` **Unità (unity)** — Parla come membro della comunità del cliente ("noi freelance"), usa simboli del gruppo e invita a far parte, solo se l'appartenenza è autentica. `C`
+- `FD-049` **I sette principi di Cialdini (panoramica)** — Usa i sette principi di Cialdini come checklist per ogni landing (reciprocità, impegno, prova sociale, autorità, simpatia, scarsità, unità) e testa ogni applicazione. `C`
+- `FD-050` **Fogg Behavior Model** — Per ogni CTA verifica motivazione, facilità e innesco nello stesso momento; con conversione bassa aumenta prima la facilità, poi metti l'innesco al picco di motivazione. `C`
+- `FD-051` **Satisficing (razionalità limitata)** — Rendi evidente che l'offerta supera i requisiti minimi (compatibilità, fascia di prezzo, tempi) e indica la scelta giusta per chi, così il visitatore smette di cercare. `B`
+- `FD-052` **Maximizers e satisficers** — Offri due percorsi: confronti completi e garanzie per chi massimizza, raccomandazione chiara e scelta rapida per chi si accontenta; rassicura i primi dopo l'acquisto. `B`
+- `FD-053` **Affaticamento decisionale ed ego depletion** — Non contare sul visitatore che si stanca e cede: riduci il numero di decisioni nel funnel per diminuire attrito e rinvii, mettendo prima quelle importanti. `D`
+- `FD-054` **Priming (comportamentale vs semantico)** — Mantieni coerenti annuncio, titolo e pagina per facilitare la comprensione; non affidarti a immagini o parole subliminali per cambiare il comportamento d'acquisto. `D`
+- `FD-055` **Confronto sociale** — Dai un metro di paragone reale (benchmark di settore, scelta dei clienti simili) con pari leggermente migliori, sempre con una via d'uscita per chi ne esce male. `C`
+- `FD-056` **Effetto riflettore (spotlight effect)** — Per acquisti visibili o nuovi rassicura su riservatezza e discrezione e mostra persone comuni che li usano; non puntare troppo sul "tutti ti noteranno". `B`
+- `FD-057` **Effetto taglio (denomination effect)** — Spezza il prezzo in unità piccole (al giorno, a lezione, a utente) o crediti spendibili a poco a poco; per trattenere budget fai caricare un unico taglio grande. `C`
+- `FD-058` **Effetto prezzo zero (gratis)** — Usa lo zero dove vuoi un salto di adozione (piano gratuito, spedizione gratis sopra X €, bonus gratuito), preferendolo a piccoli sconti di valore uguale. `B`
+- `FD-059` **Illusione di controllo** — Nelle promozioni a fortuna (ruote, estrazioni) fai scegliere al visitatore e fagli compiere un'azione attiva ("gira", "scegli") invece di mostrare un risultato passivo. `B`
+- `FD-060` **Bias ottimistico** — Rendi personale e concreto il rischio con casi simili o calcolatori con i dati del visitatore; sfrutta l'ottimismo sulla costanza futura per proporre piani annuali. `B`
+- `FD-061` **Mentalità della scarsità (tunneling)** — Con visitatori sotto pressione parla del problema urgente e rendi la decisione semplice; usa la scarsità di risorse come principio di semplificazione, non come leva di prezzo. `D`
+- `FD-062` **Valutabilità (evaluability) e less-is-better** — Se mostri un solo prodotto evidenzia attributi facili da giudicare e dai un riferimento per gli altri; posizionati come top di una categoria economica. `B`
+- `FD-063` **Marcatori somatici** — Cura l'impatto emotivo e le associazioni positive delle prime schermate ed evita parole o immagini di rischio vicino al CTA ("contratto", "vincolo"). `D`
+- `FD-064` **Segnalazione costosa (costly signaling)** — Mostra segnali difficili da falsificare: garanzie generose, foto e video originali, contenuti approfonditi, anni di attività, clienti di prestigio, cura dei dettagli. `C`
+- `FD-065` **Bias di distinzione (distinction bias)** — Per far salire di piano evidenzia le differenze nella tabella di confronto; per vendere il piano base mostralo da solo, con riferimenti esterni. `B`
+- `FD-066` **Effetto contrasto** — Mostra prima l'opzione più cara e inserisci un'opzione chiaramente inferiore a quella da vendere, solo con attributi numerici confrontabili, non con prodotti valutati per immagini. `B`
+- `FD-067` **Effetto placebo del marketing (prezzo e aspettative)** — Evita sconti eccessivi quando l'esperienza conta: comunica prezzo pieno e valore prima dell'uso e costruisci aspettative alte e credibili su qualità ed efficacia. `B`
+- `FD-068` **Marca e preferenza nel cervello (Coca-Cola vs Pepsi)** — In categorie con prodotti simili rendi marchio visibile e coerente nei momenti di prova, demo e valutazione, investendo in segnali di marca riconoscibili. `C`
+- `FD-069` **Dopamina, errore di previsione e ricompensa variabile** — Introduci ricompense non prevedibili (bonus a sorpresa dopo l'acquisto, contenuti nuovi a tempi variabili) variandone tipo e tempi, evitando disparità percepite come ingiuste. `C`
+- `FD-070` **Euristica dello sforzo** — Racconta il lavoro dietro il prodotto (ore, passaggi, revisioni) e mostra processo e bozze, soprattutto quando il cliente non può giudicare la qualità da solo. `C`
+- `FD-071` **Illusione del lavoro e trasparenza operativa (labor illusion)** — Durante calcoli, ricerche o preventivi mostra cosa sta succedendo ("confrontiamo 120 fornitori") invece di uno spinner muto, con sforzo credibile e attesa contenuta. `B`
+- `FD-072` **Validità predittiva del neuromarketing** — Misura il comportamento reale con A/B test, click, scroll e test di 5 secondi; usa sondaggi e focus group per capire il perché, non per prevedere il vincitore. `C`
+- `FD-073` **Divario di empatia caldo-freddo (hot-cold empathy gap)** — Intercetta il visitatore nello stato caldo rilevante e fallo convertire subito; con chi è freddo riattiva il problema con immagini e storie concrete. `B`
+- `FD-074` **Bias di proiezione** — Lancia offerte stagionali e piani lunghi quando il contesto o la motivazione del momento li rendono desiderabili, prevedendo più resi dagli acquisti d'impulso. `B`
+- `FD-075` **Diversificazione ingenua** — Nei bundle "componi il tuo pacchetto" offri mix e assortimenti; aumenta le varianti della categoria che vuoi vendere di più. `B`
+- `FD-076` **Effetto "perché" (informazione placebo)** — Accompagna ogni richiesta con una ragione introdotta da "perché" ("Lascia l'email perché ti mandiamo il preventivo"); per richieste grandi la ragione deve essere solida. `B`
+- `FD-077` **Bias di autorità (principio)** — Mostra credenziali pertinenti (certificazioni, anni, pubblicazioni, ordini professionali) e presenta il fondatore come esperto; con pubblici antisistema punta più sulla somiglianza. `C`
+- `FD-078` **Effetto Barnum (Forer)** — Nei quiz e nei risultati personalizzati scrivi profili positivi in cui quasi tutti si riconoscono, presentati come derivati dalle risposte, prima della raccomandazione di prodotto. `C`
+- `FD-079` **Effetto struzzo ed evitamento delle informazioni** — Rendi i check-up leggeri e orientati all'azione ("3 cose da sistemare" invece di "47 errori") e accompagna sempre le cattive notizie con la soluzione. `B`
+- `FD-080` **Effetto house money e break-even** — Dai crediti, buoni o cashback utilizzabili subito; per chi ha appena perso soldi o tempo, presenta l'offerta come modo per recuperare. `B`
+- `FD-081` **Sovraccarico di scelta (choice overload)** — Riduci le opzioni visibili (3 piani, una raccomandazione, filtri) solo se il visitatore non ha preferenze chiare e le opzioni si somigliano; con esperti offri assortimenti ampi. `D`
+- `FD-082` **Rinvio della decisione sotto conflitto** — Indica per chi è ogni opzione, rendine una dominante e offri un rinvio che conservi il contatto ("salva il preventivo", "ricevi il confronto via email"). `B`
+- `FD-083` **Gradiente dell'obiettivo e progresso regalato (principio)** — Fai partire il visitatore già avanti (profilo al 20%, primo passo fatto, timbri bonus) e mostra la distanza residua come proporzione, con progresso credibile. `B`
+- `FD-084` **Avversione all'ozio e bisogno di giustificazione** — Durante attese di caricamento, coda o consegna dai un'attività con un pretesto plausibile (completa il profilo, guarda un video), senza ostacolare la conversione. `B`
+
+## AT · Attenzione (principi) — `principles/AT-attention.md`
+
+- `AT-001` **Effetto isolamento (von Restorff)** — Rendi distinto un solo elemento per schermata (CTA principale, piano consigliato, beneficio chiave) con una sola dimensione forte, senza farlo sembrare una pubblicità. `B`
+- `AT-002` **Cattura attentiva e salienza (bottom-up)** — Metti il massimo contrasto locale dove vuoi il primo sguardo (titolo, prodotto, CTA), togli contrasti forti dagli elementi secondari e verifica con test di 5 secondi. `B`
+- `AT-003` **Gaze cueing (lo sguardo guida lo sguardo)** — Se usi un volto, fallo guardare verso titolo, modulo o CTA invece che verso l'osservatore, e testa l'effetto su click e conversioni. `C`
+- `AT-004` **Cecità da disattenzione (inattentional blindness)** — Metti le informazioni chiave dentro il flusso del compito, con lo stile degli elementi già guardati; non affidarle a banner laterali durante form e checkout. `B`
+- `AT-005` **Banner blindness** — Non far sembrare annunci offerte, CTA e avvisi: evita riquadri decorati isolati, animazioni insistenti e posizioni da banner, integrandoli nello stile del contenuto. `B`
+- `AT-006` **Prima impressione in 50 ms** — Fai vincere la prima schermata prima della lettura con qualità visiva, ordine e coerenza con la categoria; verificala con test di 5 secondi. `B`
+- `AT-007` **Effetto estetica-usabilità** — Cura la qualità estetica della landing e soprattutto di form e checkout, ma senza usarla per coprire problemi gravi di usabilità. `B`
+- `AT-008` **Complessità visiva e prototipicità** — Tieni bassa la complessità visiva della prima schermata e una struttura riconoscibile per la categoria, con un solo elemento distintivo. `B`
+- `AT-009` **Lettura a scansione e F-pattern** — Metti le parole chiave all'inizio di titoli, elenchi e paragrafi e usa sottotitoli frequenti, elenchi e grassetti; non lasciare messaggi importanti a fine riga. `C`
+- `AT-010` **Attenzione selettiva, cocktail party e auto-rilevanza** — Usa elementi auto-rilevanti (nome, città, settore, ruolo, problema specifico) nel titolo per superare il filtro attentivo, senza personalizzazione invasiva. `B`
+- `AT-011` **Novità** — Per chi torna, cambia periodicamente il contenuto principale e ruota le creatività, mantenendo stabili navigazione ed elementi di marca. `C`
+- `AT-012` **I volti (e il testo) catturano lo sguardo** — Metti un volto dove vuoi il primo sguardo, orientato verso il messaggio; evita volti decorativi lontani dal CTA e usa un titolo chiaro. `B`
+- `AT-013` **Movimento e comparsa improvvisa** — Fai comparire o muovere un elemento (CTA, notifica, errore) in un momento preciso invece di animarlo all'infinito, rispettando prefers-reduced-motion. `B`
+- `AT-014` **Carico cognitivo** — Riduci ciò che il visitatore deve ricordare: niente confronti a memoria, prezzi già calcolati, passi numerati, un'idea per sezione, esempi concreti. `C`
+- `AT-015` **Limiti della memoria di lavoro (7±2, 4±1)** — Limita a 3–4 le opzioni o i benefici da confrontare insieme e non chiedere di ricordare informazioni tra un passo e l'altro del form. `A`
+- `AT-016` **Chunking** — Dividi il contenuto in blocchi titolati, raggruppa i campi del form per argomento e formatta numeri lunghi in gruppi sensati per il visitatore. `B`
+- `AT-017` **Legge di Hick-Hyman** — Riduci le opzioni dove serve velocità (menu, CTA della hero, checkout), evidenzia la raccomandata e spezza le scelte complesse in passi. `B`
+- `AT-018` **Legge di Fitts (principio)** — Rendi il CTA principale grande e vicino a dove sono già attenzione e pollice; rendi più piccole e lontane le azioni secondarie. `B`
+- `AT-019` **Principi della Gestalt (raggruppamento percettivo)** — Tieni prezzo, benefici e CTA di un piano nello stesso gruppo visivo, separa ciò che non è collegato e dai uno stile unico al CTA primario. `B`
+- `AT-020` **Superiorità delle immagini** — Associa ogni beneficio chiave a un'immagine concreta e specifica (prodotto in uso, risultato, cliente reale), evitando foto stock e icone astratte. `B`
+- `AT-021` **Effetto bizzarria** — Usa un solo elemento insolito e pertinente (immagine, metafora, titolo) per il messaggio chiave in una pagina ordinata; non rendere tutto strano. `C`
+- `AT-022` **Effetto concretezza** — Sostituisci concetti astratti con oggetti, numeri e scene concrete ("il preventivo arriva in 2 ore sul tuo telefono") e descrivi cosa fa il cliente dopo. `B`
+
+## SP · Social proof — `principles/SP-social-proof.md`
+
+- `SP-001` **Social proof: principio generale (Cialdini)** — Accompagna ogni promessa con la prova che altri hanno già compiuto quell'azione (recensioni, clienti, loghi, casi), vicino a prezzo, CTA e form, e testala in A/B. `B`
+- `SP-002` **Conformità di Asch e meta-analisi Bond & Smith** — Mostra che la maggioranza dei clienti sceglie X con 3-5 voci concordi; non lasciare in evidenza un dissenso senza risposta. `B`
+- `SP-003` **Norme descrittive vs ingiuntive (focus theory)** — Rendi saliente la norma descrittiva desiderata ("la maggior parte sceglie X"); se il comportamento comune è sbagliato non dirlo, usa la norma ingiuntiva. `A`
+- `SP-004` **Norme provinciali e asciugamani in hotel (Goldstein, Cialdini & Griskevicius 2008)** — Avvicina la norma al visitatore (settore, città, "chi ha visto questa pagina"), ma trattala come ipotesi: la replica non conferma il vantaggio della prossimità. `D`
+- `SP-005` **Replica Bohner & Schlüter: lezione metodologica** — Testa ogni messaggio normativo in A/B contro un buon messaggio standard, non contro l'assenza di messaggio, e misura prima il baseline. `B`
+- `SP-006` **Effetto boomerang e correttivo ingiuntivo (Schultz et al. 2007)** — Se mostri medie d'uso, aggiungi approvazione per chi supera la media; evita norme negative come "solo il 20% completa", scrivi "chi completa ottiene X". `B`
+- `SP-007` **Norme dinamiche: "sempre più persone…" (Sparkman & Walton 2017)** — Con numeri assoluti piccoli comunica il trend ("sempre più studi passano a X"), solo se vero e credibile. `B`
+- `SP-008` **MusicLab: la popolarità visibile crea disuguaglianza e imprevedibilità** — Ordina per popolarità e mostra i contatori per spingere i top seller e dare visibilità iniziale ai nuovi; evitalo se vuoi vendere la coda lunga. `B`
+- `SP-009` **Social influence bias e herding asimmetrico (Muchnik, Aral & Taylor 2013)** — Raccogli e mostra subito i primi segnali positivi (prime recensioni, rating, early access): innescano una cascata, mentre un primo negativo pesa meno. `B`
+- `SP-010` **Lettere fiscali con norma sociale: "9 su 10 pagano" (Hallsworth et al. 2017, BIT/HMRC)** — Nelle email di recupero scrivi che la maggior parte dei clienti simili ha già completato l'azione e che il lettore è tra i pochi mancanti, solo se vero. `A`
+- `SP-011` **Confronto con i vicini (Opower Home Energy Reports, Allcott 2011)** — Nei report d'uso mostra la posizione dell'utente rispetto a utenti simili per spingere chi usa poco; aspettati effetti piccoli ma scalabili. `A`
+- `SP-012` **Contesto emotivo: paura potenzia la social proof, il romanticismo la indebolisce (Griskevicius et al. 2009)** — Usa la popolarità per sicurezza, salute, finanza e B2B; per moda, regali romantici e lusso preferisci unicità ed evita "bestseller". `B`
+- `SP-013` **Recensioni e vendite: l'impatto asimmetrico delle 1 stella (Chevalier & Mayzlin 2006)** — Mostra le recensioni testuali e gestisci con priorità le 1 stella (risposta, risoluzione), perché spostano le vendite più delle 5 stelle. `B`
+- `SP-014` **Rating e fatturato: +1 stella Yelp = +5-9% ricavi (Luca 2011/2016)** — Per attività locali indipendenti chiedi sistematicamente recensioni, mostra il rating Google/Yelp sul sito e punta a superare le soglie di arrotondamento. `B`
+- `SP-015` **Le prime 5 recensioni: +270% di probabilità di acquisto (Spiegel / Askalidis & Malthouse)** — Prima di comprare traffico fai avere a ogni prodotto o servizio almeno 5 recensioni, concentrando la raccolta su chi ne ha 0-5 e sui prodotti costosi. `B`
+- `SP-016` **Rating ottimale sotto il 5: "too good to be true" (Maslowska et al. 2017)** — Non filtrare le negative per tenere 5,0: mostra media e numero ("4,6/5 su 1.240 recensioni"), perché un rating alto ma non perfetto è più credibile. `B`
+- `SP-017` **Volume vs valenza delle recensioni (meta-analisi)** — Mostra sempre il numero di recensioni accanto alla media, lavora sul volume per prodotti nuovi e riduci la dispersione risolvendo i problemi ricorrenti. `A`
+- `SP-018` **Le recensioni pesano di più su prodotti costosi e rischiosi** — Concentra recensioni, testimonianze e casi studio sulle offerte costose o poco note, mettendoli vicino al prezzo. `B`
+- `SP-019` **Badge "acquirente verificato"** — Etichetta le recensioni come "Acquisto verificato" e raccoglile con email post-ordine collegate all'acquisto. `C`
+- `SP-020` **Le recensioni negative aumentano la credibilità** — Non nascondere le negative: mostrale con risposta e filtro per stelle, purché restino una minoranza; nelle testimonianze includi un'obiezione superata. `C`
+- `SP-021` **Pubblicità negativa che aiuta i prodotti sconosciuti (Berger, Sorensen & Rasmussen 2010)** — Per brand nuovi cerca menzioni su media e creator anche critiche, perché aumentano la notorietà; per brand già noti gestisci attentamente la critica. `B`
+- `SP-022` **Risposte del titolare alle recensioni (Proserpio & Zervas 2017)** — Rispondi a tutte le recensioni in modo personalizzato e rapido, sulle piattaforme e sul sito, evitando le risposte-template. `B`
+- `SP-023` **Recency: recensioni recenti** — Raccogli recensioni in modo continuo, mostra le date, ordina per più recenti e aggiorna testimonianze e casi studio indicando mese o anno. `C`
+- `SP-024` **Coerenza del sentiment e gestione del dissenso** — Mostra più testimonianze che ripetono lo stesso beneficio chiave con parole diverse e raggruppale per tema, senza un'uniformità che sembri falsa. `C`
+- `SP-025` **Foto e video dei clienti (UGC visivo)** — Chiedi foto e video ai clienti nelle richieste di recensione e mostrali vicino alle foto ufficiali, soprattutto dove l'aspetto conta. `C`
+- `SP-026` **Video testimonianze** — Inserisci video testimonianze di 30-90 secondi (problema, scelta, risultato) vicino alla CTA, con sottotitoli, citazione testuale e lazy-load, solo se curate e credibili. `C`
+- `SP-027` **Testimonianze sulla landing e nel funnel** — Metti testimonianze forti nei punti di frizione (prezzo, form, checkout), abbinate all'obiezione della sezione e seguite dalla CTA; quelle mediocri danneggiano. `C`
+- `SP-028` **Badge "Bestseller" / "Più venduto" / "Il più popolare"** — Etichetta i 3-5 prodotti più venduti ("Più venduto", "Top 5") soprattutto per clienti nuovi; evitalo in contesti di distinzione o romantici. `B`
+- `SP-029` **"Trending", classifiche di popolarità e ordinamento per popolarità** — Aggiungi sezioni "Più popolari" o "In tendenza" con finestre brevi (24 ore-7 giorni) per far ruotare i prodotti, sapendo che concentrano le vendite. `B`
+- `SP-030` **La popolarità favorisce la nicchia (Tucker & Zhang 2011)** — Mostra i contatori di popolarità anche per offerte di nicchia, contestualizzando il numero nel segmento ("scelto da 340 studi dentistici"). `B`
+- `SP-031` **Backfire dei numeri bassi (negative social proof)** — Mostra i contatori solo sopra una soglia; sotto, sostituiscili con una testimonianza forte, un trend o una garanzia, e rimuovi condivisioni con conteggi bassi. `C`
+- `SP-032` **Contatori sociali ("social counts"): "X clienti", "X persone hanno acquistato"** — Mostra contatori reali ("X clienti", "X acquisti negli ultimi 7 giorni") vicino a prodotto e CTA, solo se il numero supera la soglia. `C`
+- `SP-033` **Notifiche di attività live ("Marco da Milano ha appena acquistato")** — Usa notifiche di attività live solo con eventi reali, bassa frequenza e mai nel checkout; senza volumi sufficienti evitale. `C`
+- `SP-034` **Casi studio con numeri** — Pubblica casi studio con cliente, problema, soluzione, risultato quantificato e citazione, mostrando 1-3 casi del segmento del visitatore; solo dati reali e autorizzati. `C`
+- `SP-035` **Specificità della testimonianza (obiezione → risultato)** — Raccogli testimonianze con tre domande (preoccupazione, cambiamento, risultato concreto) e mettile accanto alla sezione dove nasce l'obiezione che smontano. `C`
+- `SP-036` **Crescita degli utenti e milestone ("da 0 a 10.000 in 12 mesi")** — Mostra traiettoria di crescita e milestone reali ("+2.000 clienti questo trimestre"); non farlo se la crescita è in calo. `C`
+- `SP-037` **Loghi dei clienti ("Scelto da…")** — Inserisci una riga di loghi clienti riconoscibili dal target vicino all'hero o al prezzo; se i clienti sono poco noti usa testimonianze con foto. `C`
+- `SP-038` **"Unisciti a 10.000+ iscritti": prova nella newsletter e nei lead magnet** — Nel form newsletter scrivi "Unisciti a 12.400 [ruolo]" arrotondando per difetto, solo sopra soglia; con pochi iscritti punta su chi sono i lettori. `C`
+- `SP-039` **Somiglianza: "persone come te"** — Segmenta le testimonianze per persona o settore e mostra quelle simili al visitatore; se riveli l'identità del recensore, deve somigliare al target. `B`
+- `SP-040` **"Piano più scelto" / "Most popular" nel pricing** — Metti il badge "Più scelto" sul piano da vendere solo se è vero, con una micro-testimonianza, e testalo contro "Consigliato". `C`
+- `SP-041` **"Chi ha comprato questo ha comprato anche…"** — Aggiungi blocchi "Spesso acquistati insieme" su prodotto, carrello e thank-you page, solo con abbinamenti pertinenti. `C`
+- `SP-042` **Prova degli esperti vs prova dei pari** — Per prodotti tecnici, sanitari, finanziari o B2B complessi combina prova di esperti e di pari; per prodotti lifestyle usa pari, foto UGC e creator. `C`
+- `SP-043` **Volto e affidabilità percepita: foto dell'host (Ert, Fleischer & Magen 2016)** — Per personal brand e servizi mostra una foto del volto curata e affidabile vicino al nome e alla CTA. `B`
+- `SP-044` **Saggezza degli amici: cue sociali dai legami forti (Bakshy et al. 2012)** — Dove hai dati di rete usa segnali sociali dai contatti: referral con nome e foto di chi invita, "3 tuoi contatti usano X", colleghi dell'azienda. `A`
+- `SP-045` **Saggezza della folla minata dall'influenza sociale (Lorenz et al. 2011)** — Mostra il verdetto aggregato della folla ("9 su 10 lo consiglierebbero") per rendere la scelta più sicura; per feedback autentici non mostrare prima i risultati. `B`
+- `SP-046` **Stelle e rating vicino a CTA, titolo e annunci** — Mostra "★ 4,7 (1.284 recensioni)" cliccabile vicino a titolo, prezzo e CTA e attiva le store ratings negli annunci, solo con rating e volumi buoni. `C`
+- `SP-047` **Sezione Domande & Risposte (Q&A della community)** — Aggiungi una sezione Q&A sotto la scheda con risposte rapide di clienti verificati e del brand, e usa le domande per aggiornare copy e FAQ. `D`
+- `SP-048` **Menzioni sui media ("Come visto su…")** — Mostra una riga "Ne hanno parlato" con testate reali, meglio con una breve citazione e il link all'articolo. `C`
+- `SP-049` **Benchmark recensioni locali (BrightLocal Local Consumer Review Survey 2026)** — Per attività locali punta ad almeno 20 recensioni, rating ≥4,5 non perfetto, recensioni dell'ultimo mese e risposta a tutte; mostra il widget aggiornato. `C`
+- `SP-050` **Il passaparola è il formato più fidato (Nielsen Trust in Advertising)** — Porta il passaparola nel sito: testimonianze di persone vere, referral con il nome di chi invita, opinioni dei clienti in posizione centrale. `C`
+- `SP-051` **Ratings & reviews come primo fattore dichiarato d'acquisto (PowerReviews 2023)** — Integra recensioni native con testo obbligatorio nel form di raccolta, mostrale presto nella pagina e non filtrarle per stelle. `C`
+- `SP-052` **Endorsement di celebrità (meta-analisi Knoll & Matthes 2017)** — Usa celebrità solo con forte legame con categoria e target, preferendo l'endorsement implicito; in nicchie e B2B vale di più un nome noto del settore. `A`
+- `SP-053` **Influencer marketing e ads UGC (Leung et al. 2022)** — Scegli creator originali e affini al pubblico e riusa i loro contenuti come ads e UGC sulla landing, evitando fit o positività estremi. `B`
+- `SP-054` **"Wall of love" (muro di testimonianze)** — Crea una sezione o pagina "wall of love" con testimonianze reali, nome, foto e link ai post originali, prima del pricing o della CTA finale. `D`
+- `SP-055` **Testimonianza con nome, foto e ruolo** — Correda ogni testimonianza di foto reale, nome e cognome, ruolo, azienda o città e risultato; evita iniziali, anonimi e foto stock. `C`
+- `SP-056` **Messaggi di popolarità stile Booking.com ("X persone stanno guardando questa struttura")** — Nei siti di prenotazione mostra la popolarità recente ("prenotato 12 volte nelle ultime 24 ore") solo se riferita allo stesso prodotto e periodo. `D`
+- `SP-057` **Contatore della waitlist ("Sei il n. 4.218 in lista")** — In pre-lancio mostra il numero di iscritti in waitlist solo sopra soglia, poi la posizione in lista e il referral per salire. `D`
+- `SP-058` **Dimensione della community** — Mostra dimensione e attività reale della community (membri, partecipanti, domande risolte, screenshot autorizzati), non solo il numero di iscritti. `D`
+- `SP-059` **Autenticità contro prova falsa: segnali che rendono credibile la social proof** — Rendi credibile la prova sociale con badge verificati, date, nomi, foto reali, critiche visibili e widget terzi; mai testimonianze o notifiche inventate. `B`
+- `SP-060` **Unità / prova di tribù ("una di noi")** — Definisci il "noi" del target e usalo nella prova sociale ("fatto da fotografi, per fotografi"); per tribù diverse usa landing separate. `C`
+- `SP-061` **La folla visibile attira la folla (code, persone che guardano)** — Mostra la folla reale: iscritti a webinar ed eventi, foto di sale piene, code di lancio. `C`
+- `SP-062` **Rating aggregati di terze parti (Trustpilot, Google, widget)** — Incorpora il widget ufficiale di recensioni terze con media, numero e link vicino all'hero CTA e al checkout, solo se il rating è buono. `C`
+- `SP-063` **Herding nelle scelte online frenato dai commenti negativi (Huang & Chen 2006)** — Cura la prima recensione visibile: ordina per "più utili" con positive rappresentative in alto, mantieni il filtro per le negative e rispondi subito alle critiche. `C`
+
+## AU · Autorità e fiducia — `principles/AU-authority-trust.md`
+
+- `AU-001` **Principio di autorità** — Dichiara nei primi secondi chi sei, perché sei qualificato e chi ti ha già scelto, con il segnale accanto a CTA, prezzo e form. `B`
+- `AU-002` **Credenziali e titoli espliciti** — Indica titolo e credenziali pertinenti nel nome autore e nella bio vicino alla CTA, spiegando le sigle e linkando il registro quando esiste. `C`
+- `AU-003` **"Come visto su" / loghi media** — Mostra 3-5 loghi di testate rilevanti per il target sotto la hero, con link all'articolo e breve citazione; solo menzioni reali. `D`
+- `AU-004` **Premi e certificazioni** — Mostra premi e certificazioni con nome, anno, ente e link dove nasce il dubbio (sicurezza al checkout), senza eccedere con i badge. `B`
+- `AU-005` **Endorsement di esperti** — Usa citazioni firmate di esperti riconoscibili nella nicchia, con nome, ruolo, foto e motivo dell'approvazione; evita endorsement palesemente pagati. `C`
+- `AU-006` **Volto e storia del fondatore** — Mostra foto reale del fondatore, nome e 2-3 frasi di storia in home, About e vicino alla CTA dei servizi personali. `C`
+- `AU-007` **Firma autografa** — Metti una firma scansionata sotto garanzie, lettere di vendita e email di benvenuto, solo con tono personale o da direct response. `D`
+- `AU-008` **Anni di attività ("dal 19xx")** — Indica anni di attività con i lavori svolti ("3.214 progetti dal 2009") vicino a logo o hero; nei settori innovativi presentali come esperienza. `C`
+- `AU-009` **Indirizzo fisico e dati aziendali** — Metti indirizzo, P.IVA, ragione sociale e telefono nel footer di ogni pagina, più una pagina contatti con mappa e foto della sede. `C`
+- `AU-010` **Contatti visibili (telefono, email)** — Mostra telefono cliccabile, email e orari in header e checkout, solo se qualcuno risponde davvero. `C`
+- `AU-011` **Linee guida Stanford sulla credibilità web** — Usa le 10 linee guida Stanford come checklist di base: affermazioni verificabili, organizzazione reale, expertise, persone, contatti, aspetto professionale, aggiornamenti, zero errori. `C`
+- `AU-012` **"Design look": il giudizio di credibilità passa dall'aspetto** — Prima di aggiungere leve cura coerenza visiva e assenza di bug, con uno stile appropriato al settore. `B`
+- `AU-013` **Specificità e precisione dei numeri** — Usa numeri precisi e reali ("1.287 aziende", "-23,4%") invece di cifre tonde. `B`
+- `AU-014` **Verificabilità e terze parti** — Rendi verificabili le affermazioni: link a fonti, recensioni su piattaforme esterne, case study con link al cliente, certificazioni consultabili. `C`
+- `AU-015` **Ricerca originale e dati proprietari** — Pubblica ricerca originale o benchmark con metodo e campione solidi, citali in landing e rendi i grafici citabili con fonte. `D`
+- `AU-016` **Case study strutturati** — Struttura i case study con cliente nominato, numeri iniziali e finali, processo e citazione; segmentali per settore e mettili accanto alle obiezioni. `D`
+- `AU-017` **Effetto pratfall (l'errore umanizza i competenti)** — Solo dopo aver dimostrato competenza, ammetti un difetto minore e innocuo; mai su aspetti centrali della promessa. `C`
+- `AU-018` **Blemishing effect (una piccola dose di negativo)** — Aggiungi un difetto minore e plausibile alla fine della descrizione positiva, mai all'inizio; non funziona con lettori molto analitici. `B`
+- `AU-019` **Messaggi two-sided (ammettere i limiti)** — Ammetti i limiti e confutali subito ("Costiamo di più. Ecco perché"), su attributi secondari e mai sul cuore della promessa. `A`
+- `AU-020` **Segnali costosi (costly signals)** — Fai promesse costose che un concorrente scadente non potrebbe sostenere (garanzia lunga, prezzi pubblici, SLA con penali) e rendine visibile il costo. `B`
+- `AU-021` **Trasparenza operativa e labor illusion** — Mostra il lavoro reale: passaggi durante le attese, timeline del progetto, cosa succede dopo il form, preventivi scomposti; mai caricamenti finti. `A`
+- `AU-022` **Trust seal e sigilli di sicurezza** — Metti 1-2 sigilli di sicurezza riconoscibili accanto ai campi carta, non sparsi nella pagina; servono soprattutto a siti piccoli o nuovi. `C`
+- `AU-023` **Sicurezza percepita al checkout** — Racchiudi visivamente i campi carta con lucchetto e microcopy di rassicurazione ed elimina ogni bug di layout nel checkout. `C`
+- `AU-024` **Loghi dei metodi di pagamento** — Mostra i loghi dei metodi di pagamento accettati vicino al bottone d'acquisto e nel footer, solo quelli realmente disponibili. `C`
+- `AU-025` **Certezza della fonte (expert incerto, non-expert sicuro)** — Fai esprimere un'incertezza iniziale agli esperti e certezza ai clienti comuni nelle testimonianze, solo se gli argomenti sono forti. `B`
+- `AU-026` **Preferenza per il potenziale** — Senza storico comunica il potenziale dell'offerta affiancato da prove parziali; per decisioni ad alto rischio mostra invece risultati. `B`
+- `AU-027` **Aggiornamento e assenza di errori** — Mostra date di aggiornamento, controlla periodicamente link e refusi e rimuovi sezioni morte come blog abbandonati o eventi passati. `C`
+- `AU-028` **Messenger effect: "hard" e "soft"** — Scegli chi parla in base all'obiezione: messaggero hard (esperto, numeri) se il dubbio è la competenza, soft (cliente, fondatore) se è la cura. `C`
+- `AU-029` **Contenuti come prova di expertise (They Ask, You Answer)** — Pubblica contenuti su costi, problemi, confronti, recensioni e "migliori" con range reali, e linkali dalla landing vicino alle obiezioni. `C`
+- `AU-030` **Foto di persone reali, non stock** — Usa foto vere e di buona qualità di team, clienti, sede e lavoro in corso; elimina le immagini stock. `C`
+- `AU-031` **Calore e competenza (warmth/competence)** — Compensa l'asse che il tuo tipo di organizzazione perde: piccole realtà e non-profit aggiungono segnali di competenza, corporate e SaaS aggiungono calore. `B`
+- `AU-032` **"Professionale" o "ugly converts"** — Adatta la rifinitura del design a ciò che sembra credibile nella nicchia e testala; usa pagine grezze solo dove il pubblico è allergico al marketing. `C`
+- `AU-033` **Live chat e assistenza umana visibile** — Offri una chat con nome, foto, orari e tempi di risposta reali, proattiva su pricing e checkout; se è un bot dichiaralo e offri l'umano. `D`
+- `AU-034` **Numero di clienti e volumi** — Mostra numeri di clienti precisi con unità e periodo vicino alla CTA; se sono piccoli usa metriche di intensità come il tasso di rinnovo. `C`
+- `AU-035` **Benchmark e dati comparativi** — Confronta i tuoi risultati con benchmark pubblici citando sempre la fonte, mai con medie scelte ad arte. `D`
+- `AU-036` **Similarità e simpatia (liking)** — Mostra testimonianze di clienti simili al visitatore, riprendi il gergo della nicchia e crea pagine dedicate per segmento. `B`
+- `AU-037` **Abbigliamento, uniforme e segni di ruolo** — Fotografa il professionista nel suo contesto di competenza, con abbigliamento coerente al registro del brand. `C`
+- `AU-038` **Effetto alone dell'attrattività** — Cura foto di persone e prodotti ed estetica coerente, ma non contare sull'attrattività per comunicare onestà. `A`
+- `AU-039` **Rassicurazione privacy vicino al form ("niente spam")** — Vicino al form usa una garanzia privacy autorevole senza parole-rischio come "spam", oppure niente, e testala sempre. `C`
+- `AU-040` **Politica di reso visibile** — Riassumi la politica di reso in una riga vicino a "Aggiungi al carrello" e ripetila in carrello e checkout, con link alla policy. `C`
+- `AU-041` **Campione gratuito di competenza** — Offri un campione gratuito che risolva un pezzo reale del problema (mini-audit, prima sessione, tool) e mostri che resta un pezzo più grande. `D`
+- `AU-042` **Libri, talk e pubblicazioni** — Mostra libri, talk e pubblicazioni accanto alla bio (copertina, eventi, video), solo se di qualità. `C`
+- `AU-043` **Badge "verificato" e identità confermata** — Mostra badge di verifica sulle recensioni e profili verificati da enti credibili (Google Business, LinkedIn, marketplace). `D`
+- `AU-044` **Sigillo della garanzia** — Mostra un sigillo della garanzia con la durata in grande vicino a CTA e prezzo, linkato al testo completo, solo con una garanzia reale. `C`
+- `AU-045` **Fonte certa ed effetto sleeper** — Ripresenta credenziali e prove autorevoli nel momento della decisione (checkout, email di carrello abbandonato), non solo in home. `D`
+
+## SC · Scarsità e urgenza — `principles/SC-scarcity-urgency.md`
+
+- `SC-001` **Principio di scarsità (Cialdini)** — Comunica cosa è unico e cosa si perde non agendo, rendendo visibile e motivato ogni limite reale di tempo, quantità o accesso. `A`
+- `SC-002` **Commodity theory (Brock 1968)** — Rendi percepibile la restrizione per ottenere l'offerta (candidatura, posti, contenuti riservati), soprattutto per beni possedibili e non per commodity. `B`
+- `SC-003` **Meta-analisi Lynn (1991)** — Tratta la scarsità come leva di effetto piccolo e variabile: testala sempre invece di darla per scontata. `A`
+- `SC-004` **Meta-analisi Barton, Zlatevska, Oppewal (2022): quale scarsità per quale prodotto** — Scegli la fonte di scarsità: utilitari → domanda; esperienze ed edonici → offerta; alto coinvolgimento → offerta o tempo; landing da ads → offerta; poi verifica in A/B. `A`
+- `SC-005` **Esperimento dei biscotti (Worchel, Lee, Adewole 1975)** — Mostra la dinamica dello stock ("ieri 40, oggi 6") e motiva la scarsità con la domanda reale ("ultime 3 edizioni sold out"). `B`
+- `SC-006` **Scarsità da domanda vs da offerta** — Per prodotti utilitari e acquirenti incerti usa scarsità da domanda; per lusso, edizioni ed esperienze usa scarsità da offerta. `B`
+- `SC-007` **Quantità limitata vs tempo limitato (Aggarwal, Jun, Huh 2011)** — Preferisci "ultimi 12 posti" a "fino a domenica", soprattutto per brand simbolici; nei drop fisici attento alla competizione aggressiva. `B`
+- `SC-008` **Reattanza psicologica (Brehm 1966)** — Formula la scarsità come perdita di un'opzione, non come comando, con limiti moderati e un'uscita dichiarata come la waitlist. `B`
+- `SC-009` **FOMO (Fear of Missing Out)** — Mostra cosa gli altri stanno già ottenendo insieme al limite d'accesso, soprattutto in lanci, drop e cohort sui canali social. `D`
+- `SC-010` **Octalysis: Core Drive 6 (Scarcity & Impatience) e 8 (Loss & Avoidance)** — Usa meccaniche di attesa e perdita (streak, accesso a tappe, prezzo bloccato che decade) sempre bilanciate da senso e progresso. `C`
+- `SC-011` **Scadenze e procrastinazione (Ariely & Wertenbroch 2002)** — Dai una scadenza a ogni offerta, ma non citare Ariely & Wertenbroch come prova: l'articolo è ritrattato. `D`
+- `SC-012` **Scadenze brevi battono scadenze lunghe (Shu & Gneezy 2010)** — Usa scadenze brevi per coupon, trial, bonus e call gratuite ("entro 7 giorni"), salvo acquisti che richiedono organizzazione o approvazioni. `B`
+- `SC-013` **Effetto scadenza: il picco prima della chiusura** — Intensifica email, banner e retargeting nelle ultime 24-48 ore prima della chiusura e non prorogare le scadenze. `B`
+- `SC-014` **Le restrizioni segnalano un buon affare** — Aggiungi limiti per cliente o di validità alle promozioni ("max 4 per cliente") per segnalare un buon affare, evitando limiti troppo severi. `B`
+- `SC-015` **Fresh start effect e urgenza da calendario** — Fai coincidere aperture, scadenze e partenze con landmark temporali (lunedì, inizio mese, nuovo anno), soprattutto per obiettivi aspirazionali. `B`
+- `SC-016` **Countdown timer reale** — Mostra un countdown solo con una scadenza vera e cambia davvero l'offerta allo scadere; mai timer che si resettano. `C`
+- `SC-017` **Countdown evergreen per utente (Deadline Funnel)** — Assegna una finestra d'offerta personale sincronizzata su email, pagina e checkout, e alla scadenza reindirizza a prezzo pieno o waitlist. `D`
+- `SC-018` **Timer di prenotazione del carrello** — Usa il timer del carrello solo dove blocchi davvero inventario (biglietti, posti, slot) e libera l'inventario allo scadere. `D`
+- `SC-019` **Indicatore di stock basso ("Solo 3 rimasti")** — Mostra "Solo 3 rimasti" solo sotto soglia, sulla variante selezionata e legato allo stock reale, non su quasi tutti i prodotti. `C`
+- `SC-020` **Messaggi di alta domanda ("Molto richiesto", "Venduto N volte oggi")** — Mostra messaggi di alta domanda reali e specifici ("prenotato 14 volte in 24 ore"), legati alle date scelte e con cancellazione gratuita nelle prenotazioni. `B`
+- `SC-021` **"X persone stanno guardando" (visitatori concorrenti)** — Mostra "X persone stanno guardando" solo con traffico alto e dati reali, meglio se abbinato allo stock basso. `D`
+- `SC-022` **Scarsità nelle prenotazioni (pattern Booking.com)** — Per servizi a capacità limitata mostra disponibilità residua per data, popolarità recente e cancellazione gratuita come contrappeso al rischio. `D`
+- `SC-023` **Posti limitati e cohort** — Per cohort limitate mostra posti residui reali con data d'inizio e motivo del limite; alla chiusura rimanda alla cohort successiva. `B`
+- `SC-024` **Limite per cliente ("Max 2 a persona")** — Su promozioni o drop imposta un limite per ordine; un limite moderatamente alto spinge ad acquistare più unità. `B`
+- `SC-025` **Slot cliente limitati per servizi e consulenza** — Per consulenze dichiara la capacità reale ("3 nuovi progetti al mese") e mostra la prima data disponibile invece di "contattaci". `C`
+- `SC-026` **Edizioni limitate e drop (modello Supreme)** — Organizza drop con calendario fisso, quantità dichiarate, anteprima alla lista e pagina sold-out verso la lista; evitali in contesti ansiogeni. `B`
+- `SC-027` **Flash sale** — Fai flash sale brevi a orario fisso con stock dichiarato e countdown reale, senza ripeterle così spesso da togliere urgenza. `D`
+- `SC-028` **Waitlist e invite-only** — Usa "richiedi accesso" con posizione in lista visibile, salti per i referral e onboarding a scaglioni, solo se esiste domanda latente. `C`
+- `SC-029` **Offerte su candidatura (application-only)** — Per offerte premium con domanda superiore alla capacità sostituisci "Acquista" con "Candidati", con domande qualificanti e criteri reali. `D`
+- `SC-030` **Esclusività e accesso riservato** — Riserva prezzi, contenuti o accesso anticipato a iscritti e clienti, evitando l'esclusività in contesti di paura o incertezza. `B`
+- `SC-031` **Bonus a scadenza (fast action bonus)** — Offri un bonus di valore autonomo a chi compra entro una data e rimuovilo davvero dalla pagina alla scadenza. `C`
+- `SC-032` **Lancio con apertura/chiusura del carrello (Product Launch Formula)** — Struttura il lancio: raccolta lista, contenuti di valore, apertura carrello, reminder, ultime 24 ore, chiusura vera e waitlist. `C`
+- `SC-033` **Early-bird pricing** — Pubblica scaglioni early-bird per data o quantità con il prezzo successivo visibile, solo se il prezzo sale davvero. `C`
+- `SC-034` **Effetto sold-out e prodotti esauriti adiacenti** — Lascia visibili le varianti esaurite con "avvisami" e mostra quanto in fretta sono finite le edizioni precedenti. `B`
+- `SC-035` **Cut-off di spedizione ("Ordina entro 2 h per riceverlo domani")** — Mostra il tempo residuo al cut-off con la data di consegna prevista in scheda, carrello e checkout, solo se la consegna è rispettata. `C`
+- `SC-036` **Scarsità artificiale: efficacia vs credibilità** — Usa solo limiti che reggono alla verifica (stock, date, capacità, prezzi reali); dove non esistono usa bonus a scadenza o cut-off, mai numeri inventati. `B`
+- `SC-037` **Aspettativa di scarsità come moderatore (Mukherjee & Lee 2016)** — Prima di dire "ultimi pezzi" rendi plausibile la scarsità (artigianale, numerata, stagionale); per prodotti abbondanti usa urgenza di prezzo o bonus. `B`
+- `SC-038` **La scarsità aumenta lo scrutinio, non solo l'impulso** — Affianca ogni scadenza agli argomenti più forti dell'offerta (prova, garanzia, risultato) e non usarla per coprire un'offerta debole. `C`
+- `SC-039` **Costo di UX e fiducia dei cue di scarsità (Tuncer et al. 2023)** — Quando testi timer e messaggi di stock misura anche resi, riacquisti e recensioni, e limita i cue ai punti dove la scarsità è reale. `B`
+- `SC-040` **Quando la scarsità si ritorce: B2B, bassa fiducia, alto rischio** — In B2B usa urgenze del cliente (budget, scadenze normative) e blocco prezzo; con brand nuovi costruisci prima fiducia e abbina la scadenza a una garanzia. `C`
+- `SC-041` **Emozione di contesto: paura vs desiderio romantico (Griskevicius 2009)** — Abbina la leva al contesto emotivo: social proof per sicurezza, salute e crisi; scarsità ed esclusività per desiderio, regali, moda e lusso. `B`
+- `SC-042` **Annuncio di aumento di prezzo** — Annuncia data e motivo dell'aumento di prezzo e offri di bloccare il prezzo attuale a chi si iscrive prima; poi aumentalo davvero. `D`
+- `SC-043` **Urgenza nel copy ("oggi", "ora", "subito")** — Usa CTA con riferimento temporale e beneficio immediato ("Inizia oggi") e specifica cosa si perde rimandando, meglio con una scadenza reale. `C`
+- `SC-044` **Codici sconto a scadenza** — Invia codici sconto univoci con scadenza di 48-72 ore e reminder alla vigilia, mostrando la scadenza nel checkout. `B`
+- `SC-045` **Urgenza stagionale e di calendario** — Aggancia le scadenze a date esterne specifiche del tuo servizio (consegna prima di Natale, fine anno fiscale, stagione), non a urgenze generiche. `B`
+- `SC-046` **Differenze culturali e individuali nella sensibilità alla scarsità** — Usa la scarsità con pubblici poco esperti o che vogliono chiudere la scelta; con esperti punta sugli attributi e testa per mercato. `B`
+- `SC-047` **Effetto "terza persona" negli appelli di scarsità (Eisend 2008)** — Rendi esplicito che altri reagiranno all'offerta ("i posti finiscono in poche ore"), solo se documentato, combinandolo con prova sociale. `B`
+- `SC-048` **Evidenza A/B su urgenza e scarsità: cosa sappiamo davvero** — Testa l'urgenza per pattern (countdown reale, cut-off di consegna, barre di disponibilità) e misura ordini, resi e retention, non solo click. `C`
+- `SC-049` **Stock-out che respingono (Fitzsimons 2000)** — Segnala l'esaurimento prima della scelta, non al checkout, e offri subito un'alternativa simile o un avviso di ritorno. `B`
+- `SC-050` **Stack di urgenza credibile per landing (checklist operativa)** — Costruisci l'urgenza così: fonte giusta, ragione, dettaglio specifico, dinamica, prova di domanda, garanzia, reminder a -24 ore, scadenza mantenuta, poi waitlist. `B`
+
+## PR · Prezzo e offerta — `principles/PR-pricing-offer.md`
+
+- `PR-001` **Ancoraggio di prezzo (ancora alta per prima)** — Mostra per prima l'opzione o il numero più alto (premium, valore dello stack, costo del problema), soprattutto se il prezzo di mercato non è noto; l'ancora deve restare plausibile. `B`
+- `PR-002` **Prezzo di riferimento barrato ("era / ora")** — Mostra il prezzo pieno barrato accanto a quello attuale ed esplicita il risparmio, soprattutto per sconti grandi; per sconti piccoli valuta di omettere il riferimento. `A`
+- `PR-003` **Ancore incidentali (prezzi non correlati vicini)** — Circonda l'offerta di riferimenti più costosi (prodotti premium, costo di agenzia o assunzione) prima del tuo prezzo; effetto debole se il cliente conosce bene il mercato. `B`
+- `PR-004` **Prezzo di riferimento: come si forma** — Fornisci attivamente il prezzo di riferimento (alternativa costosa, prezzo storico, costo per risultato); evita promozioni continue e prezzi bassi accanto al prodotto principale. `B`
+- `PR-005` **Decoy / dominanza asimmetrica** — Usa un piano esca simile al target ma chiaramente peggiore solo in tabelle con attributi numerici confrontabili; non contarci su prodotti scelti a occhio. `D`
+- `PR-006` **Decoy a prezzo identico (caso The Economist)** — Affianca al piano target un'opzione allo stesso prezzo con meno contenuti, senza renderla troppo evidente; trattala come ipotesi da testare, non come leva garantita. `D`
+- `PR-007` **Effetto compromesso ed extremeness aversion** — Metti il piano da vendere al centro di tre; per alzare lo scontrino aggiungi un'opzione più cara sopra o togli la più piccola, specie con acquirenti B2B incerti. `B`
+- `PR-008` **Good-better-best (tre livelli)** — Struttura tre piani con differenze nette nominate per risultato: base come ingresso, intermedio come target col miglior rapporto valore/prezzo, top come ancora; evita troppi piani. `C`
+- `PR-009` **Effetto center-stage** — Metti il piano target al centro della tabella e rinforzalo con un'etichetta di popolarità; funziona di più con chi è indeciso o compra per altri. `B`
+- `PR-010` **Piano consigliato / "più scelto"** — Metti un badge "Più scelto" o "Consigliato per…" e il CTA più forte sul piano target, motivandolo con dati reali; senza motivazione sembra una spinta commerciale. `D`
+- `PR-011` **Opzione "non scegliere" e scelta dei piani** — Riduci l'attrattiva di "non scegliere" con un piano raccomandato chiaro, un decoy evidente e una garanzia, invece di affidarti solo al piano di mezzo. `B`
+- `PR-012` **Ordine dei prezzi: dal più caro al più economico** — Ordina i prezzi dal più caro al più economico (premium a sinistra o in alto), solo dove il cliente associa prezzo e qualità; combina con target al centro. `B`
+- `PR-013` **Prezzi che finiscono in 9 (charm pricing)** — Usa prezzi in 9 o ,99 su prodotti di fascia media/bassa dove conta la convenienza; evitali su lusso e qualità e dove ci sono già segnali di sconto. `A`
+- `PR-014` **Left-digit effect** — Scendi sotto la soglia della cifra di sinistra (€99 invece di €100, €1.990 invece di €2.000); inutile se la prima cifra non cambia. `B`
+- `PR-015` **Right-digit effect negli sconti** — Se prezzo pieno e scontato hanno la stessa prima cifra, scegli cifre di destra basse (€23→€21) per far sembrare lo sconto maggiore, quando conta più del prezzo basso. `B`
+- `PR-016` **Facilità di calcolo della differenza** — Nei confronti di prezzo usa coppie con sottrazione facile (€100→€80) o scrivi direttamente il risparmio; riserva il 9 al prezzo che deve sembrare piccolo. `B`
+- `PR-017` **Distanza fisica tra prezzo pieno e scontato** — Separa orizzontalmente prezzo barrato e prezzo scontato invece di affiancarli stretti; la distanza verticale non aiuta. Effetto piccolo, da laboratorio. `B`
+- `PR-018` **Congruenza visiva: prezzo scontato più piccolo** — Scrivi il prezzo scontato in corpo più piccolo del prezzo pieno barrato quando vuoi comunicare convenienza, mantenendolo comunque facile da trovare. `B`
+- `PR-019` **Prezzi tondi vs prezzi precisi** — Usa prezzi tondi per acquisti emotivi, lusso, regali ed esperienze; usa prezzi precisi per acquisti razionali e preventivi o proposte B2B negoziabili. `B`
+- `PR-020` **Prezzi "corti" a voce: niente virgole e centesimi** — Scrivi i prezzi senza centesimi inutili e senza decimali a zero (€1499, non €1.499,00), soprattutto sui prezzi alti; trasferibilità all'italiano non testata. `B`
+- `PR-021` **Rimozione del simbolo di valuta** — Togli il simbolo di valuta da listini e tabelle solo dove la valuta è già dichiarata altrove; sul web evita ambiguità che creano attrito. `C`
+- `PR-022` **Ordine prezzo/quantità nei pacchetti** — Nei pacchetti grandi con prezzo unitario difficile da calcolare scrivi prima la quantità poi il prezzo ("12 sessioni a €590"); inutile con pacchetti piccoli. `B`
+- `PR-023` **Valutabilità: "less is better"** — Su landing a prodotto singolo presenta l'offerta come completa e "tutto incluso" ed evita bonus deboli che la diluiscono; nei confronti affiancati l'effetto si inverte. `B`
+- `PR-024` **Toggle mensile/annuale con risparmio esplicito** — Mostra un toggle mensile/annuale con l'annuale come "€X/mese fatturato annualmente" e risparmio esplicito; scegli il default in base all'obiettivo: cassa e retention o conversione. `B`
+- `PR-025` **Pennies-a-day (riformulazione temporale)** — Accanto al prezzo annuale o una tantum scrivi l'equivalente giornaliero accostato a una spesa banale, solo se l'importo giornaliero risulta davvero piccolo. `B`
+- `PR-026` **Tempistica del pagamento e consumo** — Per abbonamenti dove l'uso guida il rinnovo, preferisci pagamenti più frequenti o ricorda il valore vicino al rinnovo; nei piani annuali programma attivazioni e richiami di valore. `B`
+- `PR-027` **Prezzo partizionato** — Separa prezzo base e supplementi (setup, spedizione) quando il supplemento è piccolo, il prezzo alto e il totale non mostrato vicino; evita supplementi percepiti come ingiusti. `A`
+- `PR-028` **Partizionare per far notare i benefici** — Prezza separatamente solo i componenti ad alto valore percepito e tieni basso il prezzo delle voci "dovute" come spedizione o commissioni. `B`
+- `PR-029` **Drip pricing (costi rivelati durante il funnel)** — Valuta che rivelare costi durante il funnel alza la spesa per transazione ma aumenta l'abbandono e riduce la soddisfazione; scegli consapevolmente in base a dove perdi di più. `B`
+- `PR-030` **Costi extra e totale visibile (abbandono)** — Se l'obiettivo è completare il checkout, mostra spedizione e tasse presto o includile nel prezzo e permetti di calcolare il totale prima del checkout. `C`
+- `PR-031` **Soglia di spedizione gratuita** — Fissa la soglia di spedizione gratuita poco sopra lo scontrino medio, mostra in carrello quanto manca e suggerisci articoli di quel valore. `D`
+- `PR-032` **Effetto prezzo zero ("gratis")** — Rendi gratuito un elemento (spedizione, primo mese, setup, audit) invece di scontare poco tutto; misura la qualità dei lead, perché il gratis attira anche bassa intenzione. `B`
+- `PR-033` **Freemium** — Traccia il confine del piano gratuito su feature o uso, con un assaggio del premium, solo se il costo marginale è basso e il prodotto si spiega da solo. `C`
+- `PR-034` **Free trial** — Offri un trial breve se il valore emerge presto, comunicando scadenza e cosa si perde; evitalo se il prodotto richiede un setup lungo. `C`
+- `PR-035` **Reverse trial** — Fai partire i nuovi utenti con il premium a tempo e poi declassali al free spiegando cosa perdono, solo se le feature premium vengono usate davvero nel trial. `C`
+- `PR-036` **Price bundling** — Proponi bundle "tutto incluso" o misti (pezzi singoli o bundle a prezzo inferiore alla somma) per kit, corsi e pacchetti di servizi. `C`
+- `PR-037` **Bundling e consumo (transaction decoupling)** — Usa il bundle per vendere, ma dopo l'acquisto ricollega costo e componenti ("hai già pagato 4 sessioni: prenota la prossima") per sostenere uso e rinnovi. `B`
+- `PR-038` **Unbundling (scomporre per abbassare l'ingresso)** — Scomponi l'offerta in "a partire da €X" più moduli aggiuntivi per abbassare l'ingresso, evitando troppe opzioni e add-on ovvi che sembrano trappole. `D`
+- `PR-039` **Sconto percentuale vs assoluto (rule of 100)** — Esprimi lo sconto in percentuale sotto €100 e in euro sopra €100; per servizi high-ticket scrivi sempre il risparmio in euro. Euristica pratica. `C`
+- `PR-040` **Bonus (più prodotto) vs sconto (meno prezzo)** — Per prodotti utilitari o "virtuosi" (formazione, strumenti, salute) offri bonus o più quantità; per prodotti edonici o "vizio" offri lo sconto. `B`
+- `PR-041` **BOGO e sconti di quantità** — Proponi sconti di quantità o pacchetti ("10 sessioni al prezzo di 8") mostrando il prezzo unitario, solo per prodotti accumulabili o a consumo flessibile. `D`
+- `PR-042` **Parola "saldo/offerta" accanto al prezzo** — Etichetta "offerta" o "prezzo speciale" solo pochi prodotti target, dove i clienti non conoscono i prezzi; usata troppo perde efficacia. `B`
+- `PR-043` **Garanzia del prezzo più basso (price matching)** — Aggiungi una garanzia del prezzo più basso ("ti rimborsiamo la differenza") per prodotti confrontabili; inutile su prodotti esclusivi. `C`
+- `PR-044` **Dolore di pagare (pain of paying)** — Riduci la salienza del pagamento con metodi salvati, addebito automatico, rate, simboli monetari ridotti e importi inquadrati come piccoli, pensando soprattutto ai clienti più restii. `B`
+- `PR-045` **"Una piccola commissione": minimizzare a parole** — Usa minimizzatori a parole ("una piccola quota di €5") sull'importo che crea attrito, come spedizione, setup o upgrade; effetto atteso soprattutto sui clienti parsimoniosi. `C`
+- `PR-046` **Metodo di pagamento: carta e strumenti "disaccoppiati"** — Offri e mostra carte, wallet e crediti prepagati, con i loghi dei metodi di pagamento vicino al CTA. `B`
+- `PR-047` **Rate e Buy Now Pay Later** — Mostra "o 3 rate da €X senza interessi" vicino al prezzo e integra BNPL; per servizi high-ticket offri un piano di pagamento interno. `B`
+- `PR-048` **Piano di pagamento interno con sovrapprezzo** — Offri il pagamento rateale interno con piccolo sovrapprezzo come alternativa al pagamento unico, evidenziando il risparmio del saldo unico; evita sovrapprezzi alti. `C`
+- `PR-049` **Contabilità mentale e valore di transazione** — Crea valore di transazione (riferimento, sconto, bonus) e sposta l'acquisto in un conto mentale generoso ("investimento", "budget formazione", "fattura detraibile"). `B`
+- `PR-050` **Sunk cost e prepagato** — Chiedi un piccolo pagamento o acconto prima di erogare servizi a rischio di abbandono, scalandolo dal progetto; per i rinnovi usa "non perdere i progressi". `B`
+- `PR-051` **Prezzo come segnale di qualità** — Non sottoprezzare servizi la cui qualità non si vede prima dell'acquisto ed evita sconti profondi sui prodotti "di efficacia"; posiziona il premium come vero prodotto. `A`
+- `PR-052` **Prestige pricing e prezzi tondi nel lusso** — Nel lusso usa prezzi tondi senza decimali, nessun badge di sconto e nessuna rata in evidenza; evitalo dove il pubblico cerca convenienza. `B`
+- `PR-053` **Aumento di prezzo annunciato** — Annuncia un aumento di prezzo con data o scaglioni early bird e rispetta sempre la scadenza, altrimenti perdi credibilità ai lanci successivi. `D`
+- `PR-054` **Equità percepita del prezzo** — Quando alzi un prezzo spiegane il motivo, presentalo come riduzione di uno sconto ed evita prezzi dinamici visibili ai clienti abituali. `B`
+- `PR-055` **Pay what you want (PWYW)** — Usa il pay-what-you-want con prezzo suggerito e minimo, meglio se legato a una causa, solo con costi marginali bassi; può ridurre il numero di acquirenti. `A`
+- `PR-056` **Abbonamento vs acquisto una tantum** — Per prodotti a valore continuo proponi l'abbonamento come opzione principale e l'una tantum come ancora alta; evitalo su prodotti a uso sporadico. `B`
+- `PR-057` **Pricing basato sul valore** — Quantifica il risultato per il cliente e mostra il calcolo in pagina (calcolatore ROI) con prove credibili; senza prove il ROI dichiarato viene scontato. `C`
+- `PR-058` **WTP prima di costruire (Monetizing Innovation)** — Valida la disponibilità a pagare prima di costruire con pre-vendite o waitlist a prezzo reale, non con sondaggi dichiarativi che la gonfiano. `C`
+- `PR-059` **Van Westendorp Price Sensitivity Meter** — Usa Van Westendorp solo per scegliere quali prezzi testare, dopo aver spiegato l'offerta; misura percezioni dichiarate, non comportamento. `C`
+- `PR-060` **Localizzazione del prezzo e PPP** — Localizza prezzi in valuta locale e, nei mercati a basso reddito, applica sconti per potere d'acquisto, considerando rischi di arbitraggio e iniquità percepita. `D`
+- `PR-061` **Pricing a pilota (pilot pricing)** — Proponi un pilota a prezzo definito scalabile dal progetto completo, con criteri di successo e prezzo pieno dichiarati subito per non ancorare in basso. `D`
+- `PR-062` **Retainer vs progetto** — Offri progetto a prezzo fisso come ancora e retainer con vantaggi concreti; proponi il retainer alla consegna del progetto, con deliverable visibili. `D`
+- `PR-063` **Servizi "productized" a prezzo fisso** — Presenta i servizi come 2-3 pacchetti con nome, incluso/escluso, tempi, prezzo fisso e CTA diretta; per enterprise molto diversi resta la proposta su misura. `C`
+- `PR-064` **Loyalty pricing e prezzo per clienti esistenti** — Premia i clienti esistenti con prezzo bloccato, sconti membri o crediti, senza sconti fedeltà così alti da abbassare il riferimento per tutti. `D`
+- `PR-065` **Value Equation (Hormozi)** — Fai servire a ogni sezione una leva di valore: risultato più grande, prove e garanzie, risultati rapidi, meno sforzo; evita promesse non credibili. `C`
+- `PR-066` **Grand Slam Offer** — Costruisci l'offerta elencando gli ostacoli, trasformandoli in soluzioni con un veicolo, togliendo ciò che costa molto e vale poco, poi aggiungi bonus, garanzia, urgenza, nome. `C`
+- `PR-067` **Prezzo premium per scelta ("Charge what it's worth")** — Posizionati come opzione più cara e giustificalo con un'offerta superiore e differenze tangibili; aggiungi valore invece di scontare. `C`
+- `PR-068` **Lista ostacoli → soluzioni come struttura dell'offerta** — Inserisci una sezione "cosa ti blocca → cosa include l'offerta per risolverlo", legando ogni componente a un ostacolo esplicito. `C`
+- `PR-069` **Value stack ("la pila")** — Prima del prezzo mostra lo stack: componenti con valore, totale, poi prezzo di oggi; usa valori credibili ancorati a prezzi reali, soprattutto in B2B. `C`
+- `PR-070` **Naming dell'offerta (MAGIC)** — Dai all'offerta un nome con gancio, destinatario, risultato, tempo e formato ("Sprint Clienti 30 giorni per studi dentistici"); evita l'hype nei mercati B2B conservativi. `C`
+- `PR-071` **Bonus** — Aggiungi bonus con nome e valore che risolvono ciascuno un ostacolo specifico, eventualmente a tempo; elimina i bonus deboli che sembrano riempitivo. `C`
+- `PR-072` **Irresistible Offer (Joyner)** — Costruisci un'offerta ad alto ROI riassunta in una riga, spiega perché è così conveniente e chiedi l'acquisto più volte nella pagina. `C`
+- `PR-073` **Order bump** — Aggiungi sotto il form di pagamento una casella order bump con un complemento correlato a piccolo prezzo che accresce il risultato. `C`
+- `PR-074` **Upsell, downsell, cross-sell: logica di prezzo** — Dopo l'acquisto proponi upsell (versione più completa), downsell (meno componenti o rate) e cross-sell coerenti con la WTP rivelata, senza sequenze troppo lunghe. `C`
+- `PR-075` **Value ladder** — Organizza le offerte in una scala di gradini, ognuno con valore proprio che introduce il successivo, evitando salti di prezzo troppo grandi. `C`
+- `PR-076` **Tripwire / offerta low-ticket di ingresso** — Proponi un prodotto d'ingresso specifico e rapido da €7-€47 seguito subito dall'upsell all'offerta core, senza ancorare troppo in basso il brand. `C`
+- `PR-077` **Livelli DIY / DWY / DFY** — Presenta tre livelli fai-da-te, fatto-con-te e fatto-per-te con prezzi in multipli e il livello intermedio come consigliato, distanziando bene i prezzi. `C`
+- `PR-078` **Godfather Offer (Suby)** — Combina stack, bonus, garanzia e scarsità solo con una ragione esplicita e credibile per l'offerta ("cerchiamo 10 casi studio nel settore X"). `C`
+- `PR-079` **Mostrare il prezzo vs "contattaci"** — Mostra i prezzi o almeno "a partire da", fasce o esempi; se su misura spiega da cosa dipende; lascia "contattaci" solo al tier enterprise. `C`
+- `PR-080` **Tempistica del prezzo in sales page e VSL** — Nelle pagine lunghe metti il prezzo dopo problema, prova e stack, seguito da garanzia e CTA, con link "vai al prezzo"; nelle pagine prezzi SaaS mostralo subito. `B`
+- `PR-081` **Ancora del costo dell'inazione e ROI** — Mostra il costo dell'inazione o il ROI con calcolo esplicito, meglio con input del visitatore e confronto con le alternative; evita calcoli gonfiati. `C`
+- `PR-082` **Garanzia come componente dell'offerta** — Inserisci la garanzia nello stack con nome e condizioni chiare, posizionandola accanto al prezzo e al CTA. `C`
+- `PR-083` **Scarsità e urgenza dentro l'offerta** — Inserisci nell'offerta scarsità e urgenza solo se reali: posti limitati per capacità, coorti con data, bonus a scadenza, prezzo che sale. `C`
+- `PR-084` **Framing con "solo" e importi minimizzati** — Usa "solo €X" o "tutto questo per €X" su prezzi percepibili come bassi; su prezzi chiaramente alti suona falso. `D`
+- `PR-085` **Numero di piani e choice overload** — Limita i piani a 2-4 che differiscono su una dimensione principale, con tabella ordinata e piano consigliato, soprattutto con visitatori incerti e opzioni non allineabili. `B`
+- `PR-086` **Prezzi che finiscono in 7** — Tratta i prezzi in 7 come ipotesi da testare contro 9 e 0, senza aspettarti un effetto dimostrato. `D`
+- `PR-087` **Prezzo per unità e metrica di prezzo** — Mostra il prezzo per unità con una metrica percepita come equa e che cresce col beneficio (utente, sessione); evita metriche che penalizzano l'uso. `C`
+- `PR-088` **Assortimento con taglia grande aggiunta (alzare il default)** — Aggiungi un piano premium sopra l'attuale top per spostare le scelte verso l'alto ed elimina il piano più piccolo se ha margini bassi. `B`
+
+## RR · Inversione del rischio — `principles/RR-risk-reversal.md`
+
+- `RR-001` **Principio di inversione del rischio** — Individua il rischio specifico che blocca il buyer e neutralizzalo vicino a prezzo e CTA con linguaggio concreto, soprattutto per servizi e venditori sconosciuti. `B`
+- `RR-002` **Garanzia "soddisfatti o rimborsati" incondizionata** — Offri un rimborso incondizionato in una frase ("entro 30 giorni, senza domande, basta un'email") accanto a prezzo, CTA e checkout. `B`
+- `RR-003` **Garanzia condizionata** — Lega la garanzia a condizioni chiare e verificabili che i clienti migliori già rispettano, evitando condizioni vessatorie. `C`
+- `RR-004` **Garanzia di risultato (performance guarantee)** — Scrivi "se non ottieni [risultato] entro [tempo], noi [conseguenza]" con una misura verificabile, solo se controlli le variabili del risultato. `C`
+- `RR-005` **Garanzia "meglio del rimborso"** — Offri rimborso più bonus da tenere solo se il bonus ha basso costo marginale, calcolando il costo sul tuo tasso di rimborso reale. `D`
+- `RR-006` **Rimborso doppio (double-your-money-back)** — Usa il rimborso doppio, condizionato al risultato, solo se hai già fiducia o prova sociale forte; con brand sconosciuti sembra una truffa. `D`
+- `RR-007` **Anti-garanzia ("tutte le vendite sono definitive")** — Dichiara "nessun rimborso" con una ragione solo per offerte high-ticket con forte autorità, prova sociale e call di qualificazione. `C`
+- `RR-008` **Garanzia implicita** — Proponi modelli a percentuale sui risultati o pay-per-show presentandoli come garanzia, solo con risultati misurabili. `C`
+- `RR-009` **Tassonomia delle garanzie di Hormozi** — Costruisci la garanzia: elenca le paure, basa la condizione sui traguardi dei clienti migliori, usa "se non X in Y, faremo Z", dagli un nome, misura i rimborsi. `C`
+- `RR-010` **Durata della garanzia** — Testa una garanzia o finestra di reso più lunga del minimo (60-365 giorni), indicata in giorni, in grande, vicino alla CTA. `A`
+- `RR-011` **Leniency della politica di reso** — Rendi il reso generoso su tempo, denaro, sforzo e cambio, ma limita lo scope degli articoli restituibili per non aumentare i resi. `A`
+- `RR-012` **Reso gratuito** — Scrivi "Reso gratuito" vicino al prezzo, nel carrello e nella conferma, con procedura in un clic ed etichetta inclusa. `B`
+- `RR-013` **Spedizione gratuita e l'effetto zero** — Offri spedizione gratuita invece di uno sconto equivalente, con soglia sopra lo scontrino medio e barra di avanzamento, mostrando subito i costi totali. `B`
+- `RR-014` **Prova prima di comprare (try before you buy)** — Fai provare prima di pagare (prova a casa, paghi ciò che tieni, prima sessione rimborsabile), prevedendo logistica e costo dei resi. `B`
+- `RR-015` **Campioni e dimostrazioni** — Offri campioni a prezzo simbolico, demo interattive o video d'uso rappresentativi, con un filtro contro i cacciatori di omaggi. `C`
+- `RR-016` **Garanzia con nome proprio** — Dai alla garanzia nome, durata, promessa e firma in un box dedicato richiamato in FAQ e checkout; in B2B evita toni da imbonitore. `C`
+- `RR-017` **Garanzie e warranty come segnale di qualità** — Evidenzia la durata della garanzia di prodotto quando supera lo standard e spiega cosa copre; con brand sconosciuto evita durate implausibili. `B`
+- `RR-018` **Free trial con carta (opt-out) o senza carta (opt-in)** — Scegli il trial in base all'obiettivo: senza carta per volume, con carta per ricavi, con microcopy su addebito, preavviso e disdetta in un clic. `C`
+- `RR-019` **Freemium** — Offri un piano gratuito utile da solo, con un limite che scatta quando il valore è evidente, e mostra cosa sblocca il premium. `C`
+- `RR-020` **"Disdici quando vuoi" e nessun vincolo** — Scrivi vicino alla CTA "disdici con un clic" e mostra come si disdice, solo se la disdetta è davvero facile. `D`
+- `RR-021` **Pilota o progetto di prova** — Proponi un pilota a prezzo fisso con criterio di successo concordato, eventualmente scalato dal contratto pieno. `D`
+- `RR-022` **Consulenza o call gratuita** — Presenta la call gratuita con il risultato ("30 minuti, 3 azioni concrete"), dichiara che non è una vendita aggressiva e integra il calendario. `D`
+- `RR-023` **Demo del prodotto** — Metti sulla landing una demo breve, registrata o interattiva, del flusso reale; non obbligare i buyer self-serve a contattare le vendite. `C`
+- `RR-024` **Blocco del prezzo (price-lock)** — Offri il blocco del prezzo per chi resta abbonato, vicino al piano, solo se c'è una storia credibile di aumenti futuri. `D`
+- `RR-025` **Paga dopo i risultati** — Proponi success fee o pagamento sui risultati definendo baseline e misura prima di iniziare, solo se controlli gran parte delle variabili. `C`
+- `RR-026` **Deposito o acconto rimborsabile** — Fai bloccare il posto con un acconto rimborsabile fino a una data limite visibile, con rimborso semplice. `D`
+- `RR-027` **Escrow e pagamento protetto da terzi** — Per venditori sconosciuti e ticket alti usa pagamenti protetti o escrow, spiegati in una riga vicino al pagamento. `C`
+- `RR-028` **Testimonianze che smontano un'obiezione** — Raccogli testimonianze chiedendo il dubbio iniziale e mettile accanto all'obiezione corrispondente, verificata con la customer research. `C`
+- `RR-029` **Microcopy di rassicurazione vicino alla CTA** — Sotto il bottone metti una sola rassicurazione, la più pertinente ("Nessuna carta richiesta"), senza nominare il rischio, e testa la formulazione. `C`
+- `RR-030` **FAQ come gestione delle obiezioni** — Costruisci la FAQ dalle obiezioni reali ordinate per frequenza, rispondi in modo diretto e mettila prima della CTA finale con schema FAQPage. `C`
+- `RR-031` **"Per chi è / per chi non è"** — Prima del prezzo inserisci due liste brevi, "È per te se…" e "Non è per te se…", con esclusioni vere. `C`
+- `RR-032` **Framing "senza rischio" nel copy** — Usa frasi "worst case" e "tutto il rischio è nostro" vicino a prezzo e CTA finale, solo se il rischio zero è vero. `C`
+- `RR-033` **Riduzione del rischio sociale** — Riduci il rischio sociale con materiali per giustificare la scelta al capo, loghi noti, testimonianze di pari ruolo e acquisto discreto. `D`
+- `RR-034` **Garanzia di servizio ("lavoriamo finché")** — Garantisci di continuare a lavorare gratis fino al risultato, con limite ragionevole e oneri del cliente chiari; non se il problema è la qualità del servizio. `C`
+- `RR-035` **Garanzia di prezzo (price match / rimborso differenza)** — Offri il rimborso della differenza se il cliente trova un prezzo più basso entro N giorni, solo per prodotti identici e confrontabili. `D`
+- `RR-036` **Rassicurazione post-acquisto e survey di soddisfazione** — Dopo l'acquisto conferma la scelta, guida verso un primo successo rapido e fai un check-in breve a 3-7 giorni con canale diretto per i problemi. `D`
+- `RR-037` **Matrice dei rischi del buyer** — Mappa ogni rischio del buyer emerso dalla research a una contromisura in pagina: finanziario, performance, tempo, sociale, lock-in, sicurezza. `C`
+
+## AF · Attrito e architettura della scelta — `principles/AF-friction-choice-architecture.md`
+
+- `AF-001` **Architettura della scelta (choice architecture)** — Per ogni pagina decisionale decidi esplicitamente numero di opzioni, default, ordine, raggruppamenti, attributi confrontati e sforzo richiesto, privilegiando gli interventi strutturali. `A`
+- `AF-002` **Effetto default** — Preseleziona piano, quantità, durata e add-on che vuoi vendere e presentali come raccomandazione credibile, evitando default che sembrino una trappola. `A`
+- `AF-003` **Opt-out vs opt-in (iscrizione automatica)** — Attiva di default azioni a basso costo (newsletter, fedeltà, coperture); per pagamenti ricorrenti in opt-out misura churn e rimborsi a 90 giorni, non solo le attivazioni. `A`
+- `AF-004` **Add-on e opzioni preselezionate** — Preseleziona add-on piccoli rispetto al totale (protezione, consegna veloce, upgrade) con prezzo visibile e deselezione in un clic; mai costi nascosti. `C`
+- `AF-005` **Default intelligenti (smart defaults)** — Preimposta paese, valuta, taglia o piano in base a dati noti e spiega "consigliato perché…", solo quando l'inferenza è affidabile. `C`
+- `AF-006` **Sovraccarico di scelta (choice overload)** — Limita le opzioni nei punti di decisione (2–4 piani) e guida i cataloghi con filtri, quiz e "più venduti", soprattutto con visitatori nuovi o indecisi. `D`
+- `AF-007` **Ridurre e curare le opzioni** — Metti una CTA primaria per pagina, massimo 3 piani con un consigliato e nascondi le varianti rare dietro "altre opzioni", salvo con esperti dalle preferenze nette. `C`
+- `AF-008` **Legge di Hick (Hick–Hyman)** — Usa meno voci e gruppi chiari in menu, navigazione e CTA, evidenziando l'opzione più probabile; non usarla come prova che meno opzioni vendono di più. `B`
+- `AF-009` **Partizionare le opzioni (partition dependence)** — Dai una categoria propria con nome a ciò che vuoi far scegliere di più e raggruppa in "Altro" ciò che vuoi meno scelto; il solo raggruppamento visivo non basta. `B`
+- `AF-010` **Scelta sequenziale (restringere per passi)** — Restringi i cataloghi con domande in sequenza (per chi, obiettivo, budget) fino a 1–3 risultati, con passi facili e un risultato chiaramente personalizzato. `B`
+- `AF-011` **Decision aids e tabelle di confronto** — Offri tabelle di confronto con 5–8 attributi decisivi e differenze evidenziate o un selettore "aiutami a scegliere", solo per prodotti multi-attributo. `B`
+- `AF-012` **Raccomandazioni che riducono lo sforzo** — Etichetta un solo piano come raccomandato o "scelto dalla maggior parte" (solo se vero) e suggerisci alternative per i prodotti esauriti. `C`
+- `AF-013` **Attrito come killer della conversione** — Mappa passi, campi, decisioni e secondi fino alla conversione ed elimina tutto ciò che non serve adesso, solo dove la motivazione c'è ma l'azione è difficile. `C`
+- `AF-014` **Sludge e sludge audit** — Fai un audit periodico di ogni flusso (tempo, dati richiesti, dubbi, drop-off), rimuovi lo sludge dal percorso d'acquisto e lascia attrito solo dove è voluto. `C`
+- `AF-015` **Attrito buono: qualificazione e valore percepito** — Aggiungi attrito qualificante (candidatura, budget, requisiti) solo se il collo di bottiglia è la capacità di vendita e misuri lead qualificati, non compilazioni. `C`
+- `AF-016` **Labor illusion ed effort heuristic** — Nei risultati di quiz, calcolatori e preventivi mostra brevemente il lavoro in corso e nelle pagine servizi il processo, senza contarci per alzare il prezzo. `B`
+- `AF-017` **EAST (Easy, Attractive, Social, Timely)** — Verifica ogni CTA con la checklist EAST (facile, attraente, sociale, tempestivo) per generare ipotesi, poi testa ogni idea. `C`
+- `AF-018` **Numero di campi del form** — Chiedi solo i campi necessari a questo passo e sposta il resto dopo la conversione; evita textarea e menu multipli, salvo lead high-ticket da qualificare. `C`
+- `AF-019` **Il campo che confonde: caso Expedia "Company"** — Analizza i fallimenti dopo il clic "Acquista" per campo ed elimina o rinomina i campi opzionali ambigui che causano errori a valle. `C`
+- `AF-020` **Form multi-step (breadcrumb technique)** — Nei form lunghi parti da una domanda a scelta senza digitazione, metti i contatti all'ultimo passo, mostra il progresso e salva i dati parziali. `C`
+- `AF-021` **Campi sensibili (telefono, dati personali)** — Rendi il telefono opzionale o spiega perché lo chiedi e chiedilo dopo l'email, salvo nella lead gen locale dove la chiamata è attesa. `C`
+- `AF-022` **Guest checkout: il "pulsante da 300 milioni"** — Rendi il checkout ospite il default e offri la creazione account solo dopo l'acquisto, aggiungendo una password nella pagina di conferma. `C`
+- `AF-023` **Account forzato e password come attrito** — Sostituisci la password con magic link o codice, permetti login con account esistenti, non bloccare contenuto o carrello dietro login e conserva i dati se l'utente accede a metà. `C`
+- `AF-024` **Abbandono del carrello e le sue cause** — Mostra spese, tasse e tempi di consegna prima del checkout, rassicura su pagamenti e resi, riduci i campi, offri i metodi attesi e il checkout ospite. `C`
+- `AF-025` **Velocità della pagina e conversione** — Dai priorità alla velocità di checkout, login, home e categorie con un budget di peso per pagina e misura con dati reali di campo. `C`
+- `AF-026` **One-click e dati salvati** — Offri "Compra ora", riordino e upsell post-acquisto in un clic ai clienti con dati salvati, mantenendo un riepilogo per gli acquisti costosi. `D`
+- `AF-027` **Checkout accelerati e wallet (Shop Pay, Apple Pay, Google Pay, PayPal)** — Mostra i pulsanti di pagamento express più diffusi nel tuo mercato in cima a checkout e carrello, con il wallet nativo prima del form su mobile, senza eccedere. `C`
+- `AF-028` **Costo dei CAPTCHA** — Proteggi i form di conversione con honeypot, verifiche invisibili e rate limiting, mostrando una sfida solo ai sospetti; mai CAPTCHA audio o testuali difficili. `B`
+- `AF-029` **Social login e registrazione delegata** — Offri "Continua con Google/Apple" in SaaS e community spiegando cosa non verrà pubblicato e lasciando sempre l'alternativa email; attenzione agli account personali nel B2B. `D`
+- `AF-030` **Digital nudging** — Progetta i nudge in quattro fasi: definisci il comportamento obiettivo, individua i bias rilevanti, scegli il nudge, poi testalo in A/B. `C`
+- `AF-031` **23 Ways to Nudge (Caraban et al.)** — Usa le sei categorie di Caraban (facilitare, confrontare, ingannare, influenza sociale, paura, rinforzo) come checklist, mettendo l'attrito solo sul percorso opposto alla conversione. `C`
+- `AF-032` **Design with Intent (lenti)** — Genera idee per un obiettivo di conversione passando le lenti di Design with Intent (completamento parziale, tunnelling, default, progresso), poi testale. `C`
+- `AF-033` **Fogg Behavior Model (B = MAP)** — Diagnostica ogni CTA verificando prompt al momento giusto e facilità adeguata alla motivazione; con visitatori freddi chiedi un'azione più piccola invece di spingere. `C`
+- `AF-034` **Quanto funzionano davvero i nudge (Mertens 2022 vs Maier 2022)** — Testa ogni nudge sul tuo sito, privilegia interventi strutturali (default, meno sforzo) rispetto a quelli informativi e diffida dei case study con lift enormi. `D`
+- `AF-035` **Implementation intentions (piano "quando e dove")** — Dopo l'iscrizione a webinar, call o prova fai scegliere giorno e ora specifici e offri "aggiungi al calendario", solo con utenti già intenzionati. `A`
+- `AF-036` **Prompt e promemoria tempestivi (Timely)** — Invia promemoria tempestivi prima di webinar e call, a fine trial o vicino a un traguardo, senza esagerare con la frequenza. `B`
+- `AF-037` **Autofill e dati precompilati** — Supporta l'autofill del browser, completa l'indirizzo dal CAP e precompila con dati già noti chiedendo conferma, evitando precompilazioni errate o invasive. `C`
+- `AF-038` **Chiarezza su "cosa succede dopo"** — Sotto la CTA spiega cosa succede dopo ("PDF via email in 1 minuto", "nessun addebito fino al giorno 14", "3 passi, 2 minuti"), solo se è vero. `C`
+- `AF-039` **Trasparenza del processo e stato del sistema** — Mostra "passo 2 di 4" nei flussi, una stima dei tempi per attese oltre 10 secondi e conferme immediate dopo l'invio, senza barre che mentono. `C`
+- `AF-040` **Paralisi decisionale e rinvio (deferral)** — Chiudi la decisione nella stessa sessione con raccomandazione netta, default e garanzia, e offri "salva e ricevi via email" o "aiutami a scegliere" a chi rinvia. `B`
+- `AF-041` **Costo totale visibile in anticipo** — Mostra spedizione e tasse stimate su scheda prodotto o carrello, o un prezzo tutto incluso, senza aggiungere costi nuovi all'ultimo passo. `C`
+- `AF-042` **Metodi di pagamento attesi e pagamenti mobile** — Offri i metodi di pagamento dominanti del tuo pubblico (carte, PayPal, wallet, BNPL, locali) con wallet nativi in evidenza su mobile, senza troppi loghi. `C`
+- `AF-043` **Attrito asimmetrico (facile entrare, difficile uscire)** — Rendi l'iscrizione in un clic e metti nella disdetta una conferma con offerta reale di pausa o downgrade, mai percorsi nascosti od ostruzione pura. `C`
+- `AF-044` **Scelta attiva (forced choice) vs default** — Se un default rischia di sembrare una trappola, chiedi una scelta attiva senza preselezione evidenziando l'opzione raccomandata, quando è quella che i più sceglierebbero. `B`
+
+## IP · Impegno progressivo — `principles/IP-progressive-commitment.md`
+
+- `IP-001` **Impegno e coerenza (commitment & consistency)** — Costruisci il funnel come una scala di piccoli sì attivi e coerenti con l'acquisto (risposta, risultato, download, prenotazione, pagamento), mai impegni passivi o estorti. `C`
+- `IP-002` **Foot-in-the-door (piede nella porta)** — Fai precedere la richiesta grande da una piccolissima sullo stesso tema da eseguire davvero (una domanda, checklist, calcolo), né banale né ricompensata. `A`
+- `IP-003` **Door-in-the-face (porta in faccia)** — Mostra prima il pacchetto completo o high-ticket e, dopo un rifiuto, proponi subito l'alternativa più piccola dello stesso brand, misurando le azioni e non i sì. `B`
+- `IP-004` **Low-ball (impegno, poi costo)** — Dopo la scelta libera e possibilmente pubblica di un prezzo base aggiungi solo costi leggermente più alti; mai rincari grandi o costi nascosti finali. `A`
+- `IP-005` **That's-not-all ("e non è finita")** — Nelle pagine di vendita e nei webinar presenta il prezzo, poi aggiungi bonus uno alla volta prima della risposta ("ma non è tutto"), soprattutto per acquisti piccoli. `B`
+- `IP-006` **Labeling (etichettare l'identità)** — Subito dopo un micro-impegno dai al visitatore un'etichetta d'identità credibile legata all'azione appena compiuta, evitando etichette generiche o adulatorie. `B`
+- `IP-007` **Goal gradient (gradiente dell'obiettivo)** — Mostra quanto manca al traguardo ("ancora 15 € per la spedizione gratuita", "mancano 2 passi") e rendi visibile il traguardo successivo subito dopo la ricompensa. `B`
+- `IP-008` **Endowed progress (progresso regalato)** — Fai partire carte fedeltà, profili e checklist con progresso già regalato e motivato ("bonus di benvenuto", "account creato ✓"), nella stessa valuta del compito. `B`
+- `IP-009` **Barre di progresso nei funnel** — Nei quiz e form multi-step metti prima le domande facili e una barra che avanza veloce all'inizio; testa barra, nessuna barra e barra accelerata. `C`
+- `IP-010` **Effetto IKEA** — Fai costruire all'utente qualcosa prima della vendita (piano dal quiz, configurazione, workspace con i suoi dati) con un compito breve e sempre completabile. `B`
+- `IP-011` **Effort justification** — Inserisci un piccolo sforzo significativo prima dell'offerta (candidatura, sfida, compito nel corso gratuito) solo quando il valore per cliente è alto. `B`
+- `IP-012` **Costi irrecuperabili nel funnel (sunk cost)** — Fai investire brevemente prima del pagamento (quiz di 2–5 minuti, configurazione) e ricordalo al momento della scelta ("il tuo piano è pronto"), salvando il progresso. `C`
+- `IP-013` **Open loop (effetto Zeigarnik / Ovsiankina)** — Lascia visibile un passo aperto in un compito coinvolgente ("report pronto al 90%: inserisci l'email") e sfrutta la tendenza a riprendere, non la memoria. `A`
+- `IP-014` **Disrupt-then-reframe** — Esprimi il prezzo in un'unità insolita ma comprensibile e seguila subito da un reframe del beneficio ("0,82 € al giorno, meno di un caffè"); testalo online. `B`
+- `IP-015` **Micro-impegni e yes-ladder** — Costruisci una scala di micro-impegni comportamentali (clic su una domanda, risposte, risultato parziale, email, offerta) che diano valore a ogni passo; evita sì retorici. `C`
+- `IP-016` **Quiz funnel (Ask Method e simili)** — Usa un quiz di 5–12 domande facili con contatti prima del risultato e 3–5 profili con offerte diverse, solo se la soluzione dipende davvero dal profilo. `C`
+- `IP-017` **Calcolatori e configuratori** — Offri calcolatori di ROI, preventivatori o configuratori con risultato plausibile e chiedi l'email per inviare il dettaglio, mantenendoli brevi. `C`
+- `IP-018` **Scorecard e self-assessment** — Proponi uno scorecard di 3 minuti con punteggio per area e report di raccomandazioni, con follow-up segmentato per fascia, soprattutto per servizi B2B. `D`
+- `IP-019` **Lead magnet** — Offri una risorsa specifica e rapida legata al problema che il prodotto risolve, con landing a un campo, consegna immediata ed email verso il passo successivo. `D`
+- `IP-020` **Tripwire (prima piccola transazione)** — Dopo l'opt-in proponi in pagina di ringraziamento un'offerta a basso prezzo coerente col prodotto principale, di buona qualità, poi un upsell in un clic. `D`
+- `IP-021` **Free tool (strumento gratuito)** — Offri una mini-versione utile del prodotto senza registrazione al primo uso, chiedendo l'account solo per salvare o esportare e con CTA verso il prodotto completo. `D`
+- `IP-022` **Freemium come impegno** — Nel freemium fai scattare i limiti dopo che l'utente ha investito (progetti, storico, collaboratori) e mostra l'upgrade proprio al momento del limite. `D`
+- `IP-023` **Attivazione e "aha moment"** — Individua dai dati l'azione che separa chi resta da chi se ne va e porta l'utente lì nella prima sessione con template, checklist e tour brevi. `C`
+- `IP-024` **Streak (serie di giorni consecutivi)** — Per prodotti a uso frequente aggiungi un contatore di giorni consecutivi con traguardi, "streak freeze" e promemoria, e messaggi di ripartenza dopo una serie rotta. `C`
+- `IP-025` **Gamification (evidenza e framework)** — Usa solo gli elementi di gioco utili al comportamento target (progresso per onboarding, sfide per attivazione), evitandoli con pubblici B2B seri. `B`
+- `IP-026` **Punti, soglie e programmi fedeltà** — Mostra i punti fedeltà come euro di sconto, regala un bonus iniziale, indica quanto manca al premio e proponi un nuovo traguardo subito dopo il riscatto. `B`
+- `IP-027` **Badge, livelli e status** — Assegna badge e livelli solo per traguardi reali (primo progetto, 10 ordini, certificazione), condivisibili per corsi, senza inflazionarli. `C`
+- `IP-028` **Fase "Investment" del modello Hooked** — Subito dopo un momento di valore chiedi un piccolo investimento (preferenze, invito a un collega, file caricato) che prepari il trigger successivo, mai prima del valore. `C`
+- `IP-029` **Valore memorizzato (stored value)** — Mostra quanto l'utente ha costruito ("34 progetti, 1.200 contatti") e fai caricare dati reali nel trial, ma lascia sempre l'esportazione possibile. `C`
+- `IP-030` **Personalizzazione fatta dall'utente (customization)** — Fai personalizzare il prodotto (nome, colore, box, piano dalle risposte) con buoni default e anteprima del risultato prima del pagamento, senza troppe opzioni. `B`
+- `IP-031` **Impegno pubblico** — Invita a dichiarare pubblicamente un obiettivo specifico e verificabile dopo l'iscrizione (community, challenge, cohort), legato ad azioni concrete. `C`
+- `IP-032` **Impegno scritto e commitment contract** — Offri impegni scritti leggeri (checkbox, obiettivo con data) o depositi restituibili per la minoranza motivata, sapendo che pochi aderiscono agli impegni forti. `B`
+- `IP-033` **Etichette d'identità ("diventa un…" vs "fai…")** — Usa formule d'identità nella CTA ("diventa un Founding Member") solo come variante di copy a costo zero, non come leva principale. `D`
+- `IP-034` **Pre-commitment (impegnarsi oggi per domani)** — Fai impegnare oggi per un costo futuro chiaro ("prenota ora, paghi al lancio", primo addebito tra 30 giorni) e invia promemoria prima dell'addebito. `B`
+- `IP-035` **Scegliere presto un'opzione (impegno precoce sulla scelta)** — Fai scegliere presto un'opzione libera e reversibile (data di inizio, variante, piano, slot) prima dei dati di contatto, senza rivelare dopo costi molto più alti. `C`
+- `IP-036` **Funnel webinar: registrazione → presenza → offerta** — Nel webinar chiedi 1–2 campi, poi "aggiungi al calendario", un micro-compito, promemoria a 24h e 1h, interazione in chat e bonus finale per i presenti. `C`
+- `IP-037` **Application funnel (candidatura per l'high-ticket)** — Per offerte high-ticket con domanda sufficiente usa un form di candidatura multi-step (obiettivi, budget, tempi) prima della call e rifiuta chi non è in target. `C`
+- `IP-038` **Prenotare una call come impegno** — Incorpora un calendario per prenotare data e ora della call, con conferma, promemoria e un breve brief pre-call; testa dove mettere le domande di qualifica. `B`
+- `IP-039` **Depositi e acconti** — Chiedi un deposito scalato dal prezzo o rimborsabile alla presenza per posti, eventi o appuntamenti, quando il costo di un no-show è alto. `C`
+- `IP-040` **Two-step opt-in (clic prima del form)** — Mostra prima un pulsante in prima persona e poi il campo email in un secondo passo che ricorda il beneficio, testandolo sempre contro il form inline. `D`
+- `IP-041` **Breadcrumb technique (domande facili prima, dati personali dopo)** — Nei form multi-step metti prima domande a scelta semplici e pertinenti, chiedi l'email come "dove inviamo il risultato?" e il telefono per ultimo e facoltativo. `C`
+- `IP-042` **Prova del prodotto prima della registrazione ("shift left")** — Fai provare il prodotto prima della registrazione con demo interattiva o tool senza account, chiedendo l'account solo per salvare, se il valore emerge in pochi minuti. `C`
+- `IP-043` **Checklist di onboarding** — Crea una checklist di onboarding di 4–6 passi utili verso l'aha moment, con i primi già spuntati, link diretti alle azioni e celebrazione finale. `C`
+
+## EM · Emozione e narrativa — `principles/EM-emotion-narrative.md`
+
+- `EM-001` **Trasporto narrativo** — Sostituisci elenchi di claim con una storia breve e completa (personaggio, ostacolo, svolta, esito) ricca di dettagli concreti, vicino all'offerta, senza link o popup che la interrompano. `A`
+- `EM-002` **Storie vs statistiche** — Apri con un caso singolo vivido e generalizzalo subito con un dato reale; per pubblici analitici metti prima i numeri, per decisioni emotive prima la storia. `B`
+- `EM-003` **Effetto vittima identificabile (il singolo batte la massa)** — Nelle richieste "di cuore" mostra una sola persona con nome e foto, non un gruppo; sposta i numeri di scala più avanti o altrove. `A`
+- `EM-004` **Storytelling e ossitocina (Zak)** — Usa storie con tensione crescente, risoluzione e un personaggio empatico; non giustificarle con l'ossitocina, la spiegazione ormonale non replica. `D`
+- `EM-005` **Accoppiamento neurale narratore–ascoltatore** — Preferisci formati parlati (video del fondatore, copy conversazionale) con struttura prevedibile setup→payoff; non citarlo come prova che le storie vendono. `C`
+- `EM-006` **StoryBrand SB7: il cliente è l'eroe** — Ordina la home secondo SB7: desiderio del cliente, problema, guida empatica e autorevole, piano in 3 passi, CTA, posta in gioco, successo; adattalo alla voce del brand. `C`
+- `EM-007` **Viaggio dell'eroe (struttura narrativa)** — Struttura About e storie cliente come viaggio dell'eroe in 5–7 paragrafi, solo con dettagli specifici e verificabili per evitare il cliché. `C`
+- `EM-008` **Storia del fondatore / origin story** — Racconta in breve l'origine del brand (momento scatenante, cosa mancava, cosa fai diversamente) con foto vera, solo se collegata al problema del cliente; mai inventare. `D`
+- `EM-009` **Before–After–Bridge** — Descrivi la giornata del cliente prima, la stessa risolta dopo, e il ponte (prodotto, passi); mantieni il "dopo" credibile e prudente nei settori regolati. `C`
+- `EM-010` **Problema–Agitazione–Soluzione (PAS) come meccanismo emotivo** — Apri sul problema, agita con 2–4 conseguenze concrete e offri subito soluzione, piano e prova; non sovra-agitare lettori già pronti all'acquisto. `C`
+- `EM-011` **Appelli alla paura con efficacia (EPPM)** — Accoppia ogni messaggio di rischio, personale e concreto, a un'azione semplice e una tantum mostrando quanto è facile; senza efficacia percepita evitalo. `A`
+- `EM-012` **Appelli alla colpa (e loro inversione)** — Usa colpa moderata legata a un'azione riparatrice, oppure assolvi il lettore ("non è colpa tua") spostando la colpa su un fattore esterno; evita colpa forte con scettici. `B`
+- `EM-013` **Umorismo** — Metti l'umorismo legato al prodotto nel microcopy (404, conferme, stati vuoti) ed email; evitalo dove serve credibilità (medico, legale, finanza, prezzi B2B). `A`
+- `EM-014` **Nostalgia** — Usa richiami nostalgici (oggetti, estetiche, "come una volta") calibrati sulla generazione del target, solo in categorie dove la novità non è il valore. `B`
+- `EM-015` **Meraviglia (awe)** — Mostra scala e meraviglia autentiche (paesaggi, artigianato estremo, demo "impossibili") per esperienze e prodotti premium; evita awe finto da stock. `B`
+- `EM-016` **Emozioni ad alta attivazione e viralità** — Nei contenuti da condividere punta su stupore o indignazione verso un nemico di settore, non tristezza, e metti la condivisione al picco emotivo. `B`
+- `EM-017` **Emotional targeting (metodo GetUplift)** — Ricava da sondaggi, interviste e recensioni l'emozione prima/dopo dell'ICP, riscrivi headline e immagini attorno ad essa e testala contro il controllo funzionale. `C`
+- `EM-018` **Emozione vs razionalità: brand building di lungo periodo (Binet & Field)** — Sulle landing di attivazione privilegia offerta, prezzo e prova concreti; su home, About e contenuti di brand privilegia l'emozione, senza giudicarla sulla conversione breve. `C`
+- `EM-019` **Emisfero destro e "Lemon" (Orlando Wood)** — In hero e video mostra persone che interagiscono in luoghi concreti, dialoghi e piccoli gesti; evita voice-over astratti su prodotto isolato e testo sovrimpresso. `C`
+- `EM-020` **Star Rating System1 (misura dell'emozione)** — Pre-testa più versioni di hero o video misurando la reazione emotiva istintiva ("come ti fa sentire?"), non solo il ricordo del messaggio. `C`
+- `EM-021` **Affetto positivo e umore (Isen)** — Riduci la frizione emotiva prima della decisione con microcopy caldo, piccoli successi e conferme positive, soprattutto quando serve decidere in fretta. `B`
+- `EM-022` **Desiderio aspirazionale e identità** — Usa headline identitarie ("per chi…") e immagini del cliente ideale nella sua versione migliore, mantenendo l'aspirazione raggiungibile. `D`
+- `EM-023` **Future pacing e simulazione mentale del "dopo"** — Prima della CTA scrivi micro-scene sensoriali in seconda persona al presente ("Immagina lunedì mattina…"), soprattutto per prodotti esperienziali e con argomenti solidi. `B`
+- `EM-024` **Life-Force 8 (Cashvertising, Whitman)** — Riscrivi ogni beneficio nei termini del desiderio LF8 che tocca e metti in headline quello più forte per il segmento; usalo come checklist creativa. `D`
+- `EM-025` **One Sentence Persuasion (Blair Warren)** — Nella sezione problema giustifica i fallimenti del lettore, placa le paure con garanzia e piano, conferma i suoi sospetti e nomina un nemico; vale soprattutto con clienti già delusi. `D`
+- `EM-026` **Linguaggio sensoriale e multisensoriale** — Descrivi il prodotto con 2–3 sensi o le sensazioni del "dopo", soprattutto in food, beauty, moda e ospitalità; evita pagine sovraccariche e il forzarlo nel B2B. `B`
+- `EM-027` **Framing del "nemico"** — Nomina in headline o nella sezione problema un nemico-concetto (non un concorrente con nome) e posiziona il prodotto come ribellione; accetta di polarizzare. `D`
+- `EM-028` **Framing della trasformazione** — Usa headline "Da [stato attuale] a [stato desiderato] in [tempo]" e storie cliente prima/dopo reali, con tempi credibili e trasformazioni realistiche. `D`
+- `EM-029` **Rimpianto anticipato** — Mostra il confronto con e senza il prodotto ("tra un anno vorrai aver iniziato oggi") solo abbinandolo a garanzie e reso che riducano il rischio dell'azione. `C`
+- `EM-030` **Simulazione motoria dalla raffigurazione del prodotto** — Nelle foto prodotto orienta manici e impugnature verso destra e mostra il prodotto pronto all'uso dal punto di vista dell'utente, solo per prodotti gradevoli. `B`
+- `EM-031` **Orgoglio e autostima del cliente** — Fai sentire il cliente intelligente per la scelta (solo con dati veri), celebra la decisione nella pagina di conferma e premia traguardi di progresso reale. `C`
+- `EM-032` **Appartenenza e unità ("noi")** — Usa un "noi" condiviso con l'ICP (gergo, riferimenti, community visibile, storie di membri simili) solo se l'identità è reale per il target. `C`
+- `EM-033` **Momenti di picco (Power of Moments)** — Rendi straordinari 1–2 momenti del percorso (prima vittoria, conferma, consegna, insight nel quiz) con sorpresa o celebrazione, per fedeltà e passaparola. `C`
+- `EM-034` **Sorpresa e delight** — Inserisci elementi inattesi positivi (regalo non annunciato, upgrade, frase onesta, easter egg) senza annunciarli né ripeterli fino a renderli attesi. `C`
+- `EM-035` **Empatia esplicita (rispecchiare la situazione)** — Nella sezione problema usa le parole esatte dei clienti, nomina l'emozione e aggiungi una frase di empatia specifica seguita da prova di competenza. `C`
+- `EM-036` **Immagini vivide e concretezza** — Sostituisci le astrazioni con immagini concrete, numeri tradotti in oggetti ed esempi con nomi e luoghi, puntando sulla chiarezza più che sulla vividezza. `C`
+- `EM-037` **Musica (cenno)** — Nei video di brand usa musica coerente con l'emozione target; sul sito evita sempre l'autoplay audio. `C`
+- `EM-038` **Emozione del colore (cenno)** — Scegli la palette secondo l'emozione dell'ICP e testala; per la CTA conta il contrasto, non il significato del colore; ignora le tabelle universali colore-emozione. `D`
+
+## RE · Reciprocità — `principles/RE-reciprocity.md`
+
+- `RE-001` **Norma di reciprocità** — Dai qualcosa di valore prima di chiedere (contenuto, strumento, audit, campione), presentalo come dono e chiedi dopo con collegamento esplicito ma non condizionato. `B`
+- `RE-002` **Dono inatteso e personalizzato (studio delle caramelle)** — Offri doni inattesi e personalizzati (regalo nel pacco, bonus "solo per te", mini-analisi del sito del prospect) riferiti al problema specifico del cliente. `B`
+- `RE-003` **Incentivi prepagati (incondizionati) vs promessi (condizionati)** — Consegna il valore subito e senza vincoli (risorsa senza form, primo modulo aperto, audit prima della call), poi chiedi; preferisci doni anticipati a premi condizionati. `A`
+- `RE-004` **Nota scritta a mano / messaggio personale** — Accompagna richieste onerose (recensione, referral, upgrade) con un gesto personale: nota a mano, video di benvenuto, email firmata; riservalo a clienti di alto valore. `B`
+- `RE-005` **Lead magnet come dono** — Crea un lead magnet che dia un risultato rapido (<15 minuti) su un problema specifico dell'ICP e riveli il passo successivo verso il prodotto. `C`
+- `RE-006` **"Regala i segreti, vendi l'implementazione" (Hormozi)** — Pubblica il metodo completo senza censure e vendi l'esecuzione ("lo facciamo noi/con te"), solo per servizi dove implementare è difficile. `D`
+- `RE-007` **Jab, Jab, Jab, Right Hook (Gary Vaynerchuk)** — Mantieni alto il rapporto dare/chiedere: 3–4 email o contenuti di valore per ogni messaggio di vendita, facendo arrivare il traffico alla landing dai contenuti. `C`
+- `RE-008` **Content marketing "give first"** — Collega ogni pagina di vendita ai contenuti gratuiti più utili, fai retargeting su chi li consuma e misura le conversioni assistite; serve qualità reale. `C`
+- `RE-009` **Strumenti gratuiti (free tools)** — Offri uno strumento gratuito (grader, calcolatore) che restituisca punteggio, 3 raccomandazioni e CTA, con risultati credibili e mai allarmistici. `D`
+- `RE-010` **Audit / analisi gratuita** — Offri un audit gratuito con deliverable concreto (Loom o PDF di 1–2 pagine), consegnato prima o durante la call e in numero limitato per qualificare. `D`
+- `RE-011` **Campioni gratuiti** — Offri campioni, kit prova, primo modulo o prima seduta solo se il prodotto è percepibilmente migliore alla prova. `D`
+- `RE-012` **Free trial come dono (non solo come riduzione del rischio)** — Presenta il trial come regalo e aggiungi doni durante (setup, sessione esperto, template); testa senza carta vs con carta di credito. `D`
+- `RE-013` **Concessioni reciproche (door-in-the-face)** — Proponi prima il pacchetto alto e, al rifiuto o all'uscita, subito un'opzione ridotta dalla stessa fonte ("Inizia con la sessione singola"). `B`
+- `RE-014` **"That's-not-all" (aggiungere prima che decida)** — Dopo il prezzo aggiungi un bonus prima che decida ("E non è tutto…"), soprattutto con prezzi bassi e decisioni rapide. `B`
+- `RE-015` **Bonus a sorpresa dopo l'acquisto** — Nella pagina di conferma o nel pacco inserisci un bonus non promesso, poi dopo qualche giorno chiedi recensione o referral; non annunciarlo prima. `B`
+- `RE-016` **Doni non richiesti per posta (B2B / hospitality)** — Per account B2B di alto valore invia prima del contatto un oggetto utile e personalizzato collegato al loro problema, mai troppo costoso. `D`
+- `RE-017` **Webinar "value-first"** — Nei webinar dedica 70–80% a contenuto applicabile e regala risorse, poi passa all'offerta; la pagina di registrazione vende il contenuto, non l'offerta. `D`
+- `RE-018` **Limiti della reciprocità: quando il dono sembra un'esca** — Separa nel tempo dono e richiesta, rendi il dono utile anche senza acquisto ed evita cornici "gratis!!!" o "ti abbiamo regalato X, ora…". `C`
+- `RE-019` **Spedizione gratuita come dono** — Comunica la spedizione gratuita come regalo nella barra superiore e nella pagina prodotto, con soglia poco sopra lo scontrino medio e senza gonfiare i prezzi. `D`
+- `RE-020` **Intent-based branding (Frank Kern)** — Fai ottenere al lead un piccolo risultato misurabile con contenuti o ads, chiedi "ti è stato utile?" e poi presenta l'offerta come passo naturale. `D`
+
+## PE · Pertinenza e personalizzazione — `principles/PE-relevance-personalization.md`
+
+- `PE-001` **Message match (annuncio ↔ headline)** — Riprendi in headline parola per parola la promessa dell'annuncio (keyword, offerta, numero) con lo stesso visual; crea una landing per promessa o gruppo di annunci. `C`
+- `PE-002` **Dynamic Text Replacement (DTR)** — Inserisci la keyword da parametro URL in headline o CTA, limitata a una porzione di frase, con default sensato e whitelist; non sostituisce landing per intenti diversi. `C`
+- `PE-003` **Segmentazione per sorgente di traffico** — Crea varianti per le 2–3 sorgenti principali (search, social freddo, retargeting, partner, email): più narrazione per il social freddo, risposta diretta per la search. `C`
+- `PE-004` **Persuasion profiling (Kaptein)** — Testa autorità, prova sociale e scarsità per segmento o utente e mostra poi il principio che ha funzionato; serve volume e riconoscimento ripetuto dell'utente. `B`
+- `PE-005` **CTA personalizzate (HubSpot smart CTA)** — Adatta la CTA alla fase: nuovo visitatore → risorsa, lead noto → demo o trial, cliente → upgrade o referral; aspettati lift ben minori del dato vendor. `C`
+- `PE-006` **Targeting psicologico (tratti di personalità)** — Scrivi varianti di copy per i tratti più rilevanti (estroversione, apertura) e distribuiscile per segmenti che li approssimano; la validità dei test è contestata. `B`
+- `PE-007` **Messaggi su misura (tailoring): quanto vale davvero** — Personalizza sui fattori che cambiano la decisione (barriera principale, obiettivo, fase), non su dati demografici cosmetici; aspettati effetti reali ma piccoli. `A`
+- `PE-008` **Effetto di autoreferenza** — Scrivi in seconda persona e con domande che fanno pensare il lettore alla propria situazione, solo se gli argomenti sono forti. `A`
+- `PE-009` **Nome nell'oggetto email (e personalizzazione "non informativa")** — Metti il nome del destinatario nell'oggetto e nell'apertura delle email e nelle pagine per lead noti, sempre ben formattato. `A`
+- `PE-010` **Riconoscimento del visitatore di ritorno** — Ai visitatori di ritorno mostra prodotti visti, carrello salvato e "continua da dove eri rimasto", senza ripetere il pitch introduttivo. `D`
+- `PE-011` **Targeting per livello di consapevolezza (Schwartz)** — Mappa ogni sorgente al livello di consapevolezza e adatta headline e lunghezza: più il visitatore è consapevole, più la pagina è corta e diretta all'offerta. `C`
+- `PE-012` **Pertinenza e coinvolgimento (ELM)** — Per pubblici coinvolti (acquisti costosi, B2B) usa argomenti forti e verificabili; per pubblici poco coinvolti, indizi rapidi come prova sociale e design. `B`
+- `PE-013` **Effetto cocktail party** — Metti nome, città, azienda, settore o ruolo del visitatore nei punti di primo sguardo, oppure parole-identità ("Per dentisti"). `C`
+- `PE-014` **Linguaggio "per te" e focus sul lettore** — Nelle sezioni chiave privilegia il "tu" sul "noi", trasforma le caratteristiche in benefici per il lettore e testa CTA in prima persona. `C`
+- `PE-015` **Raccomandazioni personalizzate** — Mostra raccomandazioni pertinenti ("spesso acquistati insieme", "visti di recente", "per il tuo modello"); escludi quelle ovvie o già acquistate. `B`
+- `PE-016` **Auto-segmentazione in home ("Sono un…")** — In alto in home offri un bivio "Sei un…" verso pagine dedicate con prova sociale e CTA adattate, con pochi profili in cui il visitatore si riconosce. `C`
+- `PE-017` **Landing per persona (lookalike pages)** — Crea landing per persona su un template comune cambiando problema, benefici, caso d'uso, testimonianza di settore e FAQ, mai solo il nome del settore. `C`
+- `PE-018` **Personalizzazione via quiz** — Usa un quiz di 5–10 domande facili che restituisca un profilo personale con spiegazione e prodotto consigliato realmente diverso per risultato. `D`
+- `PE-019` **Paradosso privacy–personalizzazione ("creepy")** — Rendi visibile e motivata la fonte di ogni personalizzazione, preferisci dati dichiarati e non mostrare dettagli che l'utente non sa di aver condiviso. `B`
+- `PE-020` **Adattamento culturale e localizzazione** — Localizza oltre la lingua: valuta, formati, pagamenti locali, prova sociale del paese, riferimenti culturali e densità, con transcreation madrelingua. `B`
+- `PE-021` **Pagine ABM (account-based)** — Per 20–100 account target con ticket alto crea pagine 1:1 con nome azienda, problemi specifici, caso simile, contatto del commerciale e CTA a una call. `C`
+- `PE-022` **Video personalizzati** — Invia a lead caldi o account ABM video manuali di 30–90 secondi che mostrano il loro sito o dato, con miniatura personalizzata e una sola CTA. `D`
+- `PE-023` **Personalizzazione contestuale (tempo, meteo, luogo, dispositivo)** — Adatta headline e offerta a città, stagione e dispositivo (click-to-call su mobile), con fallback e possibilità di cambiare città se la geolocalizzazione sbaglia. `D`
+- `PE-024` **Personalizzazione del momento d'invio** — Sostituisci gli invii a calendario con trigger comportamentali (abbandono, uso di una funzione, fine trial, ciclo di riordino). `D`
+- `PE-025` **Prezzi personalizzati e dinamici** — Usa solo prezzi differenziati accettati (studenti, non profit, nuovi clienti, parità di potere d'acquisto, bundle), mai differenze arbitrarie scopribili. `D`
+
+## RC · Recupero — `principles/RC-recovery.md`
+
+- `RC-001` **Exit-intent offer** — Mostra l'exit-intent solo a chi non ha convertito, con un'offerta diversa dalla principale (sconto primo ordine, salvataggio carrello, content upgrade coerente). `C`
+- `RC-002` **Timing dei popup: ritardo e pagine viste** — Non mostrare popup a 0 secondi: falli partire dopo 6–15 secondi o dalla seconda pagina vista, calibrandoli sul tempo medio di permanenza della pagina. `C`
+- `RC-003` **Spin-to-win e popup gamificati** — Usa ruote o gratta-e-vinci con premi tutti reali e codice a scadenza breve solo in e-commerce B2C con margini adeguati; evitali per brand premium, B2B e servizi. `C`
+- `RC-004` **Popup a due step (yes/no, click-to-open)** — Apri il form solo dopo un clic su un link nel contenuto o una domanda sì/no, ripetendo il beneficio scelto in un secondo step breve. `C`
+- `RC-005` **Popup: incentivo, countdown e segmentazione del pubblico** — Mostra il popup di benvenuto con sconto solo ai nuovi visitatori, countdown reale legato al codice e messaggi coerenti con la sorgente UTM. `C`
+- `RC-006` **Email di carrello abbandonato** — Invia una sequenza di carrello abbandonato: prima email con prodotto e link al carrello ripristinato, poi risposte alle obiezioni, poi alternative; cattura l'email presto nel checkout. `C`
+- `RC-007` **Timing della sequenza di carrello abbandonato** — Invia la prima email di recupero carrello dopo 2–4 ore, semplice e amichevole, e la seconda dopo 24–48 ore, più commerciale; testa il timing. `C`
+- `RC-008` **Incentivo nel recupero vs "allenare ad abbandonare"** — Non scontare nella prima email di recupero; offri incentivi, preferibilmente non di prezzo, solo dalla seconda e solo a carrelli alti, primi acquisti o abbandoni per spedizione. `C`
+- `RC-009` **SMS di carrello abbandonato** — Con consenso esplicito invia un solo SMS breve con link diretto al carrello, rispettando le quiet hours e senza duplicare l'email nello stesso momento. `C`
+- `RC-010` **Browse abandonment** — Agli iscritti che vedono un prodotto senza comprarlo invia email di consiglio con benefici, recensioni e confronti, senza pressione né tempistiche da sorveglianza. `C`
+- `RC-011` **Retargeting: generico vs dinamico (stadio della decisione)** — Nel retargeting mostra creatività generiche a chi ha visto solo home o categorie e annunci dinamici del prodotto solo a chi ha confrontato, letto recensioni o aggiunto al carrello. `B`
+- `RC-012` **Retargeting: effetto causale, frequenza e tempismo** — Concentra budget e frequenza del retargeting nei primi giorni dopo la visita e misuralo con un gruppo di controllo holdout, non con il last-click. `A`
+- `RC-013` **Back-in-stock (avvisami quando torna disponibile)** — Aggiungi "Avvisami" sulle varianti esaurite e notifica subito al rientro, in ordine di iscrizione, dichiarando quantità limitate solo se vere. `C`
+- `RC-014` **Avviso di calo prezzo** — Offri "avvisami se cala" o avvisi automatici a chi ha visto o salvato il prodotto, mostrando prezzo precedente e nuovo e durata del prezzo. `D`
+- `RC-015` **Promemoria wishlist e "salvati per dopo"** — Permetti il salvataggio in wishlist con un clic e invia promemoria solo legati a eventi reali (stock basso, prezzo, rientro). `D`
+- `RC-016` **Winback dei clienti persi** — Segmenta i clienti persi per valore e motivo dell'abbandono: risolvi il problema di servizio, offri prezzo di rientro basso poi pieno e comunica cosa è cambiato. `B`
+- `RC-017` **Flusso di cancellazione con offerte di salvataggio (save flow)** — Alla cancellazione chiedi il motivo e proponi un'offerta mirata (sconto una tantum, pausa breve, downgrade), poi conferma finale chiara; evita pause lunghe. `C`
+- `RC-018` **Dunning e churn involontario** — Recupera i pagamenti falliti con retry intelligenti sui soft decline, account updater ed email o SMS con link diretto all'aggiornamento carta senza login, in tono di servizio. `C`
+- `RC-019` **Targeting delle azioni di retention per sensibilità, non per rischio** — Assegna incentivi di retention in base all'uplift misurato con test randomizzati e gruppo di controllo, non al rischio di abbandono. `B`
+- `RC-020` **Re-engagement degli iscritti inattivi** — Definisci l'inattività, invia 2–3 email (novità, contenuto o offerta, scelta di frequenza) e sopprimi chi non risponde; mai riattivare iscritti senza consenso fresco. `D`
+- `RC-021` **Downsell dopo un'obiezione** — Solo dopo il rifiuto dell'offerta principale proponi rate, piano leggero, trial o versione fai-da-te che tolga qualcosa di riconoscibile. `D`
+- `RC-022` **Sequenza di urgenza a scadenza (chiusura lancio)** — Nelle ultime 24–48 ore di un lancio intensifica le email ricordando cosa si perde e mantieni davvero la scadenza, senza riaprire subito dopo. `D`
+- `RC-023` **Replay del webinar con scadenza** — Dopo il webinar invia a tutti il replay con scadenza esplicita di 24–72 ore: riassunto più offerta agli assenti, risposte alle obiezioni ai presenti. `D`
+- `RC-024` **Speed-to-lead (tempo di risposta ai lead)** — Instrada i lead subito e contattali entro pochi minuti, con auto-risposta che indica il passo successivo e link di prenotazione. `B`
+- `RC-025` **Missed-call text back (richiamata via SMS automatica)** — Per attività locali invia un SMS automatico entro pochi secondi da ogni chiamata persa, con nome dell'attività, domanda aperta e link di prenotazione. `D`
+- `RC-026` **Numero e cadenza dei follow-up** — Definisci una cadenza di follow-up multicanale con un motivo nuovo a ogni contatto e un messaggio di chiusura; non usare la statistica "80% dopo il 5° follow-up". `C`
+- `RC-027` **Lead nurturing (sequenze drip)** — Dopo l'iscrizione consegna il lead magnet promesso e invia 3–7 email utili con casi e CTA progressive, segmentate per interesse o clic. `C`
+- `RC-028` **Promemoria "lasciato a metà" (Zeigarnik vs Ovsiankina)** — Salva lo stato di carrelli, form, quiz e onboarding e invia promemoria "riprendi da dove eri rimasto" con link al punto esatto; non invocare Zeigarnik. `B`
+- `RC-029` **Promemoria in framing di perdita** — Nei promemoria cita sempre l'obiettivo dell'utente e il beneficio concreto; testa il frame di perdita invece di darlo per scontato ed evita promemoria tardivi extra. `B`
+- `RC-030` **Promemoria con social proof e scarsità** — Inserisci nelle email di recupero rating e una recensione del prodotto nel carrello; aggiungi scarsità o visualizzazioni solo se il dato è reale. `C`
+- `RC-031` **Push notification e chat proattiva** — Chiedi il permesso push dopo un momento di valore spiegando cosa arriverà; usa chat proattive con messaggi specifici solo su pagine ad alta intenzione. `C`
+
+## PC · Dopo la conversione — `principles/PC-post-conversion.md`
+
+- `PC-001` **Thank-you page con un solo prossimo passo** — Nella thank-you page conferma cosa succede ora (email, tempi, cosa preparare) e proponi un solo prossimo passo coerente, come prenotare la call o creare l'account. `C`
+- `PC-002` **Upsell one-click post-acquisto** — Subito dopo il pagamento proponi un upsell one-click complementare, più economico dell'ordine principale e legato all'acquisto; evita catene di upsell scollegati. `D`
+- `PC-003` **Order bump (pre-acquisto, nel checkout)** — Nel checkout inserisci un solo order bump complementare a basso prezzo, con beneficio breve e mai pre-spuntato. `D`
+- `PC-004` **Cross-sell post-acquisto e email di riacquisto** — Dopo l'acquisto invia prima contenuti d'uso, poi prodotti complementari basati sull'ordine ed email di riordino calibrate sulla durata del consumabile. `C`
+- `PC-005` **Riduzione del rimorso dell'acquirente (dissonanza post-acquisto)** — Dopo l'acquisto conferma la bontà della scelta, mostra recensioni di chi ha comprato lo stesso, chiarisci tempi e passi e offri un contatto umano, soprattutto per acquisti costosi. `C`
+- `PC-006` **Scelte reversibili e soddisfazione** — Usa la garanzia per vendere, ma dopo l'acquisto non ricordare il reso: orienta la comunicazione all'uso e alla proprietà del prodotto. `B`
+- `PC-007` **Welcome sequence** — Invia subito la prima email con quanto promesso, poi 2–5 email su storia del brand, prodotti migliori, prova sociale e primo passo, chiedendo una risposta per segmentare. `C`
+- `PC-008` **Onboarding verso il primo valore (time to value)** — Identifica l'azione "aha" ed elimina ogni passo superfluo prima di essa, con checklist di 3–5 passi, template precompilati e solleciti sul passo mancante. `C`
+- `PC-009` **Peak-end rule nell'esperienza cliente** — Chiudi ogni fase (onboarding, consegna, progetto) con un momento positivo e attenua il picco negativo del percorso cliente, migliorando il finale delle parti spiacevoli. `A`
+- `PC-010` **Momenti memorabili (Power of Moments: elevation, insight, pride, connection)** — Progetta momenti di elevazione, insight, orgoglio e connessione: rituale di benvenuto, report che rivela qualcosa, traguardi celebrati, presentazione alla community. `C`
+- `PC-011` **Unboxing experience** — Cura l'unboxing con packaging coerente, nota personale, istruzioni di primo uso, piccolo omaggio e QR verso onboarding o referral, soprattutto per prodotti regalabili. `C`
+- `PC-012` **Surprise & delight e talk trigger** — Scegli un gesto sorpresa specifico, ripetibile, legato al brand e sostenibile, integralo nel processo standard e lascialo scoprire senza annunciarlo. `D`
+- `PC-013` **Programma referral: struttura e casi (Dropbox, PayPal)** — Chiedi il referral dopo un momento di valore, con premio a doppio lato in valuta del prodotto, link personale con un clic, stato visibile e premio rapido. `C`
+- `PC-014` **Valore dei clienti referenziati** — Misura LTV e retention dei clienti referenziati rispetto alle altre sorgenti e dimensiona i premi referral sul loro valore differenziale per segmento. `B`
+- `PC-015` **Dimensione e destinatario del premio referral** — Dai premi referral moderati, all'invitato se il brand è forte, al referente se è poco noto, e usa CTA prosociali ("aiuta un amico") invece di "guadagna X". `A`
+- `PC-016` **Passaparola progettato (STEPPS, Contagious)** — Dai ai clienti accessi da insider, lega il prodotto a trigger quotidiani, rendi visibile l'uso e crea contenuti utili ad alta attivazione emotiva da condividere. `B`
+- `PC-017` **UGC e programma ambassador** — Dopo la consegna chiedi foto o video con un prompt preciso, ripubblicali in pagina prodotto e premia gli ambassador con status più che con denaro. `D`
+- `PC-018` **Richiesta di recensioni: tempistica** — Chiedi la recensione dopo consegna più tempo d'uso tipico (o dopo il risultato nei servizi), con valutazione a un clic e un solo follow-up; niente review gating. `D`
+- `PC-019` **NPS (Net Promoter Score) e i suoi limiti** — Chiedi l'NPS dopo un momento significativo con un "perché?" aperto: promotori verso recensioni e referral, detrattori contattati entro 24–48 ore; mai come unico KPI. `B`
+- `PC-020` **Programmi fedeltà: endowed progress e goal gradient** — Nei programmi fedeltà regala progressi iniziali con una ragione credibile, mostra una barra di avanzamento e "ti mancano solo X", poi riparti con un nuovo bonus. `A`
+- `PC-021` **Status a livelli (tier)** — Crea 2–4 livelli fedeltà con nomi aspirazionali e benefici di riconoscimento, mostra quanto manca al successivo e definisci con cura le regole di retrocessione. `C`
+- `PC-022` **IKEA effect nell'onboarding** — Nell'onboarding fai creare all'utente qualcosa di suo con passi brevi, sempre completabili e con risultato visibile; evita compiti che possono fallire. `B`
+- `PC-023` **Community e membership** — Crea una community riservata ai clienti con rituali ricorrenti, accoglienza dei nuovi e riconoscimento dei contributori, animandola dall'inizio per non mostrarla vuota. `C`
+- `PC-024` **Habit loop (Hooked)** — Per prodotti a uso frequente lega l'azione a un trigger interno, riducila al minimo, varia le ricompense e chiedi piccoli investimenti che migliorano l'uso futuro. `D`
+- `PC-025` **Conversione degli acquirenti in abbonati (continuity)** — Proponi "iscriviti e risparmia" su consumabili nella conferma o nell'email di riordino, con bonus o fee azzerata e pausa e cancellazione facili. `C`
+- `PC-026` **Affermazione della scelta ("hai fatto un'ottima scelta")** — Nella thank-you page e nella prima email nomina la scelta specifica e perché è buona, cita cosa ottengono persone simili e collegala a un'identità. `D`
+- `PC-027` **Retention, espansione e check-in di customer success** — Monitora i segnali di salute, fai check-in a 30/60/90 giorni sui risultati e proponi l'espansione quando l'uso tocca i limiti, mirando per sensibilità all'intervento. `C`
+- `PC-028` **Email di rassicurazione e "cosa succede ora"** — Invia subito una conferma con riepilogo e prossimi passi, aggiornamenti di stato e, per i servizi, chi ti contatterà e quando; niente promozioni nelle transazionali. `D`
+- `PC-029` **Sondaggio post-acquisto "Come ci hai conosciuto?"** — Metti nella thank-you page una sola domanda a scelta "Come ci hai conosciuto?" e incrocia le risposte con l'attribuzione digitale. `D`
+- `PC-030` **Funnel LTV-first (Money Models di Hormozi)** — Calcola CAC, margine e payback e costruisci una sequenza di offerte attrazione → upsell → downsell → continuity, senza catene che aumentino i rimborsi. `D`
+
+## CP · Copywriting — `principles/CP-copywriting.md`
+
+- `CP-001` **Canalizzare il desiderio di massa** — Elenca i desideri a cui il prodotto risponde e mettine uno solo in headline, il più urgente e diffuso; se il desiderio non esiste serve educazione, non copy aggressivo. `C`
+- `CP-002` **Consapevolezza 1 — Most aware** — Con traffico caldo (retargeting, ricerca brand, pagina prezzi) apri con prodotto e offerta e CTA immediata, senza storytelling; non usarlo su traffico freddo. `C`
+- `CP-003` **Consapevolezza 2 — Product aware** — Per chi conosce già il prodotto rafforza il beneficio principale, annuncia novità o un nuovo meccanismo e differenziati esplicitamente dai concorrenti. `C`
+- `CP-004` **Consapevolezza 3 — Solution aware** — Per chi conosce la soluzione ma non te, nomina in headline il risultato desiderato e poi dimostra con meccanismo e prove che il prodotto lo realizza. `C`
+- `CP-005` **Consapevolezza 4 — Problem aware** — Per chi conosce il problema, nominalo in headline con le parole del cliente, agita brevemente e porta presto alla soluzione e al prodotto. `C`
+- `CP-006` **Consapevolezza 5 — Unaware** — Su traffico freddo inconsapevole apri con una scena riconoscibile o un dato vero sorprendente, contenuto più lungo e prodotto nominato tardi; inutile con domanda esplicita. `C`
+- `CP-007` **Sofisticazione 1 — Primo nel mercato** — Se sei davvero il primo nel mercato, metti in headline la promessa nuda drammatizzata e provata, senza superlativi né meccanismi. `C`
+- `CP-008` **Sofisticazione 2 — Promessa ampliata** — Se il mercato conosce già la promessa, amplificala in modo misurabile e credibile ("in 7 giorni"), passando al meccanismo quando diventa incredibile. `C`
+- `CP-009` **Sofisticazione 3 — Nuovo meccanismo** — In mercati saturi di promesse metti in headline il "come" (metodo, ingrediente, processo) con un nome proprio, purché credibile per quel mercato. `C`
+- `CP-010` **Sofisticazione 4 — Meccanismo ampliato** — Quando il meccanismo dominante è già noto, proponi una sua versione potenziata ("lo stesso metodo, ma senza [limite]"). `C`
+- `CP-011` **Sofisticazione 5 — Identificazione** — In categorie sature parla in headline dell'identità e della situazione del lettore con una voce di brand forte; promessa e prodotto arrivano dopo. `C`
+- `CP-012` **Big Idea e Regola dell'Uno** — Riassumi la pagina in una frase-tesi: una sola idea, un'emozione, una prova a supporto e una sola azione; ogni sezione la sostiene. `C`
+- `CP-013` **Unique mechanism (meccanismo del problema e della soluzione)** — Inserisci una sezione "perché le altre soluzioni non hanno funzionato" con la causa nascosta e il metodo nominato che la risolve; evita pseudo-scienza con pubblici esperti. `C`
+- `CP-014` **USP — Unique Selling Proposition (Reeves)** — Metti in headline l'unica affermazione che solo tu puoi fare e ripetila ovunque; se un concorrente potrebbe firmarla, non è una USP. `C`
+- `CP-015` **Value proposition in una riga (chiarezza prima di tutto)** — Fai dire a headline e sottotitolo cos'è, cosa ottengo, per chi e perché è diverso; verifica col test dei 5 secondi ed evita titoli vaghi. `C`
+- `CP-016` **Primato della headline** — Scrivi 10-25 headline alternative prima di sceglierne una, mettendoci il beneficio più forte e distintivo, e testa la headline per prima. `C`
+- `CP-017` **Tre classi di headline di Caples (self-interest > news > curiosità)** — Parti in headline da un beneficio per il lettore, aggiungi la notizia se c'è; usa la curiosità solo combinata con il beneficio, mai da sola. `C`
+- `CP-018` **Headline di notizia (news, "nuovo", "finalmente")** — Annuncia in headline novità vere e recenti ("Nuovo", "Finalmente", "Da oggi") senza seppellirle nel testo; non lasciare "nuovo" in modo permanente. `C`
+- `CP-019` **4U (urgente, unico, ultra-specifico, utile)** — Valuta ogni headline candidata da 1 a 4 su urgenza, unicità, specificità e utilità e scarta le più deboli; evita urgenza forzata. `C`
+- `CP-020` **Headline "Come…" (how-to)** — Usa headline "Come [risultato] [senza ostacolo/in tempo]" per lead magnet, webinar e contenuti; evitala con traffico già pronto all'acquisto. `C`
+- `CP-021` **Numeri nelle headline** — Usa numeri in cifre nelle headline: risultati, tempi o liste; nell'hero di una landing preferisci un numero di risultato a un numero di lista. `C`
+- `CP-022` **Headline a domanda** — Usa headline a domanda solo se specifiche e riferite al lettore sul suo problema concreto; evita domande vaghe a cui si risponde "non mi interessa". `B`
+- `CP-023` **Curiosity gap (Loewenstein)** — Crea un gap di curiosità specifico in headline e sottotitoli, combinato con un beneficio, e chiudilo con una risposta non banale nella pagina. `B`
+- `CP-024` **Parole negative nelle headline** — Formula alcune headline come errore, rischio o costo da evitare, con la soluzione nel sottotitolo; misura la conversione a valle, perché alzano i click. `A`
+- `CP-025` **Limiti del clickbait (curiosità senza beneficio)** — Mantieni nelle prime righe sotto la headline la promessa fatta; non usare titoli che farebbero sentire ingannato il lettore. `C`
+- `CP-026` **Specificità** — Sostituisci gli aggettivi con numeri, nomi, tempi e luoghi reali e plausibili ("consegna in 48 h a Milano"). `C`
+- `CP-027` **Proof stacking (accumulo di prove)** — Dopo ogni promessa importante metti subito una prova pertinente, variando il tipo (numero, caso, screenshot, esperto), soprattutto con traffico freddo e prezzi alti. `C`
+- `CP-028` **Features → advantages → benefits (FAB)** — Titola le sezioni col beneficio e metti la feature sotto come prova; con pubblici tecnici mostra comunque feature specifiche, non benefici vaghi. `C`
+- `CP-029` **Test "E quindi?" (so what?)** — Chiedi "E quindi?" a ogni frase fino ad arrivare a un risultato desiderato dal cliente; se non ci arrivi, taglia la frase. `C`
+- `CP-030` **Voice of customer e message mining** — Raccogli frasi letterali dei clienti da interviste, sondaggi, supporto e recensioni e costruisci headline, bullet e FAQ con quelle parole. `C`
+- `CP-031` **Review mining** — Leggi centinaia di recensioni di concorrenti e prodotti adiacenti, classifica motivazioni e paure e testa le frasi letterali come headline. `C`
+- `CP-032` **Jobs to be Done e le 4 forze del cambiamento** — Nomina il momento di difficoltà, mostra il progresso, rispondi alle ansie con prove e garanzie e riduci il costo di cambiare abitudine con migrazione o import. `C`
+- `CP-033` **AIDA** — Struttura la pagina come attenzione, interesse, desiderio e azione, combinandola con il livello di consapevolezza del pubblico. `C`
+- `CP-034` **PAS (Problem–Agitate–Solve)** — Per pubblici consapevoli del problema scrivi problema, conseguenze del non risolverlo e soluzione; con temi ansiogeni o sanitari dai presto speranza. `C`
+- `CP-035` **BAB (Before–After–Bridge)** — Mostra prima la situazione attuale, poi il dopo concreto e realistico, poi il prodotto come ponte, idealmente con esempi prima/dopo. `C`
+- `CP-036` **QUEST (Michel Fortin)** — Per pagine lunghe ad alto prezzo qualifica il lettore, espandi il problema, educa con metodo e prove, presenta l'offerta e chiudi con garanzia e obiezioni. `C`
+- `CP-037` **ACCA / DAGMAR** — Per prodotti complessi dedica una sezione a spiegare come funziona, con diagrammi ed esempi, prima di argomentare; misura la comprensione. `C`
+- `CP-038` **4P (Promise–Picture–Proof–Push)** — Struttura landing medie come promessa, scena immaginata, prove e spinta all'azione con un motivo reale, senza urgenza falsa. `D`
+- `CP-039` **PASTOR (Ray Edwards)** — Per pagine lunghe di coaching, corsi o servizi segui problema, costo dell'inazione, storia, prove, offerta dettagliata e richiesta chiara. `C`
+- `CP-040` **Star–Story–Solution** — Apri con un personaggio reale, il problema vissuto, la svolta e il risultato prima dell'offerta, tenendo la storia breve e legata alla promessa. `C`
+- `CP-041` **StoryBrand SB7** — Usa la struttura cliente-eroe: hero col risultato, problema, guida con empatia e prove, piano in 3 passi e doppia CTA, adattandola senza farne un template. `C`
+- `CP-042` **16-word sales letter (Albuquerque)** — Usa la checklist delle 16 domande come scaletta per sales letter lunghe attorno a una sola big idea; sovradimensionata per landing semplici. `D`
+- `CP-043` **RMBC (Research, Mechanism, Brief, Copy — Stefan Georgi)** — Prima di scrivere fai ricerca, definisci meccanismo del problema e della soluzione e scrivi un brief breve con promessa, prove, offerta e obiezioni. `D`
+- `CP-044` **I sei tipi di lead (Masterson & Forde)** — Scegli il lead in base alla consapevolezza: offerta per chi è pronto, promessa, problema-soluzione, segreto, proclamazione o storia per i più freddi. `C`
+- `CP-045` **Headline-storia di Caples ("They laughed when I sat down at the piano")** — Usa headline-storia di riscatto ("Ridevano quando… ma quando…") per corsi e trasformazioni visibili, evitando la formula letterale ormai datata. `C`
+- `CP-046` **Slippery slide e prima frase (Sugarman)** — Scrivi una prima frase brevissima e paragrafi iniziali senza inciampi, perché ogni elemento porti alla riga successiva; leggi il testo ad alta voce. `C`
+- `CP-047` **Seeds of curiosity** — Inserisci con parsimonia frasi ponte ("Ecco perché.", "Ma non è tutto.") per far proseguire la lettura, evitandone l'abuso soprattutto in B2B. `C`
+- `CP-048` **Open loops** — Apri loop annunciando un metodo spiegato più avanti, ma chiudili tutti con risposte non banali prima della CTA. `C`
+- `CP-049` **Fascination bullets** — Scrivi bullet con fatto specifico o cieco più beneficio, riusando le headline scartate; per e-commerce e SaaS preferisci bullet di beneficio chiari. `C`
+- `CP-050` **Trigger psicologici di Sugarman** — Usa i trigger psicologici come checklist di revisione per sezione, aggiungendo giustificazioni logiche e coinvolgimento, senza applicarli tutti nella stessa pagina. `C`
+- `CP-051` **Starving crowd (Halbert)** — Scrivi per segmenti con domanda dimostrata (chi cerca attivamente o ha già comprato soluzioni simili); senza domanda nessun copy compensa. `C`
+- `CP-052` **Reason-why e salesmanship in print (Hopkins)** — Sostituisci gli slogan con ragioni concrete (come è fatto, cosa contiene, cosa fa di diverso), scrivendo ciò che un venditore direbbe di persona. `C`
+- `CP-053` **Test con risposta tracciata, campioni e "Free" (Hopkins, Caples)** — Testa headline e offerte con metriche di conversione reali e tracciate; evidenzia "Gratis" e campioni, misurando la qualità a valle. `C`
+- `CP-054` **"Perché" — la giustificazione (Langer 1978)** — Accompagna richieste e offerte con una ragione esplicita ("perché ti mandiamo il preventivo entro 24 h"); per richieste costose la ragione deve reggere. `B`
+- `CP-055` **Pronomi: "tu" e "io" nel copy** — Rivolgiti al lettore con "tu" al presente nelle pagine di vendita; in chat e supporto firma come persona ("ti aiuto io") invece di "noi". `B`
+- `CP-056` **"Ma sei libero di…" (BYAF)** — Vicino alla CTA ricorda la libertà di scelta ("sei libero di cancellare in un clic"), soprattutto per decisioni immediate e di piccola entità. `C`
+- `CP-057` **"Ti consiglio" vs "mi è piaciuto" (endorsement esplicito)** — Seleziona testimonianze con endorsement espliciti ("lo consiglio") e chiedi ai clienti se ti consiglierebbero e perché. `B`
+- `CP-058` **Nomi invece di verbi (identità: "essere un…")** — Prova formulazioni identitarie ("Diventa un investitore informato") come scelta di voce da testare, non come leva garantita: l'effetto non è stato replicato. `D`
+- `CP-059` **Linguaggio di certezza** — Afferma con certezza nelle headline ciò che è dimostrabile ed evita "potrebbe" o "aiuta a"; lascia le cautele nelle note, ma mai certezza senza prove. `B`
+- `CP-060` **Linguaggio che tiene l'attenzione (facilità + emozioni ad alto arousal)** — Nelle pagine lunghe usa parole semplici e concrete con speranza ed eccitazione nella promessa e ansia controllata nel problema; evita toni tristi. `B`
+- `CP-061` **Domande nel copy e nella conversazione** — Usa domande di follow-up in chatbot, quiz e form conversazionali e domande di riconoscimento nelle pagine di servizio. `B`
+- `CP-062` **Concretezza linguistica** — Scrivi in modo concreto con oggetti, tempi e situazioni precise ("ti rimborsiamo entro 3 giorni sul conto"), soprattutto in FAQ e supporto. `B`
+- `CP-063` **Luntz: parole che funzionano (framing lessicale)** — Testa nomi alternativi per offerta, piani e problema con sondaggi, panel o A/B, scegliendo parole che evocano l'immagine voluta; evita termini troppo carichi in B2B. `C`
+- `CP-064` **Power words (con cautela)** — Usa le poche parole supportate (gratis, nuovo, come, perché, tu, consiglio) ed elimina "landing page words" come sblocca, potenzia, rivoluziona. `C`
+- `CP-065` **Leggibilità e livello di lettura** — Scrivi frasi corte, una idea per paragrafo, livello di lettura basso (misuralo con Gulpease), specie in e-commerce; i pubblici esperti tollerano più complessità. `C`
+- `CP-066` **Copy lungo vs corto** — Decidi la lunghezza in base a consapevolezza, prezzo e complessità: pagina lunga costruita sulle obiezioni reali e scansionabile; per e-commerce semplice resta breve. `C`
+- `CP-067` **Contro il "marketese": linguaggio oggettivo e conciso** — Togli i superlativi non provati, dimezza le parole e preferisci fatti verificabili in un layout scansionabile. `C`
+- `CP-068` **Sottotitoli per chi scansiona** — Scrivi sottotitoli significativi che da soli raccontano l'offerta, con le parole chiave a sinistra, elenchi puntati e didascalie sotto le immagini. `C`
+- `CP-069` **Il P.S.** — Chiudi email di vendita e landing in formato lettera con un P.S. che riassume l'offerta o la scadenza vicino all'ultima CTA; testalo sul web. `C`
+- `CP-070` **CTA che comunica valore (non compito)** — Scrivi CTA come verbo più ciò che si ottiene ("Ricevi il preventivo", "Trova la tua palestra") invece del compito da svolgere. `C`
+- `CP-071` **CTA in prima persona ("Inizia la **mia** prova")** — Testa CTA in prima persona ("Inizia la mia prova gratuita") contro la seconda persona, senza darne per scontato l'effetto. `C`
+- `CP-072` **"Scopri di più" vs "Iscriviti" (Obama 2008)** — Con traffico freddo usa CTA di esplorazione ("Scopri di più"), con traffico caldo CTA di impegno; testale insieme all'immagine principale. `B`
+- `CP-073` **Microcopy vicino alla CTA (anxiety reducers)** — Sotto il bottone aggiungi microcopy che risponde all'ansia reale ("Nessuna carta richiesta", "Disdici quando vuoi"), scoperta con un sondaggio sulla pagina. `C`
+- `CP-074` **Copy per gestire le obiezioni** — Raccogli le 3-5 obiezioni reali principali e rispondi con un blocco dedicato vicino al punto in cui nascono, senza inventare obiezioni inesistenti. `C`
+- `CP-075` **FAQ come copy di vendita** — Scrivi FAQ con le domande dei clienti ordinate per frequenza, risposte brevi chiuse da beneficio o prova, vicino al prezzo e alla CTA finale. `D`
+- `CP-076` **Testimonial: editing per risultati specifici** — Titola ogni testimonial col risultato, con numeri, nome, ruolo e foto reali, e mettilo accanto alla promessa che prova; mai inventarli. `C`
+- `CP-077` **Damaging admission (ammettere un difetto)** — Ammetti un difetto minore in apertura e spiega subito perché conta poco ("Non siamo i più economici, rispondiamo in 10 minuti"); mai difetti sulla funzione principale. `C`
+- `CP-078` **Pre-headline / eyebrow** — Metti sopra la headline un eyebrow con categoria, destinatario, novità o prova breve vera, lasciando alla headline la promessa e al sottotitolo il meccanismo. `C`
+- `CP-079` **"Per chi è / per chi non è"** — Inserisci "È per te se…" con 3-5 situazioni e "Non è per te se…" con 2-3, per servizi e info product ad alto prezzo, non per e-commerce di massa. `C`
+- `CP-080` **Ripetizione e illusory truth effect** — Ripeti la promessa principale con le stesse parole chiave in headline, sezioni, CTA e P.S. e mantienila coerente tra ads, landing ed email. `A`
+- `CP-081` **Rima come ragione (rhyme-as-reason) e figure retoriche** — Usa con parsimonia rima o struttura ritmica in tagline e claim; evita effetti troppo da slogan con pubblici scettici. `B`
+- `CP-082` **Metafore e analogie** — Spiega il prodotto con analogie note ("è come X ma per Y") e il problema con immagini fisiche, evitando metafore oscure o forzate. `C`
+- `CP-083` **Loss frame nel copy** — Usa il frame di perdita con stime reali e trasparenti ("ogni mese senza X ti costa ~€…"), bilanciato da un frame di guadagno nella promessa. `C`
+- `CP-084` **Copy di urgenza** — Usa urgenza solo con scadenza reale e ragione esplicita, ripetuta in CTA e P.S.; un'urgenza falsa scoperta distrugge la fiducia. `C`
+- `CP-085` **Reframing (Sutherland)** — Confronta il prezzo con l'alternativa costosa, non col concorrente economico, e ridefinisci il problema in modo credibile, evitando cliché come "un caffè al giorno". `C`
+- `CP-086` **Nominare l'offerta e il metodo** — Dai un nome a pacchetto e metodo che descriva risultato o meccanismo, affiancandolo sempre a una descrizione esplicita. `C`
+- `CP-087` **Nemico / villain framing** — Nomina come nemico una pratica o lo status quo, non un concorrente specifico, e presenta il prodotto come alternativa. `D`
+- `CP-088` **Umorismo** — Usa l'umorismo nella voce e nel microcopy, non nella promessa principale né sul dolore del cliente; evitalo in salute, finanza e legale. `C`
+- `CP-089` **Tono conversazionale** — Scrivi come parli, a una persona specifica, con pronomi e voce attiva, senza gergo aziendale; leggi ad alta voce. Registro più sobrio in contesti formali. `C`
+- `CP-090` **Outcome / jobs messaging (vendere la situazione e il risultato)** — Organizza headline e sezioni per situazione e risultato del cliente (job), non per feature, basandoti su ricerca sui job reali. `C`
+- `CP-091` **Differenziazione esplicita (B2B messaging, Wynter/Laja)** — Nomina le alternative (incluso fare da sé o niente) e di' cosa fai che loro non fanno, con prova, senza inventare differenze con aggettivi. `C`
+- `CP-092` **Posizionamento (April Dunford, 5 componenti)** — Deriva il messaggio dal posizionamento: alternative, attributi unici, valore, segmento che ci tiene, categoria in cui il valore è ovvio. `C`
+- `CP-093` **Category design** — Crea una nuova categoria nominando il nuovo problema e ripetendo un termine ovunque, solo con budget per educare; altrimenti scegli una nicchia chiara. `C`
+- `CP-094` **"Only statement" (Neumeier, *Zag*)** — Scrivi un "only statement" (siamo gli unici che…) e ricavane headline e USP, verificando che la differenza conti per il cliente. `C`
+- `CP-095` **Riscritture concrete prima/dopo (Marketing Examples)** — Rivedi ogni headline: cosa interessa davvero, differenza unica in apertura, parole specifiche, risultato emotivo, una frase sola; poi testa la nuova versione. `C`
+- `CP-096` **Microcopy dei form (reason-why per ogni campo)** — Spiega sotto ogni campo del form perché lo chiedi, scrivi cosa succede dopo e usa un pulsante con risultato, riducendo comunque i campi. `C`
+
+## DP · Dark pattern — `principles/DP-dark-patterns.md`
+
+- `DP-001` **Tassonomia Brignull / deceptive.design** — Usa la tassonomia deceptive.design come checklist di audit: per ogni step di funnel e checkout verifica quale dei 18 tipi di dark pattern è presente ed eliminalo. `C`
+- `DP-002` **Tassonomia Mathur et al. 2019: 15 tipi in 7 categorie, misurati su 11K siti** — Confronta il tuo e-commerce con le frequenze di Mathur: low stock, countdown e notifiche d'attività sono diffusi; verifica che i tuoi siano veri e non generati da plugin. `B`
+- `DP-003` **Effetto dose-risposta: dark pattern "mild" vs "aggressive" (Luguri & Strahilevitz)** — Evita i flussi di adesione aggressivi (letture forzate, conferme ambigue): aumentano le adesioni ma generano rabbia e abbandono in chi resiste. `A`
+- `DP-004` **Classifica di efficacia per singolo pattern (Luguri & Strahilevitz Studio 2)** — Nell'audit dai priorità a informazioni nascoste, ostruzione e domande-trabocchetto, i pattern più potenti; non contare sulla scarsità finta, che non ha effetto. `A`
+- `DP-005` **Studio Commissione Europea 2022: prevalenza (97%) ed esperimento su 7.430 consumatori** — Mostra prezzi e condizioni chiave in modo prominente: le informazioni nascoste distorcono di più le scelte e la sola trasparenza in piccolo non basta come rimedio. `A`
+- `DP-006` **OECD 2022: tassonomia "dark commercial patterns" e sintesi di efficacia** — Evita di combinare più tecniche manipolative, soprattutto su mobile: erodono credibilità e fiducia nel brand e spingono i clienti ad abbandonare il sito. `A`
+- `DP-007` **Gray et al. 2018: 5 strategie (nagging, obstruction, sneaking, interface interference, forced action)** — Verifica ogni flusso per le 5 strategie di Gray (nagging, ostruzione, sneaking, interferenza visiva, azione forzata) e rimuovile. `C`
+- `DP-008` **Attributi di un dark pattern (Mathur, Mayer, Kshirsagar 2021)** — Evita timer finti e altri inganni: chi impara a riconoscerli si disimpegna anche davanti alle tue offerte a tempo genuine. `C`
+- `DP-009` **Prevalenza nelle app mobile e "cecità" degli utenti (Di Geronimo 2020; Gunawan 2021)** — Fai l'audit dei pattern anche e soprattutto su mobile, dove rendono di più e gli utenti li riconoscono meno. `B`
+- `DP-010` **Countdown timer falso / che si resetta** — Usa countdown solo con scadenze reali che non si resettano e offerta davvero ritirata alla fine; i timer finti non aumentano le adesioni e sono riconosciuti. `B`
+- `DP-011` **"Limited time" senza scadenza e "solo per oggi"** — Non scrivere "offerta limitata" o "solo oggi" senza una data reale: la maggioranza lo legge come pressione e diffida dell'azienda. `C`
+- `DP-012` **Fake low stock / high demand** — Mostra avvisi di stock basso solo con dati reali per prodotto; l'effetto è incerto, inferiore alla prova sociale, e genera diffidenza. `B`
+- `DP-013` **Activity notification falsa ("Maria da Milano ha appena comprato")** — Mostra notifiche d'acquisto e contatori di visitatori solo se generati da dati reali; preferisci prova sociale vera come recensioni e punteggi. `B`
+- `DP-014` **Recensioni false acquistate (mercato delle fake reviews)** — Non comprare recensioni: il rating sale solo per qualche settimana, poi crolla con recensioni negative sulla qualità. `B`
+- `DP-015` **Review fraud sulle piattaforme locali (Yelp)** — Non pubblicare recensioni false né attaccare concorrenti; costruisci volume di recensioni vere, soprattutto se ne hai poche o appena ricevute negative. `B`
+- `DP-016` **Preselection (opzione favorevole all'azienda già selezionata)** — Lascia deselezionate le caselle per newsletter, extra, donazioni e condivisione dati: la preselezione aumenta le adesioni ma genera rimpianto e senso d'inganno. `A`
+- `DP-017` **Sneak into basket** — Non aggiungere mai al carrello prodotti, garanzie o abbonamenti senza un'azione esplicita dell'utente. `D`
+- `DP-018` **Drip pricing / hidden costs (StubHub)** — Mostra il prezzo totale con commissioni e spedizione fin dalla lista prodotti; il drip pricing aumenta la spesa ma è ingannevole e peggiora l'equità percepita. `A`
+- `DP-019` **Hidden information (condizioni o prezzo in piccolo e in grigio)** — Mostra prezzo ricorrente e condizioni con la stessa evidenza di "Gratis", mai in piccolo, grigio o dietro un link "Termini". `A`
+- `DP-020` **Hidden subscription / forced continuity (trial gratuito che diventa pagamento)** — Nei trial che si convertono in pagamento dichiara chiaramente il rinnovo e invia un'email prima dell'addebito; non attivare abbonamenti da acquisti una tantum. `B`
+- `DP-021` **Hard to cancel / roach motel ("Iliad" di Amazon Prime)** — Rendi la cancellazione online facile quanto l'iscrizione, con al massimo un'offerta di retention prima della conferma finale. `B`
+- `DP-022` **Sfruttare l'inattenzione sui rinnovi (sludge passivo)** — Invia promemoria di rinnovo e riepiloghi periodici degli addebiti invece di sfruttare l'inattenzione degli abbonati. `B`
+- `DP-023` **Auto-renew come default: effetto netto può essere negativo** — Prima di imporre l'auto-renew su un trial misura l'effetto sulle iscrizioni, non solo sui rinnovi: può ridurre gli abbonati netti. `B`
+- `DP-024` **Obstruction generale (sforzo asimmetrico tra opzioni)** — Rendi rifiuto, disiscrizione ed eliminazione dell'account raggiungibili con lo stesso sforzo dell'accettazione. `B`
+- `DP-025` **Trick question / trick wording (doppia negazione, conferma ambigua)** — Scrivi domande di consenso e conferma chiare e affermative, senza doppie negazioni né caselle da spuntare per non ricevere qualcosa. `B`
+- `DP-026` **Confirmshaming (rifiuto formulato per far vergognare)** — Formula i pulsanti di rifiuto in modo neutro ("No, grazie"), senza far vergognare l'utente; il confirmshaming ha effetto incerto ed è molto riconosciuto. `B`
+- `DP-027` **Visual interference / false hierarchy** — Dai ad Accetta e Rifiuta la stessa evidenza visiva e mantieni le informazioni chiave a contrasto pieno, specie su mobile. `B`
+- `DP-028` **Cookie consent con dark pattern (Nouwens et al. 2020)** — Nel banner cookie metti "Rifiuta tutto" al primo livello con gli stessi clic di "Accetta tutto" e nessuna finalità preselezionata. `B`
+- `DP-029` **Nagging (richieste ripetute) e permission prompt insistenti** — Chiedi notifiche, valutazioni o upgrade una sola volta dopo un momento di valore, con un rifiuto definitivo ("Non chiedere più"), senza ripetere a ogni sessione. `C`
+- `DP-030` **Forced action / forced registration** — Non imporre la registrazione per vedere prodotti o prezzi e non legare il consenso ai termini all'iscrizione alla newsletter: genera frustrazione e senso di manipolazione. `B`
+- `DP-031` **Friend spam / address book leeching (LinkedIn)** — Non importare la rubrica né inviare inviti a nome dell'utente senza un consenso esplicito e chiaro per ogni invio. `D`
+- `DP-032` **Privacy dark strategies (Bösch et al. 2016) e privacy zuckering** — Imposta default di privacy chiusi, impostazioni semplici, registrazione solo se serve, dati chiave fuori dal legalese e account cancellabili. `C`
+- `DP-033` **Disguised ads (pubblicità travestita da contenuto o da UI)** — Etichetta chiaramente i contenuti sponsorizzati con "pubblicità" o "sponsorizzato" in posizione visibile; scoperti, gli annunci travestiti peggiorano la valutazione del brand. `B`
+- `DP-034` **Reference price fittizio ("prima €199, ora €99")** — Usa prezzi barrati solo se realmente praticati in precedenza; il prezzo di riferimento è molto efficace e proprio per questo un riferimento gonfiato è ingannevole. `A`
+- `DP-035` **Saldo permanente (sconto che non finisce mai)** — Non tenere saldi permanenti o "ultimi giorni" ricorrenti: i clienti smettono di reagire agli sconti e il prezzo pieno perde credibilità. `D`
+- `DP-036` **Comparison prevention** — Presenta piani e prezzi confrontabili: stesse feature in righe allineate, tasse trattate allo stesso modo, stesse unità di misura, dettagli visibili. `C`
+- `DP-037` **Decoy come dark pattern (opzione esca)** — Usa un piano esca solo in tabelle prezzi con attributi numerici e mai come trucco; con prodotti esperienziali o visivi l'effetto attrazione è debole. `D`
+- `DP-038` **Bait and switch** — Garantisci che il prezzo e la funzione pubblicizzati siano esattamente quelli disponibili al checkout o al clic. `C`
+- `DP-039` **Currency confusion / valuta intermedia** — Mostra i prezzi in valuta reale accanto a crediti o gettoni e vendi pacchetti di valuta che coincidono con i prezzi dei prodotti. `C`
+- `DP-040` **BNPL (buy now, pay later) come spinta all'acquisto** — Mostra le rate BNPL accanto al prezzo pieno, mai al suo posto, sapendo che aumenta la spesa anche oltre le reali esigenze di liquidità. `B`
+- `DP-041` **Dark game design patterns (Zagal, Björk, Lewis 2013)** — Fai l'audit di community, app e programmi fedeltà per i dark pattern dei giochi; una volta riconosciuti dagli utenti smettono di funzionare. `C`
+- `DP-042` **Loot box e ricompense casuali a pagamento** — Evita mystery box e ricompense casuali a pagamento, soprattutto con pubblici vulnerabili: sono associate al gioco problematico. `B`
+- `DP-043` **Infinite scroll e autoplay** — Su landing a obiettivo unico evita infinite scroll e autoplay: riducono il senso di controllo e distraggono dalla conversione. `B`
+- `DP-044` **Streak (serie giornaliera) e ansia da perdita** — Usa serie giornaliere solo per prodotti a uso abituale, con celebrazioni e "freeze" per proteggerle, senza generare ansia da perdita; i dati sono aziendali. `C`
+- `DP-045` **FOMO notification ed email di urgenza falsa ("ultimo avviso")** — Non inviare email o push "ultima possibilità" con scadenze o attività false; usa urgenza solo legata a scadenze reali. `D`
+- `DP-046` **Origini dei dark pattern: retail, nudging, growth hacking (Narayanan et al. 2020)** — Nei test A/B misura fiducia, resi, contestazioni e churn insieme alla conversione, per non selezionare dark pattern ottimizzando solo il breve termine. `C`
+- `DP-047` **Evil by Design: pattern per peccato capitale (Nodder 2013)** — Usa il catalogo di Nodder solo come lista di controllo dei pattern di tentazione da evitare, verificando caso per caso le evidenze. `D`
+- `DP-048` **Machiavellian Lens (Design with Intent, Lockton et al.)** — Usa le carte Design with Intent come repertorio di idee per influenzare il comportamento, testando ciascuna e scartando quelle machiavelliche. `D`
+- `DP-049` **Malicious interface design (Conti & Sobiesk 2010)** — Controlla l'interfaccia per coercizione e lavoro forzato imposti all'utente ed eliminali. `C`
+- `DP-050` **Layering: i pattern combinati sono cumulativi** — Non sovrapporre più dark pattern nello stesso funnel: l'effetto si somma ma oltre una certa intensità provoca rabbia e abbandono. `A`
+- `DP-051` **Suscettibilità differenziale (istruzione, età, pressione temporale, dispositivo)** — Proteggi in particolare traffico mobile, contesti di fretta e utenti meno istruiti o anziani, i più esposti ai pattern manipolativi. `A`
+- `DP-052` **Backfire: fiducia, rabbia e disimpegno (sintesi delle misure)** — In ogni test monitora abbandono nel funnel, sentiment, contestazioni, rimborsi, churn e rating successivi, perché il costo dei pattern arriva dopo. `B`
+- `DP-053` **"All-in pricing" e junk fees nei biglietti e negli hotel (contesto per DP-018)** — Mostra il prezzo totale (all-in) fin dalla lista, includendo commissioni e fee obbligatorie, anche se i concorrenti nascondono le loro. `A`
+- `DP-054` **Toying with emotion (leva emotiva nel flusso di scelta)** — Non accostare scenari di rischio, immagini di sofferenza o messaggi di delusione alle scelte di upsell, donazione o disdetta. `B`
+
+## FW · Framework — `principles/frameworks.md`
+
+- `FW-001` **MECLABS Conversion Sequence Heuristic (Conversion Index)** — Usalo come griglia d'audit di landing/offerta: C = 4m + 3v + 2(i − f) − 2a; prima motivazione del traffico e value proposition, poi frizione e ansia, incentivo per ultimo. `C`
+- `FW-002` **MECLABS: altre euristiche (Email, Net Value Force, Incentive, Friction, Optimization Sequence, Ad, Testing)** — Usalo per scegliere incentivi, email e priorità: PVD = Vp − C$n, ROI su profitto, email = rv(of + i) − (f + a); ottimizza prima prodotto, poi pagina, poi canale. `C`
+- `FW-003` **LIFT Model (WiderFunnel / Conversion)** — Usalo nelle heuristic review: attorno alla value proposition, driver Relevance, Clarity, Urgency contro inibitori Anxiety e Distraction; ogni annotazione diventa un'ipotesi di test. `C`
+- `FW-004` **Conversion.com Levers Framework** — Usalo per taggare ricerca e test: 5 master lever (Cost, Trust, Usability, Comprehension, Motivation) → lever → sub-lever; registra win rate per leva ed esplora le leve vincenti. `C`
+- `FW-005` **Fogg Behavior Model (B = MAP)** — Usalo per diagnosticare perché un'azione non avviene: B = M × A × P nello stesso momento; definisci un comportamento, poi aumenta abilità (semplifica) o motivazione e scegli il prompt giusto. `C`
+- `FW-006` **Fogg Behavior Grid** — Usalo per classificare il comportamento richiesto: tipo (Green nuovo, Blue familiare, Purple aumentare, Gray diminuire, Black smettere) × durata (Dot, Span, Path); un acquisto online è BlueDot. `D`
+- `FW-007` **Tiny Habits (ABC: Anchor · Behavior · Celebration)** — Usalo per onboarding e abitudini post-acquisto: dopo [anchor], farò [micro-comportamento <30 s], poi celebra subito; l'emozione positiva, non la ripetizione, crea l'abitudine. `C`
+- `FW-008` **Persuasive Systems Design (PSD)** — Usalo come checklist per prodotti digitali persuasivi: 28 principi in 4 gruppi (supporto al compito, dialogo, credibilità del sistema, supporto sociale), es. riduzione, tunneling, personalizzazione, verificabilità. `C`
+- `FW-009` **Cialdini: 7 principi della persuasione** — Usalo per verificare quali leve di persuasione la pagina attiva: reciprocità, scarsità, autorità, coerenza, simpatia, riprova sociale, unità; solo leve vere, effetti singoli spesso piccoli. `B`
+- `FW-010` **EAST (Behavioural Insights Team)** — Usalo per progettare un intervento comportamentale: rendilo Easy (default, meno attrito), Attractive, Social (norme, impegni), Timely (momento giusto); poi definisci, capisci il contesto, costruisci, testa. `B`
+- `FW-011` **MINDSPACE** — Usalo come checklist di influenze sul comportamento: Messenger, Incentives, Norms, Defaults, Salience, Priming, Affect, Commitments, Ego; tratta il priming come ipotesi debole. `C`
+- `FW-012` **COM-B e Behaviour Change Wheel** — Usalo per diagnosticare cosa manca prima di intervenire: B = Capability + Opportunity + Motivation (fisica/psicologica, fisica/sociale, riflessiva/automatica), poi scegli tra 9 funzioni d'intervento. `C`
+- `FW-013` **Octalysis** — Usalo per analizzare motivazioni di engagement e gamification: 8 core drive, white hat (significato, progresso, creatività) contro black hat (scarsità, curiosità, perdita); usa i black hat con cautela. `C`
+- `FW-014` **Hooked Model (Trigger · Action · Variable Reward · Investment)** — Usalo per prodotti a uso ripetuto: Trigger (esterno → interno) → Action semplice → Variable Reward → Investment dell'utente che carica il trigger successivo. `C`
+- `FW-015` **Hormozi Value Equation** — Usalo per scrivere e rafforzare l'offerta: Valore = (risultato sognato × probabilità percepita) ÷ (tempo di attesa × sforzo); alza il numeratore con prove, abbassa il denominatore. `C`
+- `FW-016` **Hormozi Grand Slam Offer + MAGIC naming + enhancers** — Usalo per costruire un'offerta: mercato (dolore, potere d'acquisto, accessibilità, crescita) > offerta > persuasione; risultato sognato, ostacoli → soluzioni → veicoli, trim & stack, enhancer e nome MAGIC. `C`
+- `FW-017` **Hormozi $100M Leads: Core Four + Lead Getters** — Usalo per pianificare l'acquisizione: Core Four (warm outreach, contenuti gratuiti, cold outreach, ads) più Lead Getters (referral, dipendenti, agenzie, affiliati); lead magnet che risolve un problema piccolo. `C`
+- `FW-018` **Hormozi $100M Money Models** — Usalo per progettare la sequenza di offerte: attraction (acquisire), upsell (subito dopo il sì), downsell (alternativa al no), continuity (ricorrenza). `C`
+- `FW-019` **Schwartz: 5 livelli di consapevolezza + 5 stadi di sofisticazione** — Usalo per scegliere l'apertura della headline: livello di consapevolezza (most aware → unaware) e sofisticazione del mercato (promessa diretta → amplificata → nuovo meccanismo → identificazione). `C`
+- `FW-020` **Formule di copy sequenziali: AIDA (+AIDCA, AIDAS, IDCA, AIDPPC)** — Usalo solo come struttura di scrittura, non come modello del comportamento: Attention → Interest → Desire → (Conviction) → Action; aggiungi prove prima della CTA. `D`
+- `FW-021` **Formule di copy problema-centriche: PAS, PASTOR, PAPA, ACCA, QUEST, 4P** — Usalo per copy su pubblici consapevoli del problema: PAS (Problema → Agitazione → Soluzione) o PASTOR, 4P, QUEST; agita con misura per non perdere credibilità. `C`
+- `FW-022` **Formule di copy beneficio-centriche: BAB, FAB, 4U** — Usalo per spiegare il beneficio: BAB (prima → dopo → ponte), FAB (feature → vantaggio → beneficio) nelle sezioni profonde; verifica le headline con le 4U (utile, urgente, unico, ultra-specifico). `C`
+- `FW-023` **StoryBrand SB7 Framework** — Usalo per strutturare il messaggio di un sito: cliente eroe con un problema incontra il brand guida (empatia + autorità), piano in ≤4 step, CTA diretta e di transizione, fallimento evitato, successo. `C`
+- `FW-024` **Perfect Webinar (Russell Brunson)** — Usalo per webinar e sales page lunghe: One Thing → rompi 3 false credenze (metodo, sé, ostacoli esterni) con storie → stack dell'offerta ripetuto → chiusure sulle obiezioni. `C`
+- `FW-025` **Value Ladder (Brunson)** — Usalo per mappare le offerte: bait gratuito → front end low-ticket → middle → back end → peak, più continuity; ogni pagina chiede di salire un solo gradino. `C`
+- `FW-026` **Product Launch Formula (Jeff Walker)** — Usalo per lanci con lista: pre-prelancio (sondaggio) → 3 contenuti di prelancio (perché, come, cosa) → carrello aperto pochi giorni → chiusura reale; countdown solo con scadenza vera. `C`
+- `FW-027` **JTBD Four Forces of Progress (Moesta/Spiek)** — Usalo per capire perché si cambia soluzione: switch se Push + Pull > Anxiety + Habit; sulla pagina rafforza spinta e attrazione, riduci ansia e attaccamento allo status quo. `C`
+- `FW-028` **Value Proposition Canvas (Strategyzer)** — Usalo per verificare il fit offerta-segmento: profilo cliente (jobs, pains, gains) contro value map (prodotti, pain reliever, gain creator); ogni elemento legato a un pain/gain reale. `C`
+- `FW-029` **April Dunford: Positioning (5 + 1 componenti)** — Usalo prima del copy per posizionarti: alternative competitive → attributi unici → valore → clienti best-fit → categoria di mercato (+ trend opzionali), in quest'ordine. `C`
+- `FW-030` **Jobs-to-be-Done / Outcome-Driven Innovation (Ulwick)** — Usalo per trovare opportunità: definisci il job, raccogli desired outcome, quantifica quelli importanti e poco soddisfatti (opportunity = importanza + max(importanza − soddisfazione, 0)), segmenta per outcome. `C`
+- `FW-031` **Customer Value Journey (DigitalMarketer)** — Usalo per dare a ogni stadio un obiettivo e un'offerta: Aware → Engage → Subscribe → Convert → Excite → Ascend → Advocate → Promote. `C`
+- `FW-032` **CXL ResearchXL** — Usalo prima di testare: euristica (rilevanza, chiarezza, valore, frizione, distrazione), analisi tecnica, analytics, mouse tracking, sondaggi, user testing; smista i problemi in Test, Instrument, Hypothesize, JFDI, Investigate. `C`
+- `FW-033` **CXL PXL prioritization** — Usalo per prioritizzare test con criteri binari: above the fold, notabile in 5 s, aggiunge/toglie, pagina ad alto traffico, supporto di dati qualitativi/quantitativi, più facilità; pesi personalizzabili. `C`
+- `FW-034` **ICE, PIE, RICE scoring** — Usalo per ordinare rapidamente idee: PIE (Potential, Importance, Ease), ICE (Impact, Confidence, Ease), RICE = (Reach × Impact × Confidence) ÷ Effort; diffida dei punteggi soggettivi gonfiati. `C`
+- `FW-035` **GoodUI evidence method** — Usalo per stimare se un pattern funziona: aggrega tutti i test noti, vincenti, perdenti e non significativi; la maggioranza dei test non è significativa, quindi giudica la frequenza, non il caso migliore. `B`
+- `FW-036` **Think-Feel-Do (FCB Grid / Hierarchy of effects)** — Usalo solo come euristica per ordinare le sezioni: secondo coinvolgimento (alto/basso) e decisione (razionale/emotiva) la sequenza cambia tra learn → feel → do e alternative; non è una legge. `D`
+- `FW-037` **ELM (Elaboration Likelihood Model) come framework per copy lungo vs corto** — Usalo per scegliere copy lungo o corto: alta motivazione e capacità → via centrale, argomenti di qualità; bassa motivazione → via periferica, segnali (esperto, prova sociale, attrattività). `B`
+- `FW-038` **Kahneman System 1 / System 2 come lente d'audit** — Usalo come lente d'audit: Sistema 1 (fluency, prima impressione, ancoraggio, framing, affetto) decide in fretta, Sistema 2 (confronto, calcolo, termini) controlla; progetta per entrambi, diffida del priming. `C`
+- `FW-039` **Ask Method (Ryan Levesque)** — Usalo per segmentare prima di vendere: sondaggio aperto (sfida più grande?) per trovare i segmenti, poi quiz a micro-impegni che assegna un bucket con messaggio e offerta dedicati. `C`
+- `FW-040` **Pirate Metrics AARRR (Dave McClure)** — Usalo per misurare il funnel: Acquisition, Activation, Retention, Referral, Revenue; affiancalo a una visione a loop per non creare silos. `C`
+- `FW-041` **STEPPS (Jonah Berger)** — Usalo per contenuti da condividere: Social currency, Triggers, Emotion ad alta attivazione, Public, Practical value, Stories; l'emozione ad alta attivazione è la parte meglio provata. `B`
+- `FW-042` **SUCCESs (Made to Stick, Heath & Heath)** — Usalo per rendere un messaggio memorabile: Simple, Unexpected, Concrete, Credible, Emotional, Stories; combatti la curse of knowledge con un nucleo in una frase ed esempi concreti. `C`
+- `FW-043` **Life Force 8 (Drew Eric Whitman)** — Usalo solo come spunto per gli angoli emotivi del copy: 8 desideri innati (sopravvivenza, cibo, libertà dalla paura, sesso, comfort, superiorità, protezione dei cari, approvazione sociale). `D`
+- `FW-044` **7-Ebenen-Modell / 7 livelli di conversione (André Morys, konversionsKRAFT)** — Usalo per audit del dialogo interiore: rilevanza, fiducia, orientamento, stimolo, sicurezza, comodità, valutazione; converte se tutti i livelli sono soddisfatti, prima i requisiti base poi l'emozione. `C`
+- `FW-045` **Online Dialogue: Shopper Mindset (e approccio "Behavioral analysis")** — Usalo per scegliere le leve per tipo d'acquisto: sforzo × frequenza; basso/alto → velocità, alto/alto → conferma, basso/basso → scorciatoie (più scelto), alto/basso → certezza, non fretta. `C`
+- `FW-046` **Nielsen: 10 Usability Heuristics (breve)** — Usalo per l'heuristic evaluation di interfacce: 10 euristiche, tra cui stato visibile, linguaggio dell'utente, controllo, coerenza, prevenzione errori, riconoscere invece di ricordare, design minimale. `C`
+- `FW-047` **Tassonomie dei dark pattern: Brignull e Mathur et al. (breve)** — Usalo come lista di cosa evitare: dark pattern di Brignull (16) e Mathur (15 in 7 categorie: sneaking, urgenza e scarsità false, misdirection, obstruction, azione forzata). `B`
+- `FW-048` **Reforge Growth Loops** — Usalo per progettare crescita composta: input → azione dell'utente → output reinvestito come input; chiediti come una coorte genera la successiva invece di ottimizzare un funnel lineare. `C`
+- `FW-049` **Kano model (per le feature dell'offerta)** — Usalo per decidere cosa mettere nell'offerta: domanda funzionale e disfunzionale per feature → must-be, one-dimensional, attractive, indifferent, reverse; garantisci prima i must-be. `C`
+- `FW-050` **Van Westendorp Price Sensitivity Meter** — Usalo per trovare la fascia di prezzo accettabile: 4 domande (troppo caro, troppo economico, affare, inizia a essere caro) e intersezioni delle curve; misura percezioni, non acquisti reali. `C`
+- `FW-051` **Gabor–Granger** — Usalo per stimare la curva di domanda: chiedi intenzione d'acquisto a prezzi successivi, sali se sì e scendi se no, trova il prezzo che massimizza i ricavi; le intenzioni sovrastimano. `C`
+- `FW-052` **Sean Ellis PMF Survey (test del 40%)** — Usalo per verificare il product/market fit prima di spingere la conversione: chiedi quanto sarebbero delusi senza il prodotto; servono ≥40% di molto delusi, poi segmenta su di loro. `C`

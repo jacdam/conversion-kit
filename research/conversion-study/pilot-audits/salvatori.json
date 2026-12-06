@@ -1,0 +1,625 @@
+{
+ "url": "https://www.salvatorinorcia.com/",
+ "slug": "salvatori",
+ "collectedAt": "2026-11-20T20:48:35.951Z",
+ "viewports": {
+  "mobile": {
+   "title": "Salvatori Norcia | Home",
+   "desc": "Nello shop online Salvatori Norcia puoi trovare tutti i salumi di nostra produzione e i prodotti tipici della nostra terra.",
+   "lang": "it-IT",
+   "vh": 664,
+   "pageH": 11167,
+   "sw": 390,
+   "heads": [
+    {
+     "tag": "H3",
+     "text": "SALVATORI NORCIA",
+     "y": 893,
+     "h": 28,
+     "w": 312
+    },
+    {
+     "tag": "H1",
+     "text": "Salvatori Norcia",
+     "y": 966,
+     "h": 48,
+     "w": 312
+    },
+    {
+     "tag": "H3",
+     "text": "I PRODOTTI",
+     "y": 2293,
+     "h": 28,
+     "w": 312
+    },
+    {
+     "tag": "H2",
+     "text": "Salumi",
+     "y": 3039,
+     "h": 40,
+     "w": 264
+    },
+    {
+     "tag": "H2",
+     "text": "Formaggi",
+     "y": 3577,
+     "h": 40,
+     "w": 264
+    },
+    {
+     "tag": "H2",
+     "text": "Legumi e Cereali",
+     "y": 4223,
+     "h": 40,
+     "w": 264
+    },
+    {
+     "tag": "H2",
+     "text": "Pasta",
+     "y": 4788,
+     "h": 40,
+     "w": 264
+    },
+    {
+     "tag": "H2",
+     "text": "Tartufi e Condimenti",
+     "y": 5326,
+     "h": 70,
+     "w": 264
+    },
+    {
+     "tag": "H2",
+     "text": "Liquori",
+     "y": 5813,
+     "h": 40,
+     "w": 264
+    },
+    {
+     "tag": "H2",
+     "text": "Cioccolato e Dolci Tipici",
+     "y": 6276,
+     "h": 70,
+     "w": 264
+    },
+    {
+     "tag": "H2",
+     "text": "Confezioni Regalo",
+     "y": 6817,
+     "h": 70,
+     "w": 264
+    },
+    {
+     "tag": "H3",
+     "text": "A NORCIA DAL 1980",
+     "y": 8000,
+     "h": 28,
+     "w": 312
+    },
+    {
+     "tag": "H3",
+     "text": "LE NOSTRE CARNI",
+     "y": 8805,
+     "h": 28,
+     "w": 312
+    },
+    {
+     "tag": "H3",
+     "text": "CONTATTACI",
+     "y": 10163,
+     "h": 38,
+     "w": 281
+    },
+    {
+     "tag": "H2",
+     "text": "ISCRIVITI ALLA NEWSLETTER!",
+     "y": 10709,
+     "h": 67,
+     "w": 281
+    }
+   ],
+   "ctas": [
+    {
+     "text": "VISITA LO SHOP",
+     "y": 204,
+     "h": 36,
+     "w": 146,
+     "fixed": false
+    },
+    {
+     "text": "Scopri i Prodotti",
+     "y": 595,
+     "h": 48,
+     "w": 205,
+     "fixed": false
+    },
+    {
+     "text": "Salumi",
+     "y": 3035,
+     "h": 37,
+     "w": 105,
+     "fixed": false
+    },
+    {
+     "text": "Formaggi",
+     "y": 3573,
+     "h": 37,
+     "w": 149,
+     "fixed": false
+    },
+    {
+     "text": "Legumi e Cereali",
+     "y": 4219,
+     "h": 37,
+     "w": 255,
+     "fixed": false
+    },
+    {
+     "text": "Pasta",
+     "y": 4784,
+     "h": 37,
+     "w": 84,
+     "fixed": false
+    },
+    {
+     "text": "Tartufi e Condimenti",
+     "y": 5322,
+     "h": 67,
+     "w": 180,
+     "fixed": false
+    },
+    {
+     "text": "Liquori",
+     "y": 5809,
+     "h": 37,
+     "w": 106,
+     "fixed": false
+    },
+    {
+     "text": "Cioccolato e Dolci Tipici",
+     "y": 6272,
+     "h": 67,
+     "w": 185,
+     "fixed": false
+    },
+    {
+     "text": "Confezioni Regalo",
+     "y": 6813,
+     "h": 67,
+     "w": 161,
+     "fixed": false
+    },
+    {
+     "text": "Invia",
+     "y": 10575,
+     "h": 45,
+     "w": 77,
+     "fixed": false
+    },
+    {
+     "text": "Procedendo accetti la Privacy Policy del sito web.",
+     "y": 10928,
+     "h": 30,
+     "w": 249,
+     "fixed": false
+    }
+   ],
+   "inputs": [
+    {
+     "name": "et_pb_contact_name_0",
+     "type": "text",
+     "label": "Nome e Cognome",
+     "placeholder": "Nome e Cognome",
+     "autocomplete": null,
+     "y": 10201
+    },
+    {
+     "name": "et_pb_contact_email_0",
+     "type": "text",
+     "label": "Indirizzo e-mail",
+     "placeholder": "Indirizzo e-mail",
+     "autocomplete": null,
+     "y": 10260
+    },
+    {
+     "name": "et_pb_contact_message_0",
+     "type": "textarea",
+     "label": "Messaggio",
+     "placeholder": "Messaggio",
+     "autocomplete": null,
+     "y": 10318
+    },
+    {
+     "name": "ne",
+     "type": "email",
+     "label": "Email",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 10884
+    },
+    {
+     "name": "ny",
+     "type": "checkbox",
+     "label": "Procedendo accetti la Privacy Policy del sito web.",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 10927
+    },
+    {
+     "name": "submit",
+     "type": "submit",
+     "label": "",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 10968
+    }
+   ],
+   "screen1": "0743/828145 - 3357754220 | info@salvatorinorcia.com | SPEDIZIONE GRATUITA | VISITA LO SHOP | Scopri i Prodotti",
+   "screen2": "1 | 2 | SALVATORI NORCIA | Salvatori Norcia | A Norcia l’azienda Salvatori vanta u",
+   "screen3": "",
+   "imgsAbove": [
+    {
+     "alt": "Salvatori Norcia",
+     "w": 65,
+     "h": 34
+    },
+    {
+     "alt": "salvatorisalumi_logo_new_white",
+     "w": 288,
+     "h": 152
+    }
+   ],
+   "loadMs": 1817,
+   "lcp": 1836
+  },
+  "desktop": {
+   "title": "Salvatori Norcia | Home",
+   "desc": "Nello shop online Salvatori Norcia puoi trovare tutti i salumi di nostra produzione e i prodotti tipici della nostra terra.",
+   "lang": "it-IT",
+   "vh": 768,
+   "pageH": 7192,
+   "sw": 1366,
+   "heads": [
+    {
+     "tag": "H3",
+     "text": "SALVATORI NORCIA",
+     "y": 855,
+     "h": 28,
+     "w": 510
+    },
+    {
+     "tag": "H1",
+     "text": "Salvatori Norcia",
+     "y": 928,
+     "h": 58,
+     "w": 510
+    },
+    {
+     "tag": "H3",
+     "text": "I PRODOTTI",
+     "y": 1764,
+     "h": 28,
+     "w": 1080
+    },
+    {
+     "tag": "H2",
+     "text": "Le Nostre Specialità",
+     "y": 1837,
+     "h": 72,
+     "w": 1080
+    },
+    {
+     "tag": "H2",
+     "text": "Salumi",
+     "y": 2420,
+     "h": 40,
+     "w": 498
+    },
+    {
+     "tag": "H2",
+     "text": "Formaggi",
+     "y": 2716,
+     "h": 40,
+     "w": 498
+    },
+    {
+     "tag": "H2",
+     "text": "Legumi e Cereali",
+     "y": 3012,
+     "h": 40,
+     "w": 498
+    },
+    {
+     "tag": "H2",
+     "text": "Pasta",
+     "y": 3308,
+     "h": 40,
+     "w": 498
+    },
+    {
+     "tag": "H2",
+     "text": "Tartufi e Condimenti",
+     "y": 3604,
+     "h": 40,
+     "w": 498
+    },
+    {
+     "tag": "H2",
+     "text": "Liquori",
+     "y": 3900,
+     "h": 40,
+     "w": 498
+    },
+    {
+     "tag": "H2",
+     "text": "Cioccolato e Dolci Tipici",
+     "y": 4196,
+     "h": 40,
+     "w": 498
+    },
+    {
+     "tag": "H2",
+     "text": "Confezioni Regalo",
+     "y": 4492,
+     "h": 40,
+     "w": 498
+    },
+    {
+     "tag": "H3",
+     "text": "A NORCIA DAL 1980",
+     "y": 5032,
+     "h": 28,
+     "w": 510
+    },
+    {
+     "tag": "H2",
+     "text": "Il Nostro Territorio",
+     "y": 5105,
+     "h": 72,
+     "w": 510
+    },
+    {
+     "tag": "H3",
+     "text": "LE NOSTRE CARNI",
+     "y": 5852,
+     "h": 28,
+     "w": 510
+    },
+    {
+     "tag": "H2",
+     "text": "Le Materie Prime",
+     "y": 5884,
+     "h": 72,
+     "w": 510
+    },
+    {
+     "tag": "H3",
+     "text": "CONTATTACI",
+     "y": 6615,
+     "h": 38,
+     "w": 407
+    },
+    {
+     "tag": "H2",
+     "text": "ISCRIVITI ALLA NEWSLETTER!",
+     "y": 6615,
+     "h": 39,
+     "w": 407
+    }
+   ],
+   "ctas": [
+    {
+     "text": "Home",
+     "y": 64,
+     "h": 42,
+     "w": 50,
+     "fixed": true
+    },
+    {
+     "text": "La nostra storia",
+     "y": 64,
+     "h": 42,
+     "w": 122,
+     "fixed": true
+    },
+    {
+     "text": "Norcia",
+     "y": 64,
+     "h": 42,
+     "w": 52,
+     "fixed": true
+    },
+    {
+     "text": "La lavorazione delle carni",
+     "y": 64,
+     "h": 42,
+     "w": 200,
+     "fixed": true
+    },
+    {
+     "text": "Le specialità",
+     "y": 64,
+     "h": 42,
+     "w": 98,
+     "fixed": true
+    },
+    {
+     "text": "Shop",
+     "y": 64,
+     "h": 42,
+     "w": 62,
+     "fixed": true
+    },
+    {
+     "text": "Il blog",
+     "y": 64,
+     "h": 42,
+     "w": 49,
+     "fixed": true
+    },
+    {
+     "text": "Contatti",
+     "y": 64,
+     "h": 42,
+     "w": 65,
+     "fixed": true
+    },
+    {
+     "text": "VISITA LO SHOP",
+     "y": 116,
+     "h": 36,
+     "w": 146,
+     "fixed": false
+    },
+    {
+     "text": "Scopri i Prodotti",
+     "y": 497,
+     "h": 48,
+     "w": 205,
+     "fixed": false
+    },
+    {
+     "text": "Scopri i Prodotti",
+     "y": 550,
+     "h": 48,
+     "w": 205,
+     "fixed": false
+    },
+    {
+     "text": "Salumi",
+     "y": 2416,
+     "h": 37,
+     "w": 105,
+     "fixed": false
+    },
+    {
+     "text": "Formaggi",
+     "y": 2712,
+     "h": 37,
+     "w": 149,
+     "fixed": false
+    },
+    {
+     "text": "Legumi e Cereali",
+     "y": 3008,
+     "h": 37,
+     "w": 255,
+     "fixed": false
+    },
+    {
+     "text": "Pasta",
+     "y": 3304,
+     "h": 37,
+     "w": 84,
+     "fixed": false
+    },
+    {
+     "text": "Tartufi e Condimenti",
+     "y": 3600,
+     "h": 37,
+     "w": 314,
+     "fixed": false
+    },
+    {
+     "text": "Liquori",
+     "y": 3896,
+     "h": 37,
+     "w": 106,
+     "fixed": false
+    },
+    {
+     "text": "Cioccolato e Dolci Tipici",
+     "y": 4192,
+     "h": 37,
+     "w": 359,
+     "fixed": false
+    },
+    {
+     "text": "Confezioni Regalo",
+     "y": 4488,
+     "h": 37,
+     "w": 275,
+     "fixed": false
+    },
+    {
+     "text": "Invia",
+     "y": 7017,
+     "h": 45,
+     "w": 77,
+     "fixed": false
+    }
+   ],
+   "inputs": [
+    {
+     "name": "et_pb_contact_name_0",
+     "type": "text",
+     "label": "Nome e Cognome",
+     "placeholder": "Nome e Cognome",
+     "autocomplete": null,
+     "y": 6653
+    },
+    {
+     "name": "et_pb_contact_email_0",
+     "type": "text",
+     "label": "Indirizzo e-mail",
+     "placeholder": "Indirizzo e-mail",
+     "autocomplete": null,
+     "y": 6715
+    },
+    {
+     "name": "et_pb_contact_message_0",
+     "type": "textarea",
+     "label": "Messaggio",
+     "placeholder": "Messaggio",
+     "autocomplete": null,
+     "y": 6778
+    },
+    {
+     "name": "ne",
+     "type": "email",
+     "label": "Email",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 6761
+    },
+    {
+     "name": "ny",
+     "type": "checkbox",
+     "label": "Procedendo accetti la Privacy Policy del sito web.",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 6803
+    },
+    {
+     "name": "submit",
+     "type": "submit",
+     "label": "",
+     "placeholder": "",
+     "autocomplete": null,
+     "y": 6829
+    }
+   ],
+   "screen1": "0743/828145 - 3357754220 | info@salvatorinorcia.com | 0 Elementi | Home | La nostra storia | Norcia | La lavorazione delle carni | Le specialità | Shop | Il blog | Contatti | SPEDIZIONE GRATUITA | VISITA LO SHOP | Scopri i Prodotti | Scopri i Prodotti | 1 | 2",
+   "screen2": "SALVATORI NORCIA | Salvatori Norcia | A Norcia l’azienda Salvatori vanta u",
+   "screen3": "I PRODOTTI | Le Nostre Specialità | Nel nostro shop on-line potete trovare, oltre a tutta la gamma di salumi di nostra produzione, anche tutti i prodotti tipici della nostra terra come legumi, formaggi, salse, confetture, pasta, liquori.",
+   "imgsAbove": [
+    {
+     "alt": "Salvatori Norcia",
+     "w": 133,
+     "h": 70
+    },
+    {
+     "alt": "salvatorisalumi_logo_new_white",
+     "w": 300,
+     "h": 158
+    },
+    {
+     "alt": "salvatorisalumi_logo_new_white",
+     "w": 300,
+     "h": 158
+    }
+   ],
+   "loadMs": 1247,
+   "lcp": 808
+  }
+ }
+}

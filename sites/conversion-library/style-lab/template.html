@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" class="bg-[oklch(98%_0.003_255)]">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Style lab · 5 elements × 3 visual directions · Conversion Library</title>
+    <meta name="description" content="Five library elements rendered in five candidate visual directions for business and personal-brand sites, to choose the house style before the full restyle." />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" />
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=boska@400,500,401&display=swap" />
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" />
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="dist/lab.css" />
+    <script>document.documentElement.classList.add('js')</script>
+  </head>
+  <body class="font-plex text-sw-ink">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-sw-ink focus:px-4 focus:py-3 focus:text-white">Skip to the variants</a>
+
+    <header class="border-b border-sw-line bg-white">
+      <div class="mx-auto grid max-w-[1320px] gap-10 px-5 py-12 md:grid-cols-12 md:px-10 md:py-16">
+        <div class="md:col-span-7">
+          <p class="font-plexmono text-[13px] text-sw-mute"><a class="underline decoration-sw-line underline-offset-4 hover:decoration-sw-ink" href="../">Conversion Library</a> / Style lab</p>
+          <h1 class="mt-6 max-w-[16ch] font-switzer text-[clamp(38px,5.4vw,72px)] font-semibold leading-[0.98] tracking-[-0.035em] text-balance">Three directions for a more serious library</h1>
+          <p class="mt-6 max-w-[58ch] text-[17px] leading-relaxed text-sw-mute">Same five elements, same copy, same rules from the conversion study. Only the visual world changes. This round adds the visual layer: real photography, one icon family per direction (Phosphor), and graphic marks that point at what matters: the key phrase, the recommended plan, the guarantee.</p>
+        </div>
+        <ol class="grid content-end gap-px self-end overflow-hidden rounded-[2px] border border-sw-line bg-sw-line text-[14px] md:col-span-5" aria-label="The five directions">
+          <li class="flex items-baseline gap-4 bg-white px-4 py-3"><span class="font-plexmono text-[12px] text-sw-mute">A</span><span><b class="font-semibold">Swiss institutional</b> <span class="text-sw-mute">· Switzer, cobalt, hairlines</span></span></li>
+          <li class="flex items-baseline gap-4 bg-white px-4 py-3"><span class="font-plexmono text-[12px] text-sw-mute">B</span><span><b class="font-semibold">Private bank</b> <span class="text-sw-mute">· Boska serif, ivory, forest and bronze</span></span></li>
+          <li class="flex items-baseline gap-4 bg-white px-4 py-3"><span class="font-plexmono text-[12px] text-sw-mute">C</span><span><b class="font-semibold">Midnight advisory</b> <span class="text-sw-mute">· Satoshi, night navy, champagne light</span></span></li>
+        </ol>
+      </div>
+    </header>
+
+    <nav class="sticky top-0 z-40 border-b border-sw-line bg-white/90 backdrop-blur-md" aria-label="Lab controls">
+      <div class="mx-auto flex max-w-[1320px] flex-wrap items-center gap-x-6 gap-y-2 px-5 py-2.5 md:px-10">
+        <ul class="flex flex-wrap gap-x-5 gap-y-1 text-[14px]">
+          <li><a class="inline-flex min-h-[40px] items-center text-sw-mute hover:text-sw-ink" href="#el-hero">Hero</a></li>
+          <li><a class="inline-flex min-h-[40px] items-center text-sw-mute hover:text-sw-ink" href="#el-testimonial">Testimonial</a></li>
+          <li><a class="inline-flex min-h-[40px] items-center text-sw-mute hover:text-sw-ink" href="#el-pricing">Pricing</a></li>
+          <li><a class="inline-flex min-h-[40px] items-center text-sw-mute hover:text-sw-ink" href="#el-guarantee">Guarantee</a></li>
+          <li><a class="inline-flex min-h-[40px] items-center text-sw-mute hover:text-sw-ink" href="#el-form">Lead form</a></li>
+        </ul>
+        <div class="ml-auto flex items-center gap-1" role="group" aria-label="Show only one direction">
+          <span class="mr-2 text-[13px] text-sw-mute">Show</span>
+          <button type="button" data-filter="all" aria-pressed="true" class="min-h-[40px] min-w-[40px] rounded-[2px] px-3 text-[13px] font-medium text-sw-mute hover:bg-sw-panel aria-pressed:bg-sw-ink aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sw-accent">All</button>
+          <button type="button" data-filter="sw" aria-pressed="false" class="min-h-[40px] min-w-[40px] rounded-[2px] px-3 font-plexmono text-[13px] text-sw-mute hover:bg-sw-panel aria-pressed:bg-sw-ink aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sw-accent">A</button>
+          <button type="button" data-filter="pb" aria-pressed="false" class="min-h-[40px] min-w-[40px] rounded-[2px] px-3 font-plexmono text-[13px] text-sw-mute hover:bg-sw-panel aria-pressed:bg-sw-ink aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sw-accent">B</button>
+          <button type="button" data-filter="mn" aria-pressed="false" class="min-h-[40px] min-w-[40px] rounded-[2px] px-3 font-plexmono text-[13px] text-sw-mute hover:bg-sw-panel aria-pressed:bg-sw-ink aria-pressed:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sw-accent">C</button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main" tabindex="-1">
+<!-- BLOCKS -->
+    </main>
+
+    <footer class="border-t border-sw-line bg-white">
+      <div class="mx-auto max-w-[1320px] px-5 py-10 text-[14px] text-sw-mute md:px-10">
+        Built with Tailwind CSS v4 (<code class="font-plexmono text-[13px]">style-lab/src/input.css</code> holds the three token sets). Icons: <a class="underline underline-offset-4" href="https://phosphoricons.com">Phosphor</a> (MIT). Photos: <a class="underline underline-offset-4" href="https://unsplash.com/photos/0Zx1bDv5BNY">Unsplash 0Zx1bDv5BNY</a>, <a class="underline underline-offset-4" href="https://unsplash.com/photos/7kfbZixwOZ8">7kfbZixwOZ8</a>, <a class="underline underline-offset-4" href="https://unsplash.com/photos/pbUWW-CBoqY">pbUWW-CBoqY</a> (Unsplash License), stand-ins for the client's own photography. Copy and numbers come from the library elements.
+      </div>
+    </footer>
+    <script src="src/lab.js"></script>
+  </body>
+</html>

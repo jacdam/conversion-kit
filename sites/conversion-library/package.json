@@ -1,0 +1,19 @@
+{
+  "name": "conversion-library",
+  "private": true,
+  "description": "Conversion Element Library: static site, no build step.",
+  "scripts": {
+    "dev": "serve -l 4173 --no-clipboard .",
+    "validate": "node tools/build-icons.mjs && node tools/validate.mjs",
+    "build:skill": "node tools/build-skill.mjs",
+    "lab:build": "node style-lab/build.mjs && tailwindcss -i style-lab/src/input.css -o style-lab/dist/lab.css --minify",
+    "lab:watch": "tailwindcss -i style-lab/src/input.css -o style-lab/dist/lab.css --watch",
+    "icons": "node tools/build-icons.mjs"
+  },
+  "devDependencies": {
+    "@phosphor-icons/core": "^2.1.1",
+    "@tailwindcss/cli": "^4.3.5",
+    "serve": "^14.2.4",
+    "tailwindcss": "^4.3.5"
+  }
+}

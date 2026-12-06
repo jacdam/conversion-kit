@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Atlante dello studio sulla conversione</title>
+<style>
+:root{
+  --bg:#eef0f3; --paper:#ffffff; --ink:#14171c; --mute:#5d6470; --line:#d9dde3; --accent:#c2410c;
+  --A:#15803d; --B:#65a30d; --C:#ca8a04; --D:#b91c1c;
+  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Iowan Old Style","Palatino Linotype",Georgia,serif}
+header{position:sticky;top:0;z-index:5;background:var(--ink);color:#eef0f3;display:flex;gap:24px;align-items:center;padding:10px 20px;flex-wrap:wrap}
+header h1{font:600 15px/1 var(--mono);letter-spacing:.04em;margin:0;text-transform:uppercase}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{font:13px var(--mono);background:transparent;color:#cfc9bd;border:1px solid transparent;padding:6px 10px;border-radius:3px;cursor:pointer}
+nav button[aria-current="true"]{border-color:#eef0f3;color:#fff}
+nav button:hover{color:#fff}
+main{padding:24px 20px 80px;max-width:1500px;margin:0 auto}
+section[hidden]{display:none}
+h2{font-size:28px;margin:0 0 4px;font-weight:600}
+.lede{color:var(--mute);margin:0 0 24px;max-width:75ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:28px}
+.kpi{background:var(--paper);padding:16px}
+.kpi b{display:block;font:600 34px/1 var(--mono)}
+.kpi span{color:var(--mute);font-size:13px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}
+@media(max-width:1000px){.grid2{grid-template-columns:1fr}}
+.panel{background:var(--paper);border:1px solid var(--line);padding:18px}
+.panel h3{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;margin:0 0 12px;color:var(--mute)}
+.flow{display:flex;gap:8px;align-items:stretch;flex-wrap:wrap;margin-bottom:28px}
+.flow div{flex:1 1 150px;background:var(--paper);border:1px solid var(--line);padding:12px;font-size:13px}
+.flow div b{display:block;font:600 12px var(--mono);text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.flow i{align-self:center;font-style:normal;color:var(--mute)}
+table.bars{width:100%;border-collapse:collapse;font-size:13px}
+table.bars td{padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+table.bars td.n{font-family:var(--mono);text-align:right;width:44px}
+.stack{display:flex;height:14px;min-width:60px;background:#eee}
+.stack span{display:block;height:100%}
+.legend{display:flex;gap:14px;font:12px var(--mono);color:var(--mute);margin:8px 0;flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:4px;vertical-align:-1px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.controls input[type=search]{flex:1 1 280px;font:15px inherit;padding:9px 12px;border:1px solid var(--line);background:var(--paper)}
+.controls select{font:13px var(--mono);padding:8px;border:1px solid var(--line);background:var(--paper)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:14px}
+.chip{font:12px var(--mono);border:1px solid var(--line);background:var(--paper);padding:4px 8px;cursor:pointer;border-radius:2px}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.count{font:12px var(--mono);color:var(--mute);margin-bottom:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.card{background:var(--paper);border:1px solid var(--line);padding:12px 14px;cursor:pointer;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:6px}
+.card:hover,.card:focus-visible{border-color:var(--ink);outline:none}
+.card .meta{display:flex;gap:6px;align-items:center;font:11px var(--mono);color:var(--mute)}
+.card .t{font-weight:600;font-size:15px;line-height:1.3}
+.card .r{font-size:13px;color:#4a463f;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.g{font:700 11px var(--mono);color:#fff;padding:2px 7px;border-radius:2px}
+.gA{background:var(--A)}.gB{background:var(--B)}.gC{background:var(--C)}.gD{background:var(--D)}.g\?{background:#999}
+.sFORTE{background:var(--A)}.sPRACTITIONER{background:var(--C)}.sCONVENZIONE{background:#7c6f9f}.sMITO{background:var(--D)}
+.br{font:600 11px var(--mono);padding:2px 6px;border:1px solid currentColor;border-radius:2px}
+dialog{width:min(860px,94vw);max-height:90vh;border:1px solid var(--ink);padding:0;background:var(--paper)}
+dialog::backdrop{background:rgba(29,27,24,.55)}
+.dlg-head{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);padding:16px 20px;display:flex;justify-content:space-between;gap:12px}
+.dlg-head h3{margin:4px 0 0;font-size:22px}
+.dlg-body{padding:6px 20px 24px}
+.dlg-body h4{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin:18px 0 4px}
+.dlg-body p{margin:0 0 6px}
+.dlg-body a{color:var(--accent)}
+.dlg-body pre{font:12px/1.35 var(--mono);background:#f1f3f6;padding:12px;overflow:auto}
+.close{font:13px var(--mono);background:none;border:1px solid var(--line);padding:6px 10px;cursor:pointer;align-self:flex-start}
+.idlink{font:12px var(--mono);color:var(--accent);background:none;border:none;padding:0 2px;cursor:pointer;text-decoration:underline}
+#gsvg{width:100%;height:76vh;background:var(--paper);border:1px solid var(--line)}
+#gsvg text{font:9px var(--mono);pointer-events:none;fill:#333}
+.matrix{border-collapse:collapse;font:12px var(--mono);background:var(--paper)}
+.matrix th,.matrix td{border:1px solid var(--line);padding:6px 8px;text-align:center}
+.matrix th{background:#e8ebef;font-weight:600}
+.matrix td.h{cursor:pointer}
+.matrix td.h:hover{outline:2px solid var(--ink)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.shots figure{margin:0;background:var(--paper);border:1px solid var(--line)}
+.shots img{display:block;width:100%;height:200px;object-fit:cover;object-position:top}
+.shots figcaption{font:12px var(--mono);padding:6px 8px}
+.srcs{width:100%;border-collapse:collapse;font-size:13px;background:var(--paper)}
+.srcs th,.srcs td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.srcs th{font:600 11px var(--mono);text-transform:uppercase;color:var(--mute);position:sticky;top:52px;background:var(--paper)}
+.srcs a{color:var(--accent)}
+.bp{display:grid;grid-template-columns:260px 1fr;gap:16px}
+@media(max-width:800px){.bp{grid-template-columns:1fr}}
+.bp ul{list-style:none;margin:0;padding:0}
+.bp li button{width:100%;text-align:left;font:14px inherit;padding:10px;border:1px solid var(--line);background:var(--paper);margin-bottom:6px;cursor:pointer}
+.bp li button[aria-current="true"]{border-color:var(--ink);background:#fff}
+.md h1{font-size:24px}.md h2{font-size:19px;margin-top:22px}.md h3{font-size:16px}
+.md table{border-collapse:collapse;font-size:13px}.md td,.md th{border:1px solid var(--line);padding:4px 6px}
+.md pre{font:12px/1.3 var(--mono);background:#f1f3f6;padding:12px;overflow:auto}
+.note{font:12px var(--mono);color:var(--mute)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Atlante · Studio conversione</h1>
+  <nav aria-label="Viste">
+    <button data-view="overview" aria-current="true">Panoramica</button>
+    <button data-view="principles">Principi e tecniche</button>
+    <button data-view="design">Regole di design</button>
+    <button data-view="matrix">Matrice sito × ramo</button>
+    <button data-view="graph">Grafo</button>
+    <button data-view="blueprints">Blueprint</button>
+    <button data-view="examples">Esempi reali</button>
+    <button data-view="sources">Fonti</button>
+  </nav>
+</header>
+<main>
+
+<section id="overview">
+  <h2>Cosa abbiamo raccolto</h2>
+  <p class="lede">Lo studio ha tre strati: <b>fonti</b> verificate, da cui si estraggono <b>principi e tecniche</b> (psicologia, offerta, copy) e <b>regole di design</b> (dove e come metterle nella pagina). I playbook e i blueprint li combinano per tipo di sito; le skill <code>cs-*</code> li usano per costruire siti.</p>
+  <div class="kpis" id="kpis"></div>
+  <div class="flow">
+    <div><b>1 · Fonti</b>libri, paper, ricercatori, istituti, database di test, gallerie, tool</div><i>→</i>
+    <div><b>2 · Principi</b>schede con meccanismo, evidenza A–D, applicazione, collegamenti</div><i>→</i>
+    <div><b>3 · Design</b>regole misurabili (px, posizione, ordine) con forza dell'evidenza</div><i>→</i>
+    <div><b>4 · Playbook e blueprint</b>combinazioni per tipo di sito, ATF disegnato</div><i>→</i>
+    <div><b>5 · Skill cs-*</b>strategia, offerta, copy, funnel, audit → siti in <code>sites/</code></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><h3>Principi e tecniche per ramo · evidenza</h3>
+      <div class="legend"><span><i style="background:var(--A)"></i>A meta-analisi</span><span><i style="background:var(--B)"></i>B studio solido</span><span><i style="background:var(--C)"></i>C practitioner</span><span><i style="background:var(--D)"></i>D contestata</span></div>
+      <table class="bars" id="branchBars"></table></div>
+    <div class="panel"><h3>Regole di design per tema · forza</h3>
+      <div class="legend"><span><i style="background:var(--A)"></i>Forte</span><span><i style="background:var(--C)"></i>Practitioner</span><span><i style="background:#7c6f9f"></i>Convenzione</span></div>
+      <table class="bars" id="designBars"></table>
+      <h3 style="margin-top:22px">Fonti per tipo · stato</h3>
+      <table class="bars" id="sourceBars"></table></div>
+  </div>
+</section>
+
+<section id="principles" hidden>
+  <h2>Principi e tecniche</h2>
+  <p class="lede">Clicca una scheda per aprirla. I collegamenti tra schede sono cliccabili.</p>
+  <div class="controls">
+    <input type="search" id="pq" placeholder="Cerca: ancoraggio, garanzia, countdown, recensioni…" aria-label="Cerca nelle schede">
+    <select id="pkind" aria-label="Tipo"><option value="">Tutti i tipi</option><option>principio</option><option>tecnica</option><option>framework</option></select>
+    <select id="pgrade" aria-label="Evidenza"><option value="">Ogni evidenza</option><option value="A">A</option><option value="B">B</option><option value="AB">A + B</option><option value="C">C</option><option value="D">D</option></select>
+    <select id="psite" aria-label="Tipo di sito"><option value="">Ogni tipo di sito</option></select>
+  </div>
+  <div class="chips" id="pbranches"></div>
+  <div class="count" id="pcount"></div>
+  <div class="cards" id="pcards"></div>
+</section>
+
+<section id="design" hidden>
+  <h2>Regole di design della conversione</h2>
+  <p class="lede">Regole concrete per layout, gerarchia, componenti. Ogni regola dichiara i rami di persuasione che applica.</p>
+  <div class="controls">
+    <input type="search" id="dq" placeholder="Cerca: sticky, hero, tabella prezzi, exit intent…" aria-label="Cerca nelle regole">
+    <select id="dstrength" aria-label="Forza"><option value="">Ogni forza</option><option>FORTE</option><option>PRACTITIONER</option><option>CONVENZIONE</option></select>
+  </div>
+  <div class="chips" id="dtopics"></div>
+  <div class="count" id="dcount"></div>
+  <div class="cards" id="dcards"></div>
+</section>
+
+<section id="matrix" hidden>
+  <h2>Matrice tipo di sito × ramo</h2>
+  <p class="lede">Quante schede di ciascun ramo sono indicate per ciascun tipo di sito. Più scuro = più tecniche disponibili. Clicca una cella per vederle.</p>
+  <div style="overflow:auto"><table class="matrix" id="mtx"></table></div>
+</section>
+
+<section id="graph" hidden>
+  <h2>Grafo dei collegamenti</h2>
+  <p class="lede">Ogni punto è una scheda, colorata per ramo; le linee sono le "tecniche collegate". Trascina, zooma, clicca un nodo. <span class="note" id="gnote"></span></p>
+  <div class="controls"><select id="gbranch" aria-label="Filtra ramo"><option value="">Tutti i rami</option></select><label class="note"><input type="checkbox" id="gab"> solo evidenza A/B</label></div>
+  <div class="legend" id="glegend"></div>
+  <svg id="gsvg" role="img" aria-label="Grafo dei collegamenti tra schede"></svg>
+</section>
+
+<section id="blueprints" hidden>
+  <h2>Blueprint di pagina</h2>
+  <p class="lede">Scheletri di pagina per tipo di sito, con l'above the fold disegnato per desktop e mobile. Gli ID citati sono cliccabili.</p>
+  <div class="bp"><ul id="bplist"></ul><div class="panel md" id="bpbody"></div></div>
+</section>
+
+<section id="examples" hidden>
+  <h2>Esempi reali misurati</h2>
+  <p class="lede">Screenshot 1440×900 e 390×844 di pagine di aziende che testano molto. Le misure sono in <code>design/examples/README.md</code>.</p>
+  <div class="shots" id="shots"></div>
+</section>
+
+<section id="sources" hidden>
+  <h2>Fonti</h2>
+  <p class="lede">Bibliografia generale e del design, con stato di verifica.</p>
+  <div class="controls">
+    <input type="search" id="sq" placeholder="Cerca autore, titolo, tema…" aria-label="Cerca nelle fonti">
+    <select id="sgroup" aria-label="Gruppo"><option value="">Tutti i gruppi</option></select>
+    <select id="sstate" aria-label="Stato"><option value="">Ogni stato</option><option value="verif">verificata/estratta</option><option value="non trovata">non trovata</option><option value="da verificare">da verificare</option></select>
+  </div>
+  <div class="count" id="scount"></div>
+  <table class="srcs"><thead><tr><th>Gruppo</th><th>Fonte</th><th>Dettagli</th><th>P</th><th>Stato</th></tr></thead><tbody id="srows"></tbody></table>
+</section>
+
+</main>
+
+<dialog id="dlg" aria-labelledby="dlgTitle"><div class="dlg-head"><div><div class="meta" id="dlgMeta"></div><h3 id="dlgTitle"></h3></div><button class="close" id="dlgClose">Chiudi ✕</button></div><div class="dlg-body" id="dlgBody"></div></dialog>
+
+<script src="./data.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script>
+const D = window.ATLAS;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const COLORS = {FD:'#57534e',AT:'#0e7490',SP:'#2563eb',AU:'#4338ca',SC:'#dc2626',PR:'#c2410c',RR:'#059669',AF:'#0891b2',IP:'#7c3aed',EM:'#db2777',RE:'#65a30d',PE:'#0d9488',RC:'#9333ea',PC:'#a16207',CP:'#b45309',DP:'#111827',FW:'#64748b'};
+const byId = Object.fromEntries(D.cards.map(c => [c.id, c]));
+const dById = Object.fromEntries(D.design.map(r => [r.code, r]));
+
+function md(s){
+  s = esc(s);
+  s = s.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '$1');
+  s = s.replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/\*([^*]+)\*/g, '<i>$1</i>').replace(/`([^`]+)`/g, '<code>$1</code>');
+  s = s.replace(/\b((?:FD|AT|SP|AU|SC|PR|RR|AF|IP|EM|RE|PE|RC|PC|CP|DP|FW)-\d{3})\b/g, '<button class="idlink" data-id="$1">$1</button>');
+  return s.replace(/\n/g, '<br>');
+}
+function mdDesign(s){ // in design text, prefixes like SP-001 refer to design rules when they exist there
+  return md(s).replace(/<button class="idlink" data-id="([A-Z]{2}-\d{3})">/g, '<button class="idlink" data-id="$1">');
+}
+
+/* views */
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => show(b.dataset.view));
+function show(v){
+  document.querySelectorAll('nav button').forEach(b => b.setAttribute('aria-current', b.dataset.view === v));
+  document.querySelectorAll('main section').forEach(s => s.hidden = s.id !== v);
+  if (v === 'graph') drawGraph();
+  history.replaceState(null, '', '#' + v);
+}
+
+/* overview */
+const kp = [
+  [D.cards.length, 'schede di principi, tecniche e framework'],
+  [D.design.length, 'regole di design'],
+  [D.blueprints.length, 'blueprint di pagina'],
+  [D.sources.length, 'fonti catalogate'],
+  [D.sources.filter(s => /verificata|estratta/.test(s.cols.Stato||'')).length, 'fonti verificate o estratte'],
+  [D.cards.reduce((n,c) => n + c.links.length, 0), 'collegamenti tra schede'],
+  [D.examples.length, 'screenshot di pagine reali'],
+];
+$('#kpis').innerHTML = kp.map(([n,l]) => `<div class="kpi"><b>${n.toLocaleString('it')}</b><span>${l}</span></div>`).join('');
+
+function stackRow(label, parts, total, max, click){
+  const w = Math.max(8, 100 * total / max);
+  return `<tr${click?` style="cursor:pointer" data-go="${click}"`:''}><td>${label}</td><td class="n">${total}</td><td><div class="stack" style="width:${w}%">${parts.map(([v,c]) => v ? `<span style="width:${100*v/total}%;background:${c}" title="${v}"></span>` : '').join('')}</div></td></tr>`;
+}
+const bcount = {};
+D.cards.forEach(c => { const b = bcount[c.branch] ??= {A:0,B:0,C:0,D:0,'?':0,t:0}; b[c.grade]++; b.t++; });
+const bmax = Math.max(...Object.values(bcount).map(b => b.t));
+$('#branchBars').innerHTML = Object.keys(D.branches).filter(k => bcount[k]).map(k => {
+  const b = bcount[k];
+  return stackRow(`<span class="br" style="color:${COLORS[k]}">${k}</span> ${D.branches[k]}`, [[b.A,'var(--A)'],[b.B,'var(--B)'],[b.C,'var(--C)'],[b.D,'var(--D)']], b.t, bmax, 'p:'+k);
+}).join('');
+const tcount = {};
+D.design.forEach(r => { const t = tcount[r.topicTitle] ??= {FORTE:0,PRACTITIONER:0,CONVENZIONE:0,'?':0,MITO:0,t:0,topic:r.topic}; t[r.strength]++; t.t++; });
+const tmax = Math.max(...Object.values(tcount).map(t => t.t));
+$('#designBars').innerHTML = Object.entries(tcount).sort((a,b) => b[1].t - a[1].t).map(([k,t]) =>
+  stackRow(esc(k), [[t.FORTE,'var(--A)'],[t.PRACTITIONER,'var(--C)'],[t.CONVENZIONE,'#7c6f9f'],[t['?']+t.MITO,'#bbb']], t.t, tmax, 'd:'+t.topic)).join('');
+const scount = {};
+D.sources.forEach(s => { const g = scount[s.group] ??= {v:0,n:0,o:0,t:0}; const st = s.cols.Stato || ''; if (/verificata|estratta/.test(st)) g.v++; else if (/non trovata/.test(st)) g.n++; else g.o++; g.t++; });
+const smax = Math.max(...Object.values(scount).map(s => s.t));
+$('#sourceBars').innerHTML = Object.entries(scount).sort((a,b) => b[1].t - a[1].t).map(([k,g]) =>
+  stackRow(esc(k), [[g.v,'var(--A)'],[g.n,'var(--D)'],[g.o,'#bbb']], g.t, smax, 's:'+k)).join('');
+document.querySelectorAll('[data-go]').forEach(tr => tr.onclick = () => {
+  const [v, k] = tr.dataset.go.split(':');
+  if (v === 'p'){ pState.branches = new Set([k]); syncChips(); renderP(); show('principles'); }
+  if (v === 'd'){ dState.topic = k; renderDChips(); renderD(); show('design'); }
+  if (v === 's'){ $('#sgroup').value = k; renderS(); show('sources'); }
+});
+
+/* principles */
+const pState = {branches: new Set()};
+$('#psite').innerHTML += D.siteTypes.map(s => `<option>${s}</option>`).join('');
+$('#pbranches').innerHTML = Object.keys(D.branches).map(k => `<button class="chip" data-b="${k}" aria-pressed="false" style="border-left:4px solid ${COLORS[k]}">${k} · ${D.branches[k]}</button>`).join('');
+function syncChips(){ document.querySelectorAll('#pbranches .chip').forEach(c => c.setAttribute('aria-pressed', pState.branches.has(c.dataset.b))); }
+document.querySelectorAll('#pbranches .chip').forEach(c => c.onclick = () => { const b = c.dataset.b; pState.branches.has(b) ? pState.branches.delete(b) : pState.branches.add(b); syncChips(); renderP(); });
+['#pq','#pkind','#pgrade','#psite'].forEach(s => $(s).oninput = renderP);
+function cardHTML(c){
+  return `<button class="card" data-id="${c.id}"><div class="meta"><span class="br" style="color:${COLORS[c.branch]}">${c.id}</span><span class="g g${c.grade}">${c.grade}</span><span>${c.kind}</span></div><div class="t">${esc(c.name)}</div><div class="r">${esc(c.rule || (c.f.apply||'').slice(0,240))}</div></button>`;
+}
+function renderP(){
+  const q = $('#pq').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const k = $('#pkind').value, g = $('#pgrade').value, st = $('#psite').value;
+  const list = D.cards.filter(c =>
+    (!pState.branches.size || pState.branches.has(c.branch)) && (!k || c.kind === k) &&
+    (!g || g.includes(c.grade)) && (!st || c.sites.includes(st)) &&
+    (!q.length || q.every(w => (c.id + ' ' + c.name + ' ' + c.rule + ' ' + Object.values(c.f).join(' ')).toLowerCase().includes(w))));
+  $('#pcount').textContent = `${list.length} schede`;
+  $('#pcards').innerHTML = list.slice(0, 400).map(cardHTML).join('') + (list.length > 400 ? `<p class="note">Mostrate le prime 400: restringi i filtri.</p>` : '');
+}
+
+/* design */
+const dState = {topic: ''};
+const topics = [...new Map(D.design.map(r => [r.topic, r.topicTitle])).entries()];
+function renderDChips(){
+  $('#dtopics').innerHTML = `<button class="chip" data-t="" aria-pressed="${!dState.topic}">Tutti</button>` + topics.map(([t,l]) => `<button class="chip" data-t="${t}" aria-pressed="${dState.topic===t}">${esc(l)}</button>`).join('');
+  document.querySelectorAll('#dtopics .chip').forEach(c => c.onclick = () => { dState.topic = c.dataset.t; renderDChips(); renderD(); });
+}
+['#dq','#dstrength'].forEach(s => $(s).oninput = renderD);
+function renderD(){
+  const q = $('#dq').value.toLowerCase().trim().split(/\s+/).filter(Boolean), s = $('#dstrength').value;
+  const list = D.design.filter(r => (!dState.topic || r.topic === dState.topic) && (!s || r.strength === s) &&
+    (!q.length || q.every(w => (r.code + ' ' + r.name + ' ' + Object.values(r.f).join(' ')).toLowerCase().includes(w))));
+  $('#dcount').textContent = `${list.length} regole`;
+  $('#dcards').innerHTML = list.map(r => `<button class="card" data-did="${r.code}"><div class="meta"><span class="br">${r.code}</span><span class="g s${r.strength}">${r.strength}</span><span>${r.branches.join(' ')}</span></div><div class="t">${esc(r.name)}</div><div class="r">${esc((r.f.rule||'').replace(/\*\*/g,''))}</div></button>`).join('');
+}
+
+/* dialog */
+const dlg = $('#dlg');
+$('#dlgClose').onclick = () => dlg.close();
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-id],[data-did]');
+  if (!t || t.closest("#gsvg")) return;
+  if (t.dataset.did) return openDesign(t.dataset.did);
+  const id = t.dataset.id;
+  if (t.classList.contains('idlink') && dById[id] && t.closest('[data-ctx="design"]')) return openDesign(id);
+  if (byId[id]) openCard(id); else if (dById[id]) openDesign(id);
+});
+const PL = {type:'Tipo',mechanism:'Meccanismo',apply:'Come si applica',landing:'Applicazione su landing',variants:'Varianti',examples:'Esempi reali',evidence:'Evidenza',when:'Quando funziona / quando no',sites:'Tipi di sito',components:'Componenti',usage:'Uso pratico',links:'Tecniche collegate',sources:'Fonti',extra:'Altro'};
+function openCard(id){
+  const c = byId[id];
+  $('#dlgMeta').innerHTML = `<span class="br" style="color:${COLORS[c.branch]}">${c.id}</span> <span class="g g${c.grade}">${c.grade}</span> <span class="note">${c.kind} · ${esc(D.branches[c.branch])} · ${esc(c.file)}</span>`;
+  $('#dlgTitle').textContent = c.name;
+  const back = D.cards.filter(x => x.links.includes(id)).map(x => x.id);
+  const dr = D.design.filter(r => r.branches.includes(c.branch)).length;
+  $('#dlgBody').removeAttribute('data-ctx');
+  $('#dlgBody').innerHTML = (c.rule ? `<h4>Regola operativa</h4><p>${md(c.rule)}</p>` : '') +
+    Object.keys(PL).filter(k => c.f[k] && k !== 'type').map(k => `<h4>${PL[k]}</h4><p>${md(c.f[k])}</p>`).join('') +
+    (back.length ? `<h4>Citata da</h4><p>${md(back.join(', '))}</p>` : '') +
+    `<p class="note" style="margin-top:16px">${dr} regole di design dichiarano il ramo ${c.branch}.</p>`;
+  dlg.open || dlg.showModal(); $('#dlgBody').scrollTop = 0; dlg.scrollTop = 0;
+}
+const DL = {rule:'Regola',why:'Perché funziona',spec:'Come si progetta',variants:'Varianti',examples:'Esempi reali',evidence:'Evidenza',mistakes:'Errori comuni',branches:'Rami',sources:'Fonti',extra:'Altro'};
+function openDesign(code){
+  const r = dById[code];
+  $('#dlgMeta').innerHTML = `<span class="br">${r.code}</span> <span class="g s${r.strength}">${r.strength}</span> <span class="note">${esc(r.topicTitle)} · ${esc(r.file)}</span>`;
+  $('#dlgTitle').textContent = r.name;
+  $('#dlgBody').setAttribute('data-ctx', 'design');
+  $('#dlgBody').innerHTML = Object.keys(DL).filter(k => r.f[k]).map(k => `<h4>${DL[k]}</h4><p>${mdDesign(r.f[k])}</p>`).join('');
+  dlg.open || dlg.showModal();
+}
+
+/* matrix */
+(function(){
+  const br = Object.keys(D.branches).filter(k => k !== 'FW');
+  const cnt = {}; let mx = 0;
+  D.cards.forEach(c => c.sites.forEach(s => { const k = s + '|' + c.branch; cnt[k] = (cnt[k]||0) + 1; mx = Math.max(mx, cnt[k]); }));
+  $('#mtx').innerHTML = `<tr><th></th>${br.map(b => `<th title="${esc(D.branches[b])}" style="color:${COLORS[b]}">${b}</th>`).join('')}</tr>` +
+    D.siteTypes.map(s => `<tr><th style="text-align:left">${s}</th>${br.map(b => { const n = cnt[s+'|'+b]||0; const a = n/mx; return `<td class="h" data-s="${s}" data-b="${b}" style="background:rgba(194,65,12,${(a*.9).toFixed(2)});color:${a>.5?'#fff':'#333'}">${n||''}</td>`; }).join('')}</tr>`).join('');
+  document.querySelectorAll('#mtx td.h').forEach(td => td.onclick = () => {
+    pState.branches = new Set([td.dataset.b]); syncChips(); $('#psite').value = td.dataset.s; renderP(); show('principles');
+  });
+})();
+
+/* graph */
+let drawn = false;
+$('#glegend').innerHTML = Object.keys(D.branches).map(k => `<span><i style="background:${COLORS[k]}"></i>${k} ${D.branches[k]}</span>`).join('');
+$('#gbranch').innerHTML += Object.keys(D.branches).map(k => `<option value="${k}">${k} · ${D.branches[k]}</option>`).join('');
+$('#gbranch').onchange = $('#gab').onchange = () => { drawn = false; drawGraph(); };
+function drawGraph(){
+  if (drawn || !window.d3) { if (!window.d3) $('#gnote').textContent = 'd3 non caricato (serve connessione).'; return; }
+  drawn = true;
+  const fb = $('#gbranch').value, ab = $('#gab').checked;
+  let nodes = D.cards.filter(c => !ab || 'AB'.includes(c.grade));
+  const ids = new Set(nodes.map(n => n.id));
+  let links = [];
+  nodes.forEach(c => c.links.forEach(t => { if (ids.has(t)) links.push({source:c.id, target:t}); }));
+  if (fb) {
+    const keep = new Set(nodes.filter(n => n.branch === fb).map(n => n.id));
+    links = links.filter(l => keep.has(l.source) || keep.has(l.target));
+    links.forEach(l => { keep.add(l.source); keep.add(l.target); });
+    nodes = nodes.filter(n => keep.has(n.id));
+  }
+  nodes = nodes.map(n => ({id:n.id, branch:n.branch, name:n.name, deg:0}));
+  const nm = Object.fromEntries(nodes.map(n => [n.id, n]));
+  links.forEach(l => { nm[l.source].deg++; nm[l.target].deg++; });
+  $('#gnote').textContent = `${nodes.length} nodi · ${links.length} collegamenti`;
+  const svg = d3.select("#gsvg"); svg.selectAll('*').remove();
+  const {width:W, height:H} = svg.node().getBoundingClientRect();
+  const g = svg.append('g');
+  svg.call(d3.zoom().scaleExtent([.2, 6]).on('zoom', e => g.attr('transform', e.transform)));
+  const link = g.append('g').attr('stroke', '#bbb').attr('stroke-opacity', .35).selectAll('line').data(links).join('line');
+  const node = g.append('g').selectAll('circle').data(nodes).join('circle')
+    .attr('r', d => 2.5 + Math.sqrt(d.deg) * 1.4).attr('fill', d => COLORS[d.branch]).attr('stroke', '#fff').attr('stroke-width', .6)
+    .style('cursor', 'pointer').on('click', (e, d) => openCard(d.id));
+  node.append('title').text(d => `${d.id} · ${d.name}`);
+  const label = g.append('g').selectAll('text').data(nodes.filter(n => n.deg >= (fb ? 3 : 12))).join('text').text(d => d.id).attr('dx', 6).attr('dy', 3);
+  const sim = d3.forceSimulation(nodes)
+    .force('link', d3.forceLink(links).id(d => d.id).distance(30).strength(.15))
+    .force('charge', d3.forceManyBody().strength(-22))
+    .force('x', d3.forceX(W/2).strength(.04)).force('y', d3.forceY(H/2).strength(.04))
+    .force('collide', d3.forceCollide(d => 4 + Math.sqrt(d.deg)));
+  node.call(d3.drag().on('start', (e,d) => { if (!e.active) sim.alphaTarget(.3).restart(); d.fx = d.x; d.fy = d.y; })
+    .on('drag', (e,d) => { d.fx = e.x; d.fy = e.y; }).on('end', (e,d) => { if (!e.active) sim.alphaTarget(0); d.fx = d.fy = null; }));
+  sim.on('tick', () => {
+    link.attr('x1', d => d.source.x).attr('y1', d => d.source.y).attr('x2', d => d.target.x).attr('y2', d => d.target.y);
+    node.attr('cx', d => d.x).attr('cy', d => d.y); label.attr('x', d => d.x).attr('y', d => d.y);
+  });
+}
+
+/* blueprints */
+function mdBlock(t){
+  const out = []; let inPre = false, tbl = [];
+  const flush = () => { if (tbl.length) { out.push('<table>' + tbl.filter(r => !/^\|[\s:-|]+\|$/.test(r)).map(r => '<tr>' + r.trim().slice(1,-1).split('|').map(c => `<td>${md(c.trim())}</td>`).join('') + '</tr>').join('') + '</table>'); tbl = []; } };
+  t.split('\n').forEach(l => {
+    if (l.startsWith('```')) { flush(); out.push(inPre ? '</pre>' : '<pre>'); inPre = !inPre; return; }
+    if (inPre) { out.push(esc(l) + '\n'); return; }
+    if (l.startsWith('|')) { tbl.push(l); return; } flush();
+    const h = l.match(/^(#{1,4}) (.*)/);
+    if (h) out.push(`<h${h[1].length}>${md(h[2])}</h${h[1].length}>`);
+    else if (l.trim()) out.push(`<p>${md(l)}</p>`);
+  });
+  flush(); return out.join('');
+}
+$('#bplist').innerHTML = D.blueprints.map((b,i) => `<li><button data-i="${i}" aria-current="${i===0}">${esc(b.title.replace(/^Blueprint · /,''))}<br><span class="note">${b.refs.length} regole citate</span></button></li>`).join('');
+function openBP(i){
+  document.querySelectorAll('#bplist button').forEach(b => b.setAttribute('aria-current', +b.dataset.i === i));
+  $('#bpbody').setAttribute('data-ctx', 'design');
+  $('#bpbody').innerHTML = mdBlock(D.blueprints[i].text);
+}
+document.querySelectorAll('#bplist button').forEach(b => b.onclick = () => openBP(+b.dataset.i));
+openBP(0);
+
+/* examples */
+$('#shots').innerHTML = D.examples.map(e => `<figure><a href="${e.file}" target="_blank" rel="noopener"><img loading="lazy" src="${e.file}" alt="Screenshot ${esc(e.name)}"></a><figcaption>${esc(e.name)}</figcaption></figure>`).join('');
+
+/* sources */
+$('#sgroup').innerHTML += [...new Set(D.sources.map(s => s.group))].map(g => `<option>${g}</option>`).join('');
+['#sq','#sgroup','#sstate'].forEach(s => $(s).oninput = renderS);
+function renderS(){
+  const q = $('#sq').value.toLowerCase().trim(), g = $('#sgroup').value, st = $('#sstate').value;
+  const list = D.sources.filter(s => { const state = s.cols.Stato || '';
+    return (!g || s.group === g) && (!st || (st === 'verif' ? /verificata|estratta/.test(state) : state.includes(st))) &&
+      (!q || Object.values(s.cols).join(' ').toLowerCase().includes(q)); });
+  $('#scount').textContent = `${list.length} fonti`;
+  $('#srows').innerHTML = list.slice(0, 600).map(s => {
+    const c = s.cols, keys = Object.keys(c);
+    const main = keys.slice(0, 2).map(k => c[k]).join(' — ');
+    const rest = keys.slice(2).filter(k => !['P','Stato'].includes(k) && c[k] && c[k] !== '—').map(k => `<span class="note">${esc(k)}:</span> ${md(c[k])}`).join('<br>');
+    return `<tr><td class="note">${esc(s.group)}<br>${esc(s.section)}</td><td>${md(main)}</td><td>${rest}</td><td class="note">${esc(c.P||'')}</td><td class="note">${md(c.Stato||'')}</td></tr>`;
+  }).join('');
+}
+
+renderP(); renderDChips(); renderD(); renderS();
+show((location.hash || '#overview').slice(1));
+</script>
+</body>
+</html>

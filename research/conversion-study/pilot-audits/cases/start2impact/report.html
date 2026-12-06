@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit · start2impact.it</title>
+<style>
+:root{--ink:#1a1a2e;--muted:#5a5a6e;--accent:#0b3d5c;--line:#e3e3ea;--bg:#fbfbfc;--code-bg:#eef1f4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:28px;line-height:1.25;letter-spacing:-.01em;margin:0 0 8px}
+h2{font-size:21px;line-height:1.3;margin:48px 0 12px;color:var(--accent)}
+h3{font-size:17px;margin:28px 0 8px}
+p{margin:0 0 14px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:28px}
+.verdict{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:24px 0 8px}
+.grade{flex:none;width:64px;height:64px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:700}
+.verdict p{margin:0;font-size:15px;color:var(--muted)}
+code{background:var(--code-bg);border-radius:4px;padding:2px 8px;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:nowrap}
+.b{display:inline-block;min-width:18px;text-align:center;border-radius:4px;font-size:12px;font-weight:700;padding:2px 8px;color:#fff;vertical-align:1px}
+.bA{background:#1d6b45}.bB{background:#3a6ea5}.bC{background:#a07b2f}.bD{background:#8a5a5a}
+.lever{background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:0 0 16px}
+.lever h3{margin:0 0 10px}
+.lever p{font-size:15px}
+.lever p:last-child{margin-bottom:0}
+.lab{font-weight:700;color:var(--accent)}
+.tablewrap{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:8px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f2f3f6;font-weight:600}
+tr:last-child td{border-bottom:none}
+ul{padding-left:22px;margin:0 0 14px}
+li{margin-bottom:8px}
+.changes li{font-size:15px}
+.changes code{white-space:normal}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<h1>Audit · start2impact.it</h1>
+<p class="meta"><strong>Pagina:</strong> home di https://www.start2impact.it · <strong>Tipo:</strong> info-product (Master digitali) · <strong>Obiettivo dichiarato:</strong> iscrizione a un Master o richiesta di consulenza/info.<br>
+<strong>Base dei fatti:</strong> rilevazione automatica del 20/11/2026 su mobile 390×664 e desktop 1366×768 (title, meta, heading, CTA con posizione e dimensioni, campi form, testo dei primi 3 schermi, immagini above the fold, altezza pagina, tempi di caricamento). Non sono stati analizzati screenshot: dove serve il giudizio visivo è segnalato come «da verificare a occhio». Ogni raccomandazione cita le schede dello studio di conversione (ID · grado di evidenza A–D).</p>
+
+<div class="verdict">
+  <div class="grade">B</div>
+  <p>La pagina fa bene la cosa più difficile — la prova — e sbaglia la più banale: su mobile non c'è nessuna azione raggiungibile nel primo schermo né una CTA fissa.</p>
+</div>
+
+<h2>Verdetto</h2>
+<p>La CTA primaria «Scopri i Master» sta a y=692 su un viewport di 664&nbsp;px: fuori dal primo schermo. L'unico elemento fisso è il bottone «Menu». La pagina è lunga 11.964&nbsp;px (~18 schermate) e tra la CTA «Ricevi una consulenza immediata» (y=5.780) e la successiva CTA utile (y=10.219) ci sono <strong>~4.400&nbsp;px senza alcuna chiamata all'azione</strong>. Su una pagina di questa lunghezza, senza barra sticky, l'utente mobile motivato deve <em>cercare</em> dove agire. Le regole di progetto dicono CTA entro y≈450–600 su mobile (<code>MO-004</code>) e CTA ripetuta ogni 1–2 schermate con sticky bar per offerte complesse (<code>ATF-007</code>). Su desktop il problema non esiste: CTA fissa in header (y=21) e CTA hero a y=458, dentro la fold.</p>
+<p>Il resto regge: prova sociale quantitativa nel primo schermo («3.500+ studenti assunti», <code>ATF-008</code> rispettata), sei storie di trasformazione con nome, percorso e azienda («Dall'Autogrill a Content Creator · Caffeina» — esattamente il formato di <code>SP-035</code> <span class="b bB">B</span>), logo bar di aziende note, garanzia Money Back presente. LCP mobile 2.228&nbsp;ms, sotto la soglia di 2,5&nbsp;s (<code>ATF-013</code>).</p>
+
+<h2>Le 3 leve</h2>
+
+<div class="lever">
+<h3>1. Barra CTA sticky su mobile + CTA dentro il primo schermo</h3>
+<p><span class="lab">Cosa:</span> barra fissa in basso, tutta larghezza, bottone ≥48&nbsp;px, «Scopri i Master» (o «Parla con noi»), che compare quando la CTA dell'hero esce dalla vista e apre l'azione sul posto. In parallelo, portare la CTA hero sopra y≈600 (oggi 692).</p>
+<p><span class="lab">Perché:</span> <code>MO-003</code> <span class="b bB">B</span> (PRACTITIONER): sticky bar che apre un drawer = +5,2% ordini nel test GrowthRock (&gt;3.000 ordini/variante); GoodUI&nbsp;#41 è il pattern di bottone più replicato (29 test). <code>ATF-007</code> e <code>MO-004</code> fissano i limiti di posizione. Risolve anche il deserto di 4.400&nbsp;px.</p>
+<p><span class="lab">Dove:</span> tutta la pagina mobile; si nasconde quando una CTA nativa è visibile.</p>
+</div>
+
+<div class="lever">
+<h3>2. Headline e title che qualificano, non ispirano</h3>
+<p><span class="lab">Cosa:</span> «Diventa un professionista digitale e crea un impatto positivo» è una promessa di categoria, non di meccanismo: non dice <em>come</em> né <em>in quanto tempo</em> né <em>per chi</em>. L'asset più forte è già in pagina: metodo + 3.500 assunti + garanzia. Portarlo nella H1 (struttura promessa + meccanismo + prova). Il <code>&lt;title&gt;</code> è solo «start2impact»: una riga di valore sprecata in SERP.</p>
+<p><span class="lab">Perché:</span> <code>CP-015</code> <span class="b bB">B</span>: chiarezza prima di tutto, «cos'è, per chi, perché diverso» — i buyer non valutano il valore finché non capiscono l'offerta. <code>CP-016</code> <span class="b bA">A</span>: la headline decide chi legge il resto; cambiarla da sola produce le differenze più grandi (Ogilvy, Hopkins, Caples).</p>
+<p><span class="lab">Dove:</span> H1 hero (mobile e desktop), tag <code>&lt;title&gt;</code>.</p>
+</div>
+
+<div class="lever">
+<h3>3. Togliere ambiguità su prezzo e condizioni della garanzia</h3>
+<p><span class="lab">Cosa:</span> in 11.964&nbsp;px di home il prezzo non compare mai, e la garanzia viaggia con un asterisco («Ricevi rimborso se non trovi lavoro*») senza condizioni visibili. Aggiungere almeno «a partire da €X/mese» nelle card dei Master o vicino alla CTA, e un link «come funziona la garanzia» con le condizioni in chiaro.</p>
+<p><span class="lab">Perché:</span> <code>PR-079</code> <span class="b bB">B</span> (NN/g): il prezzo è la prima informazione cercata; chi non lo trova esce verso chi lo mostra. <code>FD-030</code> <span class="b bB">B</span> (Ellsberg/Fox &amp; Tversky): l'ambiguità su prezzo e condizioni fa preferire l'alternativa chiara. <code>RR-003</code> <span class="b bB">B</span>: la garanzia condizionata funziona solo con condizioni chiare e verificabili; nascoste dietro un asterisco si legge «garanzia finta».</p>
+<p><span class="lab">Dove:</span> card Master («Scegli il tuo percorso»), sezione garanzia, footer.</p>
+</div>
+
+<h2>Lettura sezione per sezione</h2>
+
+<h3>Hero</h3>
+<p>H1 generica ma leggibile (y=167 mobile, 3 righe circa). Sub «Acquisisci le competenze più richieste dalle aziende» è un altro claim di categoria. Prova «3.500+ studenti assunti» presente nel primo schermo: bene (<code>ATF-008</code>). Su mobile il primo schermo è occupato dal carosello di 6 foto-testimonianza (228×289&nbsp;px ciascuna) che spinge la CTA a y=692: è l'inversione dell'ordine corretto headline → sub → CTA → prova → visual (<code>MO-004</code>). Qualità visiva del carosello: da verificare a occhio.</p>
+
+<h3>Prova</h3>
+<p>Il punto più forte della pagina. Storie «da X a Y · azienda» (<code>SP-035</code>), logo bar con Meta, Accenture, IKEA, Deloitte, PwC (nota: 6 loghi duplicati hanno <code>alt</code> vuoto). «Non studi mai da solo» a y=6.697 e carosello storie a y~10.139. Manca un rating aggregato con numero di recensioni vicino a una CTA (<code>SP-046</code> <span class="b bB">B</span>): c'è un link «Recensioni» solo nel footer.</p>
+
+<h3>Offerta</h3>
+<p>8 card Master + 3 filtri (Tutti/Universitari/Professionalizzanti): la segmentazione aiuta la scelta (<code>AF-006</code> <span class="b bD">D</span>), ma le card non mostrano prezzo, durata o sbocco — solo titolo e «Scopri il Master →». Nessun value stack, nessuna ancora di valore (<code>PR-069</code>/<code>PR-001</code> restano per le pagine Master, ma la home non dà nemmeno una fascia: vedi leva 3).</p>
+
+<h3>Obiezioni</h3>
+<p>La sezione «Un metodo che funziona» (5 H3: on demand, progetti reali, correzioni 1:1, Career Service, Money Back) copre le obiezioni principali in ordine sensato. «Scopri cosa ci rende diversi» con confronto Master vs aula vs corsi online è un buon uso del confronto guidato (<code>FD-065</code>). FAQ solo come link nel footer: su una pagina da 12.000&nbsp;px una FAQ in pagina prima del footer costerebbe poco.</p>
+
+<h3>CTA</h3>
+<p>Due obiettivi in competizione: «Scopri i Master» e consulenza (WhatsApp / «Prenota una consulenza» / «Ricevi una consulenza immediata»). Per un acquisto complesso la doppia uscita è legittima (<code>ATF-007</code>: richiesta dura dopo l'argomentazione), ma la gerarchia tra le due va resa esplicita; i testi sono tre diversi per la stessa azione di contatto.</p>
+
+<h3>Form</h3>
+<p>Nessun campo input in pagina (mobile e desktop): la conversione è interamente delegata a pagine successive o a WhatsApp. Coerente con <code>AF-013</code> (meno attrito in home), ma significa che la home vive o muore sui clic di CTA — il che rende la leva 1 ancora più pesante.</p>
+
+<h3>Mobile</h3>
+<p>Vedi verdetto: CTA fuori fold, nessuno sticky, deserto di CTA di ~4.400&nbsp;px, pagina da 18 schermate. LCP 2.228&nbsp;ms ok. Tap target ok (bottoni 44–48&nbsp;px). Il carosello hero su 390&nbsp;px: da verificare a occhio (scorrevolezza, contrasto testo su foto).</p>
+
+<h2>Appendice: fatti misurati</h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Fatto</th><th>Mobile 390×664</th><th>Desktop 1366×768</th></tr></thead>
+<tbody>
+<tr><td>Title</td><td>«start2impact»</td><td>idem</td></tr>
+<tr><td>Meta description</td><td>«Master online in Digital Marketing… Ricevi rimborso se non trovi lavoro*.»</td><td>idem</td></tr>
+<tr><td>H1</td><td>«Diventa un professionista digitale e crea un impatto positivo.» (y=167)</td><td>idem (y=211)</td></tr>
+<tr><td>CTA primaria hero</td><td>«Scopri i Master» y=692, 342×44, non fissa</td><td>y=458, 164×48; in header fissa y=21</td></tr>
+<tr><td>Elementi fissi</td><td>solo «Menu» (48×48)</td><td>«Scopri i Master» in header</td></tr>
+<tr><td>Altezza pagina</td><td>11.964 px (~18 viewport)</td><td>11.202 px (~14,6 viewport)</td></tr>
+<tr><td>Gap senza CTA</td><td>y=5.824 → y=10.139 (~4.300 px)</td><td>analogo tra y=5.655 e y=9.004</td></tr>
+<tr><td>Campi form</td><td>0</td><td>0</td></tr>
+<tr><td>Prezzo in pagina</td><td>assente</td><td>assente</td></tr>
+<tr><td>Prova ATF</td><td>«3.500+ studenti assunti» + 6 storie con nome e azienda</td><td>idem + logo bar (6 loghi con alt vuoto)</td></tr>
+<tr><td>Load / LCP</td><td>2.761 ms / 2.228 ms</td><td>2.299 ms / 676 ms</td></tr>
+<tr><td>Sezioni (H2)</td><td>Metodo, Differenze, Percorsi, Community, Cosa include, Da zero al lavoro, WhatsApp</td><td>idem</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Limiti di questo audit</h2>
+<ul>
+<li>Basato su dati strutturali estratti automaticamente, <strong>senza screenshot</strong>: gerarchia visiva, contrasto, qualità di foto e caroselli, stati hover/focus sono «da verificare a occhio».</li>
+<li>Nessun dato analytics (tasso di conversione, scroll depth, sorgenti di traffico): i problemi indicati sono ipotesi fondate su evidenza di letteratura e test di terzi, non su misure di questo sito. I numeri citati (es. +5,2% GrowthRock) descrivono i test delle fonti, non previsioni per start2impact.</li>
+<li>Audit limitato alla home: le pagine Master, dove presumibilmente vivono prezzo, stack e garanzia estesa, non sono state analizzate.</li>
+<li>Rilevazione puntuale (20/11/2026): A/B test o personalizzazioni attive possono mostrare varianti diverse.</li>
+</ul>
+
+<h2>Cosa è stato cambiato nella versione migliorata</h2>
+<ul class="changes">
+<li><code>data-jd="leva-1"</code> — Barra CTA sticky in basso su mobile (≤700&nbsp;px, bottone 48&nbsp;px «Scopri i Master»), mostrata via IntersectionObserver solo quando nessuna CTA nativa è visibile. Hero mobile compattato (padding ridotto, rail foto 300→280&nbsp;px) e ordine corretto headline → sub → CTA → visual, così la CTA hero entra nel primo schermo.</li>
+<li><code>data-jd="leva-2"</code> — H1 riscritta da claim di categoria a promessa con meccanismo usando solo contenuti già in pagina: «Diventa un professionista digitale: progetti reali, correzioni 1:1 e un Career Coach fino al lavoro.»; sub con metodo + garanzia; <code>&lt;title&gt;</code> da «start2impact» a «Master online: progetti reali, correzioni 1:1 e Garanzia Money Back | start2impact»; meta/og description senza asterisco, con la condizione dei sei mesi in chiaro.</li>
+<li><code>data-jd="leva-3"</code> — Blocco garanzia + prezzo nella sezione «Scegli il tuo percorso»: condizioni della garanzia in chiaro (sei mesi dalla conclusione) con segnaposto onesto «[condizioni della garanzia da esplicitare]» per i requisiti non presenti in pagina, link «Come funziona la garanzia», e segnaposto «[fascia di prezzo da mostrare]» perché nessuna fascia di prezzo esiste nella pagina originale.</li>
+<li><code>data-jd="sezioni-cta"</code> — CTA «Scopri i Master» aggiunta a metà pagina (prima di «Cosa include ogni Master») per chiudere il deserto di ~4.400&nbsp;px senza azioni; i due testi di contatto unificati in «Prenota una consulenza gratuita» per la stessa azione.</li>
+<li><code>data-jd="sezioni-faq"</code> — FAQ in pagina prima del footer (garanzia, prezzo, flessibilità, supporto) con link alla pagina FAQ completa; risposte composte solo con contenuti già presenti in pagina.</li>
+<li><code>data-jd="sezioni-recensioni"</code> — Link alle recensioni Trustpilot (già nel footer) portato vicino alla CTA finale, verso <code>SP-046</code>.</li>
+<li><code>data-jd="sezioni-loghi"</code> — Il secondo gruppo di loghi del marquee (duplicati con <code>alt</code> vuoto) marcato <code>aria-hidden="true"</code>.</li>
+</ul>
+
+<footer>Audit basato sullo studio di conversione (schede citate con ID · grado A–D). Versione migliorata: <code>improved.html</code> nella stessa cartella.</footer>
+</main>
+</body>
+</html>
